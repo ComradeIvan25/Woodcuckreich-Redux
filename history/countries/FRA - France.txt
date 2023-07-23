@@ -163,45 +163,11 @@ if = {
 }
 1939.1.1 = {
 
-	add_political_power = 899
-	add_command_power = 100
-
-	#adding ministers
-	add_ideas = {
-		FRA_charles_tillon
-		francois_darlan
-		philippe_fequant
-		famh
-		jean_marie_bergeret
-		renault_fra
-		FRA_full_employment
-	    FRA_political_violence
-	    FRA_inefficient_economy_2
-	    FRA_matignon_agreements
-		#laws
-		partial_economic_mobilisation
-	}
-
-	complete_national_focus = FRA_begin_rearmament
-	complete_national_focus = FRA_form_the_popular_front
-	complete_national_focus = FRA_reform_the_labour_laws
-	complete_national_focus = FRA_the_blum_viollette_proposal
-	complete_national_focus = FRA_review_foreign_policy
-	complete_national_focus = FRA_intervention_in_spain
-	complete_national_focus = FRA_buy_time
-	complete_national_focus = FRA_defensive_focus
-	complete_national_focus = FRA_firepower_kills
-	complete_national_focus = FRA_go_with_britain
-	complete_national_focus = FRA_devalue_the_franc
-	complete_national_focus = FRA_invest_in_the_metropole
-
-
-
 	if = {
 		limit = { has_dlc = "Man the Guns" }
-			set_naval_oob = "FRA_1939_naval_mtg"
+			set_naval_oob = "FRA_1936_naval_mtg"
 		else = {
-			set_naval_oob = "FRA_1939_naval_legacy"
+			set_naval_oob = "FRA_1936_naval_legacy"
 		}
 	}
 	if = {
@@ -322,6 +288,11 @@ if = {
 
 set_convoys = 300
 
+	add_ideas = {
+		FRA_eagle
+		FRA_loyalty
+		FRA_pacification
+	}
 
 set_politics = {
 	ruling_party = essoteric_liberalism
@@ -330,11 +301,13 @@ set_politics = {
 	elections_allowed = yes
 }
 set_popularities = {
-	essoteric_liberalism = 100
+	essoteric_liberalism = 75
+	fascism = 25
 }
 
 
 recruit_character = FRA_chungus
+recruit_character = FRA_zero 
 recruit_character = FRA_maurice_thorez
 recruit_character = FRA_pierre_laval
 recruit_character = FRA_edouard_daladier

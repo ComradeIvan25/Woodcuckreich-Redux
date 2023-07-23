@@ -1175,15 +1175,6 @@ units = {
 	}
 
 	### 14. Armee (CO: List) ###
-	division= {	
-		name = "Grenzschutz-Abschnitts-Kommando 30"
-		location = 3581
-		division_template = "Sicherungs-Division"
-		force_equipment_variants = { infantry_equipment_1 = { owner = "GER" } }
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.7
-
-	}
 	# VIII. Armeekorps (CO: Busch) #
 	division= {	
 		name = "SS-Standarte 'Germania'"
@@ -1227,15 +1218,6 @@ units = {
 		division_template = "Infanterie-Division"
 		force_equipment_variants = { infantry_equipment_1 = { owner = "GER" } }
 		start_experience_factor = 0.1
-	}
-	division= {	
-		name = "Grenzschutz-Abschnitts-Kommando 3"
-		location = 3484
-		division_template = "Sicherungs-Division"
-		force_equipment_variants = { infantry_equipment_1 = { owner = "GER" } }
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.7
-
 	}
 	# XVII. Armeekorps (CO: Keinitz) #
 	division= {	# "7. Infanterie-Division"

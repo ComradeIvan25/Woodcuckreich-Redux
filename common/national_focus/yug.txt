@@ -207,6 +207,10 @@ focus_tree = {
 		completion_reward = {
 				add_stability = 0.05
 				add_political_power = 10
+                                add_popularity = {
+                                    ideology = serbianism
+                                    popularity = 0.05
+                                }
 		}
 	}
 
@@ -267,6 +271,10 @@ focus_tree = {
 		completion_reward = {
 				add_stability = 0.08
 				add_war_support = 0.05
+                                add_popularity = {
+                                    ideology = serbianism
+                                    popularity = 0.2
+                                }
 		}
 	}
 
@@ -318,6 +326,10 @@ focus_tree = {
 					remove_idea = YUG_admin
 					add_idea = YUG_admin3
 				}
+                                add_popularity = {
+                                    ideology = essoteric_liberalism
+                                    popularity = 0.05
+                                }
 
 		}
 	}

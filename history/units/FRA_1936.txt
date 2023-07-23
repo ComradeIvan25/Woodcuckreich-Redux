@@ -382,14 +382,6 @@ units = {
 		start_equipment_factor = 0.3
 
 	}
-	division= {	
-		name = "Metz Div. d'Inf. de Forteresse"
-		location = 11502
-		division_template = "Brigade Coloniale" 	# Garrison unit, reserve equipment
-		start_experience_factor = 0.1
-		start_equipment_factor = 0.3
-
-	}
 
 	### Southern France Region
 	# XIIIe Corps d'Armée (Région Militaire in 1936) -- Clermont-Ferrand

@@ -1,0 +1,62 @@
+ideas = {
+	
+	country = {
+	
+		FRA_eagle = {
+			name = FRA_eagle_name
+
+			removal_cost = -1
+
+			picture = FRA_eagle_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = -0.3
+				war_support_factor = -0.4
+			        production_speed_industrial_complex_factor = -0.1
+			        production_speed_arms_factory_factor = -0.15
+				country_lock_all_division_template = yes
+			}
+		}
+
+		FRA_loyalty = {
+			name = FRA_loyalty_name
+
+			removal_cost = -1
+
+			picture = FRA_questionable_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = -0.1
+				war_support_factor = 0.15
+			}
+		}
+
+		FRA_pacification = {
+			name = FRA_pacification_name
+
+			removal_cost = -1
+
+			picture = FRA_pacification_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				compliance_gain = -0.025
+				conscription_factor = -0.25
+			}
+		}
+
+	}
+}

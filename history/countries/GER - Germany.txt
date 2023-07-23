@@ -323,6 +323,9 @@ set_autonomy = {
 	autonomous_state = autonomy_puppet
 }
 
+create_faction = Unity Pact
+add_to_faction = POL
+add_to_faction = FRA
 
 add_ideas = GER_phoenix
 add_ideas = GER_euro

@@ -93,4 +93,17 @@ spriteTypes = {
 		name = "GFX_idea_ROM_yug_sabotage_icon"
 		texturefile = "gfx/interface/ideas/ROM_yug_sabotage.dds"
 	}
+
+	spriteType = {
+		name = "GFX_idea_FRA_pacification_icon"
+		texturefile = "gfx/interface/ideas/FRA_pacification.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_eagle_icon"
+		texturefile = "gfx/interface/ideas/FRA_eagle.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_questionable_icon"
+		texturefile = "gfx/interface/ideas/FRA_loyalty.dds"
+	}
 }

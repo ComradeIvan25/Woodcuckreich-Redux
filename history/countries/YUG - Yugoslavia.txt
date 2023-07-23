@@ -289,24 +289,12 @@ set_politics = {
 	elections_allowed = no
 }
 set_popularities = {
-	neutrality = 80
+	neutrality = 55
 	essoteric_liberalism = 20
+        serbianism = 25
+
 }
 
-1939.1.1 = {
-	set_politics = {
-		ruling_party = neutrality
-		last_election = "1938.12.1"
-		election_frequency = 36
-		elections_allowed = yes
-	}
-	set_popularities = { # Will get +7 from Italian focus: Potential Allies in the Balkans
-		democratic = 10
-		fascism = 20
-		communism = 10
-		neutrality = 60
-	}
-}
 set_stability = 0.6
 
 ### VARIANTS ###
