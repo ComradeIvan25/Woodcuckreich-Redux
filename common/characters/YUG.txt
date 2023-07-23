@@ -1,0 +1,48 @@
+characters = {
+
+	YUG_sns = {
+		name = "SNS Coalition"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/YUG/sns.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	MAC_fork = {
+		name = "Fork"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/YUG/fork.dds"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	YUG_trashi = {
+		name = "Trashi"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HUN/trashi.dds"
+			}
+		}
+		country_leader = {
+			ideology = vucic_cult
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

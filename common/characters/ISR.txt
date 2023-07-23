@@ -1,0 +1,18 @@
+characters = {
+
+	ISR_jew = {
+		name = "Yiddishbro"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/Yiddishbro.dds"
+			}
+		}
+		country_leader = {
+			ideology = judaism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

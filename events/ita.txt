@@ -1,0 +1,158 @@
+add_namespace = ita
+
+#bordiga#
+country_event = {
+	id = ita.2
+	title = ita.2.t
+	desc = ita.2.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.2.a	
+		add_political_power = -50
+		add_stability = -0.05
+	}
+}
+
+#bordiga#
+country_event = {
+	id = ita.7
+	title = ita.7.t
+	desc = ita.7.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.7.a	
+	}
+}
+
+#italia#
+country_event = {
+	id = ita.1
+	title = ita.1.t
+	desc = ita.1.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.1.a	
+	}
+}
+
+#speak#
+country_event = {
+	id = ita.3
+	title = ita.3.t
+	desc = ita.3.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.3.a	
+	}
+}
+
+#jews vgh#
+country_event = {
+	id = ita.4
+	title = ita.4.t
+	desc = ita.4.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.4.a	
+		retire_country_leader = yes
+		promote_character = ITA_collappsed_gov
+			ITA = {
+				country_event = { id = ita.5 days = 2 }
+			}
+				news_event = { id = news.9 days = 1 }
+	}
+}
+
+#the dialectical materilism#
+country_event = {
+	id = ita.5
+	title = ita.5.t
+	desc = ita.5.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.5.a	
+		add_political_power = -50
+		add_stability = -0.1
+		remove_ideas = ITA_bordiga
+		remove_ideas = ITA_two
+
+		hidden_effect = {
+			ITA = {
+				country_event = { id = ita.6 days = 2 }
+			}
+		TOS = {
+				transfer_state = 159
+				transfer_state = 160
+				transfer_state = 850
+				transfer_state = 39
+				transfer_state = 153
+				transfer_state = 152
+				transfer_state = 923
+				transfer_state = 161
+				transfer_state = 158
+				transfer_state = 735
+				transfer_state = 736
+				transfer_state = 852
+	               }
+		TOS = {
+				add_state_core = 159
+				add_state_core = 160
+				add_state_core = 850
+				add_state_core = 39
+				add_state_core = 153
+				add_state_core = 152			
+				add_state_core = 923
+				add_state_core = 161
+				add_state_core = 158			
+				add_state_core = 735
+				add_state_core = 736
+				add_state_core = 852
+			}
+		}
+	}
+}
+
+
+#larp, a massive one even#
+country_event = {
+	id = ita.6
+	title = ita.6.t
+	desc = ita.6.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.6.a	
+		retire_country_leader = yes
+		promote_character = ITA_punished_woodstock
+				news_event = { id = news.4 days = 0.5 }
+	}
+}
+
+

@@ -1,0 +1,63 @@
+characters = {
+
+	SOV_yagoda_jew = {
+		name = "Genrikh Yagoda"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/genrikh_yagoda.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = {second_lenin}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	SOV_me = {
+		name = "Comrade Doggo"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/me.dds"
+			}
+		}
+		country_leader = {
+			ideology = klaus_schwabism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	SOV_halal = {
+		name = "ZThe Benevolent Soviet SheikZ"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/halal_stalin.dds"
+			}
+		}
+		country_leader = {
+			ideology = islamism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	SOV_real = {
+		name = "Real Soviet Patriot"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/real.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

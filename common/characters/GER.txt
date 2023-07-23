@@ -1,0 +1,18 @@
+characters = {
+
+	GER_fascist = {
+		name = "Gerhard Schröder"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GER/Gerhard_Schröder.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

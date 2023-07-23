@@ -1,0 +1,18 @@
+characters = {
+
+	FRA_chungus = {
+		name = "Heinrich Himmler"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/himmlerchungus.dds"
+			}
+		}
+		country_leader = {
+			ideology = essoteric_democracy
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

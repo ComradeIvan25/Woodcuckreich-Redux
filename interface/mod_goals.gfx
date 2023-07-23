@@ -1,0 +1,437 @@
+spriteTypes = {	
+
+	## MOD FOCUS ##
+
+	SpriteType = {
+		name = "GFX_focus_ITA_rome"
+		texturefile = "gfx/interface/goals/focus_ITA_rome.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_hour"
+		texturefile = "gfx/interface/goals/focus_ITA_hour.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_bordiga"
+		texturefile = "gfx/interface/goals/focus_ITA_bordiga.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_dengism"
+		texturefile = "gfx/interface/goals/focus_ITA_reform.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_kill"
+		texturefile = "gfx/interface/goals/focus_ITA_clear.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_speak"
+		texturefile = "gfx/interface/goals/focus_ITA_plz_speak.png"
+	}		
+	SpriteType = {
+		name = "GFX_focus_ITA_army"
+		texturefile = "gfx/interface/goals/focus_ITA_army.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_spies"
+		texturefile = "gfx/interface/goals/focus_ITA_spies.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_speech"
+		texturefile = "gfx/interface/goals/focus_ITA_generalisimo_speaks.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_nigger"
+		texturefile = "gfx/interface/goals/focus_ITA_pride.png"
+	}
+
+        ###ITA CIVIL WAR##
+
+	SpriteType = {
+		name = "GFX_focus_ITA_trough_ruble"
+		texturefile = "gfx/interface/goals/focus_ITA_holy_shvt.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_every_gun"
+		texturefile = "gfx/interface/goals/focus_ITA_every_gun_matters.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_drums"
+		texturefile = "gfx/interface/goals/focus_ITA_drums_of_war.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_a_pure_army"
+		texturefile = "gfx/interface/goals/focus_ITA_a_pure_army.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_omsk"
+		texturefile = "gfx/interface/goals/focus_ITA_great_trial_awaits.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_vengence"
+		texturefile = "gfx/interface/goals/focus_ITA_vengence_awaits.png"
+	}
+
+
+
+        ###GER###
+
+
+	SpriteType = {
+		name = "GFX_focus_GER_spring"
+		texturefile = "gfx/interface/goals/focus_GER_spring.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_incident"
+		texturefile = "gfx/interface/goals/focus_GER_Big_Fucking_Mistake.png"
+	}
+
+        ###CIVIL WAR###
+
+	SpriteType = {
+		name = "GFX_focus_GER_lol"
+		texturefile = "gfx/interface/goals/focus_GER_president.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_GER_conscript"
+		texturefile = "gfx/interface/goals/focus_GER_conscription.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_GER_help"
+		texturefile = "gfx/interface/goals/focus_GER_help.png"
+	}		
+	SpriteType = {
+		name = "GFX_focus_GER_old"
+		texturefile = "gfx/interface/goals/focus_GER_old.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_kids"
+		texturefile = "gfx/interface/goals/focus_GER_children_too.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_volk"
+		texturefile = "gfx/interface/goals/focus_GER_volkstrum.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_charge"
+		texturefile = "gfx/interface/goals/focus_GER_for_schroder.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_old_guns"
+		texturefile = "gfx/interface/goals/focus_GER_old_guns.png"
+	}
+
+
+        ###AUS###
+
+	SpriteType = {
+		name = "GFX_focus_AUS_lol"
+		texturefile = "gfx/interface/goals/focus_AUS_reichsfhurer.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_AUS_conscript"
+		texturefile = "gfx/interface/goals/focus_AUS_conscription.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_AUS_help"
+		texturefile = "gfx/interface/goals/focus_AUS_help.png"
+	}		
+	SpriteType = {
+		name = "GFX_focus_AUS_old"
+		texturefile = "gfx/interface/goals/focus_AUS_extend_age.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_AUS_kids"
+		texturefile = "gfx/interface/goals/focus_AUS_children_too.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_AUS_volk"
+		texturefile = "gfx/interface/goals/focus_AUS_volkstrum.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_AUS_charge"
+		texturefile = "gfx/interface/goals/focus_AUS_for_psycho.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_AUS_old_guns"
+		texturefile = "gfx/interface/goals/focus_AUS_old_guns.png"
+	}
+
+
+        ###HOL###
+
+	SpriteType = {
+		name = "GFX_focus_HOL_lol"
+		texturefile = "gfx/interface/goals/focus_HOL_revolution.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_HOL_conscript"
+		texturefile = "gfx/interface/goals/focus_HOL_mobilize.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_HOL_help"
+		texturefile = "gfx/interface/goals/focus_HOL_help.png"
+	}		
+	SpriteType = {
+		name = "GFX_focus_HOL_old"
+		texturefile = "gfx/interface/goals/focus_HOL_old.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_HOL_kids"
+		texturefile = "gfx/interface/goals/focus_HOL_childern.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_HOL_volk"
+		texturefile = "gfx/interface/goals/focus_HOL_old_farmers.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_HOL_charge"
+		texturefile = "gfx/interface/goals/focus_HOL_for_revolution.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_HOL_old_guns"
+		texturefile = "gfx/interface/goals/focus_HOL_guns.png"
+	}
+
+
+        ###BEL###
+
+	SpriteType = {
+		name = "GFX_focus_BEL_lol"
+		texturefile = "gfx/interface/goals/focus_BEL_socdem.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_BEL_conscript"
+		texturefile = "gfx/interface/goals/focus_BEL_conscription.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_BEL_help"
+		texturefile = "gfx/interface/goals/focus_BEL_help.png"
+	}		
+	SpriteType = {
+		name = "GFX_focus_BEL_old"
+		texturefile = "gfx/interface/goals/focus_BEL_old.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_BEL_kids"
+		texturefile = "gfx/interface/goals/focus_BEL_CHILDREN.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_BEL_volk"
+		texturefile = "gfx/interface/goals/focus_BEL_freikorps.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_BEL_charge"
+		texturefile = "gfx/interface/goals/focus_BEL_freikorps_voran.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_BEL_old_guns"
+		texturefile = "gfx/interface/goals/focus_BEL_old_guns.png"
+	}
+
+        ###YUG###
+
+	SpriteType = {
+		name = "GFX_focus_YUG_enduring"
+		texturefile = "gfx/interface/goals/focus_YUG_enduring.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_YUG_zadruga"
+		texturefile = "gfx/interface/goals/focus_YUG_zadruga.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_YUG_juzni_tok"
+		texturefile = "gfx/interface/goals/focus_YUG_juzni_tok.png"
+	}		
+	SpriteType = {
+		name = "GFX_focus_YUG_what_now"
+		texturefile = "gfx/interface/goals/focus_YUG_what_now.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_choose"
+		texturefile = "gfx/interface/goals/focus_YUG_choose.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_trashi_mad"
+		texturefile = "gfx/interface/goals/focus_YUG_trashi_mad.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_bless"
+		texturefile = "gfx/interface/goals/focus_YUG_bless.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_sand"
+		texturefile = "gfx/interface/goals/focus_YUG_sand.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_fridge"
+		texturefile = "gfx/interface/goals/focus_YUG_fridge.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_trashi"
+		texturefile = "gfx/interface/goals/focus_YUG_trashi.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_seselj"
+		texturefile = "gfx/interface/goals/focus_YUG_seselj.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_radical"
+		texturefile = "gfx/interface/goals/focus_YUG_radical.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_beograd"
+		texturefile = "gfx/interface/goals/focus_YUG_beograd.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_nationalists"
+		texturefile = "gfx/interface/goals/focus_YUG_nationalists.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_three"
+		texturefile = "gfx/interface/goals/focus_YUG_three.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_zastava"
+		texturefile = "gfx/interface/goals/focus_YUG_zastava.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_euro"
+		texturefile = "gfx/interface/goals/focus_YUG_euro.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_dawn"
+		texturefile = "gfx/interface/goals/focus_YUG_dawn.png"
+	}
+
+        ###YUG trashi###
+
+	SpriteType = {
+		name = "GFX_focus_YUG_vesic"
+		texturefile = "gfx/interface/goals/focus_YUG_vesic.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_iron_order"
+		texturefile = "gfx/interface/goals/focus_YUG_iron_order.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_bunkers"
+		texturefile = "gfx/interface/goals/focus_YUG_bunkers.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_war"
+		texturefile = "gfx/interface/goals/focus_YUG_war.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_kill_non_believers"
+		texturefile = "gfx/interface/goals/focus_YUG_kill_non_believers.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_black_brigades"
+		texturefile = "gfx/interface/goals/focus_YUG_black_brigades.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_ready"
+		texturefile = "gfx/interface/goals/focus_YUG_ready.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_bunkers"
+		texturefile = "gfx/interface/goals/focus_YUG_bunkers.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_albania"
+		texturefile = "gfx/interface/goals/focus_YUG_albania.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_bill"
+		texturefile = "gfx/interface/goals/focus_YUG_bill.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_wealth"
+		texturefile = "gfx/interface/goals/focus_YUG_wealth.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_mongol"
+		texturefile = "gfx/interface/goals/ocus_YUG_horde.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_purify"
+		texturefile = "gfx/interface/goals/focus_YUG_purify.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_gas"
+		texturefile = "gfx/interface/goals/focus_YUG_gas.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_take_worthy"
+		texturefile = "gfx/interface/goals/focus_YUG_take_worthy.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_romania"
+		texturefile = "gfx/interface/goals/focus_YUG_romania.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_inflitrate"
+		texturefile = "gfx/interface/goals/focus_YUG_inflitrate.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_cement_every_brick"
+		texturefile = "gfx/interface/goals/focus_YUG_cement_every_brick.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_cut_phonelines"
+		texturefile = "gfx/interface/goals/focus_YUG_cut_phonelines.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_crush_cigans"
+		texturefile = "gfx/interface/goals/focus_YUG_crush_cigans.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_increase_surveilance"
+		texturefile = "gfx/interface/goals/focus_YUG_increase_surveilance.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_midnight"
+		texturefile = "gfx/interface/goals/focus_YUG_midnight.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_vucic_in_every_house"
+		texturefile = "gfx/interface/goals/focus_YUG_vucic_in_every_house.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_totoal_control"
+		texturefile = "gfx/interface/goals/focus_YUG_totoal_control.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_YUG_meet_the_deadline"
+		texturefile = "gfx/interface/goals/focus_YUG_meet_the_deadline.png"
+	}
+
+
+
+        ###SOV###
+
+	SpriteType = {
+		name = "GFX_focus_SOV_evrazija"
+		texturefile = "gfx/interface/goals/focus_SOV_eurasia.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_SOV_children"
+		texturefile = "gfx/interface/goals/focus_SOV_industry.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_SOV_chekkka"
+		texturefile = "gfx/interface/goals/focus_SOV_chekkka_influence.png"
+	}		
+	SpriteType = {
+		name = "GFX_focus_SOV_deport"
+		texturefile = "gfx/interface/goals/focus_SOV_deport.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_speech"
+		texturefile = "gfx/interface/goals/focus_SOV_speech.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_dead"
+		texturefile = "gfx/interface/goals/focus_SOV_falling_snow.png"
+	}
+
+}

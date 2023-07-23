@@ -1,0 +1,104 @@
+defined_text = { #SUPER EVENT TITLES
+    name = get_super_event_title
+    
+    text = { 
+        trigger = {
+            has_global_flag = GER_Civil_War
+        }
+        localization_key = "GFX_SPEVNT_German_Civil_War"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = SOV_Great_War
+        }
+        localization_key = "GFX_SPEVNT_Great_Jewish_War"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = ITA_Civil_War
+        }
+        localization_key = "GFX_SPEVNT_Italian_Civil_War"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = SOV_Cheka
+        }
+        localization_key = "GFX_SPEVNT_Cheka"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = AUS_pssykko_win
+        }
+        localization_key = "GFX_SPEVNT_Pssykkko"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = YUG_trashi
+        }
+        localization_key = "GFX_SPEVNT_Trashi"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = HOL_legalist_win
+        }
+        localization_key = "GFX_SPEVNT_Legalist"
+    }
+}
+#SUPER EVENT QUOTES
+defined_text = { 
+    name = get_superevent_quote
+    
+    text = { 
+        trigger = {
+            has_global_flag = GER_Civil_War
+        }
+        localization_key = "GFX_SPEVNT_German_Civil_War_TEXT"
+    }
+    text = { 
+        trigger = {
+            has_global_flag = YUG_trashi
+        }
+        localization_key = "GFX_SPEVNT_Trashi_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = SOV_Great_War
+        }
+        localization_key = "GFX_SPEVNT_Great_Jewish_War_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = ITA_Civil_War
+        }
+        localization_key = "GFX_SPEVNT_Italian_Civil_War_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = SOV_Cheka
+        }
+        localization_key = "GFX_SPEVNT_Cheka_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = AUS_pssykko_win
+        }
+        localization_key = "GFX_SPEVNT_Pssykkko_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = HOL_legalist_win
+        }
+        localization_key = "GFX_SPEVNT_Legalist_TEXT"
+    }
+}

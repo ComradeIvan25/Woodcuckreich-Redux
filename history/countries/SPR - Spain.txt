@@ -1,0 +1,21 @@
+﻿capital = 41
+
+set_popularities = {
+	fascism = 30
+	communism = 70
+}
+
+set_research_slots = 3
+
+set_politics = {
+	ruling_party = communism
+	last_election = "1933.2.16"
+	election_frequency = 36
+	elections_allowed = no
+}
+
+recruit_character = SPR_paco_jew
+
+set_convoys = 150
+set_stability = 0.5
+

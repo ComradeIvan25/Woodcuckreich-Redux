@@ -1,0 +1,186 @@
+﻿focus_tree = {
+	id = ita_civil_war_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = ITA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = ITA_rubble
+		icon = GFX_focus_ITA_trough_ruble
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -20
+			add_stability = -0.05
+
+		}
+	}
+	
+	focus = {
+		id = ITA_vengance
+		icon = GFX_focus_ITA_vengence
+		x = 0
+		y = 1
+
+		prerequisite = {focus = ITA_rubble}
+		mutually_exclusive = { }
+		relative_position_id = ITA_rubble
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 10
+			add_war_support = 0.15
+		}
+	}
+
+	focus = {
+		id = ITA_guns
+		icon = GFX_focus_ITA_every_gun
+		x = -2
+		y = 2
+
+		prerequisite = {focus = ITA_vengance}
+		mutually_exclusive = { }
+		relative_position_id = ITA_rubble
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_pure
+		icon = GFX_focus_ITA_a_pure_army
+		x = 0
+		y = 2
+
+		prerequisite = {focus = ITA_vengance}
+		mutually_exclusive = { }
+		relative_position_id = ITA_rubble
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_gas
+		icon = GFX_focus_YUG_gas
+		x = 2
+		y = 2
+
+		prerequisite = {focus = ITA_vengance}
+		mutually_exclusive = { }
+		relative_position_id = ITA_rubble
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_drums
+		icon = GFX_focus_ITA_drums
+		x = 0
+		y = 3
+
+		prerequisite = {focus = ITA_guns}
+		prerequisite = {focus = ITA_pure}
+		prerequisite = {focus = ITA_gas}
+		mutually_exclusive = { }
+		relative_position_id = ITA_rubble
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_funniomskreferenceomgomgtnofuckingnigger
+		icon = GFX_focus_ITA_omsk
+		x = 0
+		y = 3
+
+		prerequisite = {focus = ITA_drums}
+		mutually_exclusive = { }
+		relative_position_id = ITA_rubble
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+}

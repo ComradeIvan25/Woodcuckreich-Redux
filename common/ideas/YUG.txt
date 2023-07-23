@@ -1,0 +1,153 @@
+ideas = {
+	
+	country = {
+	
+		YUG_bomb = {
+			name = YUG_bomb_name
+
+			removal_cost = -1
+
+			picture = YUG_bomb_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.05
+				war_support_factor = -0.1
+			        production_speed_industrial_complex_factor = -0.1
+			        production_speed_arms_factory_factor = -0.1
+			}
+		}
+
+		YUG_vet = {
+			name = YUG_vet_name
+
+			removal_cost = -1
+
+			picture = YUG_vet_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.1
+				army_attack_factor = 0.2
+				army_defence_factor = 0.25
+			}
+		}
+
+		YUG_admin = {
+			name = YUG_admin_name
+
+			removal_cost = -1
+
+			picture = YUG_chaos_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.03
+				stability_factor = -0.07
+				war_support_factor = -0.05
+			}
+		}
+
+		YUG_admin2 = {
+			name = YUG_admin_name
+
+			removal_cost = -1
+
+			picture = YUG_chaos_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.02
+				stability_factor = -0.05
+				war_support_factor = -0.02
+			}
+		}
+
+		YUG_admin3 = {
+			name = YUG_admin_name
+
+			removal_cost = -1
+
+			picture = YUG_chaos_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.07
+				war_support_factor = -0.01
+			}
+		}
+
+		HUN_terror = {
+			name = HUN_terror_name
+
+			removal_cost = -1
+
+			picture = HUN_terror_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = 0.03
+				stability_factor = -0.05
+				war_support_factor = -0.05
+			}
+		}
+
+		MAC_shield = {
+			name = MAC_shield_name
+
+			removal_cost = -1
+
+			picture = MAC_shield_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.06
+				war_support_factor = 0.1
+			}
+		}
+
+
+		ROM_sabotage = {
+			name = ROM_sabotage_name
+
+			removal_cost = -1
+
+			picture = ROM_yug_sabotage_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = -0.15
+				army_defence_factor = -0.1
+				army_org_factor = -0.15
+				max_dig_in_factor = -0.2
+				supply_consumption_factor = 0.4
+			}
+		}
+	}
+}

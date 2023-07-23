@@ -1,0 +1,95 @@
+add_namespace = sov
+
+#speech#
+country_event = {
+	id = sov.1
+	title = sov.1.t
+	desc = sov.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.1.a	
+	}
+}
+
+#planning#
+country_event = {
+	id = sov.2
+	title = sov.2.t
+	desc = sov.2.d
+	picture = GFX_report_event_nkvd
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.2.a	
+	}
+}
+
+#morning#
+country_event = {
+	id = sov.3
+	title = sov.3.t
+	desc = sov.3.d
+	picture = GFX_report_event_morning_in_moscow
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.3.a	
+	}
+}
+
+#train#
+country_event = {
+	id = sov.5
+	title = sov.5.t
+	desc = sov.5.d
+	picture = GFX_report_event_nkvd
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.5.a	
+	}
+}
+
+#dead#
+country_event = {
+	id = sov.4
+	title = sov.4.t
+	desc = sov.4.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.4.a	
+		retire_country_leader = yes
+		promote_character = SOV_me 
+		news_event = { id = news.10 days = 1 }
+	}
+	option = {
+		name = sov.4.b
+		retire_country_leader = yes
+		promote_character = SOV_halal
+		news_event = { id = news.12 days = 1 }
+	}
+	option = {
+		name = sov.4.c
+		retire_country_leader = yes
+		promote_character = SOV_real
+		news_event = { id = news.11 days = 1 }
+	}
+}
+
+
+
+

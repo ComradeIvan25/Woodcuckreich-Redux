@@ -1,0 +1,233 @@
+focus_tree = {
+	id = ger_civil_war_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = AUS
+		}
+	}
+	
+	default = no
+	focus = {
+		id = GER_leader
+		icon = GFX_focus_GER_lol
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 100
+			add_war_support = 0.1
+		}
+	}
+	
+	focus = {
+		id = GER_morbilise
+		icon = GFX_focus_GER_conscript
+		x = -2
+		y = 1
+
+		prerequisite = {focus = GER_leader}
+		mutually_exclusive = { }
+		relative_position_id = AUS_psycho
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_manpower = 20000
+		}
+	}
+
+	focus = {
+		id = GER_old_guns
+		icon = GFX_focus_GER_old_guns
+		x = 0
+		y = 1
+
+		prerequisite = {focus = GER_leader}
+		mutually_exclusive = { }
+		relative_position_id = AUS_psycho
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 300
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 150
+			}
+		}
+	}
+
+	focus = {
+		id = GER_help
+		icon = GFX_focus_GER_help
+		x = +2
+		y = 1
+
+		prerequisite = {focus = GER_leader}
+		mutually_exclusive = { }
+		relative_position_id = AUS_psycho
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = -75
+			add_war_support = 0.05
+			add_equipment_to_stockpile = {
+				type = infantry_weapons
+				amount = 200
+			}
+		}
+	}
+
+	focus = {
+		id = GER_grandpas
+		icon = GFX_focus_GER_old
+		x = 0
+		y = 2
+
+		prerequisite = {focus = GER_morbilise}
+		prerequisite = {focus = GER_old_guns}
+		prerequisite = {focus = GER_help}
+		mutually_exclusive = { }
+		relative_position_id = AUS_psycho
+		
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = -0.1
+			add_war_support = -0.07
+			add_manpower = 10000
+		}
+	}
+
+	focus = {
+		id = GER_hitlerjugend
+		icon = GFX_focus_GER_kids
+		x = -1
+		y = 3
+
+		prerequisite = {focus = GER_grandpas}
+		mutually_exclusive = { }
+		relative_position_id = AUS_psycho
+		
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_manpower = 10000
+			add_stability = -0.05
+			add_war_support = 0.1
+
+		}
+	}
+
+	focus = {
+		id = GER_volk
+		icon = GFX_focus_GER_volk
+		x = 1
+		y = 3
+
+		prerequisite = {focus = GER_grandpas}
+		mutually_exclusive = { }
+		relative_position_id = AUS_psycho
+		
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_war_support = 0.05
+			add_manpower = 12000
+		}
+	}
+
+	focus = {
+		id = GER_for
+		icon = GFX_focus_GER_charge
+		x = 0
+		y = 4
+
+		prerequisite = {focus = GER_volk}
+		prerequisite = {focus = GER_hitlerjugend}
+		mutually_exclusive = { }
+		relative_position_id = AUS_psycho
+		
+		cost = 6
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+				swap_ideas = {
+					remove_idea = GER_war
+					add_idea = GER_war1
+				}
+		}
+	}

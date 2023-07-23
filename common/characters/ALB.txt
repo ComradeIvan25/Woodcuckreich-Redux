@@ -1,0 +1,18 @@
+characters = {
+
+	ALB_enver = {
+		name = "Enver Hoxha"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALB/enver.dds"
+			}
+		}
+		country_leader = {
+			ideology = anarchist_communism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

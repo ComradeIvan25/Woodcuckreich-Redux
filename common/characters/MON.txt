@@ -1,0 +1,18 @@
+characters = {
+
+	MON_deng = {
+		name = "Lord Commissar"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/dengism.dds"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

@@ -1,0 +1,113 @@
+scripted_gui = {
+
+	Pax_Super_Event_Window = {
+		context_type = player_context
+		window_name = "Super_Event_Window"
+
+		visible = {
+			has_global_flag  = Super_Event_Visible
+		}
+
+		triggers = {
+			Super_Event_Image_Default_visible = {
+				has_global_flag  = Super_Event_Visible_NoImage
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_German_Civil_War_visible = {
+				has_global_flag  = GER_Civil_War
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Great_Jewish_War_visible = {
+				has_global_flag  = SOV_Great_War
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Italian_Civil_War_visible = {
+				has_global_flag  = ITA_Civil_War
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Cheka_visible = {
+				has_global_flag  = SOV_Cheka
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Pssykko_visible = {
+				has_global_flag  = AUS_pssykko_win
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Legalismus_visible = {
+				has_global_flag  = HOL_legalist_win
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Trashi_visible = {
+				has_global_flag  = YUG_trashi
+			}
+		}
+
+		properties = {
+			Super_Event_Image_Default = {
+				image = "[get_my_superevent_texture]"
+			}
+		}
+
+		effects = {
+			Super_Event_Close_click = {
+				clr_global_flag = Super_Event_Visible
+
+				if = {
+					limit = {	
+						has_global_flag = GER_Civil_War
+					}
+					clr_global_flag  = GER_Civil_War
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = SOV_Great_War
+					}
+					clr_global_flag  = SOV_Great_War
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = ITA_Civil_War
+					}
+					clr_global_flag  = ITA_Civil_War
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = AUS_pssykko_win
+					}
+					clr_global_flag  = AUS_pssykko_win
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = HOL_legalist_win
+					}
+					clr_global_flag  = HOL_legalist_win
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = YUG_trashi
+					}
+					clr_global_flag  = YUG_trashi
+				}
+			}
+		}
+	}
+}

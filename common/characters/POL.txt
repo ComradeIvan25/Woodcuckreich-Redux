@@ -1,0 +1,18 @@
+characters = {
+
+	POL_cyborg = {
+		name = "Hans Frank"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/POL/hans_frank.dds"
+			}
+		}
+		country_leader = {
+			ideology = essoteric_democracy
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

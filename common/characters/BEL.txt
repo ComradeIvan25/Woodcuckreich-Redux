@@ -1,0 +1,18 @@
+characters = {
+
+	BEL_soccdem = {
+		name = "Average Republic Enjoyer"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GER/judeo_menshevik.dds"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

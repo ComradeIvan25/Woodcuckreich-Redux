@@ -1,0 +1,46 @@
+bookmarks = {
+	bookmark = {
+		name = "GATHERING_STORM_NAME"
+		desc = "GATHERING_STORM_DESC"
+		date = 2022.1.1.12
+		picture = "GFX_woodcock_bookmark"
+		default_country = "ITA"
+		default = yes
+		
+
+		"ITA"={
+			history = "ITA_GATHERING_STORM_DESC"
+			ideology = fascism
+			ideas = {
+			}	
+			focuses = {
+			}		
+		}
+		"GER"={
+			history = "GER_GATHERING_STORM_DESC"
+			ideology = democratic
+			ideas = {
+                                GER_phoenix
+                                GER_euro
+                                GER_power
+			}	
+			focuses = {
+			}		
+		}
+		"SOV"={
+			history = "SOV_GATHERING_STORM_DESC"
+			ideology = communism
+			ideas = {
+                                 SOV_lenin
+                                 SOV_nkvd
+                                 SOV_terror
+			}	
+			focuses = {
+			}		
+		}
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

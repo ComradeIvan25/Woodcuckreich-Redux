@@ -1,0 +1,33 @@
+characters = {
+
+	KOR_french_guy = {
+		name = "Jean-Luc Mélenchon"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KOR/Jean-Luc_Mélenchon.png"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	KOR_aurinoko = {
+		name = "Aurinoko"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KOR/aurinoko.png"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

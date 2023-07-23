@@ -1,0 +1,48 @@
+add_namespace = yug
+
+#intro#
+country_event = {
+	id = yug.1
+	title = yug.1.t
+	desc = yug.1.d
+	picture = GFX_report_event_serbia
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = yug.1.a	
+	}
+}
+
+#choose#
+country_event = {
+	id = yug.2
+	title = yug.2.t
+	desc = yug.2.d
+	picture = GFX_report_event_serbia
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = yug.2.a	
+	}
+	option = {
+		name = yug.2.b
+                set_politics = {
+	                ruling_party = essoteric_liberalism
+	            elections_allowed = no
+	            last_election = "2000.5.17"
+	            election_frequency = 60
+                    long_name = YUG_essoteric_liberalism_party_long
+                    name = YUG_essoteric_liberalism_party
+                }
+		load_focus_tree = yug_trashi_focus	
+	}
+}
+
+
+
+
+

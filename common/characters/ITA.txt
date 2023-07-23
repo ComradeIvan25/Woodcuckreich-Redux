@@ -1,0 +1,110 @@
+characters = {
+
+	ITA_wawa_kill = {
+		name = "The Woodstock"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/WAWA.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	ITA_bordiga = {
+		name = "Amadeo Bordiga"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/bordiga.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	ITA_punished_woodstock = {
+		name = "The Woodstock"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/punished_woodstock.dds"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	ITA_collappsed_gov = {
+		name = "Power Vacuum"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/power_vaccuum.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	ETH_hey_nigger = {
+		name = "Rodolfo Graziani"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/hey_nigger.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+
+	ITA_hey_nigger = {
+		name = "Rodolfo Graziani"
+		portraits = {
+			army = {
+				large = "gfx/leaders/ITA/hey_nigger.png"
+				small = "gfx/leaders/ITA/hey_nigger.png"
+			}
+		}
+		advisor={
+			cost = 75			
+			slot = army_chief
+			idea_token = ITA_hey_nigger
+			allowed = {
+				original_tag = ITA
+			}
+			
+			traits = {
+				offensive_doctrine
+			}
+		}
+		field_marshal={
+			traits={ }
+			skill=1
+			attack_skill=6
+			defense_skill=5
+			planning_skill=5
+			logistics_skill=6
+			legacy_id=-1
+		}
+	}
+
+}

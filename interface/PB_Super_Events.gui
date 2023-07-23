@@ -1,0 +1,96 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "Super_Event_Window"
+		size = { width = 581 height = 427 }
+		position = { x=0 y=0 }
+		Orientation = center
+		Origo = center
+		clipping = no	
+		moveable = yes
+
+		background = {
+			name = "Background"	
+			spriteType ="GFX_tiled_bg"
+		}
+
+		iconType = {
+			name ="Super_Event_Image_Default"
+			spriteType = "GFX_Super_Event_Image_Test"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
+			name ="Super_Event_Image_German_Civil_War"
+			spriteType = "GFX_SPEVNT_German_Civil_War"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
+			name ="Super_Event_Image_Great_Jewish_War"
+			spriteType = "GFX_SPEVNT_Great_Jewish_War"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
+			name ="Super_Event_Image_Italian_Civil_War"
+			spriteType = "GFX_SPEVNT_Italian_Civil_War"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
+			name ="Super_Event_Image_Cheka"
+			spriteType = "GFX_SPEVNT_Cheka"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
+			name ="Super_Event_Image_Pssykko"
+			spriteType = "GFX_SPEVNT_Pssykkko"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
+			name ="Super_Event_Image_Legalismus"
+			spriteType = "GFX_SPEVNT_Legalismus_macht_frei"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
+			name ="Super_Event_Image_Trashi"
+			spriteType = "GFX_SPEVNT_Trashi"
+			position = { x = 35 y = 0 }
+		}
+
+		instantTextBoxType = {
+			name = "Pax_Super_Event_Title_textbox"
+			position = { x = 150 y = 290 }
+			font = "hoi_24header"
+			borderSize = {x = 0 y = 0}
+			text = "[get_super_event_title]"
+			maxWidth = 290
+			maxHeight = 20
+			fixedsize = yes	
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "Pax_Super_Event_Quote_textbox"
+			position = { x = 110 y = 330 }
+			font = "hoi_18mbs"
+			borderSize = {x = 0 y = 0}
+			text = "[get_superevent_quote]"
+			maxWidth = 370
+			maxHeight = 79
+			fixedsize = yes	
+			format = center
+		}
+
+		buttonType = {
+            name = "Super_Event_Close"
+            position = { x = 540 y = 390 }
+            quadTextureSprite ="GFX_closebutton"
+            clicksound = click_scroll
+        }
+	}
+}

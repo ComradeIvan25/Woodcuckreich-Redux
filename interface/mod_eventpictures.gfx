@@ -1,0 +1,77 @@
+spriteTypes = {
+
+	## MOD ##
+
+	spriteType = {
+		name = "GFX_report_event_speech"
+		texturefile = "gfx/event_pictures/report_event_speech.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_nkvd"
+		texturefile = "gfx/event_pictures/report_event_nkvd.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_serbia"
+		texturefile = "gfx/event_pictures/report_event_serbia.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_morning_in_moscow"
+		texturefile = "gfx/event_pictures/report_event_morning_in_moscow.dds"
+	}
+
+
+### NEWS ###
+
+	spriteType = {
+		name = "GFX_news_event_gcw"
+		texturefile = "gfx/event_pictures/news_gcw.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_yagoda"
+		texturefile = "gfx/event_pictures/news_yagoda.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_gerhard"
+		texturefile = "gfx/event_pictures/news_gerhard.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_icw"
+		texturefile = "gfx/event_pictures/news_icw.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_psycho"
+		texturefile = "gfx/event_pictures/news_pssykkko.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ww2"
+		texturefile = "gfx/event_pictures/news_ww2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_legalisten"
+		texturefile = "gfx/event_pictures/news_legalisten.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_freikorps_soccdem"
+		texturefile = "gfx/event_pictures/news_freikorps_soccdem.dds"
+	}
+	spriteType = {
+		name = "GFX_news_trashi"
+		texturefile = "gfx/event_pictures/news_yugo_unification.dds"
+	}
+	spriteType = {
+		name = "GFX_news_woodstock"
+		texturefile = "gfx/event_pictures/news_woodstock.dds"
+	}
+	spriteType = {
+		name = "GFX_news_me"
+		texturefile = "gfx/event_pictures/news_me.dds"
+	}
+	spriteType = {
+		name = "GFX_news_real"
+		texturefile = "gfx/event_pictures/news_real.dds"
+	}
+	spriteType = {
+		name = "GFX_news_halal"
+		texturefile = "gfx/event_pictures/news_halal.dds"
+	}
+}

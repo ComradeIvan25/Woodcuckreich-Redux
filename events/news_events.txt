@@ -1,0 +1,206 @@
+###########################
+# News Event
+###########################
+
+add_namespace = news
+
+news_event = {
+	id = news.1
+	title = news.1.t
+	desc = news.1.d
+	picture = GFX_news_event_gcw
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = GER_Civil_War
+		play_song = "super_fall_germany"
+		}
+	}
+
+	option ={
+		name = news.1.a
+	}
+}
+
+
+news_event = {
+	id = news.2
+	title = news.2.t
+	desc = news.2.d
+	picture = GFX_news_event_yagoda
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = news.2.a
+	}
+}
+
+news_event = {
+	id = news.3
+	title = news.3.t
+	desc = news.3.d
+	picture = GFX_news_event_gerhard
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = news.3.a
+	}
+}
+
+news_event = {
+	id = news.4
+	title = news.4.t
+	desc = news.4.d
+	picture = GFX_news_event_icw
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        set_global_flag = Super_Event_Visible
+        set_global_flag = ITA_Civil_War
+	play_song = "super_italia"
+		}
+	}
+
+	option ={
+		name = news.4.a
+	}
+}
+
+news_event = {
+	id = news.10
+	title = news.10.t
+	desc = news.10.d
+	picture = GFX_news_me
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = news.10.a
+	}
+}
+
+news_event = {
+	id = news.11
+	title = news.11.t
+	desc = news.11.d
+	picture = GFX_news_real
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = news.10.a
+	}
+}
+
+news_event = {
+	id = news.12
+	title = news.12.t
+	desc = news.12.d
+	picture = GFX_news_halal
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = news.12.a
+	}
+}
+
+news_event = {
+	id = news.5
+	title = news.5.t
+	desc = news.5.d
+	picture = GFX_news_event_psycho
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        set_global_flag = Super_Event_Visible
+        set_global_flag = AUS_pssykko_win
+	play_song = "super_pssykkko"
+		}
+	}
+
+	option ={
+		name = news.5.a
+	}
+}
+
+news_event = {
+	id = news.6
+	title = news.6.t
+	desc = news.6.d
+	picture = GFX_news_event_legalisten
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        set_global_flag = Super_Event_Visible
+        set_global_flag = HOL_legalist_win
+	play_song = "super_legalism"
+		}
+	}
+
+	option ={
+		name = news.6.a
+	}
+}
+
+news_event = {
+	id = news.7
+	title = news.7.t
+	desc = news.7.d
+	picture = GFX_news_event_freikorps_soccdem
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = news.7.a
+	}
+}
+
+news_event = {
+	id = news.9
+	title = news.9.t
+	desc = news.9.d
+	picture = GFX_news_woodstock
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = news.9.a
+	}
+}
+
+
+

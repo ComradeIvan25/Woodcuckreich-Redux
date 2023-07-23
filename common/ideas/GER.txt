@@ -1,0 +1,113 @@
+ideas = {
+	
+	country = {
+	
+		GER_phoenix = {
+			name = GER_phoenix_name
+
+			removal_cost = -1
+
+			picture = GER_phoenix_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.05
+				war_support_factor = -0.05
+			}
+		}
+
+		GER_euro = {
+			name = GER_euro_name
+
+			removal_cost = -1
+
+			picture = GER_euro_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+			        production_speed_industrial_complex_factor = 0.05
+			        production_speed_arms_factory_factor = 0.05
+		                research_speed_factor = 0.1
+			}
+		}
+
+		GER_power = {
+			name = GER_power_name
+
+			removal_cost = -1
+
+			picture = GER_powerstruggle_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.03
+				stability_factor = -0.08
+			}
+		}
+
+		GER_true = {
+			name = GER_true_name
+
+			removal_cost = -1
+
+			picture = GER_true_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+			}
+		}
+
+		GER_war = {
+			name = GER_war_name
+
+			removal_cost = -1
+
+			picture = GER_war_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+			        production_speed_industrial_complex_factor = -0.1
+			        production_speed_arms_factory_factor = -0.05
+				stability_factor = -0.1
+		                war_support_factor = 0.1
+			}
+		}
+
+		GER_war1 = {
+			name = GER_war_name
+
+			removal_cost = -1
+
+			picture = GER_war_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+			        production_speed_industrial_complex_factor = -0.05
+				stability_factor = -0.05
+		                war_support_factor = 0.2
+			}
+		}
+	}
+}

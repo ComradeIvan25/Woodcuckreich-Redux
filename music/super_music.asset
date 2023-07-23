@@ -1,0 +1,24 @@
+music = {
+	name = "super_fall_germany"
+	file = "fall_germany.ogg"
+}
+music = {
+	name = "super_jew_war"
+	file = "tno_se_nakam_war.ogg"
+}
+music = {
+	name = "super_italia"
+	file = "bella_ciao.ogg"
+}
+music = {
+	name = "super_pssykkko"
+	file = "psycho_win.ogg"
+}
+music = {
+	name = "super_legalism"
+	file = "legalism.ogg"
+}
+music = {
+	name = "super_trashi"
+	file = "trashi.ogg"
+}

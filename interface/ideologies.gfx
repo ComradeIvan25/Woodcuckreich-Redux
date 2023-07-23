@@ -1,0 +1,38 @@
+spriteTypes = {	
+	SpriteType = {
+		name = "GFX_ideology_essoteric_liberalism_group"
+		texturefile = "gfx/interface/ideologies/essoteric_liberalism_group.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_anti_revisionism"
+		texturefile = "gfx/interface/ideologies/anti_revisionism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_judaism"
+		texturefile = "gfx/interface/ideologies/judaism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_stalinism"
+		texturefile = "gfx/interface/ideologies/stalinism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_vucic_cult"
+		texturefile = "gfx/interface/ideologies/vucic_cult.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_anarchist_communism"
+		texturefile = "gfx/interface/ideologies/anarchist_communism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_lysenkoism"
+		texturefile = "gfx/interface/ideologies/lysenoism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_marxism"
+		texturefile = "gfx/interface/ideologies/marxism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_klaus_schwaism"
+		texturefile = "gfx/interface/ideologies/klaus_schwabism.dds"	
+}
+

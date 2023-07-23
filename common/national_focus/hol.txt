@@ -1,0 +1,233 @@
+focus_tree = {
+	id = hol_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = HOL
+		}
+	}
+	
+	default = no
+	focus = {
+		id = HOL_leader
+		icon = GFX_focus_HOL_lol
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 100
+			add_war_support = 0.1
+		}
+	}
+	
+	focus = {
+		id = HOL_morbilise
+		icon = GFX_focus_HOL_conscript
+		x = -2
+		y = 1
+
+		prerequisite = {focus = HOL_leader}
+		mutually_exclusive = { }
+		relative_position_id = HOL_leader
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_manpower = 20000
+		}
+	}
+
+	focus = {
+		id = HOL_old_guns
+		icon = GFX_focus_HOL_old_guns
+		x = 0
+		y = 1
+
+		prerequisite = {focus = HOL_leader}
+		mutually_exclusive = { }
+		relative_position_id = HOL_leader
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 300
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 150
+			}
+		}
+	}
+
+	focus = {
+		id = HOL_help
+		icon = GFX_focus_HOL_help
+		x = +2
+		y = 1
+
+		prerequisite = {focus = HOL_leader}
+		mutually_exclusive = { }
+		relative_position_id = HOL_leader
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = -75
+			add_war_support = 0.05
+			add_equipment_to_stockpile = {
+				type = infantry_weapons
+				amount = 200
+			}
+		}
+	}
+
+	focus = {
+		id = HOL_grandpas
+		icon = GFX_focus_HOL_old
+		x = 0
+		y = 2
+
+		prerequisite = {focus = HOL_morbilise}
+		prerequisite = {focus = HOL_old_guns}
+		prerequisite = {focus = HOL_help}
+		mutually_exclusive = { }
+		relative_position_id = HOL_leader
+		
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = -0.1
+			add_war_support = -0.07
+			add_manpower = 10000
+		}
+	}
+
+	focus = {
+		id = HOL_hitlerjugend
+		icon = GFX_focus_HOL_kids
+		x = -1
+		y = 3
+
+		prerequisite = {focus = HOL_grandpas}
+		mutually_exclusive = { }
+		relative_position_id = HOL_leader
+		
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_manpower = 10000
+			add_stability = -0.05
+			add_war_support = 0.1
+
+		}
+	}
+
+	focus = {
+		id = HOL_volk
+		icon = GFX_focus_HOL_volk
+		x = 1
+		y = 3
+
+		prerequisite = {focus = HOL_grandpas}
+		mutually_exclusive = { }
+		relative_position_id = HOL_leader
+		
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_war_support = 0.05
+			add_manpower = 12000
+		}
+	}
+
+	focus = {
+		id = HOL_for
+		icon = GFX_focus_HOL_charge
+		x = 0
+		y = 4
+
+		prerequisite = {focus = HOL_volk}
+		prerequisite = {focus = HOL_hitlerjugend}
+		mutually_exclusive = { }
+		relative_position_id = HOL_leader
+		
+		cost = 6
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+				swap_ideas = {
+					remove_idea = GER_war
+					add_idea = GER_war1
+				}
+		}
+	}

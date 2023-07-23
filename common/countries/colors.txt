@@ -1,0 +1,897 @@
+#reload countrycolors
+
+GER = {
+	color = rgb { 60 60 60 }
+	color_ui = rgb { 60 60 60 }
+}
+ENG = {
+	color = rgb { 119 33 33 }
+	color_ui = rgb {119 33 33 }
+}
+SOV = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 125 13 24 }
+}
+SWE = {
+	color = rgb { 65 75 159 }
+	color_ui = rgb { 65 75 159 }
+}
+FRA = {
+	color = rgb { 105 114 228 }
+	color_ui = rgb { 105 114 228 }
+}
+LUX = {
+	color = rgb { 65 175 179 }
+	color_ui = rgb { 85 228 233 }
+}
+BEL = { color 	 = rgb { 193 171 8  }
+		color_ui = rgb { 251 222 10 }
+	  }
+HOL = {	color = rgb { 203 138 74 }
+		color_ui = rgb { 255 179 96 }
+}
+CZE = {	color = rgb { 54 167 156 }
+		color_ui = rgb { 54 167 156 }
+}
+POL = {
+	color = rgb { 46 41 61 }
+	color_ui = rgb { 46 41 61 }
+}
+AUS = {
+	color = rgb { 194 198 215 }
+	color_ui = rgb { 255 255 255 }
+}
+LIT = {
+	color = rgb { 219 219 119 }
+	color_ui = rgb { 255 255 155 }
+}
+EST = {
+	color = rgb { 50 135 175 }
+	color_ui = rgb { 99 204 254 }
+}
+LAT = {
+	color = rgb { 75 77 186 }
+	color_ui = rgb { 124 125 184 }
+}
+SPR = {
+	color = rgb { 198 172 130 }
+	color_ui = rgb { 198 172 130 }
+}
+ITA = {
+	color = rgb { 109 142 96 }
+	color_ui = rgb { 109 142 96 }
+}
+ROM = {
+	color = rgb { 231 223 162 }
+	color_ui = rgb { 231 223 162 }
+}
+YUG = {
+	color = rgb { 80 62 119 }
+	color_ui = rgb { 80 62 119 }
+}
+SWI = {
+	color = rgb { 169 50 50 }
+	color_ui = rgb { 169 50 50 }
+}
+TUR = {
+	color = rgb { 161 69 69 }
+	color_ui = rgb { 161 69 69 }
+}
+GRE = {
+	color = rgb { 121 159 153 }
+	color_ui = rgb { 121 159 153 }
+}
+ALB = {
+	color = rgb { 135 77 77 }
+	color_ui = rgb { 135 77 77 }
+}
+NOR = {
+	color = rgb { 111 71 71 }
+	color_ui = rgb { 144 92 92 }
+}
+DEN = {
+	color = rgb { 153 116 93 }
+	color_ui = rgb { 199 151 121 }
+}
+BUL = {
+	color = rgb { 51 155 0 }
+	color_ui = rgb { 210 147 217 }
+}
+POR = {
+	color = rgb { 76 102 76 }
+	color_ui = rgb { 76 102 76 }
+}
+FIN = {
+	color = rgb { 162 162 162 }
+	color_ui = rgb { 162 162 162 }
+}
+IRE = {
+	color = rgb { 36 75 39 }
+	color_ui = rgb { 36 75 39 }
+}
+HUN = {
+	color = rgb { 46  44  53 }
+	color_ui = rgb { 46  44  53 }
+}
+AFG = {
+	color = rgb { 83 124 107 }
+	color_ui = rgb { 83 124 107 }
+}
+ARG = {
+	color = rgb { 140 167 170 }
+	color_ui = rgb { 140 167 170 }
+}
+AST = {
+	color = rgb { 140 175 115 }
+	color_ui = rgb { 140 175 115 }
+}
+BHU = {
+	color = rgb { 172 122 88 }
+	color_ui = rgb { 172 122 88 }
+}
+BOL = {
+	color = rgb { 151 122 103 }
+	color_ui = rgb { 151 122 103 }
+}
+BRA = {
+	color = rgb { 134 157 55 }
+	color_ui = rgb { 134 157 55 }
+}
+CAN = {
+	color = rgb { 109 55 45 }
+	color_ui = rgb { 109 55 45 }
+}
+CHI = {
+	color = rgb { 5 85 166 }
+	color_ui = rgb { 5 85 166 }
+}
+CHL = {
+	color = rgb { 175 98 51 }
+	color_ui = rgb { 175 98 51 }
+}
+COL = {
+	color = rgb { 215 206 147 }
+	color_ui = rgb { 215 206 147 }
+}
+COS = {
+	color = rgb { 226 140 140 }
+	color_ui = rgb { 226 140 140 }
+}
+ECU = {
+	color = rgb { 108 140 225 }
+	color_ui = rgb { 108 140 225 }
+}
+ELS = {
+	color = rgb { 176 77 77 }
+	color_ui = rgb { 176 77 77 }
+}
+ETH = {
+	color = rgb { 67 127 63 }
+	color_ui = rgb { 87 165 82 }
+}
+GUA = {
+	color = rgb { 61 63 100 }
+	color_ui = rgb { 61 63 100 }
+}
+HON = {
+	color = rgb { 147 196 192 }
+	color_ui = rgb { 147 196 192 }
+}
+IRQ = {
+	color = rgb { 137 119 142 }
+	color_ui = rgb { 137 119 142 }
+}
+JAP = {
+	color = rgb { 130 19 46 }
+	color_ui = rgb { 130 19 46 }
+}
+LIB = {
+	color = rgb { 170 207 227 }
+	color_ui = rgb { 170 207 227 }
+}
+MEX = {
+	color = rgb { 85 118 91 }
+	color_ui = rgb { 85 118 91 }
+}
+NEP = {
+	color = rgb { 152 172 213 }
+	color_ui = rgb { 152 172 213 }
+}
+NIC = {
+	color = rgb { 220 218 185 }
+	color_ui = rgb { 220 218 185 }
+}
+NZL = {
+	color = rgb { 115 102 162 }
+	color_ui = rgb { 115 102 162 }
+}
+PAN = {
+	color = rgb { 83 68 179 }
+	color_ui = rgb { 83 68 179 }
+}
+PER = {
+	color = rgb { 123 101 81 }
+	color_ui = rgb { 123 101 81 }
+}
+PHI = {
+	color = rgb { 71 124 178 }
+	color_ui = rgb { 71 124 178 }
+}
+PRU = {
+	color = rgb { 165 61 61 }
+	color_ui = rgb { 165 61 61 }
+}
+SAF = {
+	color = rgb { 186 103 74 }
+	color_ui = rgb { 186 103 74 }
+}
+SAU = {
+	color = rgb { 76 121 90 }
+	color_ui = rgb { 76 121 90 }
+}
+SIA = {
+	color = rgb { 172 192 161 }
+	color_ui = rgb { 172 192 161 }
+}
+SIK = {
+	color = rgb { 166 155 116 }
+	color_ui = rgb { 166 155 116 }
+}
+TIB = {
+	color = rgb { 235 235 235 }
+	color_ui = rgb { 235 235 235 }
+}
+URG = {
+	color = rgb { 15 126 144 }
+	color_ui = rgb { 15 126 144 }
+}
+VEN = {
+	color = rgb { 202 110 110 }
+	color_ui = rgb { 202 110 110 }
+}
+YUN = {
+	color = rgb { 114 148 80 }
+	color_ui = rgb { 222 247 198 }
+}
+USA = {
+	color = rgb { 100 138 190 }
+	color_ui = rgb { 100 138 190 }
+}
+MON = {
+	#color = HSV { 0.1 0.15 0.4 }
+	color = rgb { 62 120 160 }
+	color_ui = rgb { 62 120 160 }
+}
+MEN = {
+	color = rgb { 179 66 96 }
+	color_ui = rgb { 179 66 96 }
+}
+TAN = {
+	color = rgb { 112 21 16 }
+	color_ui = rgb { 112 21 16 }
+}
+PAR = {
+	color = rgb { 20 35 141 }
+	color_ui = rgb { 20 35 141 }
+}
+CUB = {
+	color = rgb { 114 77 127 }
+	color_ui = rgb { 114 77 127 }
+}
+DOM = {
+	color = rgb { 214 125 83 }
+	color_ui = rgb { 214 125 83 }
+}
+HAI = {
+	color = rgb { 78 64 140 }
+	color_ui = rgb { 78 64 140 }
+}
+YEM = {
+	color = rgb { 185 68 68 }
+	color_ui = rgb { 185 68 68 }
+}
+OMA = {
+	color = rgb { 118 136 133 }
+	color_ui = rgb { 118 136 133 }
+}
+SLO = {
+	color = rgb { 214 208 196 }
+	color_ui = rgb { 214 208 196 }
+}
+RAJ = {
+	color = rgb { 226  135  40 }
+	color_ui = rgb { 226  135  40 }
+}
+
+CRO = {
+	color = rgb { 167 136 155 }
+	color_ui = rgb { 167 136 155 }
+}
+
+PRC = {
+	color = rgb { 112 21 16 }
+	color_ui = rgb { 112 21 16 }
+}
+
+GXC = {
+	color = rgb { 71 113 97 }
+	color_ui = rgb { 71 113 97 }
+}
+
+SHX = {
+	color = rgb { 82  2  15 }
+	color_ui = rgb { 82  2  15 }
+}
+
+XSM = {
+	color = rgb { 105 90 132 }
+	color_ui = rgb { 105 90 132 }
+}
+
+LBA = {
+	color = rgb { 200 180 90 }
+	color_ui = rgb { 200 180 90 }
+}
+
+EGY = {
+	color = rgb { 137 187 120 }
+	color_ui = rgb { 137 187 120 }
+}
+
+PAL = {
+	color = rgb { 0 122 61 }
+	color_ui = rgb { 0 122 61 }
+}
+
+LEB = {
+	color = rgb { 173 117 97 }
+	color_ui = rgb { 173 117 97 }
+}
+
+JOR = {
+	color = rgb { 46 120 10 }
+	color_ui = rgb { 46 120 10 }
+}
+
+SYR = {
+	color = rgb { 124 154 112 }
+	color_ui = rgb { 124 154 112 }
+}
+
+SER = {
+	color = rgb { 20 30 110 }
+	color_ui = rgb { 20 30 110 }
+}
+
+ICE = {
+	color = rgb { 123 108 128 }
+	color_ui = rgb { 123 108 128 }
+}
+
+UKR = {
+	color = rgb { 89 120 135 }
+	color_ui = rgb { 89 120 135 }	
+}
+
+AZR = {
+	color = rgb { 170 180 191 }
+	color_ui = rgb { 170 180 191 }
+}
+
+GEO = {
+	color = rgb { 160 102 69 }
+	color_ui = rgb { 160 102 69 }
+}
+
+ARM = {
+	color = rgb { 128 69 158 }
+	color_ui = rgb { 128 69 158 }
+}
+
+LAO = {
+	color = rgb { 196 74 74 }
+	color_ui = rgb { 196 74 74 }
+}
+
+INS = {
+	color = rgb { 40 50 120 }
+	color_ui = rgb { 40 50 120 }
+}
+
+VIN = {
+	color = rgb { 235 233 162 }
+	color_ui = rgb { 235 233 162 }
+}
+
+CAM = {
+	color = rgb { 136 126 201 }
+	color_ui = rgb { 136 126 201 }
+}
+
+MAL = {
+	color = rgb { 213  169  121 }
+	color_ui = rgb { 213  169  121 }
+}
+
+MNT = {
+	color = rgb { 109 109 173 }
+	color_ui = rgb { 109 109 173 }
+}
+
+BLR = {
+	color = rgb { 136 10 65 }
+	color_ui = rgb { 136 10 65 }
+}
+MAN = {
+	color = rgb { 179 66 96 }
+	color_ui = rgb { 179 66 96 }
+}
+ANG = {
+	color = rgb { 193 94 94 }
+	color_ui = rgb { 193 94 94 }
+}
+
+COG = {
+	color = rgb { 117 124 168 }
+	color_ui = rgb { 117 124 168 }
+}
+MZB = {
+	color = rgb { 112 62 90 }
+	color_ui = rgb { 112 62 90 }
+}
+KEN = {
+	color = rgb { 145 103 14 }
+	color_ui = rgb { 145 103 14 }
+}
+ZIM = {
+	color = rgb { 7 7 239 }
+	color_ui = rgb { 7 7 239 }
+}
+BOT = {
+	color = rgb { 11 132 112 }
+	color_ui = rgb { 11 132 112 }
+}
+PAK = {
+	color = rgb { 21 38 66 }
+	color_ui = rgb { 21 38 66 }
+}
+#WGR = {
+#    color = rgb { 195 236 230 } # The colors are set to be more are less what we are used to
+#    color_ui = rgb { 225 255 255 }
+#}
+#DDR = {
+#    color = rgb { 120 150 80 }
+#    color_ui = rgb { 150 180 120 }
+#}
+KOR = {
+	color = rgb { 255  240  195 }
+	color_ui = rgb { 255 248 229 }	
+}
+ISR = {
+	color = rgb { 0 100 184 }
+	color_ui = rgb { 0 100 184 }
+}
+CSA = {
+	color = rgb { 120 120 120 }
+	color_ui = rgb { 120 120 120 }
+}
+D01 = {
+	color = rgb { 122 179 97 }
+	color_ui = rgb { 159 233 126 }
+}
+D02 = {
+	color = rgb { 194 140 86 }
+	color_ui = rgb { 252 182 112 }
+}
+D03 = {
+	color = rgb { 200 100 31 }
+	color_ui = rgb { 245 123 38 }
+}
+D04 = {
+	color = rgb { 80 150 179 }
+	color_ui = rgb { 89 219 220 }
+}
+D05 = {
+	color = rgb { 92 92 197 }
+	color_ui = rgb { 116 116 247 }
+}
+D06 = {
+	color = rgb { 154 69 116 }
+	color_ui = rgb { 200 90 151 }
+}
+D07 = {
+	color = rgb { 195 149 155 }
+	color_ui = rgb { 254 194 202 }
+}
+D08 = {
+	color = rgb { 210 106 47 }
+	color_ui = rgb { 255 138 61 }
+}
+D09 = {
+	color = rgb { 105 147 86 }
+	color_ui = rgb { 149 210 123 }
+}
+D10 = {
+	color = rgb { 175 162 108 }
+	color_ui = rgb { 221 203 135 }
+}
+D11 = {
+	color = rgb { 124 140 162 }
+	color_ui = rgb { 161 182 211 }
+}
+D12 = {
+	color = rgb { 187 79 86 }
+	color_ui = rgb { 243 103 112 }
+}
+D13 = {
+	color = rgb { 69 157 208 }
+	color_ui = rgb { 90 204 255 }
+}
+D14 = {
+	color = rgb { 142 79 200 }
+	color_ui = rgb { 176 98 249 }
+}
+D15 = {
+	color = rgb { 122 179 97 }
+	color_ui = rgb { 159 233 126 }
+}
+D16 = {
+	color = rgb { 194 140 86 }
+	color_ui = rgb { 252 182 112 }
+}
+D17 = {
+	color = rgb { 200 100 31 }
+	color_ui = rgb { 245 123 38 }
+}
+D18 = {
+	color = rgb { 80 150 179 }
+	color_ui = rgb { 89 219 220 }
+}
+D19 = {
+	color = rgb { 92 92 197 }
+	color_ui = rgb { 116 116 247 }
+}
+D20 = {
+	color = rgb { 154 69 116 }
+	color_ui = rgb { 200 90 151 }
+}
+D21 = {
+	color = rgb { 195 149 155 }
+	color_ui = rgb { 254 194 202 }
+}
+D22 = {
+	color = rgb { 210 106 47 }
+	color_ui = rgb { 255 138 61 }
+}
+D23 = {
+	color = rgb { 105 147 86 }
+	color_ui = rgb { 149 210 123 }
+}
+D24 = {
+	color = rgb { 175 162 108 }
+	color_ui = rgb { 221 203 135 }
+}
+D25 = {
+	color = rgb { 124 140 162 }
+	color_ui = rgb { 161 182 211 }
+}
+D26 = {
+	color = rgb { 187 79 86 }
+	color_ui = rgb { 243 103 112 }
+}
+D27 = {
+	color = rgb { 69 157 208 }
+	color_ui = rgb { 90 204 255 }
+}
+D28 = {
+	color = rgb { 142 79 200 }
+	color_ui = rgb { 176 98 249 }
+}
+D29 = {
+	color = rgb { 122 179 97 }
+	color_ui = rgb { 159 233 126 }
+}
+D30 = {
+	color = rgb { 194 140 86 }
+	color_ui = rgb { 252 182 112 }
+}
+D31 = {
+	color = rgb { 200 100 31 }
+	color_ui = rgb { 245 123 38 }
+}
+D32 = {
+	color = rgb { 80 150 179 }
+	color_ui = rgb { 89 219 220 }
+}
+D33 = {
+	color = rgb { 92 92 197 }
+	color_ui = rgb { 116 116 247 }
+}
+D34 = {
+	color = rgb { 154 69 116 }
+	color_ui = rgb { 200 90 151 }
+}
+D35 = {
+	color = rgb { 195 149 155 }
+	color_ui = rgb { 254 194 202 }
+}
+D36 = {
+	color = rgb { 210 106 47 }
+	color_ui = rgb { 255 138 61 }
+}
+D37 = {
+	color = rgb { 105 147 86 }
+	color_ui = rgb { 149 210 123 }
+}
+D38 = {
+	color = rgb { 175 162 108 }
+	color_ui = rgb { 221 203 135 }
+}
+D39 = {
+	color = rgb { 124 140 162 }
+	color_ui = rgb { 161 182 211 }
+}
+D40 = {
+	color = rgb { 187 79 86 }
+	color_ui = rgb { 243 103 112 }
+}
+D41 = {
+	color = rgb { 69 157 208 }
+	color_ui = rgb { 90 204 255 }
+}
+D42 = {
+	color = rgb { 142 79 200 }
+	color_ui = rgb { 176 98 249 }
+}
+D43 = {
+	color = rgb { 122 179 97 }
+	color_ui = rgb { 159 233 126 }
+}
+D44 = {
+	color = rgb { 194 140 86 }
+	color_ui = rgb { 252 182 112 }
+}
+D45 = {
+	color = rgb { 200 100 31 }
+	color_ui = rgb { 245 123 38 }
+}
+D46 = {
+	color = rgb { 80 150 179 }
+	color_ui = rgb { 89 219 220 }
+}
+D47 = {
+	color = rgb { 92 92 197 }
+	color_ui = rgb { 116 116 247 }
+}
+D48 = {
+	color = rgb { 154 69 116 }
+	color_ui = rgb { 200 90 151 }
+}
+D49 = {
+	color = rgb { 195 149 155 }
+	color_ui = rgb { 254 194 202 }
+}
+D50 = {
+	color = rgb { 210 106 47 }
+	color_ui = rgb { 255 138 61 }
+}
+BAY = {
+	color = rgb { 233  231  246 }
+	color_ui = rgb { 233  231  246 }
+}
+MEK = {
+	color = rgb { 186 245 86 }
+	color_ui = rgb { 186 245 86 }
+}
+PRE = {
+	color = rgb { 160  160  160 }
+	color_ui = rgb { 160  160  160 }
+}
+SAX = {
+	color = rgb { 102 102 0 }
+	color_ui = rgb { 102 102 0 }
+}
+HAN = {
+	color = rgb { 255 0 0 }
+	color_ui = rgb { 255 0 0 }
+}
+WUR = {
+	color = rgb { 255 204 153 }
+	color_ui = rgb { 255 204 153 }
+}
+SHL = {
+	color = rgb { 51 51 255 }
+	color_ui = rgb { 51 51 255 }
+}
+ALT = {
+	color = rgb { 94 125 136 }
+	color_ui = rgb { 94 125 136 }
+}
+KAL = {
+	color = rgb { 255 204 0 }
+	color_ui = rgb { 204 163 0 }
+}
+KAR = {
+	color = rgb { 81 135 91 }
+	color_ui = rgb { 81 135 91 }
+}
+CRI = {
+	color = rgb { 0 159 107 }
+	color_ui = rgb { 0 159 107 }
+}
+TAT = {
+	color = rgb { 150 205 217 }
+	color_ui = rgb { 150 205 217 }
+}
+CIN = {
+	color = rgb { 0 204 0 }
+	color_ui = rgb { 0 153 0 }
+}
+DAG = {
+	color = rgb { 0 204 255 }
+	color_ui = rgb { 0 163 204 }
+}
+BYA = {
+	color = rgb { 0 64 255 }
+	color_ui = rgb { 0 45 179 }
+}
+FER = {
+	color = rgb { 179 45 0 }
+	color_ui = rgb { 128 32 0 }
+}
+CKK = {
+	color = rgb { 179 179 0 }
+	color_ui = rgb { 128 128 0 }
+}
+YAK = {
+	color = rgb { 79 99 101 }
+	color_ui = rgb { 79 99 101 }
+}
+VLA = {
+	color = rgb { 255 204 0 }
+	color_ui = rgb { 204 163 0 }
+}
+KKP = {
+	color = rgb { 255 128 0 }
+	color_ui = rgb { 204 102 0 }
+}
+YAM = {
+	color = rgb { 135 189 184 }
+	color_ui = rgb { 135 189 184 }
+}
+TAY = {
+	color = rgb { 140 166 175 }
+	color_ui = rgb { 140 166 175 }
+}
+OVO = {
+	color = rgb { 193 196 150 }
+	color_ui = rgb { 193 196 150 }
+}
+NEN = {
+	color = rgb { 204 255 204 }
+	color_ui = rgb { 102 255 102 }
+}
+KOM = {
+	color = rgb { 94 131 162 }
+	color_ui = rgb { 94 131 162 }
+}
+ABK = {
+	color = rgb { 51 204 51 }
+	color_ui = rgb { 36 143 36 }
+}
+KBK = {
+	color = rgb { 255 71 26 }
+	color_ui = rgb { 128 26 0 }
+}
+NOA = {
+	color = rgb { 255 170 0 }
+	color_ui = rgb { 204 136 0 }
+}
+VGE = {
+	color = rgb { 153 153 153 }
+	color_ui = rgb { 89 89 89 }
+}
+BSK = {
+	color = rgb { 146 186 139 }
+	color_ui = rgb { 146 186 139 }
+}
+BUK = {
+	color = rgb { 204 153 102 }
+	color_ui = rgb { 172 115 57 }
+}
+KHI = {
+	color = rgb { 51 204 255 }
+	color_ui = rgb { 0 134 179 }
+}
+UDM = {
+	color = rgb { 64 64 64 }
+	color_ui = rgb { 13 13 13 }
+}
+MEL = {
+	color = rgb { 255 230 230 }
+	color_ui = rgb { 255 153 153 }
+}
+CHU = {
+	color = rgb { 191 128 64 }
+	color_ui = rgb { 134 89 45 }
+}
+AFA = {
+	color = rgb { 153 0 51 }
+	color_ui = rgb { 77 0 25 }
+}
+BEG = {
+	color = rgb { 255 212 128 }
+	color_ui = rgb { 255 212 128 }
+}
+GBA = {
+	color = rgb { 0 153 51 }
+	color_ui = rgb { 0 153 51 }
+}
+HAR = {
+	color = rgb { 242 242 242 }
+	color_ui = rgb { 255 255 255 }
+}
+ORO = {
+	color = rgb { 255 77 77 }
+	color_ui = rgb { 255 77 77 }
+}
+SID = {
+	color = rgb { 102 102 255 }
+	color_ui = rgb { 102 102 255 }
+}
+TIG = {
+	color = rgb { 255 51 0 }
+	color_ui = rgb { 255 51 0 }
+}
+QEM = {
+	color = rgb { 51 102 153 }
+	color_ui = rgb { 51 102 153 }
+}
+KHA = {
+	color = rgb { 94 125 136 }
+	color_ui = rgb { 94 125 136 }
+}
+AOI = {
+	color = rgb { 114 138 97 }
+	color_ui = rgb { 114 138 97 }
+}
+LBV = {
+	color = rgb { 179 11 0 }
+	color_ui = rgb { 102 0 0 }
+}
+PAP = {
+	color = rgb { 255 255 204 }
+	color_ui = rgb { 255 255 26 }
+}
+TOS = {
+	color = rgb { 255 128 128 }
+	color_ui = rgb { 204 0 0 }
+}
+SPM = {
+	color = rgb { 0 255 255 }
+	color_ui = rgb { 0 179 179 }
+}
+TTS = {
+	color = rgb { 230 230 0 }
+	color_ui = rgb { 179 179 0 }
+}
+KAZ = {
+	color = rgb { 216 188 123 }
+	color_ui = rgb { 216 188 123 }
+}
+UZB = {
+	color = rgb { 155 43 64 }
+	color_ui = rgb { 155 43 64 }
+}
+TMS = {
+	color = rgb { 140 166 175 }
+	color_ui = rgb { 140 166 175 }
+}
+KYR = {
+	color = rgb { 220 60 60 }
+	color_ui = rgb { 220 60 60 }
+}
+MOL = {
+	color = rgb { 27 20 30 }
+	color_ui = rgb { 27 20 30 }
+}

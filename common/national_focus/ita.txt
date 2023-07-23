@@ -1,0 +1,267 @@
+﻿focus_tree = {
+	id = ita_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = ITA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = ITA_roman
+		icon = GFX_focus_ITA_rome
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.1 }
+			}
+			add_political_power = 5
+		}
+	}
+	
+	focus = {
+		id = ITA_woodcock
+		icon = GFX_focus_ITA_hour
+		x = 0
+		y = 1
+
+		prerequisite = {focus = ITA_roman}
+		mutually_exclusive = { }
+		relative_position_id = ITA_roman
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+	
+	focus = {
+		id = ITA_bordiga
+		icon = GFX_focus_ITA_bordiga
+		x = 0
+		y = 2
+
+		prerequisite = {focus = ITA_woodcock}
+		mutually_exclusive = { }
+		relative_position_id = ITA_roman
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.2 }
+			}
+		}
+	}
+	
+	focus = {
+		id = ITA_administration
+		icon = GFX_focus_ITA_kill
+		x = -1
+		y = 3
+
+		prerequisite = {focus = ITA_bordiga}
+		mutually_exclusive = { }
+		relative_position_id = ITA_roman
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = ITA_reforms
+		icon = GFX_focus_ITA_dengism
+		x = 1
+		y = 3
+
+		prerequisite = {focus = ITA_bordiga}
+		mutually_exclusive = { }
+		relative_position_id = ITA_roman
+		
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+				swap_ideas = {
+					remove_idea = ITA_bordiga
+					add_idea = ITA_bordiga_1
+				}
+		}
+	}
+
+	focus = {
+        	id = ITA_pride
+        	icon = GFX_focus_ITA_nigger
+        	x = 0
+        	y = 4
+		prerequisite = {focus = ITA_reforms}
+		prerequisite = {focus = ITA_administration}
+		relative_position_id = ITA_roman
+               
+		cost = 3
+		ai_will_do = {
+			factor = 100
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.7 }
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_speech
+		icon = GFX_focus_ITA_speak
+		x = 0
+		y = 5
+
+		prerequisite = {focus = ITA_pride}
+		mutually_exclusive = { }
+		relative_position_id = ITA_roman
+		
+		cost = 2
+		ai_will_do = {
+			factor = 100
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.3 }
+			}			
+		}
+	}
+
+	focus = {
+		id = ITA_security
+		icon = GFX_focus_ITA_army
+		x = -1
+		y = 6
+
+		prerequisite = {focus = ITA_speech}
+		mutually_exclusive = { }
+		relative_position_id = ITA_roman
+		
+		cost = 3
+		ai_will_do = {
+			factor = 100
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = 0.05
+			
+		}
+	}
+
+	focus = {
+		id = ITA_agents
+		icon = GFX_focus_ITA_spies
+		x = 1
+		y = 6
+
+		prerequisite = {focus = ITA_speech}
+		mutually_exclusive = { }
+		relative_position_id = ITA_roman
+		
+		cost = 3
+		ai_will_do = {
+			factor = 100
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = 0.1
+			
+		}
+	}
+
+	focus = {
+		id = ITA_kill
+		icon = GFX_focus_ITA_speech
+		x = 0
+		y = 7
+
+		prerequisite = {focus = ITA_agents}
+		prerequisite = {focus = ITA_security}
+		mutually_exclusive = { }
+		relative_position_id = ITA_roman
+		
+		cost = 1
+		ai_will_do = {
+			factor = 100
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.4 }
+			}
+			
+		}
+	}
+
+}

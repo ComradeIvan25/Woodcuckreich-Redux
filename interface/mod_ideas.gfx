@@ -1,0 +1,96 @@
+spriteTypes = {	
+
+	## MOD ##
+	spriteType = {
+		name = "GFX_idea_ITA_wawa_icon"
+		texturefile = "gfx/interface/ideas/ITA_woodcock.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_masters_icon"
+		texturefile = "gfx/interface/ideas/ITA_masters.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_woodbordiga_icon"
+		texturefile = "gfx/interface/ideas/ITA_woodbordiga.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_economy_icon"
+		texturefile = "gfx/interface/ideas/ITA_economy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SOV_red_terror_icon"
+		texturefile = "gfx/interface/ideas/SOV_red_tvror.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SOV_israel_icon"
+		texturefile = "gfx/interface/ideas/SOV_israeli_funding.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SOV_lenin_icon"
+		texturefile = "gfx/interface/ideas/SOV_second_lenin.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SOV_joooooos_icon"
+		texturefile = "gfx/interface/ideas/SOV_nkvd_jew_state.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GER_phoenix_icon"
+		texturefile = "gfx/interface/ideas/GER_phoenix.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GER_powerstruggle_icon"
+		texturefile = "gfx/interface/ideas/GER_powerstruggle.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GER_true_icon"
+		texturefile = "gfx/interface/ideas/GER_true_cancelar.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GER_euro_icon"
+		texturefile = "gfx/interface/ideas/GER_euro.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GER_war_icon"
+		texturefile = "gfx/interface/ideas/GER_civ_war.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BEL_anarchists_icon"
+		texturefile = "gfx/interface/ideas/BEL_anarchists.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_AUS_fdp_icon"
+		texturefile = "gfx/interface/ideas/AUS_fdp.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_HOL_commisars_icon"
+		texturefile = "gfx/interface/ideas/HOL_commisars.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_bomb_icon"
+		texturefile = "gfx/interface/ideas/YUG_bombing.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_vet_icon"
+		texturefile = "gfx/interface/ideas/YUG_veteran.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_chaos_icon"
+		texturefile = "gfx/interface/ideas/YUG_administration.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_HUN_terror_icon"
+		texturefile = "gfx/interface/ideas/HUN_terror.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MAC_shield_icon"
+		texturefile = "gfx/interface/ideas/MAC_shield.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_bunker_icon"
+		texturefile = "gfx/interface/ideas/ALB_bunker.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ROM_yug_sabotage_icon"
+		texturefile = "gfx/interface/ideas/ROM_yug_sabotage.dds"
+	}
+}

@@ -1,0 +1,23 @@
+ideas = {
+	
+	country = {
+	
+		ALB_bunker = {
+			name = ALB_bunker_name
+
+			removal_cost = -1
+
+			picture = ALB_bunker_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				army_defence_factor = 0.1
+			}
+		}
+	}
+}

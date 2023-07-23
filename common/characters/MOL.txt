@@ -1,0 +1,18 @@
+characters = {
+
+	MOL_lysenko = {
+		name = "The Mad Scientist"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MOL/the_scientist.png"
+			}
+		}
+		country_leader = {
+			ideology = lysenkoism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

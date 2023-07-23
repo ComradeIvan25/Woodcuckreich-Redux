@@ -1,0 +1,18 @@
+characters = {
+
+	USA_bomb = {
+		name = "Tyunmen"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/USA/Tynmen.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

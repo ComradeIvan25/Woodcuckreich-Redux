@@ -1,0 +1,33 @@
+characters = {
+
+	AUS_gunther = {
+		name = "Gunther Fehlinger"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AUS/gunther.png"
+			}
+		}
+		country_leader = {
+			ideology = essoteric_democracy
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	AUS_pssykkko = {
+		name = "Psycho"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GER/pssykkko.dds"
+			}
+		}
+		country_leader = {
+			ideology = essoteric_democracy
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

@@ -1,0 +1,62 @@
+focus_tree = {
+	id = ger_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = GER
+		}
+	}
+	
+	default = no
+	focus = {
+		id = GER_spring
+		icon = GFX_focus_GER_spring
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.2
+		}
+	}
+	
+	focus = {
+		id = GER_bruh
+		icon = GFX_focus_GER_incident
+		x = 0
+		y = 1
+
+		prerequisite = {focus = GER_spring}
+		mutually_exclusive = { }
+		relative_position_id = GER_spring
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			GER = {
+				country_event = { id = ger.3 }
+			}
+		}
+	}

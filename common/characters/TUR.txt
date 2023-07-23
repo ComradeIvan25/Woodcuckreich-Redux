@@ -1,0 +1,32 @@
+characters = {
+
+	TUR_mars = {
+		name = "Mars"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TUR/MARS!!!!!!.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	GRE_rape = {
+		name = "Bonty48"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TUR/rape.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+}
