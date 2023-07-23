@@ -74,11 +74,11 @@ add_ideas = YUG_bomb
 add_ideas = MAC_shield
 
 set_politics = {
-	ruling_party = neutrality
+	ruling_party = serbianism 
 	last_election = "1932.5.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 set_popularities = {
-	neutrality = 100
+	serbianism = 100
 }

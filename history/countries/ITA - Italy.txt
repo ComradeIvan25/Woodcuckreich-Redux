@@ -367,7 +367,7 @@ add_equipment_to_stockpile = {
 			improved_light_tank_chassis = 1
 	
 		}
-		set_oob = "ITA_1939_nsb"
+		set_oob = "ITA_1939"
 	}
 	if = {
 		limit = { has_dlc = "By Blood Alone" }

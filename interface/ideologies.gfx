@@ -35,4 +35,8 @@ spriteTypes = {
 		name = "GFX_ideology_klaus_schwaism"
 		texturefile = "gfx/interface/ideologies/klaus_schwabism.dds"	
 }
+	SpriteType = {
+		name = "GFX_ideology_serbianism_group"
+		texturefile = "gfx/interface/ideologies/serbianism_group.dds"	
+}
 

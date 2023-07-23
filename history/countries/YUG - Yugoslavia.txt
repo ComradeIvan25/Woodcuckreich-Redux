@@ -12,7 +12,7 @@ if = {
 	limit = {
 		has_dlc = "No Step Back"
 	}
-	set_oob = "YUG_1936_nsb"
+	set_oob = "YUG_1936"
 }
 if = {
 	limit = { has_dlc = "Man the Guns" }
@@ -192,17 +192,17 @@ if = {
 	}
 	if = {
 		limit = { NOT = { has_dlc = "No Step Back" } }
-		set_oob = "YUG_1939"
+		set_oob = "YUG_1936"
 	}
 	if = {
 		limit = { has_dlc = "No Step Back" } 
-		set_oob = "YUG_1939_nsb"
+		set_oob = "YUG_1936"
 	}
 	if = {
 		limit = { has_dlc = "Man the Guns" }
-			set_naval_oob = "YUG_1939_naval_mtg"
+			set_naval_oob = "YUG_1936_naval_mtg"
 		else = {
-			set_naval_oob = "YUG_1939_naval_legacy"
+			set_naval_oob = "YUG_1936_naval_legacy"
 		}
 	}
 	if = {
