@@ -17,6 +17,13 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = sokkkdems_win
+        }
+        localization_key = "GFX_SPEVNT_Freikorp"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = ITA_Civil_War
         }
         localization_key = "GFX_SPEVNT_Italian_Civil_War"
@@ -65,6 +72,13 @@ defined_text = {
             has_global_flag = YUG_trashi
         }
         localization_key = "GFX_SPEVNT_Trashi_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = sokkkdems_win
+        }
+        localization_key = "GFX_SPEVNT_Freikorp_TEXT"
     }
 
     text = { 

@@ -17,8 +17,8 @@ SWE = {
 	color_ui = rgb { 65 75 159 }
 }
 FRA = {
-	color = rgb { 105 114 228 }
-	color_ui = rgb { 105 114 228 }
+	color = rgb { 45  60  73 }
+	color_ui = rgb { 45  60  73 }
 }
 LUX = {
 	color = rgb { 65 175 179 }
@@ -894,4 +894,16 @@ KYR = {
 MOL = {
 	color = rgb { 27 20 30 }
 	color_ui = rgb { 27 20 30 }
+}
+PSY = {
+	color = rgb { 76 46 76 }
+	color_ui = rgb { 76 46 76 }
+}
+GLU = {
+	color = rgb { 142 87 87 }
+	color_ui = rgb { 142 87 87 }
+}
+SSK = {
+	color = rgb { 181 171 126 }
+	color_ui = rgb { 181 171 126 }
 }

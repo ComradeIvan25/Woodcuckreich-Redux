@@ -1,5 +1,8 @@
 ﻿capital = 2
 
+create_faction = "Imperium"
+add_to_faction = ETH
+
 if = {
 	limit = {
 		NOT = {
@@ -410,7 +413,6 @@ add_equipment_to_stockpile = {
 	}
 	
 	set_stability = 0.8
-	GER = { add_to_faction = ITA }
 }
 
 

@@ -18,6 +18,14 @@ spriteTypes = {
 		name = "GFX_report_event_morning_in_moscow"
 		texturefile = "gfx/event_pictures/report_event_morning_in_moscow.dds"
 	}
+	spriteType = {
+		name = "GFX_report_event_paris"
+		texturefile = "gfx/event_pictures/report_event_paris.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_documents"
+		texturefile = "gfx/event_pictures/report_event_documents.dds"
+	}
 
 
 ### NEWS ###
@@ -25,6 +33,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_event_gcw"
 		texturefile = "gfx/event_pictures/news_gcw.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ost_paris"
+		texturefile = "gfx/event_pictures/news_burgundian_coup.dds"
 	}
 	spriteType = {
 		name = "GFX_news_event_yagoda"

@@ -1,0 +1,30 @@
+add_namespace = fra
+
+#intro#
+country_event = {
+	id = fra.1
+	title = fra.1.t
+	desc = fra.1.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.1.a
+		add_stability = 0.05
+	}
+}
+
+#docs#
+country_event = {
+	id = fra.2
+	title = fra.2.t
+	desc = fra.2.d
+	picture = GFX_report_event_documents
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.2.a
+	}
+}

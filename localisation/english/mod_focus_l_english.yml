@@ -148,6 +148,20 @@
  GER_for:0 "For the Bundesrepublik!"
  GER_for_desc:0 ""
 
+ FRA_boot:0 "Another Day Under the Boot"
+ FRA_boot_desc:0 ""
+ FRA_ost:0 "A Report to Ost Paris"
+ FRA_ost_desc:0 ""
+ FRA_investigate:0 "The Investigation Begins"
+ FRA_investigate_desc:0 "Waffen SS Charlmagne, lead by Zerohybrid, have proven their usefulness by suppresing their fellow countrymen who oppose our rule. However, their loyalty has been brought into question as their recent actions have not gone that well with our directive."
+ FRA_pacify:0 "Pacification Continues..."
+ FRA_pacify_desc:0 ""
+ FRA_sonne:0 "Alles Gut Unter der Schwarzen Sonne"
+ FRA_sonne_desc:0 ""
+ FRA_germania:0 "A Call to Germania"
+ FRA_germania_desc:0 ""
+
+
 
  YUG_endure:0 "Enduring"
  YUG_endure_desc:0 ""

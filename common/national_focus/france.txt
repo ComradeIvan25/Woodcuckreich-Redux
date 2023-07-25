@@ -1,670 +1,156 @@
 focus_tree = {
-	id = french_focus
-
+	id = france_focus
+	
 	country = {
 		factor = 0
-
+		
 		modifier = {
 			add = 10
 			tag = FRA
 		}
 	}
-
-	initial_show_position = {
-		x = 0
-	}
-
-
+	
 	default = no
 	focus = {
-		id = FRA_himmler_decide
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 26
+		id = FRA_boot
+		icon = GFX_focus_FRA_another_day
+		x = 9
 		y = 0
-		offset = {
-			x = 0
-			y = 0
-		}
+
 		prerequisite = {}
 		mutually_exclusive = { }
-		cost = 1
-			ai_will_do = {
+		
+		cost = 3
+		ai_will_do = {
 			factor = 1
-		}
-		available = {
-
 		}
 
 		bypass = {
-
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
-
+			FRA = {
+				country_event = { id = fra.1 }
+			}
 		}
 	}
-
+	
 	focus = {
-		id = FRA_himmler_couped
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 26
+		id = FRA_ost
+		icon = GFX_focus_FRA_report_to_himmler
+		x = 0
 		y = 1
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_himmler_decide }
+
+		prerequisite = {focus = FRA_boot}
 		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-add_stability = -0.4
-		set_politics = {
-			ruling_party = fascist
-		    elections_allowed = no
-		    long_name = FRA_party_long
-		    name = FRA_party
-		}
-		add_popularity = {
-    ideology = fascism
-    popularity = 0.3
-}
-
-
-
-		}
-	}
-
-	focus = {
-		id = FRA_Consolidate_government
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 25
-		y = 2
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_himmler_couped }
-		mutually_exclusive = { }
-		cost = 1
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-add_stability = 0.025
-add_manpower = -1200
-add_popularity = {
-    ideology = fascism
-    popularity = 0.05
-}
-		}
-	}
-
-	focus = {
-		id = FRA_Purge_Army
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 27
-		y = 2
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_himmler_couped }
-		mutually_exclusive = { }
+		relative_position_id = FRA_boot
+		
 		cost = 2
-			ai_will_do = {
+		ai_will_do = {
 			factor = 1
 		}
-		available = {
-
-		}
-
+		
 		bypass = {
-
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
-
-add_stability = 0.05
+			FRA = {
+				country_event = { id = fra.2 }
+			}
 		}
 	}
-
 	focus = {
-		id = FRA_Trials
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 26
-		y = 3
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Purge_Army focus = FRA_Consolidate_government }
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-		add_popularity = {
-		    ideology = essoteric_liberalism
-		    popularity = -0.2
-		}
-add_stability = 0.01
-		}
-	}
-
-	focus = {
-		id = FRA_Special_Police
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 23
-		y = 4
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Trials }
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-add_stability = 0.025
-
-		}
-	}
-
-	focus = {
-		id = FRA_Hunt_Enemies
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 23
-		y = 5
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Special_Police }
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-add_stability = -0.075
-add_popularity = {
-ideology = fascism
-popularity = 0.2
-}
-		}
-	}
-
-	focus = {
-		id = FRA_Fate_SS
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 29
-		y = 4
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Trials }
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-		}
-	}
-
-	focus = {
-		id = FRA_New_Knights
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 28
-		y = 5
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Fate_SS }
-		mutually_exclusive = { focus = FRA_Shoot_Them_All }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-		}
-	}
-
-	focus = {
-		id = FRA_Shoot_Them_All
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 30
-		y = 5
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Fate_SS }
-		mutually_exclusive = { focus = FRA_New_Knights }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-		add_popularity = {
-		ideology = fascism
-		popularity = 0.05
-		}
-		add_manpower = -80000
-		}
-	}
-
-	focus = {
-		id = FRA_In_Control
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 26
-		y = 6
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Hunt_Enemies }
-		prerequisite = { focus = FRA_New_Knights focus = FRA_Shoot_Them_All }
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-add_stability = 0.1
-		}
-	}
-
-### Geopolitics tree
-
-	focus = {
-		id = FRA_European_Stage
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 40
-		y = 0
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = {}
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-has_completed_focus = FRA_In_Control
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-		}
-	}
-
-	focus = {
-		id = FRA_Our_Natural_Ally
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 40
-		y = 1
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_European_Stage }
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-		}
-	}
-
-	focus = {
-		id = FRA_Make_Our_Move
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 40
+		id = FRA_investigate
+		icon = GFX_focus_FRA_investigate
+		x = -1
 		y = 2
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Our_Natural_Ally }
+
+		prerequisite = {focus = FRA_ost}
 		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
+		relative_position_id = FRA_boot
+		
+		cost = 2
+		ai_will_do = {
 			factor = 1
 		}
-		available = {
-		}
-
+		
 		bypass = {
-
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
-
+		custom_effect_tooltip = FRA_investigate_skript
 		}
 	}
 
 	focus = {
-		id = FRA_An_Empire_United
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 40
+		id = FRA_pacify
+		icon = GFX_focus_FRA_pacification
+		x = 1
+		y = 2
+
+		prerequisite = {focus = FRA_ost}
+		mutually_exclusive = { }
+		relative_position_id = FRA_boot
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = FRA_sonne
+		icon = GFX_focus_FRA_unter_der_schwarzen_soone
+		x = 0
 		y = 3
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Make_Our_Move }
+
+		prerequisite = {focus = FRA_investigate}
+		prerequisite = {focus = FRA_pacify}
 		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
+		relative_position_id = FRA_boot
+		
+		cost = 2
+		ai_will_do = {
 			factor = 1
 		}
-		available = {
-		}
-
+		
 		bypass = {
-
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
-
 		}
 	}
 
 	focus = {
-		id = FRA_Faction
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 40
+		id = FRA_germania
+		icon = GFX_focus_FRA_call_to_germania
+		x = 0
 		y = 4
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_An_Empire_United}
+
+		prerequisite = {focus = FRA_sonne}
 		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
+		relative_position_id = FRA_boot
+		
+		cost = 2
+		ai_will_do = {
 			factor = 1
 		}
-		available = {
-		}
-
+		
 		bypass = {
-
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
-
 		}
 	}
-
-	focus = {
-		id = FRA_Expedition_Morocco
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 39
-		y = 5
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Faction}
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-		}
-	}
-
-	focus = {
-		id = FRA_Belgrade_Connection
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 41
-		y = 5
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_Faction}
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-		}
-	}
-
-	focus = {
-		id = FRA_RK_Princedoms
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 37
-		y = 4
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_An_Empire_United}
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-		}
-	}
-
-	focus = {
-		id = FRA_Meet_ITA
-		icon = GFX_focus_fra_devalue_the_franc
-		x = 43
-		y = 4
-		offset = {
-			x = 0
-			y = 0
-		}
-		prerequisite = { focus = FRA_An_Empire_United}
-		mutually_exclusive = { }
-		cost = 10
-			ai_will_do = {
-			factor = 1
-		}
-		available = {
-		}
-
-		bypass = {
-
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		completion_reward = {
-
-		}
-	}
-
-
-
-}

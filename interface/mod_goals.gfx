@@ -70,6 +70,33 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_ITA_vengence_awaits.png"
 	}
 
+        ###FRA###
+
+
+	SpriteType = {
+		name = "GFX_focus_FRA_another_day"
+		texturefile = "gfx/interface/goals/focus_FRA_another_day.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_report_to_himmler"
+		texturefile = "gfx/interface/goals/focus_FRA_report_to_himmler.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_investigate"
+		texturefile = "gfx/interface/goals/focus_FRA_investigate.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_unter_der_schwarzen_soone"
+		texturefile = "gfx/interface/goals/focus_FRA_unter_der_schwarzen_soone.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_pacification"
+		texturefile = "gfx/interface/goals/focus_FRA_pacification.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_call_to_germania"
+		texturefile = "gfx/interface/goals/focus_FRA_call_to_germania.png"
+	}
 
 
         ###GER###

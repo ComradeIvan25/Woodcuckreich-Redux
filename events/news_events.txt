@@ -127,6 +127,21 @@ news_event = {
 }
 
 news_event = {
+	id = news.13
+	title = news.13.t
+	desc = news.13.d
+	picture = GFX_news_event_ost_paris
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = news.13.a
+	}
+}
+
+news_event = {
 	id = news.5
 	title = news.5.t
 	desc = news.5.d
@@ -181,6 +196,14 @@ news_event = {
 	major = yes
 
 	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        set_global_flag = Super_Event_Visible
+        set_global_flag = sokkkdems_win
+	play_song = "super_italia"
+		}
+	}
 
 	option ={
 		name = news.7.a
