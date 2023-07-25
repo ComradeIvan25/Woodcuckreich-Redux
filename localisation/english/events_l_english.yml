@@ -43,12 +43,17 @@
 
  ger.9.t:0 "Even More Retards"
  ger.9.d:0 "Choose your favourite LARPer.x2"
- ger.9.a:0 "Soccdem Freikorps will save Germany (throw Rosa Luxembourg into a river)!"
+ ger.9.a:0 "Sokkkdem Freikorps will save Germany (throw Rosa Luxembourg into a river)!"
  ger.9.b:0 "Liberalismus Uber Alles!1!1!1!"
 
  ger.3.t:0 "Gerhard Schröder is dead?"
  ger.3.d:0 "nigga..."
  ger.3.a:0 "What now?"
+
+
+ ger.4.t:0 "Haus in Germania"
+ ger.4.d:0 "Gerhard Shroeder was not a very happy man currently. All the tension bubbling under the surface of the Bundesrepublik has exploded faster than he anticipated. And so he was currently hearing a report from his secretary at the Kanzler-Bunker.\n\n"The Spartacists have taken control of most of the east, while the Legalists have taken control of the south."\n\n"What about Psykkko?"\n\n"Currently we have no intelligence about him. All communications have been cut with Germania."\n\n"This is a disaster... any good news?"\n\n"The Americans have promised to help us mein Chancellor. That is the only good news I can give."\n\n"Ready the Soccdem Einsatzgruppen and tell them that anything is allowed."\n\n"Understood Chancellor."\n\nThe secretary went out of the room and Shroeder shook himself out of pondering about the future. The only thing that matters is the present. Maybe it was time to take a walk with his wife."
+ ger.4.a:0 "I am the Chancellor and no traitor will change that."
 
 
  sov.1.t:0 "The Greatest Speech"
@@ -74,12 +79,12 @@
  sov.5.a:0 "No counter revolutionaries (possible Romanov children) allowed!"
 
 
- yug.1.t:0 "The Revolution's Southern Star"
+ yug.1.t:0 "Serbia's Southern Star"
  yug.1.d:0 "Through the black forties we carried on. The Italians, in their arrogance, thought the Serbia broken, consigned to the dustbin of history. Throughout the decade, we plotted and prepared. Throughout Serbia and Eastern Balkans, men and women alike united for a great attempt to push back the Italians. In the West Balkan War, the complacent Italians suffered defeat after defeat as the armies of the patriots marched west. But, at the height of our success, the Serbian Army was betrayed by her own people. Reactionary Bulgarian dogs and Turkish boot-lickers helped the Italians turn back the tide and destroy our overstretched frontline. Deep behind our lines as well, revolt after revolt sprang up as demagogues preached the end of Great Serbia.\n\nNow, the nation forged in Vučić's patriotic flame has been reduced to a few scraps of barren land. Veterans of twenty years of endless warfare barely hold our possessions south of Kosovo. Beyond our borders, dozens of warlords loot the ruins of Serbia as the common people suffer in the Balkan Anarchy. We have lost contact with every other remnant of the Serbian Army, pushed back from their stations in Macedonia and Albania. Within our borders, starving refugees barely have enough calories to maintain our rusting industrial sector. Military officers squabble with one another, reflecting the disunity that proved fatal to the Serbian nation in the West Balkan War.\n\nThrough all this, the revolution endures. As the northern star shines above us, so must we provide eternal guidance to the workers of Serbia and beyond. The workers' liberation is inevitable, a force of history that cannot be arrested by tyrants and madmen. If we do not succeed, then future generations shall remember our example! We will not stop fighting until either death or the day that the blood red banner of socialism flies anew. Brothers, onward!"
  yug.1.a:0 "The Guiding Star in the Southern Sky."
 
  yug.2.t:0 "The Final Word"
- yug.2.d:0 "hich schizo do you like more?"
+ yug.2.d:0 "which schizo do you like more?"
  yug.2.a:0 "The Radical!"
  yug.2.b:0 "The Madman!"
 
@@ -96,3 +101,15 @@
  fra.2.t:0 "Report #153235/5"
  fra.2.d:0 "Subject: Status Report of the Gestapo Special Office for French affairs\n\nAs stated in paragraph 4 and 5 of the previous report, situation in the major cities remains relatively peaceful due to heavier presence of the garrisons and SS units.\n\nSituation in the countryside varies from region to region as listed on the 115th page of the ORPO's report on the "Pacification Campaign", but it is mostly deteriorating. Several garrisons in Lyon, Vichy, Brest and Caen have reported severe increase in partisan activity on the ground. Actions are already being taken on elemineting these terrorist cells but so far no significant progress has been made.\n\nAs requested, the report about the activities of the SS Charlmagne have been delivered in a special package with detailed record of their previous orders and the compliance within the unit.\n\nReport Issued by: REDACTED"
  fra.2.a:0 "Heil Himmler!"
+
+ fra.3.t:0 "Report #45691002/3"
+ fra.3.d:0 "Subject: Investigation of SS Charlemagne Division\n\nNote: To be opened strictly in the presence of only German officers and/or staff\n\nThe investigation has, so far, yielded several results which bring insight into the recent actions of the SS Charlemagne division.\n\nThe Division has, as of this moment, disobeyed or discredited 14 out of 25 orders of the SS Oberkommando Frankreich. Among these 14 orders the following has been deemed most concerning:\n\n- Refusal to take part in the pacification of Lyon region\n\n- Refusal to commence penal expeditions in 5 different regions in western France\n\n- Refusal of issuing report on the status of several battalions\n\nBesides these offences, the most troubling one has been the violent entry into the ammunition depo near Vichy and forceful seizure of 107 rifles, 43 SMGs, 12 machineguns and several food supplies. Following this, several battalions of the division have gone dark and SS Oberkommando Frankreich has no intel on their current location or movement.\n\nIf these actions continue, SS Oberkommando Frankreich requests that Gestapo Special Office for French Affairs takes action in solving this problem. As requested, none of the following reports have been issued to Germania so far.\n\nReport Issued by: REDACTED"
+ fra.3.a:0 "Heil Himmler!"
+
+ fra.4.t:0 "A Burning Memory"
+ fra.4.d:0 "The smoke was closing her vision as she struggled to breathe. The fires encircled her as the house she loved was burning down around her. Her parents were dead and so would she be if she didn't find a way out.\n\nEléa desperately searched around as she could see nothing but fire and her entire childhood burning down. But she had to find a way out or die horribly like her family and the neighbors they were hiding. As she could already see the light appear at the end of the tunnel covered in smoke, for a split second she saw the window. Mustering up all the strength, she pushed herself forward until she could feel the fresh air of the countryside bring the life back into her. She made it, barely.\n\nHer house, her family, her memories... everything was gone. There was only a burning inferno behind her. But she had to move, she had to reach the forests for she will be safe there. So she stood up and little by little took off into a sprint trough the fields and the grass, only a few hundred meters standing between her and freedom.\n\nUntil a shot was heard. The world went black as the last sound she could hear was the thud of her own body on the ground. Her blue dress, charred by the fire, now gained a new coat of red."
+ fra.4.a:0 "No one escapes the SS."
+
+ fra.5.t:0 "Dark Clouds Ahead"
+ fra.5.d:0 "This is bad. This is really, really fucking bad.\n\nThe phonelines to Germania are dead, the border has been closed. Something bad is happening, I know it."
+ fra.5.a:0 "Get Psycho on the line now!"

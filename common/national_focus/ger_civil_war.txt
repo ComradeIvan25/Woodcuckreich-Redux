@@ -80,7 +80,7 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			add_equipment_to_stockpile = {
-				type = infantry_equipment
+				type = infantry_weapons
 				amount = 1000
 			}
 			add_equipment_to_stockpile = {
@@ -201,6 +201,10 @@ focus_tree = {
 		completion_reward = {
 			add_war_support = 0.05
 			add_manpower = 12000
+				swap_ideas = {
+					remove_idea = GER_true
+					add_idea = GER_true_1
+				}
 		}
 	}
 

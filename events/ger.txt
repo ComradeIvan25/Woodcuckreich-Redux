@@ -19,18 +19,17 @@ country_event = {
 	}
 }
 
-#check#
+#chancelor alone#
 country_event = {
-	id = ger.2
-	title = ger.2.t
-	desc = ger.2.d
-	picture = GFX_report_event_speech
+	id = ger.4
+	title = ger.4.t
+	desc = ger.4.d
+	picture = GFX_report_event_ja
 	
 	is_triggered_only = yes
 	
 	option = {
-		name = ger.2.a
-		GER = {country_lock_all_division_template = yes}
+		name = ger.4.a
 	}
 }
 
@@ -51,18 +50,117 @@ country_event = {
 		GLU = {country_lock_all_division_template = no}
 		SSK = {country_lock_all_division_template = no}
 
-		GER = {load_oob = "GER_civil_war_1936"}
-		GER = {load_naval_oob = "GER_1939_naval_legacy_civ"}
+		GER = {
+		       delete_unit_template_and_units = {
+		       division_template = "Infanterie-Division"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "Gebirgs-Division"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "Fallschirmjäger-Division"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "Infanterie-Division (mot.)"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "Leichte Division"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "Panzer-Division"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "SS-Regiment"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "Sicherungs-Division"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "Kavallerie-Brigade"
+		       disband = yes 
+		       }
+		}
+
+		GER = {load_oob = "GER_civil_war"}
+		GER = {load_naval_oob = "GER_naval_civ"}
 
 		remove_ideas = GER_phoenix
 		remove_ideas = GER_power
 		remove_ideas = GER_euro
                 add_ideas = GER_war
                 add_ideas = GER_true
+                add_ideas = GER_gazprom
            	end_puppet = POL
 		dismantle_faction = yes
 
-		PSY = {load_oob = "GER_1936"}
+		GLU = {
+		       add_equipment_to_stockpile = {
+		       type = infantry_weapons_1
+		       amount = 1000
+		       }
+		       add_equipment_to_stockpile = {
+		       	type = support_equipment
+		       	amount = 200
+		       }
+		       add_equipment_to_stockpile = {
+		       	type = light_tank_chassis_1
+		       	amount = 50
+		       	variant_name = "Panzer I Ausf. A"
+		       }
+		       add_equipment_to_stockpile = {
+		       	type = artillery_equipment
+		       	amount = 100
+		       }
+}
+
+		PSY = {
+		       add_equipment_to_stockpile = {
+		       type = infantry_weapons_1
+		       amount = 1000
+		       }
+		       add_equipment_to_stockpile = {
+		       	type = support_equipment
+		       	amount = 200
+		       }
+		       add_equipment_to_stockpile = {
+		       	type = light_tank_chassis_1
+		       	amount = 50
+		       	variant_name = "Panzer I Ausf. A"
+		       }
+		       add_equipment_to_stockpile = {
+		       	type = artillery_equipment
+		       	amount = 100
+		       }
+}
+
+		SSK = {
+		       add_equipment_to_stockpile = {
+		       type = infantry_weapons_1
+		       amount = 1000
+		       }
+		       add_equipment_to_stockpile = {
+		       	type = support_equipment
+		       	amount = 200
+		       }
+		       add_equipment_to_stockpile = {
+		       	type = light_tank_chassis_1
+		       	amount = 50
+		       	variant_name = "Panzer I Ausf. A"
+		       }
+		       add_equipment_to_stockpile = {
+		       	type = artillery_equipment
+		       	amount = 100
+		       }
+}
+
 
 			GER = {
 		              load_focus_tree = ger_civil_war_focus
@@ -124,6 +222,13 @@ country_event = {
 		    }	
             }
 
+            PSY = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = SSK
+		    }	
+            }
+
 		GLU = {
 				transfer_state = 55
 				transfer_state = 50
@@ -163,6 +268,13 @@ country_event = {
 		    declare_war_on = {
 		    type = annex_everything
 		    target = PSY
+		    }	
+            }
+
+            GLU = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = SSK
 		    }	
             }
 
@@ -212,6 +324,13 @@ country_event = {
 		    }	
             }
 
+            SSK = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = GLU
+		    }	
+            }
+
 
 		news_event = { id = news.1 days = 1 }
 
@@ -228,12 +347,17 @@ country_event = {
 	
 	
 	option = {
-		name = ger.8.a		
+		name = ger.8.a	
+		hidden_effect = {
+			GER = {
+				country_event = { id = ger.4 }
+			}
+		}	
 	}
 
 	option = {
 		name = ger.8.b	
-                HOL = { change_tag_from = GER }
+                GLU = { change_tag_from = GER }
             }
 
 	option = {
@@ -242,7 +366,6 @@ country_event = {
 				country_event = { id = ger.9 }
 			}
 	}
-}
 }
 
 #Choose2#
@@ -257,13 +380,13 @@ country_event = {
 	
 	option = {
 		name = ger.9.a
-                BEL = { change_tag_from = GER }
+                SSK = { change_tag_from = GER }
             }		
 	}
 
 	option = {
 		name = ger.9.b	
-                AUS = { change_tag_from = GER }
+                PSY = { change_tag_from = GER }
             }
 }
 }

@@ -81,6 +81,9 @@ country_event = {
 		retire_country_leader = yes
 		promote_character = SOV_halal
 		news_event = { id = news.12 days = 1 }
+            		 SOV = {
+			    set_cosmetic_tag = SOV_islam_cosmetic
+            		   }
 	}
 	option = {
 		name = sov.4.c

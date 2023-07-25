@@ -58,7 +58,7 @@ scripted_gui = {
 
 		triggers = {
 			Super_Event_Image_Trashi_visible = {
-				has_global_flag  = YUG_trashi
+				has_global_flag  = trashi
 			}
 		}
 
@@ -116,9 +116,9 @@ scripted_gui = {
 
 				if = {
 					limit = {	
-						has_global_flag = YUG_trashi
+						has_global_flag = trashi
 					}
-					clr_global_flag  = YUG_trashi
+					clr_global_flag  = trashi
 				}
 			}
 		}

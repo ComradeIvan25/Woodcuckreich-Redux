@@ -28,3 +28,45 @@ country_event = {
 		name = fra.2.a
 	}
 }
+
+#investigation#
+country_event = {
+	id = fra.3
+	title = fra.3.t
+	desc = fra.3.d
+	picture = GFX_report_event_investigation
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.3.a
+	}
+}
+
+#kill murder even#
+country_event = {
+	id = fra.4
+	title = fra.4.t
+	desc = fra.4.d
+	picture = GFX_report_event_pacification
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.4.a
+	}
+}
+
+#germania#
+country_event = {
+	id = fra.5
+	title = fra.5.t
+	desc = fra.5.d
+	picture = GFX_report_event_germania
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.5.a
+	}
+}

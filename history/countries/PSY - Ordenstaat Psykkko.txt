@@ -1,5 +1,24 @@
 ﻿capital = 28
 
+### STOCKPILE ###
+add_equipment_to_stockpile = {
+	type = infantry_weapons_1
+	amount = 1000
+}
+add_equipment_to_stockpile = {
+	type = support_equipment
+	amount = 200
+}
+add_equipment_to_stockpile = {
+	type = light_tank_chassis_1
+	amount = 50
+	variant_name = "Panzer I Ausf. A"
+}
+add_equipment_to_stockpile = {
+	type = artillery_equipment
+	amount = 100
+}
+
 starting_train_buffer = 2
 set_fuel_ratio = 0.8
 
@@ -292,6 +311,7 @@ set_popularities = {
 
 add_ideas = GER_war
 add_ideas = AUS_fdp
+add_ideas = AUS_libs
 
 
 

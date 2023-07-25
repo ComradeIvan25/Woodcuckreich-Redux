@@ -963,3 +963,9 @@ SWI_helvetic_republic = {
 	color_ui = rgb { 140 140 140 }
 }
 
+SOV_islam_cosmetic = {
+	color = rgb { 25 96 32 }
+	color_ui = rgb { 25 96 32 }
+}
+
+

@@ -46,6 +46,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/GER_true_cancelar.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_GER_gazprom_icon"
+		texturefile = "gfx/interface/ideas/GER_gazprom.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_GER_euro_icon"
 		texturefile = "gfx/interface/ideas/GER_euro.dds"
 	}
@@ -58,12 +62,24 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/BEL_anarchists.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_BEL_stasi_icon"
+		texturefile = "gfx/interface/ideas/BEL_stasi.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_AUS_fdp_icon"
 		texturefile = "gfx/interface/ideas/AUS_fdp.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_PSY_libs_icon"
+		texturefile = "gfx/interface/ideas/PSY_libs.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_HOL_commisars_icon"
 		texturefile = "gfx/interface/ideas/HOL_commisars.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_HOL_legalist_zeal_icon"
+		texturefile = "gfx/interface/ideas/HOL_legalist_zeal.dds"
 	}
 	spriteType = {
 		name = "GFX_idea_YUG_bomb_icon"

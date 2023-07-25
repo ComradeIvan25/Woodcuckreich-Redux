@@ -7,6 +7,10 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_speech.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_ja"
+		texturefile = "gfx/event_pictures/report_event_ja.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_nkvd"
 		texturefile = "gfx/event_pictures/report_event_nkvd.dds"
 	}
@@ -26,6 +30,18 @@ spriteTypes = {
 		name = "GFX_report_event_documents"
 		texturefile = "gfx/event_pictures/report_event_documents.dds"
 	}
+	spriteType = {
+		name = "GFX_report_event_investigation"
+		texturefile = "gfx/event_pictures/report_event_investigation.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_pacification"
+		texturefile = "gfx/event_pictures/report_event_pacification.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_germania"
+		texturefile = "gfx/event_pictures/report_event_germania.dds"
+	}
 
 
 ### NEWS ###
@@ -33,6 +49,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_event_gcw"
 		texturefile = "gfx/event_pictures/news_gcw.dds"
+	}
+	spriteType = {
+		name = "GFX_news_q_cat"
+		texturefile = "gfx/event_pictures/news_q_cat.dds"
 	}
 	spriteType = {
 		name = "GFX_news_event_ost_paris"

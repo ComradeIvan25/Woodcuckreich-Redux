@@ -14,9 +14,53 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_factor = -0.1
-				stability_factor = 0.1
+				political_power_gain = 0.1
+				stability_factor = -0.1
 				war_support_factor = 0.1
+
+				army_defence_factor = 0.1
+				army_attack_factor = 0.15
+				army_org_factor = -0.1
+			}
+		}
+
+		BEL_anarch_1 = {
+			name = BEL_anarchists_name
+
+			removal_cost = -1
+
+			picture = BEL_anarchists_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = -0.05
+				war_support_factor = 0.2
+
+				army_defence_factor = 0.2
+				army_attack_factor = 0.2
+				army_org_factor = -0.2
+			}
+		}
+
+		BEL_stasi = {
+			name = BEL_stasi_name
+
+			removal_cost = -1
+
+			picture = BEL_stasi_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.15
+				compliance_gain = 0.100
 			}
 		}
 	}

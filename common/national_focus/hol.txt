@@ -118,7 +118,7 @@ focus_tree = {
 			add_political_power = -75
 			add_war_support = 0.05
 			add_equipment_to_stockpile = {
-				type = infantry_weapons
+				type = infantry_equipment
 				amount = 500
 			}
 		}
@@ -149,6 +149,10 @@ focus_tree = {
 			add_stability = -0.1
 			add_war_support = -0.07
 			add_manpower = 10000
+				swap_ideas = {
+					remove_idea = HOL_zeal
+					add_idea = HOL_zeal_1
+				}
 		}
 	}
 

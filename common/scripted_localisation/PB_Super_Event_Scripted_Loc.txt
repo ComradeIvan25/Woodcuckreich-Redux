@@ -45,7 +45,7 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
-            has_global_flag = YUG_trashi
+            has_global_flag = trashi
         }
         localization_key = "GFX_SPEVNT_Trashi"
     }
@@ -69,7 +69,7 @@ defined_text = {
     }
     text = { 
         trigger = {
-            has_global_flag = YUG_trashi
+            has_global_flag = trashi
         }
         localization_key = "GFX_SPEVNT_Trashi_TEXT"
     }
