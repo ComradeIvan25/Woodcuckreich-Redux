@@ -117,6 +117,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			SOV = {
+				country_event = { id = sov.5 }
+			}
 		          219 = {
                                 add_manpower = -5000}
 		          195 = {
@@ -130,10 +133,6 @@ focus_tree = {
 		          583 = {
                                 add_manpower = 2000}
 		}
-
-			SOV = {
-				country_event = { id = sov.5 }
-			}
 	}
 
 	focus = {

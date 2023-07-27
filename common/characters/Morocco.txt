@@ -1,0 +1,18 @@
+characters = {
+
+	MOR_rm = {
+		name = "Random Moroccan"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Morocco/rm.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

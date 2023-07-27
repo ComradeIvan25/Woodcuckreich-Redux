@@ -33,6 +33,48 @@ country_event = {
 	}
 }
 
+#elgappa#
+country_event = {
+	id = ger.5
+	title = ger.5.t
+	desc = ger.5.d
+	picture = GFX_report_event_farmers
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.5.a
+	}
+}
+
+#pssykkko#
+country_event = {
+	id = ger.6
+	title = ger.6.t
+	desc = ger.6.d
+	picture = GFX_report_event_pssykkko
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.6.a
+	}
+}
+
+#sokkkdem#
+country_event = {
+	id = ger.7
+	title = ger.7.t
+	desc = ger.7.d
+	picture = GFX_report_event_republik_enjoyer
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.7.a
+	}
+}
+
 #burgerkrieg#
 country_event = {
 	id = ger.1
@@ -44,7 +86,8 @@ country_event = {
 	
 	option = {
 		name = ger.1.a
-
+		custom_effect_tooltip = GER_begins
+		hidden_effect = {
 		GER = {country_lock_all_division_template = no}
 		PSY = {country_lock_all_division_template = no}
 		GLU = {country_lock_all_division_template = no}
@@ -91,6 +134,15 @@ country_event = {
 
 		GER = {load_oob = "GER_civil_war"}
 		GER = {load_naval_oob = "GER_naval_civ"}
+
+		GER = {
+		transfer_navy = {
+		    target = FRA
+		}
+                } 
+			GER = {
+				country_event = { id = ger.8 }
+			}
 
 		remove_ideas = GER_phoenix
 		remove_ideas = GER_power
@@ -165,11 +217,6 @@ country_event = {
 			GER = {
 		              load_focus_tree = ger_civil_war_focus
 			}
-		hidden_effect = {
-			GER = {
-				country_event = { id = ger.8 }
-			}
-		}
 	
 		PSY = {
 				transfer_state = 28
@@ -333,6 +380,7 @@ country_event = {
 
 
 		news_event = { id = news.1 days = 1 }
+		}	
 
 	}
 }
@@ -349,9 +397,6 @@ country_event = {
 	option = {
 		name = ger.8.a	
 		hidden_effect = {
-			GER = {
-				country_event = { id = ger.4 }
-			}
 		}	
 	}
 

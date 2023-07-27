@@ -32,6 +32,9 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 100
 			add_war_support = 0.1
+			PSY = {
+				country_event = { id = ger.6 }
+			}
 		}
 	}
 	

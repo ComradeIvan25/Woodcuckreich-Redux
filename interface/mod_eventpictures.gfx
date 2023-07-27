@@ -15,6 +15,18 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_nkvd.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_pssykkko"
+		texturefile = "gfx/event_pictures/report_event_pssykkko.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_republik_enjoyer"
+		texturefile = "gfx/event_pictures/report_event_republik_enjoyer.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_farmers"
+		texturefile = "gfx/event_pictures/report_event_farmers.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_serbia"
 		texturefile = "gfx/event_pictures/report_event_serbia.dds"
 	}
@@ -49,6 +61,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_event_gcw"
 		texturefile = "gfx/event_pictures/news_gcw.dds"
+	}
+	spriteType = {
+		name = "GFX_news_hyperwar"
+		texturefile = "gfx/event_pictures/news_hyperwar.dds"
 	}
 	spriteType = {
 		name = "GFX_news_q_cat"

@@ -70,3 +70,17 @@ country_event = {
 		name = fra.5.a
 	}
 }
+
+#germania#
+country_event = {
+	id = fra.6
+	title = fra.6.t
+	desc = fra.6.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.6.a
+	}
+}
