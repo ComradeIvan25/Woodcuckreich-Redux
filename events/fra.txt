@@ -71,16 +71,67 @@ country_event = {
 	}
 }
 
-#germania#
+#coup#
 country_event = {
 	id = fra.6
 	title = fra.6.t
 	desc = fra.6.d
-	picture = GFX_report_event_paris
+	picture = GFX_report_event_coup
 	
 	is_triggered_only = yes
 	
 	option = {
 		name = fra.6.a
+		load_focus_tree = france_post_coup_focus
+                                add_popularity = {
+                                    ideology = fascism
+                                    popularity = 0.1
+                                }
+            			 FRA = {
+            				set_politics = {
+            				ruling_party = fascism
+            				elections_allowed = no
+            				last_election = "2000.12.17"
+            				election_frequency = 48
+            				long_name = FRA_fascism_party_long
+            				name = FRA_fascism_party
+            			    }
+            			}
+                  add_ideas = FRA_ss_insurgency
+                  remove_ideas = FRA_eagle
+                  remove_ideas = FRA_loyalty
+                  remove_ideas = FRA_pacification
+		29 = { set_demilitarized_zone = no }
+		785 = { set_demilitarized_zone = no }
+		18 = { set_demilitarized_zone = no }
+		17 = { set_demilitarized_zone = no }
+	}
+}
+
+#fleet#
+country_event = {
+	id = fra.7
+	title = fra.7.t
+	desc = fra.7.d
+	picture = GFX_report_event_navy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.7.a
+	}
+}
+
+#oath #
+country_event = {
+	id = fra.8
+	title = fra.8.t
+	desc = fra.8.d
+	picture = GFX_report_event_oath
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.8.a
 	}
 }

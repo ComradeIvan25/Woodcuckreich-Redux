@@ -1,0 +1,545 @@
+focus_tree = {
+	id = france_post_coup_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = FRA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = FRA_dawn
+		icon = GFX_focus_FRA_coup1
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_popularity = {
+                                    ideology = essoteric_liberalism
+                                    popularity = -0.1
+                                }
+		}
+	}
+	
+	focus = {
+		id = FRA_worthy
+		icon = GFX_focus_FRA_take_worthy1
+		x = -2
+		y = 1
+
+		prerequisite = {focus = FRA_dawn}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_manpower = 20000
+		}
+	}
+	focus = {
+		id = FRA_records
+		icon = GFX_focus_FRA_records
+		x = 0
+		y = 1
+
+		prerequisite = {focus = FRA_dawn}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 45
+			add_stability = 0.1
+		}
+	}
+
+	focus = {
+		id = FRA_remains
+		icon = GFX_focus_FRA_flush_out
+		x = +2
+		y = 1
+
+		prerequisite = {focus = FRA_dawn}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_popularity = {
+                                    ideology = essoteric_liberalism
+                                    popularity = -0.1
+                                }
+                  remove_ideas = FRA_ss_insurgency
+		}
+	}
+
+	focus = {
+		id = FRA_trials
+		icon = GFX_focus_FRA_himmler_trial
+		x = 0
+		y = 2
+
+		prerequisite = {focus = FRA_worthy}
+		prerequisite = {focus = FRA_records}
+		prerequisite = {focus = FRA_remains}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 25
+			add_war_support = 0.1
+			add_stability = 0.1
+                                add_popularity = {
+                                    ideology = essoteric_liberalism
+                                    popularity = -0.2
+                                }
+		}
+	}
+
+	focus = {
+		id = FRA_oath
+		icon =GFX_focus_FRA_new_oath
+		x = 0
+		y = 3
+
+		prerequisite = {focus = FRA_trials}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.8 }
+			}
+                                add_popularity = {
+                                    ideology = fascism
+                                    popularity = 0.1
+                                }
+                  add_ideas = FRA_new_army
+		}
+	}
+
+	focus = {
+		id = FRA_france_rises
+		icon = GFX_focus_FRA_new_france
+		x = 0
+		y = 4
+
+		prerequisite = {focus = FRA_oath}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_popularity = {
+                                    ideology = fascism
+                                    popularity = 0.1
+                                }
+		}
+	}
+
+	focus = {
+		id = FRA_expand_gendarmerie
+		icon = GFX_focus_FRA_expand_gendarmerie
+		x = -2
+		y = 5
+
+		prerequisite = {focus = FRA_france_rises}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = 0.15
+		}
+	}
+
+	focus = {
+		id = FRA_ban_reddit
+		icon = GFX_focus_FRA_ban_reddit
+		x = -2
+		y = 6
+
+		prerequisite = {focus = FRA_expand_gendarmerie}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_manpower = -1500
+			add_stability = 0.1
+			add_war_support = 0.05
+		}
+	}
+
+	focus = {
+		id = FRA_charlmange
+		icon = GFX_focus_FRA_charlemagne
+		x = 2
+		y = 5
+
+		prerequisite = {focus = FRA_france_rises}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = FRA_perventin
+		icon = GFX_focus_FRA_perventin
+		x = 2
+		y = 6
+
+		prerequisite = {focus = FRA_charlmange}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = FRA_train_to_death
+		icon = GFX_focus_FRA_train_them_to_death
+		x = 0
+		y = 5
+
+		prerequisite = {focus = FRA_france_rises}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+				swap_ideas = {
+					remove_idea = FRA_new_army
+					add_idea = FRA_new_army_1
+				}
+		}
+	}
+
+	focus = {
+		id = FRA_frances_finest
+		icon = GFX_focus_FRA_finest
+		x = 0
+		y = 6
+
+		prerequisite = {focus = FRA_train_to_death}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+				swap_ideas = {
+					remove_idea = FRA_new_army_1
+					add_idea = FRA_new_army_2
+				}
+		}
+	}
+
+	focus = {
+		id = FRA_ensrine
+		icon = GFX_focus_FRA_ensrine
+		x = 0
+		y = 7
+
+		prerequisite = {focus = FRA_ban_reddit}
+		prerequisite = {focus = FRA_frances_finest}
+		prerequisite = {focus = FRA_perventin}
+		mutually_exclusive = { }
+		relative_position_id = FRA_dawn
+		
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                              add_ideas = FRA_leader
+		}
+	}
+
+
+
+	focus = {
+		id = FRA_gcw
+		icon = GFX_focus_FRA_GCW
+		x = 16
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+	
+	focus = {
+		id = FRA_direct
+		icon = GFX_focus_FRA_interfere
+		x = 15
+		y = 1
+
+		prerequisite = {focus = FRA_gcw}
+		mutually_exclusive = {focus = FRA_pawns}
+		
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+            FRA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = GER
+		    }	
+            }
+            FRA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PSY
+		    }	
+            }
+            FRA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = SSK
+		    }	
+            }
+		}
+	}
+
+	focus = {
+		id = FRA_pawns
+		icon = GFX_focus_FRA_move_pawns1
+		x = 17
+		y = 1
+
+		prerequisite = {focus = FRA_gcw}
+		mutually_exclusive = {focus = FRA_worthy}
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		    give_military_access = PSY
+		PSY = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 170
+			}
+		    }
+		}
+	}
+
+	focus = {
+		id = FRA_aint_war_fun
+		icon = GFX_focus_FRA_fun
+		x = 17
+		y = 2
+
+		prerequisite = {focus = FRA_pawns}
+		mutually_exclusive = {}
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                  add_ideas = FRA_gcw_spoils
+		}
+	}
+
+	focus = {
+		id = FRA_fuel_fire
+		icon = GFX_focus_FRA_fuel_to_fire
+		x = 17
+		y = 3
+
+		prerequisite = {focus = FRA_aint_war_fun}
+		mutually_exclusive = {}
+		
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		SSK = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 170
+			}
+		    }
+		GLU = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 170
+			}
+		 }
+	}
+
+}

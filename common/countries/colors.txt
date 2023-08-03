@@ -907,3 +907,7 @@ SSK = {
 	color = rgb { 181 171 126 }
 	color_ui = rgb { 181 171 126 }
 }
+OGA = {
+	color = rgb { 0 0 0 }
+	color_ui = rgb { 0 0 0 }
+}

@@ -138,8 +138,11 @@ country_event = {
 		GER = {
 		transfer_navy = {
 		    target = FRA
-		}
+		    }
                 } 
+			FRA = {
+				country_event = { id = fra.7 }
+			}
 			GER = {
 				country_event = { id = ger.8 }
 			}

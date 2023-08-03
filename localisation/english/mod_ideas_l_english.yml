@@ -86,4 +86,16 @@
  FRA_pacification_name:0 "Countryside Pacification"
  FRA_pacification_name_desc:0 "While the cities remain mostly peacefl under the German rule, the rest of the country is on fire, both metaphorically and literally.\n\nSkirmishes between garrisons and the partisans are very much common. This has lead the government in Ost Paris to increase the "pacification" process, which includes many peaceful acts such as burning villages."
 
+ FRA_ss_insurgency_name:0 "SS Insurgency"
+ FRA_ss_insurgency_name_desc:0 ""
+
+ FRA_new_army_name:0 "New French Army"
+ FRA_new_army_name_desc:0 ""
+
+ FRA_leader_name:0 "Heil the Leader"
+ FRA_leader_name_desc:0 ""
+
+ FRA_gcw_name:0 "German War Spoils"
+ FRA_gcw_name_desc:0 ""
+
 "§R§!"

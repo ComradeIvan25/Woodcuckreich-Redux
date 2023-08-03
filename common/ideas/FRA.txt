@@ -58,5 +58,122 @@ ideas = {
 			}
 		}
 
+		FRA_ss_insurgency = {
+			name = FRA_ss_insurgency_name
+
+			removal_cost = -1
+
+			picture = FRA_pacification_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				compliance_gain = -0.015
+				stability_factor = -0.1
+				war_support_factor = -0.1
+			}
+		}
+
+		FRA_new_army = {
+			name = FRA_new_army_name
+
+			removal_cost = -1
+
+			picture = FRA_new_army_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+		                research_speed_factor = 0.05
+				war_support_factor = 0.05
+				army_defence_factor = 0.05
+				army_attack_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+
+
+
+		FRA_new_army_1 = {
+			name = FRA_new_army_name
+
+			removal_cost = -1
+
+			picture = FRA_new_army_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+		                research_speed_factor = 0.1
+				war_support_factor = 0.1
+				army_defence_factor = 0.1
+				army_attack_factor = 0.1
+				army_org_factor = 0.1
+			}
+		}
+
+		FRA_new_army_2 = {
+			name = FRA_new_army_name
+
+			removal_cost = -1
+
+			picture = FRA_new_army_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+		                research_speed_factor = 0.15
+				war_support_factor = 0.15
+				army_defence_factor = 0.1
+				army_attack_factor = 0.15
+				army_org_factor = 0.1
+			}
+		}
+
+		FRA_leader = {
+			name = FRA_leader_name
+
+			removal_cost = -1
+
+			picture = FRA_leader_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+		                political_power_gain = 0.05
+				war_support_factor = 0.15
+				stability_factor = 0.1
+				army_org_factor = 0.1
+			}
+		}
+
+		FRA_gcw_spoils = {
+			name = FRA_gcw_name
+
+			removal_cost = -1
+
+			picture = FRA_gcw_spoils_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+			        production_speed_industrial_complex_factor = 0.1
+			        production_speed_arms_factory_factor = 0.1
+			}
+		}
+
 	}
 }

@@ -97,6 +97,84 @@ spriteTypes = {
 		name = "GFX_focus_FRA_call_to_germania"
 		texturefile = "gfx/interface/goals/focus_FRA_call_to_germania.png"
 	}
+	SpriteType = {
+		name = "GFX_focus_FRA_flush_out"
+		texturefile = "gfx/interface/goals/focus_FRA_flush_out.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_take_worthy1"
+		texturefile = "gfx/interface/goals/focus_FRA_take_worthy1.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_coup1"
+		texturefile = "gfx/interface/goals/focus_FRA_coup1.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_himmler_trial"
+		texturefile = "gfx/interface/goals/focus_FRA_himmler_trial.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_new_oath"
+		texturefile = "gfx/interface/goals/focus_FRA_new_oath.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_records"
+		texturefile = "gfx/interface/goals/focus_FRA_records.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_finest"
+		texturefile = "gfx/interface/goals/focus_FRA_finest.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_train_them_to_death"
+		texturefile = "gfx/interface/goals/focus_FRA_train_them_to_death.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_expand_gendarmerie"
+		texturefile = "gfx/interface/goals/focus_FRA_expand_gendarmerie.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_charlemagne"
+		texturefile = "gfx/interface/goals/focus_FRA_charlemagne.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_new_france"
+		texturefile = "gfx/interface/goals/focus_FRA_new_france.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_ban_reddit"
+		texturefile = "gfx/interface/goals/focus_FRA_ban_reddit.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_ensrine"
+		texturefile = "gfx/interface/goals/focus_FRA_ensrine.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_perventin"
+		texturefile = "gfx/interface/goals/focus_PSY_issue_unconventional_drugs.png"
+	}
+
+
+	SpriteType = {
+		name = "GFX_focus_FRA_GCW"
+		texturefile = "gfx/interface/goals/focus_FRA_GCW.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_interfere"
+		texturefile = "gfx/interface/goals/focus_FRA_interfere.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_fuel_to_fire"
+		texturefile = "gfx/interface/goals/focus_FRA_fuel_to_fire.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_fun"
+		texturefile = "gfx/interface/goals/focus_FRA_fun.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_move_pawns1"
+		texturefile = "gfx/interface/goals/focus_FRA_move_pawns1.png"
+	}
 
 
         ###GER###

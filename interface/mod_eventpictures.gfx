@@ -7,6 +7,14 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_speech.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_coup"
+		texturefile = "gfx/event_pictures/report_event_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_oath"
+		texturefile = "gfx/event_pictures/report_event_oath.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_ja"
 		texturefile = "gfx/event_pictures/report_event_ja.dds"
 	}
@@ -53,6 +61,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_report_event_germania"
 		texturefile = "gfx/event_pictures/report_event_germania.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_navy"
+		texturefile = "gfx/event_pictures/report_event_navy.dds"
 	}
 
 

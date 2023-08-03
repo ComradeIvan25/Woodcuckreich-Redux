@@ -1,0 +1,129 @@
+spriteTypes = { 
+	##Icon For: The search for Niflheim
+	SpriteType = { 
+		name = "Expedition_FRA_the_search_for_niflheim-509643"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_the_search_for_niflheim-509643.dds"
+	}
+
+	##Icon For: The search for Atlantis
+	SpriteType = { 
+		name = "Expedition_FRA_the_search_for_atlantis-509656"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_the_search_for_atlantis-509656.dds"
+	}
+
+	##Icon For: The Search for Shangri-La
+	SpriteType = { 
+		name = "Expedition_FRA_the_search_for_shangrila-509670"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_the_search_for_shangrila-509670.dds"
+	}
+
+	##Icon For: The search for Shambhala
+	SpriteType = { 
+		name = "Expedition_FRA_the_search_for_shambhala-509672"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_the_search_for_shambhala-509672.dds"
+	}
+
+	##Icon For: The search for Agartha
+	SpriteType = { 
+		name = "Expedition_FRA_the_search_for_agartha-509674"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_the_search_for_agartha-509674.dds"
+	}
+
+	##Icon For: The search for Hyperborea
+	SpriteType = { 
+		name = "Expedition_FRA_the_search_for_hyperborea-509675"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_the_search_for_hyperborea-509675.dds"
+	}
+
+	##Icon For: Search for The Ark of the covenant
+	SpriteType = { 
+		name = "Expedition_FRA_search_for_the_ark_of_the_covenant-509678"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_search_for_the_ark_of_the_covenant-509678.dds"
+	}
+
+	##Icon For: Niflheim I
+	SpriteType = { 
+		name = "Expedition_FRA_niflheim_i-509679"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_niflheim_i-509679.dds"
+	}
+
+	##Icon For: Niflheim II
+	SpriteType = { 
+		name = "Expedition_FRA_niflheim_ii-509743"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_niflheim_ii-509743.dds"
+	}
+
+	##Icon For: Strange Gate found
+	SpriteType = { 
+		name = "Expedition_FRA_strange_gate_found-509746"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_strange_gate_found-509746.dds"
+	}
+
+	##Icon For: The Chariot Advances
+	SpriteType = { 
+		name = "Expedition_FRA_the_chariot_advances-509760"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_the_chariot_advances-509760.dds"
+	}
+
+	##Icon For: The vast emptyness of Antartica
+	SpriteType = { 
+		name = "Expedition_FRA_the_vast_emptyness_of_antartica-509764"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_the_vast_emptyness_of_antartica-509764.dds"
+	}
+
+	##Icon For: Expedition Failed
+	SpriteType = { 
+		name = "Expedition_FRA_expedition_failed-509769"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_expedition_failed-509769.dds"
+	}
+
+	##Icon For: Explosive Exploring
+	SpriteType = { 
+		name = "Expedition_FRA_explosive_exploring-509771"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_explosive_exploring-509771.dds"
+	}
+
+	##Icon For: A breakthrough
+	SpriteType = { 
+		name = "Expedition_FRA_a_breakthrough-509790"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_a_breakthrough-509790.dds"
+	}
+
+	##Icon For: Establishing The Bureau des expéditions
+	SpriteType = { 
+		name = "Expedition_FRA_establishing_the_bureau_des_expditions-510294"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_establishing_the_bureau_des_expditions-510294.dds"
+	}
+
+	##Icon For: Entering the Gate
+	SpriteType = { 
+		name = "Expedition_FRA_entering_the_gate-509746"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_entering_the_gate-509746.dds"
+	}
+
+	##Icon For: A Shocking Discovery
+	SpriteType = { 
+		name = "Expedition_FRA_a_shocking_discovery-510463"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_a_shocking_discovery-510463.dds"
+	}
+
+	##Icon For: The realm of Passage
+	SpriteType = { 
+		name = "Expedition_FRA_the_realm_of_passage-510471"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_the_realm_of_passage-510471.dds"
+	}
+
+	##Icon For: Expedition succes
+	SpriteType = { 
+		name = "Expedition_FRA_expedition_succes-510294"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_expedition_succes-510294.dds"
+	}
+
+	##Icon For: Expedition Great Succes
+	SpriteType = { 
+		name = "Expedition_FRA_expedition_great_succes-510294"
+		texturefile = "gfx/interface/events/expedition-event/Expedition_FRA_expedition_great_succes-510294.dds"
+	}
+
+ 
+ }

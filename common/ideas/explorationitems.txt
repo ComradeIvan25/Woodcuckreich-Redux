@@ -1,0 +1,15 @@
+ideas = {
+	country = {
+
+		ring_of_niflheim = {
+			picture = ring_of_niflheim-1
+			modifier = {
+				acclimatization_cold_climate_gain_factor = 0.5
+cas_damage_reduction = 0.3
+out_of_supply_factor = 0.2
+
+
+			}
+		}
+	}
+}

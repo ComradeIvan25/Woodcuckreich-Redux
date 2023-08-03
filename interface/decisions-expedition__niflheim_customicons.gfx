@@ -1,0 +1,44 @@
+spriteTypes = { 
+	##Icon For Category: Expedition - Niflheim
+	SpriteType = { 
+		name = "decision_category_icon_expedition__niflheim"
+		texturefile = "gfx/interface/decisions/decision_category_icon_expedition__niflheim.dds"
+	}
+
+	##Picture For: Expedition - Niflheim
+	SpriteType = { 
+		name = "decision_category_picture_expedition__niflheim"
+		texturefile = "gfx/interface/decisions/decision_category_picture_expedition__niflheim.dds"
+	}
+
+	##Icon For: Hide our activities
+	SpriteType = { 
+		name = "decision_icon_hide_our_activities"
+		texturefile = "gfx/interface/decisions/decision_icon_hide_our_activities.dds"
+	}
+
+	##Icon For: Scout the area
+	SpriteType = { 
+		name = "decision_icon_scout_the_area"
+		texturefile = "gfx/interface/decisions/decision_icon_scout_the_area.dds"
+	}
+
+	##Icon For: Establish supply lines
+	SpriteType = { 
+		name = "decision_icon_establish_supply_lines"
+		texturefile = "gfx/interface/decisions/decision_icon_establish_supply_lines.dds"
+	}
+
+	##Icon For: Start the Expedition
+	SpriteType = { 
+		name = "decision_icon_start_the_expedition"
+		texturefile = "gfx/interface/decisions/decision_icon_start_the_expedition.dds"
+	}
+
+	##Icon For: Prepare The Chariot
+	SpriteType = { 
+		name = "decision_icon_prepare_the_chariot"
+		texturefile = "gfx/interface/decisions/decision_icon_prepare_the_chariot.dds"
+	}
+
+}

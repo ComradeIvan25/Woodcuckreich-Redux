@@ -1,0 +1,631 @@
+add_namespace = Expedition_FRA_expedition
+
+#The search for Niflheim
+country_event = {
+	id = Expedition_FRA_expedition.1
+	title = Expedition_FRA_expedition.1.t
+	desc = Expedition_FRA_expedition.1.d
+
+	picture = Expedition_FRA_the_search_for_niflheim-509643
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.1.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#The search for Atlantis
+country_event = {
+	id = Expedition_FRA_expedition.2
+	title = Expedition_FRA_expedition.2.t
+	desc = Expedition_FRA_expedition.2.d
+
+	picture = Expedition_FRA_the_search_for_atlantis-509656
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.2.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#The Search for Shangri-La
+country_event = {
+	id = Expedition_FRA_expedition.3
+	title = Expedition_FRA_expedition.3.t
+	desc = Expedition_FRA_expedition.3.d
+
+	picture = Expedition_FRA_the_search_for_shangrila-509670
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.3.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#The search for Shambhala
+country_event = {
+	id = Expedition_FRA_expedition.4
+	title = Expedition_FRA_expedition.4.t
+	desc = Expedition_FRA_expedition.4.d
+
+	picture = Expedition_FRA_the_search_for_shambhala-509672
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.4.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#The search for Agartha
+country_event = {
+	id = Expedition_FRA_expedition.5
+	title = Expedition_FRA_expedition.5.t
+	desc = Expedition_FRA_expedition.5.d
+
+	picture = Expedition_FRA_the_search_for_agartha-509674
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.5.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#The search for Hyperborea
+country_event = {
+	id = Expedition_FRA_expedition.6
+	title = Expedition_FRA_expedition.6.t
+	desc = Expedition_FRA_expedition.6.d
+
+	picture = Expedition_FRA_the_search_for_hyperborea-509675
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.6.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#Search for The Ark of the covenant
+country_event = {
+	id = Expedition_FRA_expedition.7
+	title = Expedition_FRA_expedition.7.t
+	desc = Expedition_FRA_expedition.7.d
+
+	picture = Expedition_FRA_search_for_the_ark_of_the_covenant-509678
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.7.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#Niflheim I
+country_event = {
+	id = Expedition_FRA_expedition.8
+	title = Expedition_FRA_expedition.8.t
+	desc = Expedition_FRA_expedition.8.d
+
+	picture = Expedition_FRA_niflheim_i-509679
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.8.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		set_country_flag = {
+    flag = Start_Niflheim
+    value = 1
+}
+
+
+
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#Niflheim II
+country_event = {
+	id = Expedition_FRA_expedition.9
+	title = Expedition_FRA_expedition.9.t
+	desc = Expedition_FRA_expedition.9.d
+
+	picture = Expedition_FRA_niflheim_ii-509743
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.9.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			country_event = {
+    id = Expedition_FRA_expedition.12
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+		}
+	}
+	option = {
+		name = Expedition_FRA_expedition.9.b
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			country_event = {
+    id = Expedition_FRA_expedition.11
+    days = 10
+    random = 50
+    random_days = 10
+}
+		}
+	}
+	option = {
+		name = Expedition_FRA_expedition.9.c
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		add_manpower = -20
+
+add_political_power = -10
+
+
+		hidden_effect = {
+			country_event = {
+    id = Expedition_FRA_expedition.10
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+
+
+		}
+	}
+}
+
+#Strange Gate found
+country_event = {
+	id = Expedition_FRA_expedition.10
+	title = Expedition_FRA_expedition.10.t
+	desc = Expedition_FRA_expedition.10.d
+
+	picture = Expedition_FRA_strange_gate_found-509746
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.10.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+	option = {
+		name = Expedition_FRA_expedition.10.b
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			news_event = {
+    id = Expedition_FRA_expedition.18
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+
+
+		}
+	}
+	option = {
+		name = Expedition_FRA_expedition.10.c
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#The Chariot Advances
+country_event = {
+	id = Expedition_FRA_expedition.11
+	title = Expedition_FRA_expedition.11.t
+	desc = Expedition_FRA_expedition.11.d
+
+	picture = Expedition_FRA_the_chariot_advances-509760
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.11.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+	option = {
+		name = Expedition_FRA_expedition.11.b
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#The vast emptyness of Antartica
+country_event = {
+	id = Expedition_FRA_expedition.12
+	title = Expedition_FRA_expedition.12.t
+	desc = Expedition_FRA_expedition.12.d
+
+	picture = Expedition_FRA_the_vast_emptyness_of_antartica-509764
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.12.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		add_manpower = -142
+
+
+		hidden_effect = {
+			country_event = {
+    id = Expedition_FRA_expedition.13
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+
+
+		}
+	}
+}
+
+#Expedition Failed
+country_event = {
+	id = Expedition_FRA_expedition.13
+	title = Expedition_FRA_expedition.13.t
+	desc = Expedition_FRA_expedition.13.d
+
+	picture = Expedition_FRA_expedition_failed-509769
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.13.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		add_political_power = -200
+
+add_stability = -0.05
+
+
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#Explosive Exploring
+country_event = {
+	id = Expedition_FRA_expedition.14
+	title = Expedition_FRA_expedition.14.t
+	desc = Expedition_FRA_expedition.14.d
+
+	picture = Expedition_FRA_explosive_exploring-509771
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.14.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		add_manpower = -43
+
+
+		hidden_effect = {
+			news_event = {
+    id = Expedition_FRA_expedition.13
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+
+
+		}
+	}
+}
+
+#A breakthrough
+country_event = {
+	id = Expedition_FRA_expedition.15
+	title = Expedition_FRA_expedition.15.t
+	desc = Expedition_FRA_expedition.15.d
+
+	picture = Expedition_FRA_a_breakthrough-509790
+	option = {
+		name = Expedition_FRA_expedition.15.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		add_political_power = 15
+
+
+		hidden_effect = {
+			country_event = {
+    id = Expedition_FRA_expedition.20
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+
+
+		}
+	}
+}
+
+#Establishing The Bureau des expéditions
+country_event = {
+	id = Expedition_FRA_expedition.16
+	title = Expedition_FRA_expedition.16.t
+	desc = Expedition_FRA_expedition.16.d
+
+	picture = Expedition_FRA_establishing_the_bureau_des_expditions-510294
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.16.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#Entering the Gate
+country_event = {
+	id = Expedition_FRA_expedition.17
+	title = Expedition_FRA_expedition.17.t
+	desc = Expedition_FRA_expedition.17.d
+
+	picture = Expedition_FRA_entering_the_gate-509746
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.17.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			country_event = {
+    id = Expedition_FRA_expedition.18
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+
+
+		}
+	}
+	option = {
+		name = Expedition_FRA_expedition.17.b
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		
+		hidden_effect = {
+			country_event = {
+    id = Expedition_FRA_expedition.18
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+
+
+		}
+	}
+}
+
+#A Shocking Discovery
+country_event = {
+	id = Expedition_FRA_expedition.18
+	title = Expedition_FRA_expedition.18.t
+	desc = Expedition_FRA_expedition.18.d
+
+	picture = Expedition_FRA_a_shocking_discovery-510463
+	is_triggered_only = yes
+	option = {
+		name = Expedition_FRA_expedition.18.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		add_manpower = -53
+
+
+		hidden_effect = {
+			state_event = {
+    id = Expedition_FRA_expedition.15
+    days = 10
+    random = 50
+    random_days = 10
+    trigger_for = controller
+}
+
+
+
+		}
+	}
+}
+
+#The realm of Passage
+country_event = {
+	id = Expedition_FRA_expedition.19
+	title = Expedition_FRA_expedition.19.t
+	desc = Expedition_FRA_expedition.19.d
+
+	picture = Expedition_FRA_the_realm_of_passage-510471
+	option = {
+		name = Expedition_FRA_expedition.19.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		add_political_power = 50
+
+
+		hidden_effect = {
+			country_event = {
+    id = Expedition_FRA_expedition.21
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+
+
+		}
+	}
+}
+
+#Expedition succes
+country_event = {
+	id = Expedition_FRA_expedition.20
+	title = Expedition_FRA_expedition.20.t
+	desc = Expedition_FRA_expedition.20.d
+
+	picture = Expedition_FRA_expedition_succes-510294
+	option = {
+		name = Expedition_FRA_expedition.20.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		add_political_power = 15
+
+
+		hidden_effect = {
+			
+		}
+	}
+}
+
+#Expedition Great Succes
+country_event = {
+	id = Expedition_FRA_expedition.21
+	title = Expedition_FRA_expedition.21.t
+	desc = Expedition_FRA_expedition.21.d
+
+	picture = Expedition_FRA_expedition_great_succes-510294
+	option = {
+		name = Expedition_FRA_expedition.21.a
+		trigger = {
+			
+		}
+		ai_chance = { factor = 1 }
+		add_political_power = 50
+
+add_stability = 0.05
+
+
+		hidden_effect = {
+			
+		}
+	}
+}

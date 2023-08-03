@@ -109,7 +109,10 @@ spriteTypes = {
 		name = "GFX_idea_ROM_yug_sabotage_icon"
 		texturefile = "gfx/interface/ideas/ROM_yug_sabotage.dds"
 	}
-
+	spriteType = {
+		name = "GFX_idea_FRA_gcw_spoils_icon"
+		texturefile = "gfx/interface/ideas/FRA_german_gold.dds"
+	}
 	spriteType = {
 		name = "GFX_idea_FRA_pacification_icon"
 		texturefile = "gfx/interface/ideas/FRA_pacification.dds"
@@ -121,5 +124,13 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_FRA_questionable_icon"
 		texturefile = "gfx/interface/ideas/FRA_loyalty.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_new_army_icon"
+		texturefile = "gfx/interface/ideas/FRA_new_army.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_leader_icon"
+		texturefile = "gfx/interface/ideas/FRA_the_leader.dds"
 	}
 }

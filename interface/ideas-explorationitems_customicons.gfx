@@ -1,0 +1,9 @@
+spriteTypes = { 
+	##Icon For: Ring of Niflheim
+	SpriteType = { 
+		name = "GFX_idea_ring_of_niflheim-1"
+		texturefile = "gfx/interface/ideas/explorationitems-ideas/ring_of_niflheim-1.dds"
+	}
+
+ 
+ }

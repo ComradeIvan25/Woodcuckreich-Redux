@@ -20,7 +20,7 @@ focus_tree = {
 		prerequisite = {}
 		mutually_exclusive = { }
 		
-		cost = 3
+		cost = 8
 		ai_will_do = {
 			factor = 1
 		}
@@ -45,7 +45,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = GER_spring
 		
-		cost = 2
+		cost = 8
 		ai_will_do = {
 			factor = 1
 		}

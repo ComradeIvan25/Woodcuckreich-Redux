@@ -35,5 +35,10 @@ music = {
 		factor = 0
 	}
 }
-
+music = {
+	song = "super_sokkdem"
+	chance = {
+		factor = 0
+	}
+}
 

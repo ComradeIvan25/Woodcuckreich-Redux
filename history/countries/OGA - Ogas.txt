@@ -1,0 +1,33 @@
+﻿capital = 107
+
+recruit_character = OGA_ogas
+
+set_technology = {
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	interwar_antitank = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	superior_firepower = 1
+	basic_train = 1
+}
+
+recruit_character = OGA_ogas
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	neutrality = 55
+	essoteric_liberalism = 20
+        serbianism = 25
+
+}
+
+recruit_character = OGA_ogas

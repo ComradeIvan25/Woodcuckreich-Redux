@@ -22,3 +22,7 @@ music = {
 	name = "super_trashi"
 	file = "trashi.ogg"
 }
+music = {
+	name = "super_sokkdem"
+	file = "super_sokkdem.ogg"
+}

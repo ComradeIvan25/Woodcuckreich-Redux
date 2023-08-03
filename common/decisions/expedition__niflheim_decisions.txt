@@ -1,0 +1,71 @@
+expedition__niflheim = {
+	hide_our_activities = {
+		icon = decision_icon_hide_our_activities
+		cost = 60
+		fire_only_once = yes
+	}
+	scout_the_area = {
+		icon = decision_icon_scout_the_area
+		cost = 25
+		fire_only_once = yes
+	}
+	establish_supply_lines = {
+		icon = decision_icon_establish_supply_lines
+		cost = 50
+		fire_only_once = yes
+		available = {
+			has_equipment = {
+    convoy > 25
+}
+
+
+
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = {
+    type = convoy
+    amount = -25
+    producer = FRA
+}
+
+
+
+		}
+	}
+	start_the_expedition = {
+		icon = decision_icon_start_the_expedition
+		fire_only_once = yes
+		complete_effect = {
+			news_event = {
+    id = Expedition_FRA_expedition.9
+    days = 10
+    random = 50
+    random_days = 10
+}
+
+set_country_flag = {
+    flag = Start_Niflheim
+    value = 0
+}
+
+
+
+		}
+	}
+	prepare_the_chariot = {
+		icon = decision_icon_prepare_the_chariot
+		cost = 100
+		fire_only_once = yes
+		available = {
+			has_manpower > 100
+has_fuel > 200
+
+
+		}
+		complete_effect = {
+			add_fuel = -200
+
+
+		}
+	}
+}
