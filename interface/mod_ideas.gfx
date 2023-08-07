@@ -6,6 +6,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/ITA_woodcock.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_TUR_heirs_of_ataturk_icon"
+		texturefile = "gfx/interface/ideas/TUR_heirs_of_ataturk.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_ITA_masters_icon"
 		texturefile = "gfx/interface/ideas/ITA_masters.dds"
 	}

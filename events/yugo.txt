@@ -1,35 +1,35 @@
-add_namespace = yug
+add_namespace = yugo
 
 #intro#
 country_event = {
-	id = yug.1
-	title = yug.1.t
-	desc = yug.1.d
+	id = yugo.1
+	title = yugo.1.t
+	desc = yugo.1.d
 	picture = GFX_report_event_serbia
 	
 	is_triggered_only = yes
 	
 	
 	option = {
-		name = yug.1.a	
+		name = yugo.1.a	
 	}
 }
 
 #choose#
 country_event = {
-	id = yug.2
-	title = yug.2.t
-	desc = yug.2.d
+	id = yugo.2
+	title = yugo.2.t
+	desc = yugo.2.d
 	picture = GFX_report_event_serbia
 	
 	is_triggered_only = yes
 	
 	
 	option = {
-		name = yug.2.a	
+		name = yugo.2.a	
 	}
 	option = {
-		name = yug.2.b
+		name = yugo.2.b
                 set_politics = {
 	                ruling_party = essoteric_liberalism
 	            elections_allowed = no

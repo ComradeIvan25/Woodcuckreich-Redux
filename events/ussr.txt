@@ -19,7 +19,7 @@ country_event = {
 country_event = {
 	id = sov.2
 	title = sov.2.t
-	desc = sov.2.d
+	desc = ussr.2.d
 	picture = GFX_report_event_nkvd
 	
 	is_triggered_only = yes
@@ -74,13 +74,13 @@ country_event = {
 		name = sov.4.a	
 		retire_country_leader = yes
 		promote_character = SOV_me 
-		news_event = { id = news.10 days = 1 }
+		news_event = { id = wnews.10 days = 1 }
 	}
 	option = {
 		name = sov.4.b
 		retire_country_leader = yes
 		promote_character = SOV_halal
-		news_event = { id = news.12 days = 1 }
+		news_event = { id = wnews.12 days = 1 }
             		 SOV = {
 			    set_cosmetic_tag = SOV_islam_cosmetic
             		   }
@@ -89,7 +89,7 @@ country_event = {
 		name = sov.4.c
 		retire_country_leader = yes
 		promote_character = SOV_real
-		news_event = { id = news.11 days = 1 }
+		news_event = { id = wnews.11 days = 1 }
 	}
 }
 

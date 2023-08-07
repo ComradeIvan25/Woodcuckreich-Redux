@@ -15,7 +15,7 @@ country_event = {
 			GER = {
 				country_event = { id = ger.1 days = 2 }
 			}
-		news_event = { id = news.3 days = 1 }
+		news_event = { id = wnews.3 days = 1 }
 	}
 }
 
@@ -37,7 +37,7 @@ country_event = {
 country_event = {
 	id = ger.5
 	title = ger.5.t
-	desc = ger.5.d
+	desc = germany.5.d
 	picture = GFX_report_event_farmers
 	
 	is_triggered_only = yes
@@ -382,7 +382,7 @@ country_event = {
             }
 
 
-		news_event = { id = news.1 days = 1 }
+		news_event = { id = wnews.1 days = 1 }
 		}	
 
 	}

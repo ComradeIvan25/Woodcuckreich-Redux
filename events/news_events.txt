@@ -2,12 +2,12 @@
 # News Event
 ###########################
 
-add_namespace = news
+add_namespace = wnews
 
 news_event = {
-	id = news.1
-	title = news.1.t
-	desc = news.1.d
+	id = wnews.1
+	title = wnews.1.t
+	desc = wnews.1.d
 	picture = GFX_news_event_gcw
 
 	major = yes
@@ -23,15 +23,15 @@ news_event = {
 	}
 
 	option ={
-		name = news.1.a
+		name = wnews.1.a
 	}
 }
 
 
 news_event = {
-	id = news.2
-	title = news.2.t
-	desc = news.2.d
+	id = wnews.2
+	title = wnews.2.t
+	desc = wnews.2.d
 	picture = GFX_news_event_yagoda
 
 	major = yes
@@ -39,14 +39,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option ={
-		name = news.2.a
+		name = wnews.2.a
 	}
 }
 
 news_event = {
-	id = news.3
-	title = news.3.t
-	desc = news.3.d
+	id = wnews.3
+	title = wnews.3.t
+	desc = wnews.3.d
 	picture = GFX_news_event_gerhard
 
 	major = yes
@@ -54,14 +54,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option ={
-		name = news.3.a
+		name = wnews.3.a
 	}
 }
 
 news_event = {
-	id = news.4
-	title = news.4.t
-	desc = news.4.d
+	id = wnews.4
+	title = wnews.4.t
+	desc = wnews.4.d
 	picture = GFX_news_event_icw
 
 	major = yes
@@ -77,14 +77,14 @@ news_event = {
 	}
 
 	option ={
-		name = news.4.a
+		name = wnews.4.a
 	}
 }
 
 news_event = {
-	id = news.14
-	title = news.14.t
-	desc = news.14.d
+	id = wnews.14
+	title = wnews.14.t
+	desc = wnews.14.d
 	picture = GFX_news_q_cat
 
 	major = yes
@@ -92,14 +92,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option ={
-		name = news.14.a
+		name = wnews.14.a
 	}
 }
 
 news_event = {
-	id = news.15
-	title = news.15.t
-	desc = news.15.d
+	id = wnews.15
+	title = wnews.15.t
+	desc = wnews.15.d
 	picture = GFX_news_hyperwar
 
 	major = yes
@@ -115,14 +115,14 @@ news_event = {
 	}
 
 	option ={
-		name = news.15.a
+		name = wnews.15.a
 	}
 }
 
 news_event = {
-	id = news.10
-	title = news.10.t
-	desc = news.10.d
+	id = wnews.10
+	title = wnews.10.t
+	desc = wnews.10.d
 	picture = GFX_news_me
 
 	major = yes
@@ -130,14 +130,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option ={
-		name = news.10.a
+		name = wnews.10.a
 	}
 }
 
 news_event = {
-	id = news.11
-	title = news.11.t
-	desc = news.11.d
+	id = wnews.11
+	title = wnews.11.t
+	desc = wnews.11.d
 	picture = GFX_news_real
 
 	major = yes
@@ -145,14 +145,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option ={
-		name = news.10.a
+		name = wnews.10.a
 	}
 }
 
 news_event = {
-	id = news.12
-	title = news.12.t
-	desc = news.12.d
+	id = wnews.12
+	title = wnews.12.t
+	desc = wnews.12.d
 	picture = GFX_news_halal
 
 	major = yes
@@ -160,14 +160,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option ={
-		name = news.12.a
+		name = wnews.12.a
 	}
 }
 
 news_event = {
-	id = news.13
-	title = news.13.t
-	desc = news.13.d
+	id = wnews.13
+	title = wnews.13.t
+	desc = wnews.13.d
 	picture = GFX_news_event_ost_paris
 
 	major = yes
@@ -175,14 +175,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option ={
-		name = news.13.a
+		name = wnews.13.a
 	}
 }
 
 news_event = {
-	id = news.14
-	title = news.14.t
-	desc = news.14.d
+	id = wnews.17
+	title = wnews.17.t
+	desc = wnews.17.d
 	picture = GFX_news_q_cat
 
 	major = yes
@@ -190,14 +190,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option ={
-		name = news.14.a
+		name = wnews.17.a
 	}
 }
 
 news_event = {
-	id = news.5
-	title = news.5.t
-	desc = news.5.d
+	id = wnews.5
+	title = wnews.5.t
+	desc = wnews.5.d
 	picture = GFX_news_event_psycho
 
 	major = yes
@@ -213,14 +213,14 @@ news_event = {
 	}
 
 	option ={
-		name = news.5.a
+		name = wnews.5.a
 	}
 }
 
 news_event = {
-	id = news.6
-	title = news.6.t
-	desc = news.6.d
+	id = wnews.6
+	title = wnews.6.t
+	desc = wnews.6.d
 	picture = GFX_news_event_legalisten
 
 	major = yes
@@ -236,14 +236,14 @@ news_event = {
 	}
 
 	option ={
-		name = news.6.a
+		name = wnews.6.a
 	}
 }
 
 news_event = {
-	id = news.7
-	title = news.7.t
-	desc = news.7.d
+	id = wnews.7
+	title = wnews.7.t
+	desc = wnews.7.d
 	picture = GFX_news_event_freikorps_soccdem
 
 	major = yes
@@ -259,14 +259,14 @@ news_event = {
 	}
 
 	option ={
-		name = news.7.a
+		name = wnews.7.a
 	}
 }
 
 news_event = {
-	id = news.9
-	title = news.9.t
-	desc = news.9.d
+	id = wnews.9
+	title = wnews.9.t
+	desc = wnews.9.d
 	picture = GFX_news_woodstock
 
 	major = yes
@@ -274,14 +274,14 @@ news_event = {
 	is_triggered_only = yes
 
 	option ={
-		name = news.9.a
+		name = wnews.9.a
 	}
 }
 
 news_event = {
-	id = news.8
-	title = news.8.t
-	desc = news.8.d
+	id = wnews.8
+	title = wnews.8.t
+	desc = wnews.8.d
 	picture = GFX_news_trashi
 
 	major = yes
@@ -297,7 +297,7 @@ news_event = {
 	}
 
 	option ={
-		name = news.8.a
+		name = wnews.8.a
 	}
 }
 

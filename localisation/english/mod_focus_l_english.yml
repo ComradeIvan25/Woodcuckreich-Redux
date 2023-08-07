@@ -201,7 +201,22 @@
  FRA_fuel_fire:0 "Fuel the Fire"
  FRA_fuel_fire_desc:0 ""
 
-
+ FRA_foreign:0 "Foreign Mission Bureau"
+ FRA_foreign_desc:0 ""
+ FRA_strategy:0 "Imperial Strategy"
+ FRA_strategy_desc:0 ""
+ FRA_lysenko:0 "The High Lord of the Dinaric Realms"
+ FRA_lysenko_desc:0 ""
+ FRA_tno:0 "Drawing a New Order"
+ FRA_tno_desc:0 ""
+ FRA_iberia:0 "Iberian Cataclysm"
+ FRA_iberia_desc:0 ""
+ FRA_latin:0 "Latin Desertification"
+ FRA_latin_desc:0 ""
+ FRA_teutons:0 "Teutonic Ragnarök"
+ FRA_teutons_desc:0 ""
+ FRA_masons:0 "Masonic Annihilation"
+ FRA_masons_desc:0 ""
 
  YUG_endure:0 "Enduring"
  YUG_endure_desc:0 ""

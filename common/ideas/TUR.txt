@@ -1,0 +1,22 @@
+ideas = {
+	
+	country = {
+	
+		TUR_ataturk = {
+			name = TUR_ataturk_name
+
+			removal_cost = -1
+
+			picture = TUR_heirs_of_ataturk_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.1
+				war_support_factor = 0.1
+			}
+		}
+	}
+}

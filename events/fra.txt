@@ -4,7 +4,7 @@ add_namespace = fra
 country_event = {
 	id = fra.1
 	title = fra.1.t
-	desc = fra.1.d
+	desc = france.1.d
 	picture = GFX_report_event_paris
 	
 	is_triggered_only = yes
@@ -25,7 +25,7 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = fra.2.a
+		name = france.2.a
 	}
 }
 
@@ -105,6 +105,7 @@ country_event = {
 		785 = { set_demilitarized_zone = no }
 		18 = { set_demilitarized_zone = no }
 		17 = { set_demilitarized_zone = no }
+		news_event = { id = wnews.13 days = 1 }
 	}
 }
 

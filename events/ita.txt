@@ -79,7 +79,7 @@ country_event = {
 			ITA = {
 				country_event = { id = ita.5 days = 2 }
 			}
-				news_event = { id = news.9 days = 1 }
+				news_event = { id = wnews.9 days = 1 }
 	}
 }
 
@@ -151,7 +151,7 @@ country_event = {
 		name = ita.6.a	
 		retire_country_leader = yes
 		promote_character = ITA_punished_woodstock
-				news_event = { id = news.4 days = 0.5 }
+				news_event = { id = wnews.4 days = 0.5 }
 	}
 }
 

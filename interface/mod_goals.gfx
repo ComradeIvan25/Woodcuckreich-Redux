@@ -153,8 +153,6 @@ spriteTypes = {
 		name = "GFX_focus_FRA_perventin"
 		texturefile = "gfx/interface/goals/focus_PSY_issue_unconventional_drugs.png"
 	}
-
-
 	SpriteType = {
 		name = "GFX_focus_FRA_GCW"
 		texturefile = "gfx/interface/goals/focus_FRA_GCW.png"
@@ -174,6 +172,34 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_FRA_move_pawns1"
 		texturefile = "gfx/interface/goals/focus_FRA_move_pawns1.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_foreign_office"
+		texturefile = "gfx/interface/goals/focus_FRA_foreign_office.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_imperial_strategy"
+		texturefile = "gfx/interface/goals/focus_FRA_imperial_strategy.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_high_lord"
+		texturefile = "gfx/interface/goals/focus_FRA_high_lord.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_iberias_cataclysm"
+		texturefile = "gfx/interface/goals/focus_FRA_iberias_cataclysm.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_redraw"
+		texturefile = "gfx/interface/goals/focus_FRA_redraw.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_italy"
+		texturefile = "gfx/interface/goals/focus_FRA_italy.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_gotterdemerung"
+		texturefile = "gfx/interface/goals/focus_FRA_gotterdemerung.png"
 	}
 
 

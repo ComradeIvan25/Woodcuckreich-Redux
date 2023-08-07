@@ -416,6 +416,8 @@ set_popularities = {
 	fascism = 100
 }
 
+add_ideas = TUR_ataturk
+
 set_convoys = 20
 set_stability = 0.5
 set_war_support = 0.3

@@ -540,6 +540,178 @@ focus_tree = {
 				amount = 170
 			}
 		 }
+	    }
 	}
+
+
+	focus = {
+		id = FRA_foreign
+		icon = GFX_focus_FRA_foreign_office
+		x = 25
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+
+		cost = 1
+		ai_will_do = {
+		factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+
+    focus = {
+        id = FRA_strategy
+        icon = GFX_focus_FRA_imperial_strategy
+        x = 29
+        y = 1
+
+        prerequisite = {focus = FRA_foreign}
+        mutually_exclusive = {}
+
+        cost = 5
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = GER
+            }
+            }
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = PSY
+            }
+            }
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = SSK
+            }
+            }
+        }
+    }
+
+    focus = {
+        id = FRA_lysenko
+        icon = GFX_focus_FRA_high_lord
+        x = 31
+        y = 2
+
+        prerequisite = {focus = FRA_strategy}
+        mutually_exclusive = {}
+
+        cost = 3
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+            give_military_access = PSY
+        PSY = {
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 500
+            }
+            add_equipment_to_stockpile = {
+                type = support_equipment
+                amount = 170
+            }
+            }
+        }
+    }
+
+    focus = {
+        id = FRA_tno
+        icon = GFX_focus_FRA_redraw
+        x = 29
+        y = 3
+
+        prerequisite = {focus = FRA_lysenko}
+        mutually_exclusive = {}
+
+        cost = 3
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+                  add_ideas = FRA_gcw_spoils
+        }
+    }
+
+    focus = {
+        id = FRA_iberia
+        icon = GFX_focus_FRA_iberias_cataclysm
+        x = 30
+        y = 4
+
+        prerequisite = {focus = FRA_tno}
+        mutually_exclusive = {}
+
+        cost = 3
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = SPR
+            }
+        }
+      }
+   }
+    focus = {
+        id = FRA_teutons
+        icon = GFX_focus_FRA_gotterdemerung
+        x = 28
+        y = 4
+
+        prerequisite = {focus = FRA_tno}
+        mutually_exclusive = {}
+
+        cost = 3
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+
+        }
+    }
 
 }
