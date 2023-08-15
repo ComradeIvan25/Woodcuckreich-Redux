@@ -17,8 +17,18 @@
  ITA_woodcocks_sanity_name:0 "Woodstock's Sanity: Low"
  ITA_woodcocks_sanity_name_desc:0 ""
 
+ MAN_emperor_soviets_name:0 "Emperor And All His Soviets"
+ MAN_emperor_soviets_name_desc:0 "To some - an emperor, to others - a devoted communist.\n\nPuyi has had a strange life, one starting as an emperor of China and ending as a communist warlord of Manchuria. Some deem him an opportunist who uses Jewish help to remain in power, while the others praise him as a new savior of socialist China.\n\nHe is a contradiction, §Rbut maybe just that is nessecary for China to be united.§!"
+ MAN_puppet_name:0 "Puppet in All But Name"
+ MAN_puppet_name_desc:0 "While Puyi remains the ruler of Manchuria, he is, at least to his closest allies, nothing more than a puppet.\n\nAll his orders, directives, decisions are already pre-made in New Jerusalem, he just has to read them out loud. While many believe him to be a new savior of China, in truth he is but a small pawn in Soviet hands - and if he wants to do something, he must cut the strings."
+
  TUR_ataturk_name:0 "Heirs of Atatürk"
  TUR_ataturk_name_desc:0 ""I am jews and greece." - Mustafa Kemal Atatürk"
+ TUR_armenians_name:0 "Armenians? Never heard of them."
+ TUR_armenians_name_desc:0 "lmao"
+
+ MOR_nazbol_name:0 "Unorthodox Synthesys"
+ MOR_nazbol_name_desc:0 ""
 
  SOV_terror_name:0 "The Red Terror"
  SOV_terror_name_desc:0 "So zased. Kill the enemies of the revolution and reactionary children."

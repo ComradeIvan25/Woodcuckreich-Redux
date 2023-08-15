@@ -587,24 +587,6 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = GER
-            }
-            }
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = PSY
-            }
-            }
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = SSK
-            }
-            }
         }
     }
 
@@ -710,7 +692,117 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = GER
+                      }
+            }
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = PSY
+                      }
+            }
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = SSK
+                      }
+            }
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = POL
+                      }
+            }
+        }
+    }
 
+    focus = {
+        id = FRA_latin
+        icon = GFX_focus_FRA_italy
+        x = 31
+        y = 5
+
+        prerequisite = {focus = FRA_iberia}
+        prerequisite = {focus = FRA_teutons}
+        mutually_exclusive = {}
+
+        cost = 3
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = ITA
+                      }
+            }
+        }
+    }
+
+    focus = {
+        id = FRA_crusade
+        icon = GFX_focus_FRA_crusade_against_bolsheviks
+        x = 29
+        y = 5
+
+        prerequisite = {focus = FRA_iberia}
+        prerequisite = {focus = FRA_teutons}
+        mutually_exclusive = {}
+
+        cost = 3
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = SOV
+                      }
+            }
+        }
+    }
+
+    focus = {
+        id = FRA_masons
+        icon = GFX_focus_FRA_burn_austria
+        x = 27
+        y = 5
+
+        prerequisite = {focus = FRA_iberia}
+        prerequisite = {focus = FRA_teutons}
+        mutually_exclusive = {}
+
+        cost = 3
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = AUS
+                      }
+            }
         }
     }
 

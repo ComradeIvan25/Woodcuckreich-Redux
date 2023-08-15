@@ -10,6 +10,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/TUR_heirs_of_ataturk.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_TUR_armenians_icon"
+		texturefile = "gfx/interface/ideas/TUR_armenians.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MOR_nazbol_icon"
+		texturefile = "gfx/interface/ideas/MOR_nazbol.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_ITA_masters_icon"
 		texturefile = "gfx/interface/ideas/ITA_masters.dds"
 	}
@@ -136,5 +144,17 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_FRA_leader_icon"
 		texturefile = "gfx/interface/ideas/FRA_the_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MAN_com_puyi_icon"
+		texturefile = "gfx/interface/ideas/MAN_emperor_and_soviets.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MAN_jewish_puppet_icon"
+		texturefile = "gfx/interface/ideas/MAN_jewish_puppet.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_dvrk_icon"
+		texturefile = "gfx/interface/ideas/CHI_dvrk.dds"
 	}
 }

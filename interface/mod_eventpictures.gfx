@@ -134,4 +134,8 @@ spriteTypes = {
 		name = "GFX_news_halal"
 		texturefile = "gfx/event_pictures/news_halal.dds"
 	}
+	spriteType = {
+		name = "GFX_news_CCW"
+		texturefile = "gfx/event_pictures/news_chinese_civil_war.dds"
+	}
 }

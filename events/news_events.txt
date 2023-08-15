@@ -27,6 +27,29 @@ news_event = {
 	}
 }
 
+news_event = {
+	id = wnews.16
+	title = wnews.16.t
+	desc = wnews.16.d
+	picture = GFX_news_CCW
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = great_chinese_war
+		play_song = "super_ccw"
+		}
+	}
+
+	option ={
+		name = wnews.16.a
+	}
+}
+
 
 news_event = {
 	id = wnews.2

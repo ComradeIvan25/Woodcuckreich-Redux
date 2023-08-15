@@ -18,5 +18,22 @@ ideas = {
 				war_support_factor = 0.1
 			}
 		}
+
+		TUR_armenians = {
+			name = TUR_armenians_name
+
+			removal_cost = -1
+
+			picture = TUR_armenians_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.1
+				conscription_factor = -0.2
+			}
+		}
 	}
 }

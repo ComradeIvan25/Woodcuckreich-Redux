@@ -1,0 +1,23 @@
+ideas = {
+	
+	country = {
+	
+		MOR_nazbol = {
+			name = MOR_nazbol_name
+
+			removal_cost = -1
+
+			picture = MOR_nazbol_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.1
+				war_support_factor = 0.15
+				army_defence_factor = 0.1
+			}
+		}
+	}
+}

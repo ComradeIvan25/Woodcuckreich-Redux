@@ -201,6 +201,14 @@ spriteTypes = {
 		name = "GFX_focus_FRA_gotterdemerung"
 		texturefile = "gfx/interface/goals/focus_FRA_gotterdemerung.png"
 	}
+	SpriteType = {
+		name = "GFX_focus_FRA_burn_austria"
+		texturefile = "gfx/interface/goals/focus_FRA_burn_austria.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_crusade_against_bolsheviks"
+		texturefile = "gfx/interface/goals/focus_FRA_crusade_against_bolsheviks.png"
+	}
 
 
         ###GER###

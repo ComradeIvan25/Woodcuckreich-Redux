@@ -8,6 +8,9 @@
  fascism:0 "Bordigaism"
  fascism_noun:0 "Bordigaism"
  fascism_desc:0 "1984 Regime"
+ ultra_maoism:0 "Ultra-Maoism"
+ ultra_maoism_noun:0 "Ultra-Maoism"
+ ultra_maoism_desc:0 "1984 Regime"
  serbianism_desc:0 "1984 Regime"
  essoteric_liberalism:0 "Essoteric Liberalism"
  essoteric_liberalism_noun:0 "Essoteric Liberalism"
@@ -67,6 +70,8 @@
  centrism_desc:1 ""
  anarchism:0 "Anarchism"
  anarchism_desc:0 ""
+ ultras:0 "Ultra-Maoism"
+ ultras_desc:0 "Everything under heaven is in utter chaos - situation is excellent."
 
  PSY_essoteric_liberalism_party:0 "FDP - Radical Wing"
  AUS_essoteric_liberalism_party:0 "Klika Fehlingera"

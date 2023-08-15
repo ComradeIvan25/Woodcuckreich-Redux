@@ -1,0 +1,1194 @@
+characters = {
+
+	PRC_mao = {
+		name = "Mao Zedong"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/China/maonaro.png"
+			}
+		}
+		field_marshal={
+			traits={ trait_cautious politically_connected defensive_doctrine }
+			skill=4
+			attack_skill=2
+			defense_skill=4
+			planning_skill=3
+			logistics_skill=4
+			legacy_id=-1
+		}
+		country_leader = {
+			ideology = ultras
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	XSM_zhou = {
+		name = "Zhou Enlai"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/China/zhou.png"
+			}
+		}
+		country_leader = {
+			ideology = ultras
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	SHX_hero = {
+		name = "Jiang Zeimin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/China/hero.png"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	SIK_corn_lord = {
+		name = "Nikita Khrushchev"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/China/corn_lord.png"
+			}
+		}
+		country_leader = {
+			ideology = klaus_schwabism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	MAN_comrade_puyi = {
+		name = "Comrade Puyi"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/China/puyi.png"
+			}
+		}
+		country_leader = {
+			ideology = anti_revisionism 
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	CHI_chiang = {
+		name = "Dark Chiang"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/China/chiang.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+###GENERALS###
+
+	SHX_wang_jingguo={
+		name=SHX_wang_jingguo
+		portraits={
+			army={ #These two portraits match
+				large=GFX_portrait_SHX_wang_jingguo
+				small="GFX_idea_generic_army_asia_1"
+			}
+		}
+		corps_commander={
+			traits={ politically_connected }
+			skill=3
+			attack_skill=2
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+
+	SHX_zhang_shen={
+		name=SHX_zhang_shen
+		portraits={
+			civilian={
+				large="GFX_portrait_asia_generic_land_8"
+			}
+			army={
+				small=GFX_portrait_SHX_zhang_shen_small
+				large="GFX_portrait_asia_generic_land_8"
+			}
+		}
+		advisor={		
+			slot = high_command
+			idea_token = SHX_zhang_shen
+			ledger = army
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				army_logistics_2
+			}
+				cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader={
+			ideology=socialism
+			traits={ quartermaster_general financial_expert }
+			expire="1943.1.1.12"
+			id=-1
+		}
+	}
+
+	SHX_luo_zhao={
+		name=SHX_luo_zhao
+		portraits={
+			civilian={
+				large=GFX_portrait_SHX_luo_zhao
+			}
+		}
+		country_leader={
+			ideology=anarchist_communism
+			expire="1955.1.1.12"
+			id=-1
+		}
+	}
+
+	SHX_liao_ting={
+		name=SHX_liao_ting
+		portraits={
+			civilian={
+				large=GFX_portrait_SHX_liao_ting
+			}
+		}
+		country_leader={
+			ideology=nazism
+			expire="1951.1.1.12"
+			id=-1
+		}
+	}
+
+
+	### THEORISTS ###
+
+	# Claire Lee Chennault is in shared file
+
+	SHX_ma_tian={
+		name=SHX_ma_tian
+		portraits={
+			army={
+				small="GFX_idea_generic_army_asia_5"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = SHX_ma_tian
+			ledger = army
+			allowed = {
+				original_tag = SHX
+			}
+			
+			traits = {
+				military_theorist
+			}
+		}
+	}
+
+	SHX_wang_li_sun={
+		name=SHX_wang_li_sun
+		portraits={
+			army={
+				small="GFX_idea_generic_air_asia_3"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = SHX_wang_li_sun
+			ledger = air
+			allowed = {
+				original_tag = SHX
+			}
+			
+			traits = {
+				air_warfare_theorist
+			}
+		}
+	}
+
+
+	### ARMY CHIEFS ###
+
+	# Alexander von Falkenhausen in shared file
+
+	# Yan Xishan is up there in this file along with other Country Leaders
+
+	SHX_kong_fang={
+		name=SHX_kong_fang
+		portraits={
+			army={
+				small="GFX_idea_generic_army_asia_4"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = SHX_kong_fang
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	### NAVY CHIEFS ###
+
+	SHX_sun_li={
+		name=SHX_sun_li
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_asia_1"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = SHX_sun_li
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	SHX_peng_dong={
+		name=SHX_peng_dong
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_asia_3"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = SHX_peng_dong
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				navy_chief_reform_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	### AIR CHIEFS ###
+
+	# Claire Lee Chennault is in shared file
+
+	SHX_yang_lu={
+		name=SHX_yang_lu
+		portraits={
+			army={
+				small="GFX_idea_generic_air_asia_2"
+			}
+		}
+		advisor={
+			slot = air_chief
+			idea_token = SHX_yang_lu
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	SHX_cheng_zhao={
+		name=SHX_cheng_zhao
+		portraits={
+			army={
+				small="GFX_idea_generic_air_asia_3"
+			}
+		}
+		advisor={	
+			slot = air_chief
+			idea_token = SHX_cheng_zhao
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				air_chief_night_operations_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	### MILITARY HIGH COMMAND ###
+
+	# Zhang Shen up there in this file along with other Country Leaders
+
+	SHX_huang_peng={
+		name=SHX_huang_peng
+		portraits={
+			army={
+				small="GFX_idea_generic_army_asia_3"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = SHX_huang_peng
+			ledger = army
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				army_commando_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	SHX_min_lan_tung_tin={
+		name=SHX_min_lan_tung_tin
+		portraits={
+			army={
+				small=GFX_portrait_SHX_min_lan_tung_tin_small
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = SHX_min_lan_tung_tin
+			ledger = army
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				army_artillery_3
+			}
+			cost = 200
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	SHX_tan_fang={
+		name=SHX_tan_fang
+		portraits={
+			army={
+				small="GFX_idea_generic_air_asia_1"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = SHX_tan_fang
+			ledger = air
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				air_bomber_interception_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	SHX_zhu_ting={
+		name=SHX_zhu_ting
+		portraits={
+			army={
+				small="GFX_idea_generic_air_asia_3"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = SHX_zhu_ting
+			ledger = air
+			allowed = {
+				original_tag = SHX
+			}
+			traits = {
+				air_air_combat_training_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+###XHM###
+
+	XSM_ma_hongbin={
+		name=XSM_ma_hongbin
+		portraits={
+			army={ #Trust me these portraits match together
+				large=GFX_portrait_XSM_ma_hongbin
+				small="GFX_idea_generic_army_asia_1"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = XSM_ma_hongbin
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+				cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+
+		corps_commander={
+			skill=3
+			attack_skill=2
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+
+	XSM_mao_sun={
+		name=XSM_mao_sun
+		portraits={
+			civilian={
+				large=GFX_portrait_XSM_mao_sun
+			}
+		}
+		country_leader={
+			ideology=socialism
+			traits={ national_integralist }
+			expire="1941.1.1.12"
+			id=-1
+		}
+	}
+	XSM_hsia_sun={
+		name=XSM_hsia_sun
+		portraits={
+			civilian={
+				large=GFX_portrait_XSM_hsia_sun
+			}
+		}
+		country_leader={
+			ideology=stalinism
+			traits={ smooth_talking_charmer armaments_organizer }
+			expire="1956.1.1.12"
+			id=-1
+		}
+	}
+	XSM_hsia_jin={
+		name=XSM_hsia_jin
+		portraits={
+			civilian={
+				large=GFX_portrait_XSM_hsia_jin
+			}
+		}
+		country_leader={
+			ideology=rexism
+			traits={ economist silent_workhorse }
+			expire="1955.1.1.12"
+			id=-1
+		}
+	}
+
+
+	### THEORISTS ###
+
+	# Claire Lee Chennault is in shared file
+
+	XSM_keng_shoushan={
+		name=XSM_keng_shoushan
+		portraits={
+			army={
+				small="GFX_idea_generic_army_asia_4"
+			}
+		}
+		advisor={
+			cost = 100	
+			slot = theorist
+			idea_token = XSM_keng_shoushan
+			ledger = army
+			allowed = {
+				original_tag = XSM
+			}
+			
+			traits = {
+				military_theorist
+			}
+		}
+	}
+
+	XSM_ma_hongkui={
+		name=XSM_ma_hongkui
+		portraits={
+			army={
+				small="GFX_idea_generic_air_asia_2"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = XSM_ma_hongkui
+			ledger = air
+			allowed = {
+				original_tag = XSM
+			}
+			
+			traits = {
+				air_warfare_theorist
+			}
+		}
+	}
+
+	
+	### ARMY CHIEFS ###
+
+	# Alexander von Falkenhausen in shared file
+
+	# Ma Hongbin is up there in this file as a Unit Leader too
+
+	XSM_ma_buqing={
+		name=XSM_ma_buqing
+		portraits={
+			army={
+				small="GFX_idea_generic_army_asia_3" #Changed in NSB so that the other Army Chief can an advisor portrait matching his general portrait
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = XSM_ma_buqing
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				army_chief_reform_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	### NAVY CHIEFS ###
+
+	XSM_lian_zenguang={
+		name=XSM_lian_zenguang
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_asia_1"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = XSM_lian_zenguang
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				navy_chief_maneuver_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	XSM_keng_gui={
+		name=XSM_keng_gui
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_asia_3"
+			}
+		}
+		advisor={		
+			slot = navy_chief
+			idea_token = XSM_keng_gui
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	### AIR CHIEFS ###
+
+	# Claire Lee Chennault is in shared file
+
+	XSM_may_chongan={
+		name=XSM_may_chongan
+		portraits={
+			army={
+				small="GFX_idea_generic_air_asia_1"
+			}
+		}
+		advisor={		
+			slot = air_chief
+			idea_token = XSM_may_chongan
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				air_chief_reform_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	XSM_chun_minsheng={
+		name=XSM_chun_minsheng
+		portraits={
+			army={
+				small="GFX_idea_generic_air_asia_2"
+			}
+		}
+		advisor={		
+			slot = air_chief
+			idea_token = XSM_chun_minsheng
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				air_chief_night_operations_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+	### MILITARY HIGH COMMAND ###
+
+	XSM_ma_donghai={
+		name=XSM_ma_donghai
+		portraits={
+			army={
+				small="GFX_idea_generic_air_asia_2"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = XSM_ma_donghai
+			ledger = air
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				air_close_air_support_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	XSM_wu_qi={
+		name=XSM_wu_qi
+		portraits={
+			army={
+				small="GFX_idea_generic_army_asia_1"
+			}
+		}
+		advisor={	
+			slot = high_command
+			idea_token = XSM_wu_qi
+			ledger = army
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				army_cavalry_3
+			}
+			cost = 200
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	XSM_au_yongrui={
+		name=XSM_au_yongrui
+		portraits={
+			army={
+				small="GFX_idea_generic_army_asia_2"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = XSM_au_yongrui
+			ledger = army
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				army_commando_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	XSM_ho_tengfei={
+		name=XSM_ho_tengfei
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_asia_2"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = XSM_ho_tengfei
+			ledger = navy
+			allowed = {
+				original_tag = XSM
+			}
+			traits = {
+				navy_fleet_logistics_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+
+###PRC###
+
+	PRC_zhu_de={
+		name=PRC_zhu_de
+		portraits={
+			army={
+				large="GFX_portrait_prc_zhu_de"
+				small="GFX_idea_PRC_zhu_de"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = PRC_zhu_de
+			allowed = {
+				original_tag = PRC
+			}
+			traits = {
+				army_chief_morale_3
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		
+		corps_commander={
+			traits={ infantry_officer organizer }
+			skill=4
+			attack_skill=3
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=4
+			legacy_id=-1
+		}
+	}
+
+	PRC_chen_yi={
+		name=PRC_chen_yi
+		portraits={
+			army={
+				large="GFX_portrait_prc_chen_yi"
+				small=GFX_portrait_PRC_chen_yi_small
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = PRC_chen_yi
+			ledger = army
+			allowed = {
+				original_tag = PRC
+			}
+			traits = {
+				army_armored_2
+			}
+				cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+
+		corps_commander={
+			traits={ infantry_officer }
+			skill=3
+			attack_skill=4
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+
+	PRC_peng_dehuai={
+		name=PRC_peng_dehuai
+		portraits={
+			army={
+				large="GFX_portrait_prc_peng_dehuai"
+				small=GFX_portrait_PRC_peng_dehuai_small
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer trait_mountaineer }
+			skill=4
+			attack_skill=3
+			defense_skill=5
+			planning_skill=3
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+
+	PRC_lin_biao={
+		name=PRC_lin_biao
+		portraits={
+			army={
+				large=GFX_portrait_PRC_lin_biao
+				small=GFX_portrait_PRC_lin_biao_small
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer trait_mountaineer }
+			skill=5
+			attack_skill=4
+			defense_skill=5
+			planning_skill=3
+			logistics_skill=4
+			legacy_id=-1
+		}
+	}
+
+###CHI###
+
+	CHI_tu_yuming={
+		name=CHI_tu_yuming
+		portraits={
+			army={
+				large="GFX_portrait_chi_du_yuming"
+				small="GFX_idea_CHI_du_yuming"
+			}
+		}
+		field_marshal={
+			traits={ trait_cautious harsh_leader armor_officer defensive_doctrine }
+			skill=4
+			attack_skill=4
+			defense_skill=4
+			planning_skill=2
+			logistics_skill=3
+			legacy_id=-1
+		}
+	}
+	
+	CHI_hsueh_yueh={
+		name=CHI_hsueh_yueh
+		portraits={
+			army={
+				large="GFX_portrait_chi_xue_yue"
+				small="GFX_idea_CHI_xue_yue"
+			}
+		}
+		field_marshal={
+			traits={ brilliant_strategist trait_reckless war_hero offensive_doctrine }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=1
+			logistics_skill=3
+			legacy_id=-1
+		}
+	}
+	
+	CHI_tai_anlan={
+		name=CHI_tai_anlan
+		portraits={
+			army={
+				large="GFX_portrait_chi_tai_an_lan"
+				small="GFX_idea_CHI_tai_an_lan"
+			}
+		}
+		field_marshal={
+			traits={ career_officer trait_reckless offensive_doctrine }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=1
+			legacy_id=-1
+		}
+	}
+	
+	CHI_wang_yaowu={
+		name=CHI_wang_yaowu
+		portraits={
+			army={
+				large="GFX_portrait_chi_wang_yaowu"
+				small="GFX_idea_CHI_wang_yaowu"
+			}
+		}
+		field_marshal={
+			traits={ trait_cautious infantry_officer defensive_doctrine }
+			skill=2
+			attack_skill=2
+			defense_skill=1
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+	
+	CHI_sun_li_jen={
+		name=CHI_sun_li_jen
+		portraits={
+			army={
+				large="GFX_portrait_chi_sun_li_jen"
+				small="GFX_idea_CHI_sun_li_jen"
+			}
+		}
+		corps_commander={
+			traits={ brilliant_strategist }
+			skill=4
+			attack_skill=5
+			defense_skill=4
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+	
+	CHI_hu_zongnan={
+		name=CHI_hu_zongnan
+		portraits={
+			army={
+				large="GFX_portrait_chi_hu_zongnan"
+				small="GFX_idea_CHI_hu_zongnan"
+			}
+		}
+		corps_commander={
+			traits={ politically_connected }
+			skill=4
+			attack_skill=4
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=3
+			legacy_id=-1
+		}
+	}
+	
+	CHI_gu_zhutong={
+		name=CHI_gu_zhutong
+		portraits={
+			army={
+				large="GFX_portrait_chi_gu_zhutong"
+				small="GFX_idea_CHI_gu_zhutong"
+			}
+		}
+		corps_commander={
+			traits={ career_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+	
+	CHI_wei_lihuang={
+		name=CHI_wei_lihuang
+		portraits={
+			army={
+				large="GFX_portrait_chi_wei_lihuang"
+				small="GFX_idea_CHI_wei_lihuang"
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+	
+	CHI_fu_zuoyi={
+		name=CHI_fu_zuoyi
+		portraits={
+			army={
+				large="GFX_portrait_chi_fu_zuoyi"
+				small="GFX_idea_CHI_fu_zuoyi"
+			}
+		}
+		corps_commander={
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+	
+	CHI_zhang_xueliang={
+		name=CHI_zhang_xueliang
+		portraits={
+			army={
+				large="GFX_portrait_chi_zhang_xueliang"
+				small="GFX_idea_CHI_zhang_xueliang"
+			}
+		}
+		field_marshal={
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+
+	MAN_zhang_haipeng={
+		name=MAN_zhang_haipeng
+		portraits={
+			army={
+				large="GFX_portrait_man_zhang_haipeng"
+				small="GFX_idea_MAN_zhang_haipeng"
+			}
+		}
+		corps_commander={
+			skill=2
+			attack_skill=2
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+	MAN_zhang_jinghui={
+		name=MAN_zhang_jinghui
+		portraits={
+			army={
+				large="GFX_portrait_man_zhang_jinghui"
+				small="GFX_idea_MAN_zhang_jinghui"
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer }
+			skill=2
+			attack_skill=2
+			defense_skill=1
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+	MAN_aisin_gioro_xiqia={
+		name=MAN_aisin_gioro_xiqia
+		portraits={
+			army={
+				large="GFX_portrait_man_aisin_gioro_xiqia"
+				small="GFX_idea_MAN_aisin_gioro_xiqia"
+			}
+		}
+		corps_commander={
+			traits={ career_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=1
+			legacy_id=-1
+		}
+	}
+	MAN_yoshiko_kawashima={
+		name=MAN_yoshiko_kawashima
+		portraits={
+			army={
+				large="GFX_portrait_man_yoshiko_kawashima"
+				small="GFX_idea_MAN_yoshiko_kawashima"
+			}
+		}
+		gender = female
+		corps_commander={
+			traits={ cavalry_officer }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+
+}

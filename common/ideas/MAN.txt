@@ -1,0 +1,43 @@
+ideas = {
+	
+	country = {
+	
+		MAN_emperor_soviets = {
+			name = MAN_emperor_soviets_name
+
+			removal_cost = -1
+
+			picture = MAN_com_puyi_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.2
+				war_support_factor = 0.1
+				compliance_gain = 0.1
+				army_org_factor = 0.15
+			}
+		}
+
+		MAN_puppet = {
+			name = MAN_puppet_name
+
+			removal_cost = -1
+
+			picture = MAN_jewish_puppet_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = -0.1
+			}
+		}
+
+	}
+}

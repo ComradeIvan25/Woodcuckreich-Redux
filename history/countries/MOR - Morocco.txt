@@ -52,6 +52,7 @@ set_convoys = 20
 	}
 }
 
+add_ideas = MOR_nazbol
 
 set_politics = {
 	ruling_party = fascism

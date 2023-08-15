@@ -417,6 +417,7 @@ set_popularities = {
 }
 
 add_ideas = TUR_ataturk
+add_ideas = TUR_armenians
 
 set_convoys = 20
 set_stability = 0.5

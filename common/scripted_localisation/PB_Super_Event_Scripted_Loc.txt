@@ -17,6 +17,13 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = great_chinese_war
+        }
+        localization_key = "GFX_SPEVNT_CW"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = SOV_Great_War
         }
         localization_key = "GFX_SPEVNT_Great_Jewish_War"
@@ -120,6 +127,13 @@ defined_text = {
             has_global_flag = AUS_pssykko_win
         }
         localization_key = "GFX_SPEVNT_Pssykkko_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = great_chinese_war
+        }
+        localization_key = "GFX_SPEVNT_CW_TEXT"
     }
 
     text = { 
