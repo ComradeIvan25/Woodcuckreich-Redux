@@ -227,6 +227,11 @@ if = {
 	}
 }
 
+add_ideas = SPR_spanish_socialism
+add_ideas = SPR_martial_law
+add_ideas = SPR_mil_gov
+add_ideas = SPR_minorities
+
 set_politics = {
 	ruling_party = communism
 	last_election = "1933.2.16"

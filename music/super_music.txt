@@ -47,4 +47,9 @@ music = {
 		factor = 0
 	}
 }
-
+music = {
+	song = "super_nigger_war"
+	chance = {
+		factor = 0
+	}
+}

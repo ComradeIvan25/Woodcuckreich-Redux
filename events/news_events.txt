@@ -133,7 +133,7 @@ news_event = {
 		hidden_effect = {
         set_global_flag = Super_Event_Visible
         set_global_flag = race_war
-	play_song = "super_italia"
+	play_song = "super_nigger_war"
 		}
 	}
 

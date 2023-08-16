@@ -102,7 +102,8 @@ if = {
 }
 
 add_ideas = {
-	german_advisors
+	CHI_dark_kmt
+	CHI_generalisimo
 }
 
 600 = { #Jiangxi

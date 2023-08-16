@@ -157,4 +157,24 @@ spriteTypes = {
 		name = "GFX_idea_CHI_dvrk_icon"
 		texturefile = "gfx/interface/ideas/CHI_dvrk.dds"
 	}
+	spriteType = {
+		name = "GFX_idea_SPR_martial_law_icon"
+		texturefile = "gfx/interface/ideas/SPR_martial_law.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_generalisimo_icon"
+		texturefile = "gfx/interface/ideas/CHI_generalisimo.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_military_government_icon"
+		texturefile = "gfx/interface/ideas/SPR_military_rule.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_minorities_icon"
+		texturefile = "gfx/interface/ideas/SPR_minorities_supressed.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_spanish_socialism_icon"
+		texturefile = "gfx/interface/ideas/SPR_spanish_socialism.dds"
+	}
 }

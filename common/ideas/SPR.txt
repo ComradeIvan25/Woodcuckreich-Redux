@@ -1,0 +1,77 @@
+ideas = {
+	
+	country = {
+	
+		SPR_martial_law = {
+			name = SPR_martial_law_name
+
+			removal_cost = -1
+
+			picture = SPR_martial_law_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				compliance_gain = 0.1
+			}
+		}
+
+		SPR_spanish_socialism = {
+			name = SPR_spanish_socialism_name
+
+			removal_cost = -1
+
+			picture = SPR_spanish_socialism_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				war_support_factor = 0.15
+			}
+		}
+
+		SPR_mil_gov = {
+			name = SPR_mil_gov_name
+
+			removal_cost = -1
+
+			picture = SPR_military_government_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = 0.05
+				conscription_factor = 0.25
+			}
+		}
+
+		SPR_minorities = {
+			name = SPR_minorities_name
+
+			removal_cost = -1
+
+			picture = SPR_minorities_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.1
+				resistance_damage_to_garrison = 0.35
+			}
+		}
+
+	}
+
+}
