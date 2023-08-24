@@ -10,6 +10,13 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = arab_jew_war
+        }
+        localization_key = "GFX_SPEVNT_Arabs"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = race_war
         }
         localization_key = "GFX_SPEVNT_Race_War"
@@ -80,6 +87,12 @@ defined_text = {
             has_global_flag = GER_Civil_War
         }
         localization_key = "GFX_SPEVNT_German_Civil_War_TEXT"
+    }
+    text = { 
+        trigger = {
+            has_global_flag = arab_jew_war
+        }
+        localization_key = "GFX_SPEVNT_Arabs_TEXT"
     }
     text = { 
         trigger = {

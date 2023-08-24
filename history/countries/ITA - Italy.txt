@@ -437,6 +437,10 @@ set_autonomy = {
 	target = ETH
 	autonomous_state = autonomy_puppet
 }
+set_autonomy = {
+	target = PAL
+	autonomous_state = autonomy_puppet
+}
 
 recruit_character = ITA_wawa_kill
 recruit_character = ITA_hey_nigger

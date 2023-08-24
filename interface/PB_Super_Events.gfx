@@ -24,6 +24,12 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_SPEVNT_Arab_Jew_War"
+		texturefile = "gfx/super_events/SPEVNT_arab_israel_war.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
 		name = "GFX_SPEVNT_paco_morokkkan_hyperwar"
 		texturefile = "gfx/super_events/SPEVNT_paco_morokkkan_hyperwar.dds"
 		legacy_lazy_load = no

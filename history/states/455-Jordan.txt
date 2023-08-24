@@ -7,7 +7,7 @@ state={
 	state_category = rural
 
 	history={
-		owner = ISR
+		owner = PAL
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -20,6 +20,7 @@ state={
 		}
 
 		add_core_of = ISR
+		add_core_of = PAL
 	}
 
 	provinces={

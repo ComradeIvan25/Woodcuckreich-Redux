@@ -7,6 +7,10 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_speech.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_desk"
+		texturefile = "gfx/event_pictures/report_event_desk.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_coup"
 		texturefile = "gfx/event_pictures/report_event_coup.dds"
 	}
@@ -66,10 +70,39 @@ spriteTypes = {
 		name = "GFX_report_event_navy"
 		texturefile = "gfx/event_pictures/report_event_navy.dds"
 	}
+	spriteType = {
+		name = "GFX_report_event_himmler"
+		texturefile = "gfx/event_pictures/report_event_himmler.dds"
+	}
 
 
 ### NEWS ###
 
+
+	spriteType = {
+		name = "GFX_news_turk_w"
+		texturefile = "gfx/event_pictures/news_turk_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_turk_l"
+		texturefile = "gfx/event_pictures/news_turk_l.dds"
+	}
+	spriteType = {
+		name = "GFX_news_turk_invasion"
+		texturefile = "gfx/event_pictures/news_turk_invasion.dds"
+	}
+	spriteType = {
+		name = "GFX_news_arab_jew_war"
+		texturefile = "gfx/event_pictures/news_arab_jew_war.dds"
+	}
+	spriteType = {
+		name = "GFX_news_jews_vgh"
+		texturefile = "gfx/event_pictures/news_jews_vgh.dds"
+	}
+	spriteType = {
+		name = "GFX_news_iraq"
+		texturefile = "gfx/event_pictures/news_iraq.dds"
+	}
 	spriteType = {
 		name = "GFX_news_event_gcw"
 		texturefile = "gfx/event_pictures/news_gcw.dds"

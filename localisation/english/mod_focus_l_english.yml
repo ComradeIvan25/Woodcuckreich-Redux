@@ -219,6 +219,30 @@
  FRA_masons_desc:0 ""
  FRA_crusade:0 "Crusade Against Judeo-Bolshevism"
  FRA_crusade_desc:0 ""
+ FRA_spirit:0 "Spread the Spirit of Gaul"
+ FRA_spirit_desc:0 ""
+ FRA_guns:0 "Expand the Arms Export"
+ FRA_guns_desc:0 ""
+
+ FRA_expeditions:0 "Expedition Bureau"
+ FRA_expeditions_desc:0 ""
+ FRA_agartha:0 "An Opening to Agartha"
+ FRA_agartha_desc:0 ""
+ FRA_hyperborea:0 "Hyperborea"
+ FRA_hyperborea_desc:0 ""
+ FRA_arc:0 "Ark of the Covenant"
+ FRA_arc_desc:0 ""
+ FRA_37:0 "Into the 37 Realms"
+ FRA_37_desc:0 ""
+
+ FRA_4:0 "Form the Division IV"
+ FRA_4_desc:0 ""
+ FRA_atlantis:0 "To Find Atlantis"
+ FRA_atlantis_desc:0 ""
+ FRA_shalabma:0 "In Search of Shambhala"
+ FRA_shalabma_desc:0 ""
+
+
 
 
  YUG_endure:0 "Enduring"

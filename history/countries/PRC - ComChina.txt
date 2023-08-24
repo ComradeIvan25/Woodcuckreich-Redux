@@ -137,6 +137,11 @@ save_global_event_target_as = WTT_communist_china
 	}
 }
 
+add_ideas = {
+	PRC_red_gvards
+	PRC_split
+}
+
 set_politics = {
 	ruling_party = ultra_maoism 
 	last_election = "1936.1.1"
@@ -158,10 +163,8 @@ if = {
 		has_dlc = "Waking the Tiger"
 	}
 	add_ideas = {
-		PRC_the_long_march_1
-		PRC_low_popular_support_3
-		PRC_power_struggles
-		PRC_red_army_weakened
+		PRC_red_gvards
+		PRC_split
 	}
 }
 

@@ -1,0 +1,33 @@
+characters = {
+
+	SAU_kaufman = {
+		name = "Kaufman al-Saud"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Arabs/kaufman.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	IRQ_saddam = {
+		name = "Saddam 'Woodcuck' Vtuber"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Arabs/saddam_wood.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+}
+

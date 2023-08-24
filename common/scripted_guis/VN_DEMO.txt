@@ -1,0 +1,212 @@
+scripted_gui = {
+
+	VN_SCREEN_open_button = {
+		context_type = decision_category
+		parent_window_token = decision_tab
+		window_name = "VN_INFO_SCREEN_open_button_window"
+		
+		visible = {
+			tag = IRQ
+		}
+
+		effects = {
+			politicsview_VN_button_click = {
+				if = {
+					limit = { has_country_flag = VN_screen_open }
+					clr_country_flag = VN_screen_open
+				}
+				else = {
+					set_country_flag = VN_screen_open
+				}
+				if = {
+					limit = { NOT = { has_country_flag = special_plot_going } has_country_flag = tutorial_completed }
+					restart_to_menu = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = tutorial_completed has_country_flag = special_plot_going } }
+					set_country_flag = special_plot_going
+					set_variable = { story_line = 3 }
+					3 = { set_variable = { scene_id = 1 } }
+				}
+			}
+		}
+	}
+
+	VN_SCREEN_NEW_open_button = {
+		context_type = decision_category
+		parent_window_token = decision_tab
+		window_name = "VN_INFO_SCREEN_open_button_NEW_window"
+		
+		visible = {
+		is_ai = no
+		}
+	}
+
+	VN_screen_main = {
+		context_type = player_context
+		#parent_window_token = politics_tab
+		window_name = "VN_screen_main_window"
+		visible = {
+		has_country_flag = VN_screen_open
+		}
+		triggers = {
+		dialogue_text_visible = {
+		NOT = { has_country_flag = dialogue_screen_closed }
+		}
+		Background_2_Element_visible = {
+		NOT = { has_country_flag = dialogue_screen_closed }
+		}
+		name_visible = {
+		NOT = { has_country_flag = dialogue_screen_closed }
+			}
+		next_slide_visible = {
+		has_variable = story_line
+		NOT = {
+		has_country_flag = dialogue_screen_closed
+		has_country_flag = story_end
+		has_country_flag = SCENE_HAS_OPTIONS
+		has_country_flag = SCENE_HAS_ONE_OPTION
+			}
+		}
+		next_slide_2_visible = {
+		has_variable = story_line
+		NOT = {
+		has_country_flag = dialogue_screen_closed
+		has_country_flag = story_end
+		has_country_flag = SCENE_HAS_OPTIONS
+		has_country_flag = SCENE_HAS_ONE_OPTION
+				}
+			}
+		dialogue_option_1_visible = {
+		has_variable = story_line
+		NOT = {
+		has_country_flag = dialogue_screen_closed
+			}
+		has_country_flag = SCENE_HAS_OPTIONS
+		}
+		dialogue_option_2_visible = {
+		has_variable = story_line
+		NOT = {
+		has_country_flag = dialogue_screen_closed
+				}
+		OR = {
+		has_country_flag = SCENE_HAS_OPTIONS
+		has_country_flag = SCENE_HAS_ONE_OPTION
+				}
+			}
+		dialogue_option_1_text_visible = {
+		has_variable = story_line
+		NOT = {
+		has_country_flag = dialogue_screen_closed
+			}
+		has_country_flag = SCENE_HAS_OPTIONS
+		}
+		dialogue_option_2_text_visible = {
+		has_variable = story_line
+		NOT = {
+		has_country_flag = dialogue_screen_closed
+				}
+		OR = {
+		has_country_flag = SCENE_HAS_OPTIONS
+		has_country_flag = SCENE_HAS_ONE_OPTION
+				}
+			}
+		return_to_menu_button_visible = {
+		NOT = {
+		has_country_flag = dialogue_screen_closed
+				}
+		has_country_flag = story_end
+		}
+		VN_girl_2_visible = {
+		2 = { has_variable = character_id }
+		NOT = { has_country_flag = SECOND_CHARACTER_FADE }
+			}
+		VN_girl_visible = {
+		1 = { has_variable = character_id }
+		NOT = { has_country_flag = FIRST_CHARACTER_FADE }
+			}
+		VN_special_item_on_screen_visible = {
+		has_country_flag = SPECIAL_PROP_ON_SCREEN
+			}
+		VN_cg_scene_visible = {
+		has_variable = cg_id
+			}
+		VN_special_component_visible = {
+		has_variable = scomp_id
+			}
+		}
+		effects = {
+			close_VN_button_click = {
+				clr_country_flag = VN_screen_open
+			}
+			on_and_off_dialogue_button_click = {
+				if = {
+					limit = { has_country_flag = dialogue_screen_closed }
+					clr_country_flag = dialogue_screen_closed
+				}
+				else = {
+					set_country_flag = dialogue_screen_closed
+				}
+			}
+			rename_country_leader_open_click = {
+				if = {
+					limit = { NOT = { has_variable = rename_country_leader_open } }
+					clear_array = chars
+					clear_variable = current_char
+					set_variable = { rename_country_leader_open = 1 }
+					if = {
+						limit = { NOT = { has_variable = ROOT.rename_language} }
+						set_variable = { ROOT.rename_language = 1 }
+					}
+				}
+			}
+			next_slide_click = {
+				next_slide_effect = yes
+			}
+			next_slide_2_click = {
+				next_slide_effect = yes
+			}
+			dialogue_option_1_click = {
+				option_1_outcomes = yes
+			}
+			dialogue_option_2_click = {
+				option_2_outcomes = yes
+			}
+			return_to_menu_button_click = {
+				restart_to_menu = yes
+			}
+		}
+
+		properties = {
+			VN_girl = {
+			image = "[VN_LOAD_CHARACTER_1]"
+			x = FIRST_GIRL_POSITION
+			#250 center, 42 left, 480 right
+			y = 13
+			}
+			VN_girl_2 = {
+			image = "[VN_LOAD_CHARACTER_2]"
+			x = SECOND_GIRL_POSITION
+			#250 center, 42 left, 480 right
+			y = 13
+			}
+			VN_background = {
+			image = "[VN_LOAD_BACKGROUND]"
+			}
+			VN_special_item_on_screen = {
+			image = "[VN_SPECIAL_POPUP]"
+			x = ITEM_ON_SCREEN_X
+			y = 200
+			#50 for left side
+			}
+			VN_cg_scene = {
+			image = "[VN_CG_SCENE]"
+			}
+			VN_special_component = {
+			image = "[VN_SPECIAL_PART]"
+			x = COMPO_ON_SCREEN_X
+			y = COMPO_ON_SCREEN_Y #Usually 200
+			}
+		}
+	}
+}

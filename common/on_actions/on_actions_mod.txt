@@ -1,0 +1,21 @@
+on_actions = {
+	
+	
+	on_startup =  {
+
+		effect = {
+			IRQ = {	
+				country_event = {id = irq.1 days = 390}	
+			}
+		}
+
+		effect = {
+			PAL = {	
+				country_event = {id = pal.1 days = 75}	
+			}
+		}
+		
+	}
+	
+	
+}

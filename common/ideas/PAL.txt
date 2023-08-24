@@ -1,0 +1,59 @@
+ideas = {
+	
+	country = {
+	
+		PAL_jews = {
+			name = PAL_jews_name
+
+			removal_cost = -1
+
+			picture = PAL_zionist_influence_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = -0.1
+			}
+		}
+
+		PAL_mao = {
+			name = PAL_mao_name
+
+			removal_cost = -1
+
+			picture = PAL_maoist_insurgency_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				war_support_factor = -0.1
+				compliance_gain = -0.050
+			}
+		}
+
+		PAL_finest = {
+			name = PAL_finest_name
+
+			removal_cost = -1
+
+			picture = PAL_italias_finest_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.25
+				army_defence_factor = 0.2
+				army_attack_factor = 0.1
+				army_org_factor = 0.1
+			}
+		}
+	}
+}

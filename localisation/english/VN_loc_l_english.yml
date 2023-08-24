@@ -1,0 +1,240 @@
+﻿l_english:
+
+SENTENCE_1:0 "Hello [875.GetName]!"
+SENTENCE_2:0 "[875.GetName]! What brings you here?"
+SENTENCE_3:0 "Shouldn't you be playing your map game, [875.GetName]?"
+SENTENCE_4:0 "What do you want?"
+SENTENCE_5:0 "Hm?..."
+SENTENCE_6:0 "Good morning, [875.GetName]!"
+SENTENCE_7:0 "Don't you have better things to do?"
+SENTENCE_8:0 "I hope you are not American."
+SENTENCE_9:0 "[875.GetName], I was just thinking about you!"
+SENTENCE_10:0 "I hope you brought pizza!"
+SENTENCE_11:0 "Go play Thousand Week Reich."
+
+SENTENCE_12:0 "What?"
+SENTENCE_13:0 "State your business before anyone gets hurt."
+SENTENCE_14:0 "Ew."
+SENTENCE_15:0 "So, when are you going to die?"
+SENTENCE_16:0 "Ackkk!-a monster!-...Oh, it's just a neckbeard."
+SENTENCE_17:0 "Go away."
+SENTENCE_18:0 "..."
+SENTENCE_19:0 "You disgust me."
+SENTENCE_20:0 "Oh great, you are here too."
+SENTENCE_21:0 "Suicide by two bullets into the back of the head is scary, isn't it?"
+
+
+SENTENCE_22:0 "What did you say about me, bitch?\n§R-1 Romance Value§!"
+SENTENCE_23:0 "Watch your mouth, degenerate.\n§R-1 Romance Value§!"
+SENTENCE_24:0 "Hey, do the world a favour, kill yourself.\n§R-1 Romance Value§!"
+SENTENCE_25:0 "Aw, you are pathetic aren't you?\n§R-1 Romance Value§!"
+
+NEXT_SLIDE:0 "Progress the story..."
+
+SENTENCE:0 "[SENTENCE_SCRIPT]"
+CLOSE_DIALOGUE_BOX:0 "Open/Close Dialogue Box or Options"
+
+SENTENCE_1_1:0 "Hey, [875.GetName]..."
+SENTENCE_1_2:0 "What?" #MC
+SENTENCE_1_3:0 "I have been thinking about WMDs quite a lot."
+SENTENCE_1_4:0 "Like, where did they go? George Bush said I have them!"
+SENTENCE_1_5:0 "Why are you like this? What is wrong with you?" #MC
+SENTENCE_1_6:0 "Hey I am just a sceptic, I watch AdamSomething okay!"
+SENTENCE_1_7:0 "Actually, [875.GetName], are you a Liberal?"
+
+SENTENCE_1_8:0 "Really? Ewwww..."
+SENTENCE_1_9:0 "[875.GetName], you are cringe, kill yourself with a shotgun!\n§R-1 Romance Value§!"
+
+SENTENCE_1_10:0 "Ohohoho...I see!"
+SENTENCE_1_11:0 "I have always knew that you are not cringe, [875.GetName]"
+SENTENCE_1_12:0 "I hope that you are a political extremist and on a government watchlist"
+SENTENCE_1_13:0 "Share your autism with me, [875.GetName].\n§G+1 Romance Value§!"
+
+
+DIALOGUE_OPTION_1_TEXT:0 "I am a liberal, yea."
+DIALOGUE_OPTION_2_TEXT:0 "No, I am literally playing HOI4."
+
+DIALOGUE_OPTION_3_1_TEXT:0 "Uhhh...what the fuck was that?"
+DIALOGUE_OPTION_3_2_TEXT:0 "[875.GetName], I just appeared here all of a sudden."
+
+DIALOGUE_OPTION_11_1_TEXT:0 "Of course not!"
+DIALOGUE_OPTION_11_2_TEXT:0 "You are a war criminal."
+
+DIALOGUE_OPTION_12_1_TEXT:0 "Its not a bad game!"
+DIALOGUE_OPTION_12_2_TEXT:0 "I hate it."
+
+DIALOGUE_OPTION_13_1_TEXT:0 "Of course not!"
+DIALOGUE_OPTION_13_2_TEXT:0 "Yeah, you are."
+
+
+SENTENCE_2_1:0 "Hey, I found this quirky cat with no ears outside my house"
+SENTENCE_2POINT5:0 "It just kept dancing, so I decided to take him in!"
+SENTENCE_2_2:0 "..." #Wawa
+SENTENCE_2_3:0 "Is he fine?" #MC
+SENTENCE_2_4:0 "I am sure he is! Maybe he's just hungry or something...hah"
+SENTENCE_2_5:0 "..." #Wawa
+
+SENTENCE_3_1:0 "..."
+SENTENCE_3_2:0 "§g*You wake up to the stench of sweat and piss, this is without a doubt the basement of a competitive HOI4 player. How did you end up here?*§!"
+SENTENCE_3_3:0 "Pssst...over here kid." #Mystery man
+SENTENCE_3_4:0 "§g*You turn to look at the laundry pile at the corner of the basement, a mysterious figure climbs out of the sea of mess to greet you*§!" #Mystry man appear
+SENTENCE_3_5:0 "What are you doing here man, you are compromising my mission here!" #Mystery man
+SENTENCE_3_6:0 "Oh right, you are probably braindead, well we don't have much time, so listen carefully"
+SENTENCE_3_7:0 "On top right side of this screen, you will see these two buttons, the one on the left is the §Rrenaming button§!, you use it to rename yourself." #Popup 2
+SENTENCE_3_8:0 "And for the right one, it's the §Cclosing dialogue box button§!, you use it to turn off the dialogue box and enter into a "cinematic mode"." #Popup 2
+SENTENCE_3_9:0 "Now, you need to help m-" #Popup box disappear
+SENTENCE_3_9POINT5:0 "§g*The door to the basement is slammed open, you can hear a girl screaming, running down the stairs*§!"
+SENTENCE_3_10:0 "SOMEONE SUS IS HERE!!!!!!" #Woodcuck speaker
+SENTENCE_3_11:0 "Oh crap, you are on your own bud!" #Mystery man slides to left, Mystery man speak
+SENTENCE_3_12:0 "§g*The mysterious figure rushes away and dives into the laundry pile, disappearing*§!" #Mystery man disappears
+SENTENCE_3_13:0 "IMPOSTER! I WILL EJECT YOUR FAMILY!-" #Woodcuck appear, right side of the screen, woodcuck speaker
+SENTENCE_3_14:0 "Wait a minute..." #Player option, only one, woodcuck now center screen
+SENTENCE_3_15:0 "Who the fuck are you?" #Player option, only one, change pose
+SENTENCE_3_16:0 "How did...you know what, I don't care anymore" #Woodcuck speaking
+SENTENCE_3_17:0 "§g*She sighs and turns towards you, aggression faded*§!"
+SENTENCE_3_18:0 "Right, [875.GetName], my name is Ag-..uhm, I mean §OSaddam§!, and I have not had any human contact for ages"
+SENTENCE_3_19:0 "1936 Iraq is boring as hell, so I am stuck here playing COH2 and making extremist comments on different Discord servers" #Smug
+SENTENCE_3_20:0 "Like, I don't even speak Iraqi...Iraqi? Arab? I don't know...I barely speak English"
+SENTENCE_3_21:0 "Anyway, guess we can keep each other company for now, it's not like you have much of a choice to begin with"
+SENTENCE_3_22:0 "Welcome to the club, [875.GetName]" #Tutorial plot end
+
+SENTENCE_4_1:0 "Holy shit!" #Shock
+SENTENCE_4_2:0 "You did it!" #Grateful pose
+SENTENCE_4_3:0 "Cope and seethe, Khomeini!" #Smug
+SENTENCE_4_4:0 "Thank you so much, [875.GetName]! I will never forget about this~"
+SENTENCE_4_5:0 "Let's drink (non-alcoholic beverages), to the destruction of Iran!\n§G+2 Romance Value§!" #Iran quest end
+
+#havnet code all of these
+
+SENTENCE_5_1:0 "You did what?" #Surprised
+SENTENCE_5_2:0 "I mean, I guess this is as close as we will get to Ba'athism in this era..." #Thonk
+SENTENCE_5_3:0 "Hey, at least you ain't playing "democratic Iraq", whatever that is."
+SENTENCE_5_4:0 "I will drink to that, I guess...\n§G+1 Romance Value§!" #Change ideology quest end
+
+SENTENCE_10_1:0 "You know, come to think of it..." #Casual story 1
+SENTENCE_10_2:0 "I can't really remember how I ended up here."
+SENTENCE_10_3:0 "All I remember is being inside a kangaroo court..." #CG scene 2
+SENTENCE_10_4:0 "...Before whiting out, and then ending up in thise damp basement."
+SENTENCE_10_5:0 "Hmmm..." #CG Scene end
+SENTENCE_10_6:0 "Hopefully I can get all that figured out, eventually." #End of casual story 1
+
+SENTENCE_11_1:0 "Hey, [875.GetName]." #Listening story 1
+SENTENCE_11_2:0 "Sometimes, people call me a war criminal because of the things I have done..."
+SENTENCE_11_3:0 "Do you think I am a war criminal?" #2 Options
+
+SENTENCE_11_4:0 "I am not...?"
+SENTENCE_11_5:0 "I guess I am not worthy of the honour of being a war criminal then..."
+SENTENCE_11_6:0 "Wait wha-" #MC
+SENTENCE_11_7:0 "Just leave me for a bit, [875.GetName], I need time to think." #FIN
+
+SENTENCE_11_8:0 "Really?"
+SENTENCE_11_9:0  "Being a war criminal kicks ass! It's probably the most honourable title you can give to a ruthless dictator~"
+SENTENCE_11_10:0 "Now I can be one with the greats, Hitler, Stalin, Bush...both of them!"
+SENTENCE_11_11:0 "Thank you, [875.GetName], I will become a better war criminal just for you!\n§G+1 Romance Value§!" #FIN
+
+SENTENCE_12_1:0 "Hey, [875.GetName]!" #Listening Story 2
+SENTENCE_12_2:0 "What do you think of Victoria 3?"
+
+SENTENCE_12_3:0 "You like that shit game?"
+SENTENCE_12_4:0 "What, do you want to micro factories and be bored to death?"
+SENTENCE_12_5:0 "You are cringe, [875.GetName], you are cringe.\n§R-1 Romance Value§!" #FIN
+
+SENTENCE_12_6:0 "Same!"
+SENTENCE_12_4:0 "War isn't even the main problem, the UI is shit, the economy is shit, everything is shit!"
+SENTENCE_12_5:0 "You know what, [875.GetName], Let's play Victoria 2 instead of this shit game!\n§G+1 Romance Value§!" #FIN
+
+SENTENCE_13_1:0 "Hey, [875.GetName]" #Listening Story 3
+SENTENCE_13_2:0 "Do you think I am fat?"
+
+SENTENCE_13_3:0 "Well, good to know that you aren't blind!"
+SENTENCE_13_4:0 "Anyway, let's get some ice cream from...uh...my mini fridge or something!\n§G+1 Romance Value§!" #FIN
+
+SENTENCE_13_5:0 "No I am not!"
+SENTENCE_13_6:0 "Am I? No definitely not..."
+SENTENCE_13_7:0 "Am I though?"
+SENTENCE_13_8:0 "Agggh, fuck you!\n§R-1 Romance Value§!" #FIN
+
+SENTENCE_14_1:0 "Did you know, after George Bush overthrew me- I mean Saddam Hussein, the Americans privatized most of Iraqi industry?" #Listening Story 4
+SENTENCE_14_2:0 "So much for WMDs, Americans just wanted to turn Iraq into a fucking free market neoliberal state!"
+SENTENCE_14_3:0 "Freedom is only freedom of market, any other "fundamental values" are just lips service, don't fall for the folly of neoliberalism, [875.GetName]" #FIN
+
+SENTENCE_15_1:0 "I started this mod somewhere between the last 2 years." #Special Demo Apology Story
+SENTENCE_15_2:0 "It was just a joke that became too complicated for it's own good."
+SENTENCE_15_3:0 "The mod is terribly optimised but it shows what is technically possible for now."
+SENTENCE_15_4:0 "If there's enough interest in this very very short demo, I might consider optimising the mod and add more content to it."
+SENTENCE_15_5:0 "Anyhow, thank you for playing! Come check out my work over in Thousand Week Reich, [875.GetName]!\n§R(Note: There's nothing more to this demo you silly twats)§!" #FIN
+
+VIN_HOITAKER:0 "HOITaker"
+
+menu_text_2:0 "§RTHIS IS A SINGLEPLAYER MOD!§!\n§0Welcome to the HOITaker - "Visual Novel" menu screen!§!\n\nClick the decisions within this decision category to begin your waifu hunting journey!"
+
+SADDAM:0 "§OSaddam Chan§!"
+SADDAM_DESC:0 "§OSaddam Chan§!"
+MC:0 "[875.GetName]"
+WAWA:0 "Wawa, the War Criminal Cat"
+MYSTERY_MAN:0 "§g??????§!"
+GEORGE_BUSH_TNO:0 "§RGeorge TNO Bush§!"
+MYSTERY_TWO:0 "§O??????§!"
+
+HATRED:0 "§RHostile§!"
+DISLIKE:0 "§tOpposed§!"
+NO_FEELING:0 "§YNeutral§!"
+CORDIAL:0 "§7Cordial§!"
+FRIENDLY:0 "§GFriendly§!"
+INTERESTED:0 "§LInterested§!"
+IN_SPHERE:0 "§0In Relationship§!"
+
+TALKER:0 "[WHOS_TALKING]"
+
+VN_CHARACTER_LOADER:0 "[VN_LOAD_SADDAM]"
+
+OPEN_THE_PORTAL_TO_HELL:0 "You fucking degenerate..."
+
+DIVORCE_PAPERS:0 "Divorce Papers"
+
+VIN_woodcuck_heart_momento:0 "Saddam Visual Novel Menu"
+
+menu_text:0 "§0Welcome to the Saddam Visual Novel menu screen!§!\n\nClick the §RHeart§! button to access the main component of this mod!\nYou can access different options, objectives within this screen!\n\n§YLore§!\nSaddam Hussein Abd al-Majid al-Tikriti was an Iraqi politician who served as the fifth president of Iraq from 16 July 1979 until 9 April 2003."
+
+VN_screen_open:0 "§GVisual novel screen opened!§!"
+VN_first_objective:0 "Conquer Iran"
+special_plot_going:0 "§RStory in progress!§!"
+VN_girl_2_character_name:0 "[CHARACTER_2_NAME]"
+VN_girl_1_character_name:0 "[CHARACTER_1_NAME]"
+VN_girl_1_character_desc:0 "[CHARACTER_1_DESC]"
+ITEM_DESCRIPTION:0 "[ITEM_DESCRIPTION]"
+
+RETURN_TO_MENU:0 "§CEnd of Storyline - Return to Hub Stage§!"
+
+VN_ask_about_life:0 "Casual Conversation"
+VN_romance:0 "Romance"
+VN_insult:0 "Insult"
+VN_listen_to_saddam:0 "Listen"
+VN_ask_about_mod:0 "Ask About This Garbage"
+
+#character_id, 1-1 is Saddam, 2-1 is Wawa cat, 2-2 TNO man, 2-3 George Bush
+#character_speaking = 1 - Saddam
+#character_speaking = 2 - Maincharacter
+#character_speaking = 3 - Wawa
+#character_speaking = 4 - Mystery man
+#character_speaking = 5 - George Bush
+#character_speaking = 6 - Mystery Two
+
+#saddam_pose = 1 - Scared
+#saddam_pose = 2 - Angry
+#saddam_pose = 3 - Smug/Cheery
+#saddam_pose = 4 - Normal Positive
+#saddam_pose = 5 - Don't Care
+#saddam_pose = 6 - Speaking
+#saddam_pose = 7 - Disgust
+#saddam_pose = 8 - Shocked
+#saddam_pose = 9 - Thinking
+#saddam_pose = 10 - Sus
+#saddam_pose = 11 - Leading
+#saddam_pose = 12 - Realised you were you after leading
+#saddam_pose = 13 - Point at you
+#saddam_pose = 14 - Point at you ver 2
+
+#Default girl position is 250
+
+THIS_DOES_NOTHING_SO_FAR:0 "This decision does nothing so far."

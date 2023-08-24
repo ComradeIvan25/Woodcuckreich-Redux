@@ -209,6 +209,46 @@ spriteTypes = {
 		name = "GFX_focus_FRA_crusade_against_bolsheviks"
 		texturefile = "gfx/interface/goals/focus_FRA_crusade_against_bolsheviks.png"
 	}
+	SpriteType = {
+		name = "GFX_focus_FRA_expedition_buerou"
+		texturefile = "gfx/interface/goals/focus_FRA_expedition_buerou.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_gaulic_spirit"
+		texturefile = "gfx/interface/goals/focus_FRA_gaulic_spirit.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_lmao"
+		texturefile = "gfx/interface/goals/focus_FRA_lmao.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_agartha"
+		texturefile = "gfx/interface/goals/focus_FRA_agartha.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_hyperborea"
+		texturefile = "gfx/interface/goals/focus_FRA_hyperborea.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_ark"
+		texturefile = "gfx/interface/goals/focus_FRA_ark.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_into_37_realms"
+		texturefile = "gfx/interface/goals/focus_FRA_into_37_realms.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_atlantis"
+		texturefile = "gfx/interface/goals/focus_FRA_atlantis.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_division_4"
+		texturefile = "gfx/interface/goals/focus_FRA_division_4.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_focus_focus_FRA_shambala1"
+		texturefile = "gfx/interface/goals/focus_FRA_shambala1.png"
+	}
 
 
         ###GER###

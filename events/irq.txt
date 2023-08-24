@@ -1,0 +1,30 @@
+add_namespace = irq
+
+#war#
+country_event = {
+	id = irq.1
+	title = irq.1.t
+	desc = irq.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = irq.1.a	
+		news_event = { id = wnews.18 days = 1 }
+            IRQ = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = SAU
+		    }	
+            }
+	}
+}
+
+
+
+
+
+
+

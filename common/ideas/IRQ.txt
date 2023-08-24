@@ -1,0 +1,58 @@
+ideas = {
+	
+	country = {
+	
+		IRQ_vtuber = {
+			name = IRQ_vtuber_name
+
+			removal_cost = -1
+
+			picture = IRQ_woodcucktuber_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.15
+				war_support_factor = 0.2
+			        production_speed_arms_factory_factor = 0.1
+			}
+		}
+
+		IRQ_dream = {
+			name = IRQ_dream_name
+
+			removal_cost = -1
+
+			picture = IRQ_dream_of_baath_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.1
+				political_power_gain = 0.08
+				compliance_gain = 0.035
+			}
+		}
+
+		IRQ_rg = {
+			name = IRQ_rg_name
+
+			removal_cost = -1
+
+			picture = IRQ_repvblican_gvard_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = 0.1
+				conscription_factor = 0.4
+			}
+		}
+	}
+}

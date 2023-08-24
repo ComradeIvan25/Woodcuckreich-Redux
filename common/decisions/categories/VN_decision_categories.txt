@@ -1,0 +1,19 @@
+
+
+#LEGACY
+VIN_woodcuck_heart_momento = {
+	
+	icon = eng_move_to_secure_the_dominions
+
+	allowed = {
+		always = yes
+	}
+
+	visible = {
+	is_ai = no
+	tag = IRQ
+	}
+
+	scripted_gui = VN_SCREEN_open_button
+	visible_when_empty = yes
+}

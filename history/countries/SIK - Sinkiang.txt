@@ -109,6 +109,8 @@ if = {
 	}
 }
 
+add_ideas = SIK_corn
+
 set_politics = {
 	ruling_party = communism
 	last_election = "1936.1.1"

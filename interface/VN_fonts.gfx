@@ -1,0 +1,12 @@
+
+bitmapfonts = {
+	### NORMAL
+
+	#Small debug font
+
+	bitmapfont = {
+		name = "hoi_26mbs"
+		path = "gfx/fonts/hoi_26mbs"
+		color = 0xffffffff
+	}
+}

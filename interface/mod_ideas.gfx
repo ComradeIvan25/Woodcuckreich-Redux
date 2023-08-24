@@ -6,6 +6,34 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/ITA_woodcock.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_IRQ_woodcucktuber_icon"
+		texturefile = "gfx/interface/ideas/IRQ_woodcucktuber.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_dream_of_baath_icon"
+		texturefile = "gfx/interface/ideas/IRQ_dream_of_baath.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_repvblican_gvard_icon"
+		texturefile = "gfx/interface/ideas/IRQ_repvblican_gvard.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MOR_under_a_cross_icon"
+		texturefile = "gfx/interface/ideas/MOR_under_a_cross.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_lord_of_war_icon"
+		texturefile = "gfx/interface/ideas/FRA_lord_of_war.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GXC_socialism_icon"
+		texturefile = "gfx/interface/ideas/GXC_socialism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SIK_staying_young_icon"
+		texturefile = "gfx/interface/ideas/SIK_staying_young.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_TUR_heirs_of_ataturk_icon"
 		texturefile = "gfx/interface/ideas/TUR_heirs_of_ataturk.dds"
 	}
@@ -176,5 +204,34 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_SPR_spanish_socialism_icon"
 		texturefile = "gfx/interface/ideas/SPR_spanish_socialism.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SIK_khrushchevshchina_icon"
+		texturefile = "gfx/interface/ideas/SIK_khrushchevshchina.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SIK_house_icon"
+		texturefile = "gfx/interface/ideas/SIK_house.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PRC_split_icon"
+		texturefile = "gfx/interface/ideas/PRC_split.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PRC_red_guards_icon"
+		texturefile = "gfx/interface/ideas/PRC_red_guards.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PAL_italias_finest_icon"
+		texturefile = "gfx/interface/ideas/PAL_italias_finest.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PAL_maoist_insurgency_icon"
+		texturefile = "gfx/interface/ideas/PAL_maoist_insurgency.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PAL_zionist_influence_icon"
+		texturefile = "gfx/interface/ideas/PAL_zionist_influence.dds"
 	}
 }

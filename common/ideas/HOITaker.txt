@@ -1,0 +1,24 @@
+ideas = {
+
+	country = {
+
+		BRA_A_Young_Democracy = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea BRA_A_Young_Democracy"}
+		
+			picture = BRA_A_Young_Democracy
+            allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+             
+			
+			modifier = {
+			}
+		}
+		
+	}
+}

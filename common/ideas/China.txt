@@ -76,5 +76,113 @@ ideas = {
 			}
 		}
 
+		PRC_split = {
+			name = PRC_split_name
+
+			removal_cost = -1
+
+			picture = PRC_split_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = -0.15
+				war_support_factor = 0.2
+			}
+		}
+
+		PRC_red_gvards = {
+			name = PRC_red_gvards_name
+
+			removal_cost = -1
+
+			picture = PRC_red_guards_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.05
+				army_defence_factor = 0.05
+				army_attack_factor = 0.1
+			}
+		}
+
+		SIK_corn = {
+			name = SIK_corn_name
+
+			removal_cost = -1
+
+			picture = SIK_khrushchevshchina_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.1
+			}
+		}
+
+		SHX_house = {
+			name = SHX_house_name
+
+			removal_cost = -1
+
+			picture = SIK_house_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.15
+				production_factory_efficiency_gain_factor = 0.07
+			        production_speed_industrial_complex_factor = 0.1
+
+			}
+		}
+
+		SHX_elder_jiang = {
+			name = SHX_elder_jiang_name
+
+			removal_cost = -1
+
+			picture = SIK_staying_young_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.25
+				war_support_factor = 0.1
+				army_attack_factor = 0.05
+			}
+		}
+
+		GXC_socialism = {
+			name = GXC_socialism_name
+
+			removal_cost = -1
+
+			picture = GXC_socialism_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.2
+				war_support_factor = 0.1
+			        production_speed_industrial_complex_factor = 0.2
+			}
+		}
+
 	}
 }

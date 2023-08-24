@@ -142,6 +142,9 @@ focus_tree = {
                                     ideology = essoteric_liberalism
                                     popularity = -0.2
                                 }
+			FRA = {
+				country_event = { id = fra.9 }
+			}
 		}
 	}
 
@@ -249,7 +252,7 @@ focus_tree = {
 		completion_reward = {
 			add_manpower = -1500
 			add_stability = 0.1
-			add_war_support = 0.05
+			add_war_support = 0.1
 		}
 	}
 
@@ -260,6 +263,7 @@ focus_tree = {
 		y = 5
 
 		prerequisite = {focus = FRA_france_rises}
+		availible = {has_country_flag = FRA_army}
 		mutually_exclusive = { }
 		relative_position_id = FRA_dawn
 		
@@ -273,6 +277,10 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+				swap_ideas = {
+					remove_idea = FRA_new_army_2
+					add_idea = FRA_new_army_3
+				}
 		}
 	}
 
@@ -296,6 +304,10 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+				swap_ideas = {
+					remove_idea = FRA_new_army_3
+					add_idea = FRA_new_army_4
+				}
 		}
 	}
 
@@ -350,6 +362,7 @@ focus_tree = {
 					remove_idea = FRA_new_army_1
 					add_idea = FRA_new_army_2
 				}
+                set_country_flag = FRA_army
 		}
 	}
 
@@ -376,6 +389,8 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
                               add_ideas = FRA_leader
+                              set_country_flag = FRA_expansion
+                              set_country_flag = FRA_gcw
 		}
 	}
 
@@ -388,6 +403,7 @@ focus_tree = {
 		y = 0
 
 		prerequisite = {}
+		availible = {has_country_flag = FRA_gcw}
 		mutually_exclusive = { }
 		
 		cost = 1
@@ -424,6 +440,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+		set_country_flag = FRA_intervention		
             FRA = {
 		    declare_war_on = {
 		    type = annex_everything
@@ -452,7 +469,7 @@ focus_tree = {
 		y = 1
 
 		prerequisite = {focus = FRA_gcw}
-		mutually_exclusive = {focus = FRA_worthy}
+		mutually_exclusive = {focus = FRA_direct}
 		
 		cost = 3
 		ai_will_do = {
@@ -497,7 +514,10 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-                  add_ideas = FRA_gcw_spoils
+			add_timed_idea = {
+ 			    idea = FRA_gcw_spoils
+			    days = 250
+			}
 		}
 	}
 
@@ -551,9 +571,207 @@ focus_tree = {
 		y = 0
 
 		prerequisite = {}
+		availible = {has_country_flag = FRA_expansion}
 		mutually_exclusive = { }
 
 		cost = 1
+		ai_will_do = {
+		factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+
+	focus = {
+		id = FRA_expeditions
+		icon = GFX_focus_FRA_expedition_buerou
+		x = 23
+		y = 1
+
+		prerequisite = {focus = FRA_foreign}
+		mutually_exclusive = { }
+
+		cost = 2
+		ai_will_do = {
+		factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+
+	focus = {
+		id = FRA_4
+		icon = GFX_focus_FRA_division_4
+		x = 23
+		y = 2
+
+		prerequisite = {focus = FRA_expeditions}
+		mutually_exclusive = { }
+
+		cost = 2
+		ai_will_do = {
+		factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+
+	focus = {
+		id = FRA_arc
+		icon = GFX_focus_FRA_ark
+		x = 23
+		y = 3
+
+		prerequisite = {focus = FRA_4}
+		mutually_exclusive = { }
+
+		cost = 5
+		ai_will_do = {
+		factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+
+	focus = {
+		id = FRA_agartha
+		icon = GFX_focus_FRA_agartha
+		x = 25
+		y = 3
+
+		prerequisite = {focus = FRA_4}
+		mutually_exclusive = { }
+
+		cost = 5
+		ai_will_do = {
+		factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+
+	focus = {
+		id = FRA_37
+		icon = GFX_focus_FRA_into_37_realms
+		x = 21
+		y = 3
+
+		prerequisite = {focus = FRA_4}
+		mutually_exclusive = { }
+
+		cost = 5
+		ai_will_do = {
+		factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+
+	focus = {
+		id = FRA_atlantis
+		icon = GFX_focus_FRA_atlantis
+		x = 22
+		y = 4
+
+		prerequisite = {focus = FRA_37}
+		prerequisite = {focus = FRA_agartha}
+		prerequisite = {focus = FRA_arc}
+		mutually_exclusive = { }
+
+		cost = 5
+		ai_will_do = {
+		factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+
+	focus = {
+		id = FRA_shalabma
+		icon = GFX_focus_focus_focus_FRA_shambala1
+		x = 24
+		y = 4
+
+		prerequisite = {focus = FRA_37}
+		prerequisite = {focus = FRA_agartha}
+		prerequisite = {focus = FRA_arc}
+		mutually_exclusive = { }
+
+		cost = 5
+		ai_will_do = {
+		factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+                                add_political_power = 25
+
+		}
+	}
+
+	focus = {
+		id = FRA_hyperborea
+		icon = GFX_focus_FRA_hyperborea
+		x = 23
+		y = 5
+
+		prerequisite = {focus = FRA_atlantis}
+		prerequisite = {focus = FRA_shalabma}
+		mutually_exclusive = { }
+
+		cost = 10
 		ai_will_do = {
 		factor = 1
 		}
@@ -577,7 +795,7 @@ focus_tree = {
         prerequisite = {focus = FRA_foreign}
         mutually_exclusive = {}
 
-        cost = 5
+        cost = 2
         ai_will_do = {
             factor = 1
         }
@@ -587,6 +805,54 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
+				FRA = {
+					create_faction = "Le Nouvel Ordre"
+				}
+        }
+    }
+
+    focus = {
+        id = FRA_spirit
+        icon = GFX_focus_FRA_gaulic_spirit
+        x = 27
+        y = 2
+
+        prerequisite = {focus = FRA_strategy}
+        mutually_exclusive = {}
+
+        cost = 3
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+        }
+    }
+
+    focus = {
+        id = FRA_guns
+        icon = GFX_focus_FRA_lmao
+        x = 29
+        y = 2
+
+        prerequisite = {focus = FRA_strategy}
+        mutually_exclusive = {}
+
+        cost = 3
+        ai_will_do = {
+            factor = 1
+        }
+
+        bypass = {
+        }
+        cancel_if_invalid = yes
+        continue_if_invalid = no
+        completion_reward = {
+                  add_ideas = FRA_arms
         }
     }
 
@@ -609,17 +875,9 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
-            give_military_access = PSY
-        PSY = {
-            add_equipment_to_stockpile = {
-                type = infantry_equipment
-                amount = 500
-            }
-            add_equipment_to_stockpile = {
-                type = support_equipment
-                amount = 170
-            }
-            }
+		FRA = { 
+		add_to_faction = MOL
+		}
         }
     }
 
@@ -630,6 +888,7 @@ focus_tree = {
         y = 3
 
         prerequisite = {focus = FRA_lysenko}
+        prerequisite = {focus = FRA_spirit}
         mutually_exclusive = {}
 
         cost = 3
@@ -642,7 +901,19 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
-                  add_ideas = FRA_gcw_spoils
+				add_state_core = 32
+				add_state_core = 21
+				add_state_core = 851
+				add_state_core = 735
+				add_state_core = 158
+				add_state_core = 28
+				add_state_core = 42
+				add_state_core = 34
+				add_state_core = 6
+				add_state_core = 35
+				add_state_core = 36
+				add_state_core = 165
+				add_state_core = 7
         }
     }
 
@@ -655,7 +926,7 @@ focus_tree = {
         prerequisite = {focus = FRA_tno}
         mutually_exclusive = {}
 
-        cost = 3
+        cost = 5
         ai_will_do = {
             factor = 1
         }
@@ -682,12 +953,13 @@ focus_tree = {
         prerequisite = {focus = FRA_tno}
         mutually_exclusive = {}
 
-        cost = 3
+        cost = 5
         ai_will_do = {
             factor = 1
         }
 
         bypass = {
+        has_country_flag = FRA_intervention
         }
         cancel_if_invalid = yes
         continue_if_invalid = no
@@ -729,7 +1001,7 @@ focus_tree = {
         prerequisite = {focus = FRA_teutons}
         mutually_exclusive = {}
 
-        cost = 3
+        cost = 5
         ai_will_do = {
             factor = 1
         }
@@ -758,7 +1030,7 @@ focus_tree = {
         prerequisite = {focus = FRA_teutons}
         mutually_exclusive = {}
 
-        cost = 3
+        cost = 5
         ai_will_do = {
             factor = 1
         }
@@ -787,7 +1059,7 @@ focus_tree = {
         prerequisite = {focus = FRA_teutons}
         mutually_exclusive = {}
 
-        cost = 3
+        cost = 5
         ai_will_do = {
             factor = 1
         }

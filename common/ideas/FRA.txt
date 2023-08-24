@@ -138,6 +138,48 @@ ideas = {
 			}
 		}
 
+		FRA_new_army_3 = {
+			name = FRA_new_army_name
+
+			removal_cost = -1
+
+			picture = FRA_new_army_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+		                research_speed_factor = 0.15
+				war_support_factor = 0.15
+				army_defence_factor = 0.1
+				army_attack_factor = 0.15
+				army_org_factor = 0.1
+				conscription_factor = 0.25
+			}
+		}
+
+		FRA_new_army_4 = {
+			name = FRA_new_army_name
+
+			removal_cost = -1
+
+			picture = FRA_new_army_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+		                research_speed_factor = 0.15
+				war_support_factor = 0.15
+				army_defence_factor = 0.15
+				army_attack_factor = 0.2
+				army_org_factor = -0.1
+				conscription_factor = 0.25
+			}
+		}
+
 		FRA_leader = {
 			name = FRA_leader_name
 
@@ -172,6 +214,24 @@ ideas = {
 				production_factory_efficiency_gain_factor = 0.1
 			        production_speed_industrial_complex_factor = 0.1
 			        production_speed_arms_factory_factor = 0.1
+			}
+		}
+
+		FRA_arms = {
+			name = FRA_arms_name
+
+			removal_cost = -1
+
+			picture = FRA_lord_of_war_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.15
+			        production_speed_industrial_complex_factor = 0.1
+			        production_speed_arms_factory_factor = 0.2
 			}
 		}
 

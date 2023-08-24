@@ -1,0 +1,124 @@
+add_namespace = pal
+
+#war#
+country_event = {
+	id = pal.1
+	title = pal.1.t
+	desc = pal.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.1.a	
+		news_event = { id = wnews.20 days = 1 }
+            TUR = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PAL
+		    }	
+            }
+
+          ITA = {end_puppet = PAL}
+          PAL = {leave_faction = yes}
+
+            		if = {
+	            		limit = { 
+		            		554 = { controller = PAL }
+		            		553 = { controller = PAL }
+	            		}
+		            		PAL = {
+		            		country_event = { id = pal.3 days = 20 }
+		            		}
+            		 }
+
+           		if = {
+	            		limit = { 
+		            		554 = { controller = TUR }
+		            		553 = { controller = TUR }
+	            		}
+		            		PAL = {
+		            		country_event = { id = pal.4 days = 20 }
+		            		}
+            		 }
+
+	}
+}
+
+#jews#
+country_event = {
+	id = pal.2
+	title = pal.2.t
+	desc = pal.2.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.2.a	
+		news_event = { id = wnews.19 days = 1 }
+		ISR = {
+           			 annex_country = {
+           			 target = PAL
+           			 transfer_troops = yes
+           			 }
+		}
+
+	}
+}
+
+#peace#
+country_event = {
+	id = pal.3
+	title = pal.3.t
+	desc = pal.3.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.3.a	
+		news_event = { id = wnews.22 days = 1 }
+		TUR = {
+		 white_peace = PAL
+		}
+		PAL = {
+		country_event = { id = pal.2 days = 20 }
+		}
+		554 = { set_demilitarized_zone = yes }
+		553 = { set_demilitarized_zone = yes }
+
+	}
+}
+
+#peace2#
+country_event = {
+	id = pal.4
+	title = pal.4.t
+	desc = pal.4.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.4.a	
+		news_event = { id = wnews.21 days = 1 }
+		PAL = {
+		 white_peace = TUR
+		}
+		PAL = {
+		country_event = { id = pal.2 days = 20 }
+		}
+	}
+}
+
+
+
+
+
+
+

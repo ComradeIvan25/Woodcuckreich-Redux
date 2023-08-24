@@ -1,0 +1,196 @@
+spriteTypes = {	
+	
+	spriteType = {
+		name = "GFX_Saddam_Pose_1"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_1.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_2"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_2.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_3"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_3.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_4"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_4.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_5"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_5.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_5"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_5.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_6"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_6.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_7"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_7.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_8"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_8.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_9"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_9.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_10"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_10.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_11"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_11.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_12"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_12.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_13"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_13.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Saddam_Pose_14"
+		texturefile = "gfx/vn_insanity/Saddam_Pose_14.dds"
+		legacy_lazy_load = no
+	}
+
+
+	spriteType = {
+		name = "GFX_Wawa_Pose_1"
+		texturefile = "gfx/vn_insanity/Wawa_Pose_1.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Wawa_Pose_2"
+		texturefile = "gfx/vn_insanity/Wawa_Pose_2.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_Wawa_Pose_3"
+		texturefile = "gfx/vn_insanity/Wawa_Pose_3.dds"
+		legacy_lazy_load = no
+	}
+
+
+	spriteType = {
+		name = "GFX_mystery_man_pose_1"
+		texturefile = "gfx/vn_insanity/mystery_man_pose_1.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_tno_man_pose_1"
+		texturefile = "gfx/vn_insanity/tno_man_pose_1.dds"
+		legacy_lazy_load = no
+	}
+
+
+	spriteType = {
+		name = "GFX_vn_bg_1"
+		texturefile = "gfx/vn_insanity/vn_bg_1.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_vn_bg_2"
+		texturefile = "gfx/vn_insanity/vn_bg_2.dds"
+		legacy_lazy_load = no
+	}
+
+
+	spriteType = {
+		name = "GFX_special_popup_1"
+		texturefile = "gfx/vn_insanity/special_popup_1.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_special_popup_2"
+		texturefile = "gfx/vn_insanity/special_popup_2.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_menu_picture"
+		texturefile = "gfx/vn_insanity/menu_picture.dds"
+		legacy_lazy_load = no
+	}
+
+
+	spriteType = {
+		name = "GFX_heart_button"
+		texturefile = "gfx/vn_insanity/heart_button.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_dialogue_box_trollage"
+		texturefile = "gfx/vn_insanity/dialogue_box_trollage.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_next_slide_effect"
+		texturefile = "gfx/vn_insanity/next_slide_effect.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_next_slide_effect_2"
+		texturefile = "gfx/vn_insanity/next_slide_effect_2.dds"
+		legacy_lazy_load = no
+	}
+
+	frameAnimatedSpriteType = {
+        name = "GFX_arrows_animation"
+        texturefile = "gfx/vn_insanity/arrows_animation.dds"
+        noOfFrames = 20
+        
+        animation_rate_fps = 15
+        looping = yes
+        play_on_show = yes
+        pause_on_loop = 0.0
+        loadType = "INGAME"
+
+    }
+
+    spriteType = {
+        name = "GFX_cg_scene_1"
+        texturefile = "gfx/vn_insanity/cg_scene_1.dds"
+    }
+}

@@ -37,13 +37,28 @@ country_event = {
 	id = ita.1
 	title = ita.1.t
 	desc = ita.1.d
-	picture = GFX_report_event_001
+	picture = GFX_report_event_desk
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = ita.1.a	
+	}
+}
+
+#desk#
+country_event = {
+	id = ita.8
+	title = ita.8.t
+	desc = ita.8.d
+	picture = GFX_report_event_desk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.8.a	
 	}
 }
 

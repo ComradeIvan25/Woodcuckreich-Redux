@@ -67,6 +67,36 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.18
+	title = wnews.18.t
+	desc = wnews.18.d
+	picture = GFX_news_iraq
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.18.a
+	}
+}
+
+news_event = {
+	id = wnews.19
+	title = wnews.19.t
+	desc = wnews.19.d
+	picture = GFX_news_jews_vgh
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.19.a
+	}
+}
+
+news_event = {
 	id = wnews.3
 	title = wnews.3.t
 	desc = wnews.3.d
@@ -203,21 +233,6 @@ news_event = {
 }
 
 news_event = {
-	id = wnews.17
-	title = wnews.17.t
-	desc = wnews.17.d
-	picture = GFX_news_q_cat
-
-	major = yes
-
-	is_triggered_only = yes
-
-	option ={
-		name = wnews.17.a
-	}
-}
-
-news_event = {
 	id = wnews.5
 	title = wnews.5.t
 	desc = wnews.5.d
@@ -324,3 +339,70 @@ news_event = {
 	}
 }
 
+news_event = {
+	id = wnews.17
+	title = wnews.17.t
+	desc = wnews.17.d
+	picture = GFX_news_arab_jew_war
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        set_global_flag = Super_Event_Visible
+        set_global_flag = arab_jew_war
+	play_song = "super_arab"
+		}
+	}
+
+	option ={
+		name = wnews.17.a
+	}
+}
+
+news_event = {
+	id = wnews.20
+	title = wnews.20.t
+	desc = wnews.20.d
+	picture = GFX_news_turk_invasion
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.20.a
+	}
+}
+
+news_event = {
+	id = wnews.21
+	title = wnews.21.t
+	desc = wnews.21.d
+	picture = GFX_news_turk_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.21.a
+	}
+}
+
+news_event = {
+	id = wnews.22
+	title = wnews.22.t
+	desc = wnews.22.d
+	picture = GFX_news_turk_l
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.22.a
+	}
+}

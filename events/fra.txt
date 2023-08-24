@@ -136,3 +136,17 @@ country_event = {
 		name = fra.8.a
 	}
 }
+
+#himmler trial#
+country_event = {
+	id = fra.9
+	title = fra.9.t
+	desc = fra.9.d
+	picture = GFX_report_event_himmler
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.9.a
+	}
+}

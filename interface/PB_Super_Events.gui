@@ -33,6 +33,12 @@ guiTypes = {
 		}
 
 		iconType = {
+			name ="Super_Event_Image_Arab_Jew_War"
+			spriteType = "GFX_SPEVNT_Arab_Jew_War"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
 			name ="Super_Event_Image_Great_Jewish_War"
 			spriteType = "GFX_SPEVNT_Great_Jewish_War"
 			position = { x = 35 y = 0 }

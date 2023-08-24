@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_rename_country_leader_button"
+		textureFile = "gfx/vn_insanity/rename_country_leader_button.dds"
+	}
+}

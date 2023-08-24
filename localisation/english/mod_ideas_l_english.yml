@@ -27,6 +27,38 @@
  CHI_generalisimo_name:0 "Generalisimo's Finest Hour"
  CHI_generalisimo_name_desc:0 ""
 
+ FRA_new_army_name:0 "New French Army"
+ FRA_new_army_name_desc:0 ""
+
+ PAL_finest_name:0 "Italia's Finest"
+ PAL_finest_name_desc:0 ""
+ PAL_jews_name:0 "Zionist Influence"
+ PAL_jews_name_desc:0 ""
+ PAL_mao_name:0 "Palestinian Maoist Resistance"
+ PAL_mao_name_desc:0 ""
+
+ GXC_socialism_name:0 "Socialism with Xi's Characteristics"
+ GXC_socialism_name_desc:0 ""
+
+ PRC_red_gvards_name:0 "The Red Gvards"
+ PRC_red_gvards_name_desc:0 ""
+ PRC_split_name:0 "The Sino-Soviet Split"
+ PRC_split_name_desc:0 ""
+
+ SIK_corn_name:0 "Khrushchevshchina"
+ SIK_corn_name_desc:0 ""
+ SHX_house_name:0 "The House Always Wins"
+ SHX_house_name_desc:0 ""
+ SHX_elder_jiang_name:0 "Stay Young, Stay Simple"
+ SHX_elder_jiang_name_desc:0 ""
+
+ IRQ_vtuber_name:0 "Glory to You, Flag of the Arab World"
+ IRQ_vtuber_name_desc:0 ""
+ IRQ_dream_name:0 "An Arab Dream"
+ IRQ_dream_name_desc:0 ""
+ IRQ_rg_name:0 "The Repvblican Gvard"
+ IRQ_rg_name_desc:0 ""
+
  SPR_spanish_socialism_name:0 "Spanish Way to Socialism"
  SPR_spanish_socialism_name_desc:0 "The world socialist movement has been, for the past century, under a heavy guide from New Jeruaslem and the Judeo-Bolshevik clique. Perhaps the most well known counter force to that, except Maoist larpers in China, has been Spain.\n\nBorn as a dissident group within the Falangist movement, PSOE has for its entire existance called for a more radical form of socialism. That being the so called Spanish National Socialism. A form of Marxist-Leninist government lead by the Spaniards and for the Spaniards, which would kill every reactionary national minority. The movment's founders were a Spanish general Francisco Franco and a revolutionary Jose Diaz. Even though they have been dead for the long time, their spirit lives on! "
  SPR_martial_law_name:0 "Martial Law"
@@ -43,6 +75,8 @@
 
  MOR_nazbol_name:0 "Unorthodox Synthesys"
  MOR_nazbol_name_desc:0 ""
+ MOR_cross_name:0 "Under a Hooked Cross"
+ MOR_cross_name_desc:0 ""
 
  SOV_terror_name:0 "The Red Terror"
  SOV_terror_name_desc:0 "So zased. Kill the enemies of the revolution and reactionary children."
@@ -122,5 +156,8 @@
 
  FRA_gcw_name:0 "German War Spoils"
  FRA_gcw_name_desc:0 ""
+
+ FRA_arms_name:0 "Lords of War"
+ FRA_arms_name_desc:0 ""
 
 "§R§!"

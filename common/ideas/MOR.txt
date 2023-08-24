@@ -16,7 +16,24 @@ ideas = {
 			modifier = {
 				stability_factor = 0.1
 				war_support_factor = 0.15
-				army_defence_factor = 0.1
+				army_attack_factor = 0.05
+			}
+		}
+
+		MOR_cross = {
+			name = MOR_cross_name
+
+			removal_cost = -1
+
+			picture = MOR_under_a_cross_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.1
+				war_support_factor = 0.1
 			}
 		}
 	}

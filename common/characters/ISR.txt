@@ -15,4 +15,28 @@ characters = {
 		}
 	}
 
+	PAL_silvio = {
+		name = "Silvio Berlusconi"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAL/berlusconi.png"
+			}
+		}
+		field_marshal={
+			traits={ trait_cautious politically_connected defensive_doctrine }
+			skill=3
+			attack_skill=2
+			defense_skill=4
+			planning_skill=3
+			logistics_skill=4
+			legacy_id=-1
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 }

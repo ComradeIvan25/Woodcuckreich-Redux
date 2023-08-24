@@ -1,0 +1,12 @@
+on_actions = {
+
+	on_startup = {
+		effect = {
+		every_country = {
+		set_variable = { FIRST_GIRL_POSITION = 250 }
+		set_variable = { bg_id = 1 }
+		set_variable = { ITEM_ON_SCREEN_X = 50}
+			}
+		}
+	}
+}

@@ -1,0 +1,218 @@
+guiTypes = {
+#Juicy part
+	containerWindowType = {
+		name = "VN_INFO_SCREEN_open_button_window"
+		size = { width = 510 height = 300 }
+		position = { x = 90 y = 0 }
+		orientation = upper_left
+		iconType = {
+		name = "random_menu_picture"
+		spriteType  = "GFX_menu_picture"
+		position = { x = 0 y = 0 }
+		}
+		instantTextboxType = {
+			name = "menu_text"
+			position = { x = 245 y = 0 }
+			textureFile = ""
+			font = "hoi_18mbs"
+			borderSize = {x = 0 y = 0}
+			text = "menu_text"
+			maxWidth = 250
+			maxHeight = 300
+			format = center
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "politicsview_VN_button"
+			spriteType = "GFX_heart_button"
+			position = { x = 250 y = 250 }
+			shortcut = "ctrl+1"
+			clicksound = click_scroll
+			pdx_tooltip = "OPEN_THE_PORTAL_TO_HELL"
+		}
+	}
+
+	containerWindowType = {
+		name = "VN_INFO_SCREEN_open_button_window"
+		size = { width = 510 height = 300 }
+		position = { x = 90 y = 0 }
+		orientation = upper_left
+		iconType = {
+		name = "random_menu_picture_2"
+		spriteType  = "GFX_menu_picture"
+		position = { x = 0 y = 0 }
+		}
+		instantTextboxType = {
+			name = "menu_text_2"
+			position = { x = 245 y = 0 }
+			textureFile = ""
+			font = "hoi_18mbs"
+			borderSize = {x = 0 y = 0}
+			text = "menu_text_2"
+			maxWidth = 250
+			maxHeight = 300
+			format = center
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "VN_screen_main_window"
+        position = { x = 20 y = 100 }
+        size = { width = 900 height=600 }
+		show_animation_type = accelerated
+		hide_animation_type = decelerated
+		animation_time = 300
+		show_sound = menu_open_window
+		moveable = yes
+		clipping = no
+		margin = { top = 14 bottom = 13}
+        background = {
+            name = "Background"
+            quadTextureSprite ="GFX_tiled_bg"
+        }
+        iconType = {
+			name = "VN_background"
+			position = { x = 13 y = -1 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "VN_girl"
+			scale = 0.745
+			pdx_tooltip = "VN_girl_1_character_desc"
+			position = { x = 0 y = 0 }
+		}
+		iconType = {
+			name = "VN_girl_2"
+			scale = 0.745
+			pdx_tooltip = "VN_girl_2_character_name"
+			position = { x = 0 y = 0 }
+		}
+		iconType = {
+			name = "VN_cg_scene"
+			position = { x = 13 y = -1 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "VN_special_item_on_screen"
+			pdx_tooltip = "ITEM_DESCRIPTION"
+			position = { x = 0 y = 0 }
+		}
+
+		buttonType = {
+			name = "close_VN_button"
+			position = { x = 850 y = 4 }
+			quadTextureSprite = "GFX_closebutton"
+			pdx_tooltip = "CLOSE"
+			clicksound = click_close
+			shortcut = "ESCAPE"
+		}
+		buttonType = {
+			name = "on_and_off_dialogue_button"
+			position = { x = 810 y = 4 }
+			quadTextureSprite = "GFX_deploy_line_button"
+			pdx_tooltip = "CLOSE_DIALOGUE_BOX"
+			clicksound = click_close
+		}
+		buttonType = {
+			name = "rename_country_leader_open"
+			position = { x = 765 y = 4 }
+			quadTextureSprite = "GFX_rename_country_leader_button"
+			pdx_tooltip = "RENAME_COUNTRY_LEADER_OPEN_TT"
+		}
+
+		buttonType = {
+			name = "dialogue_option_1"
+			position = { x = 255 y = 320 }
+			quadTextureSprite = "GFX_button_261x34_2"
+			pdx_tooltip = "GET_TOOLTIP_GENERATOR_1"
+			scale = 1.4
+		}
+		instantTextboxType = {
+			name = "dialogue_option_1_text"
+			position = { x = 256 y = 322 }
+			textureFile = ""
+			font = "hoi_18mbs"
+			borderSize = {x = 0 y = 0}
+			text = "[GET_OPTION_1_TEXT]"
+			maxWidth = 360
+			maxHeight = 45
+			format = center
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "dialogue_option_2"
+			position = { x = 255 y = 370 }
+			quadTextureSprite = "GFX_button_261x34_2"
+			pdx_tooltip = "GET_TOOLTIP_GENERATOR_2"
+			scale = 1.4
+		}
+		instantTextboxType = {
+			name = "dialogue_option_2_text"
+			position = { x = 256 y = 373 }
+			textureFile = ""
+			font = "hoi_18mbs"
+			borderSize = {x = 0 y = 0}
+			text = "[GET_OPTION_2_TEXT]"
+			maxWidth = 360
+			maxHeight = 45
+			format = center
+			alwaystransparent = yes
+		}
+
+		containerWindowType = {
+		name = "VN_dialogue_screen_main"
+        position = { x = 13 y = 410 }
+        size = { width = 870 height=150 }
+        iconType = {
+            name = "Background_2_Element"
+            quadTextureSprite ="GFX_dialogue_box_trollage"
+        }
+        buttonType = {
+			name = "next_slide_2"
+			spriteType  ="GFX_next_slide_effect"
+			position = { x = 790 y = 12 }
+			pdx_tooltip = "NEXT_SLIDE"
+			scale = 0.85
+		}
+		buttonType = {
+			name = "return_to_menu_button"
+			spriteType  ="GFX_next_slide_effect_2"
+			position = { x = 790 y = 12 }
+			pdx_tooltip = "RETURN_TO_MENU"
+			scale = 0.85
+		}
+        instantTextboxType = {
+			name = "name"
+			position = { x = 16 y = 9 }
+			textureFile = ""
+			font = "hoi_30header"
+			borderSize = {x = 0 y = 0}
+			text = TALKER
+			maxWidth = 850
+			maxHeight = 20
+			format = left
+			alwaystransparent = yes
+			}
+		instantTextboxType = {
+			name = "dialogue_text"
+			position = { x = 16 y = 33 }
+			textureFile = ""
+			font = "hoi_26mbs"
+			borderSize = {x = 0 y = 0}
+			text = SENTENCE
+			maxWidth = 855
+			maxHeight = 700
+			format = left
+			alwaystransparent = yes
+			}
+		buttonType = {
+			name = "next_slide"
+			spriteType  ="GFX_arrows_animation"
+			position = { x = 780 y = -13 }
+			scale = 0.3
+			pdx_tooltip = "NEXT_SLIDE"
+			}
+        }
+	}
+}

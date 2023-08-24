@@ -1,0 +1,554 @@
+reset_the_vn = {
+clear_variable = scene_id
+clear_variable = saddam_pose
+clear_variable = story_line
+every_state = {
+limit = { has_variable = scene_id }
+clear_variable = scene_id
+clear_variable = second_character_pose
+	}
+clr_country_flag = story_end
+set_variable = { FIRST_GIRL_POSITION = 250 }
+set_variable = { bg_id = 1 }
+clear_variable = SECOND_GIRL_POSITION
+2 = { clear_variable = character_id }
+clr_country_flag = SPECIAL_PROP_ON_SCREEN
+clear_variable = prop_id
+set_variable = { ITEM_ON_SCREEN_X = 50}
+clear_variable = cg_id
+}
+
+restart_to_menu = {
+	reset_the_vn = yes
+	1 = { set_variable = { character_id = 1 } }
+	random_list = {
+	10 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 12 }
+	set_variable = { saddam_pose = 2 }
+	}
+	else = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 1 }
+	set_variable = { saddam_pose = 3 }
+		}
+	}
+	10 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 13 }
+	set_variable = { saddam_pose = 2 }
+	}
+	else = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 3 }
+	set_variable = { saddam_pose = 2 }
+		}
+	}
+	10 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 14 }
+	set_variable = { saddam_pose = 7 }
+	}
+	else = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 2 }
+	set_variable = { saddam_pose = 4 }
+		}
+	}
+	10 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 15 }
+	set_variable = { saddam_pose = 9 }
+	}
+	else = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 4 }
+	set_variable = { saddam_pose = 6 }
+		}
+	}
+	10 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 16 }
+	set_variable = { saddam_pose = 8 }
+	}
+	else = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 5 }
+	set_variable = { saddam_pose = 9 }
+		}
+	}
+	10 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 17 }
+	set_variable = { saddam_pose = 5 }
+	}
+	else = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 6 }
+	set_variable = { saddam_pose = 3 }
+		}
+	}
+	10 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 18 }
+	set_variable = { saddam_pose = 9 }
+	}
+	else = {
+	1 = { set_variable = { character_id = 1 } }
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 7 }
+	set_variable = { saddam_pose = 6 }
+		}
+	}
+	10 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 19 }
+	set_variable = { saddam_pose = 7 }
+	}
+	else = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 8 }
+	set_variable = { saddam_pose = 9 }
+		}
+	}
+	10 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 20 }
+	set_variable = { saddam_pose = 7 }
+	}
+	else = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 9 }
+	set_variable = { saddam_pose = 6 }
+		}
+	}
+	9 = {
+	if = {
+	limit = {
+	1 = {
+	check_variable = {
+    var = ROMANCE_VARIABLE
+    value = -2
+    compare = less_than
+			}
+		} 
+	}
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 21 }
+	set_variable = { saddam_pose = 1 }
+	}
+	else = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 10 }
+	set_variable = { saddam_pose = 3 }
+		}
+	}
+	1 = {
+	set_variable = { character_speaking = 1 }
+	set_variable = { scene_id = 11 }
+	set_variable = { saddam_pose = 3 }
+		}
+	}
+}
+
+next_slide_effect = {
+var:story_line = {
+	add_to_variable = {
+	var = scene_id
+	value = 1
+	}
+}
+
+if = {
+	limit = { check_variable = { story_line = 1 } } #The demo story line
+
+	if = {
+	limit = { 1 = { check_variable = { scene_id = 2 } } }
+	set_variable = { character_speaking = 2 }
+	}
+
+	else_if = {
+	limit = { 1 = { check_variable = { scene_id = 3 } } }
+	set_variable = { character_speaking = 1 }
+	set_variable = { saddam_pose = 9 }
+	}
+
+	else_if = {
+	limit = { 1 = { check_variable = { scene_id = 5 } } }
+	set_variable = { character_speaking = 2 }
+	}
+
+	else_if = {
+	limit = { 1 = { check_variable = { scene_id = 6 } } }
+	set_variable = { character_speaking = 1 }
+	set_variable = { saddam_pose = 6 }
+	}
+
+	else_if = {
+	limit = { 1 = { check_variable = { scene_id = 7 } } }
+	set_country_flag = SCENE_HAS_OPTIONS
+	set_variable = { saddam_pose = 9 }
+	}
+
+	else_if = {
+	limit = { 1 = { check_variable = { scene_id = 9 } } }
+	set_variable = { saddam_pose = 7 }
+	set_country_flag = story_end
+	set_country_flag = one_story_ended_note
+	clr_country_flag = special_plot_going
+	1 = {
+	add_to_variable = {
+    var = ROMANCE_VARIABLE
+    value = -1
+    		}
+		}
+	}
+
+	else_if = {
+	limit = { 1 = { check_variable = { scene_id = 13 } } }
+	set_country_flag = story_end
+	set_country_flag = one_story_ended_note
+	clr_country_flag = special_plot_going
+	1 = {
+	add_to_variable = {
+    var = ROMANCE_VARIABLE
+    value = 1
+    		}
+		}
+	}
+}
+
+
+else_if = {
+	limit = { check_variable = { story_line = 2 } } #The wawa story line
+	if = {
+	limit = { 2 = { check_variable = { scene_id = 2 } } }
+	set_variable = { cg_id = 1 }
+	set_country_flag = FIRST_CHARACTER_FADE
+	}
+	if = {
+	limit = { 2 = { check_variable = { scene_id = 3 } } }
+	clear_variable = cg_id
+	clr_country_flag = FIRST_CHARACTER_FADE
+	2 = { set_variable = { character_id = 1 } }
+	set_variable = { second_character_pose = 1}
+	set_variable = { character_speaking = 3 }
+	set_variable = { FIRST_GIRL_POSITION = 42 }
+	set_variable = { SECOND_GIRL_POSITION = 480 }
+	}
+
+	else_if = {
+	limit = { 2 = { check_variable = { scene_id = 4 } } }
+	set_variable = { character_speaking = 2 }
+	}
+
+	else_if = {
+	limit = { 2 = { check_variable = { scene_id = 5 } } }
+	set_variable = { character_speaking = 1 }
+	set_variable = { saddam_pose = 5 }
+	}
+
+	else_if = {
+	limit = { 2 = { check_variable = { scene_id = 6 } } }
+	set_variable = { character_speaking = 3 }
+	set_country_flag = story_end
+	set_country_flag = two_story_ended_note
+	clr_country_flag = special_plot_going
+		}
+	}
+
+else_if = {
+	limit = { check_variable = { story_line = 3 } } #The tutorial story line
+
+	if = {
+	limit = { 3 = { check_variable = { scene_id = 3 } } }
+	set_variable = { character_speaking = 4}
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 4 } } }
+	clear_variable = character_speaking
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 5 } } }
+	set_variable = { character_speaking = 4 }
+	set_variable = { second_character_pose = 1 }
+	2 = { set_variable = { character_id = 2 } }
+	set_variable = { SECOND_GIRL_POSITION = 250 }
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 7 } } }
+	set_variable = { prop_id = 2 }
+	set_country_flag = SPECIAL_PROP_ON_SCREEN
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 9 } } }
+	clear_variable = prop_id
+	clr_country_flag = SPECIAL_PROP_ON_SCREEN
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 9 } } }
+	clear_variable = prop_id
+	clr_country_flag = SPECIAL_PROP_ON_SCREEN
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 10 } } }
+	clear_variable = character_speaking
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 11 } } }
+	set_variable = { character_speaking = 6 }
+	set_variable = { SECOND_GIRL_POSITION = 60 }
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 12 } } }
+	set_variable = { character_speaking = 4 }
+	set_variable = { SECOND_GIRL_POSITION = 42 }
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 13 } } }
+	clear_variable = character_speaking
+	clear_variable = SECOND_GIRL_POSITION
+	clear_variable = second_character_pose
+	2 = { clear_variable = character_id }
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 14 } } }
+	set_variable = { character_speaking = 6 }
+	1 = {set_variable = { character_id = 1 } }
+	set_variable = { saddam_pose = 11 }
+	set_variable = { FIRST_GIRL_POSITION = 200 }
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 15 } } }
+	1 = {set_variable = { character_id = 1 } }
+	set_country_flag = SCENE_HAS_ONE_OPTION
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 18 } } }
+	clear_variable = character_speaking
+	set_variable = { saddam_pose = 13 }
+	set_variable = { FIRST_GIRL_POSITION = 250 }
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 19 } } }
+	set_variable = { character_speaking = 1 }
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 21 } } }
+	set_variable = { saddam_pose = 9 }
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 22 } } }
+	set_variable = { saddam_pose = 14 }
+		}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 23 } } }
+	set_variable = { saddam_pose = 6 }
+	set_country_flag = story_end
+	set_country_flag = tutorial_completed
+	clr_country_flag = special_plot_going
+		}
+	}
+
+
+else_if = {
+	limit = { check_variable = { story_line = 4 } } #Iran Conquered
+
+	if = {
+	limit = { 4 = { check_variable = { scene_id = 2 } } }
+	set_variable = { saddam_pose = 14 }
+		}
+	else_if = {
+	limit = { 4 = { check_variable = { scene_id = 3 } } }
+	set_variable = { saddam_pose = 11 }
+	set_variable = { FIRST_GIRL_POSITION = 200 }
+		}
+	else_if = {
+	limit = { 4 = { check_variable = { scene_id = 4 } } }
+	set_variable = { saddam_pose = 3 }
+	set_variable = { FIRST_GIRL_POSITION = 250 }
+		}
+	else_if = {
+	limit = { 4 = { check_variable = { scene_id = 5 } } }
+	1 = {
+	add_to_variable = {
+    var = ROMANCE_VARIABLE
+    value = 1
+    			}
+			}
+	set_country_flag = story_end
+	set_country_flag = tutorial_completed
+	clr_country_flag = special_plot_going
+		}
+	}
+
+else_if = {
+	limit = { check_variable = { story_line = 15 } } #Apology
+
+	if = {
+	limit = { 15 = { check_variable = { scene_id = 3 } } }
+	set_variable = { saddam_pose = 9 }
+		}
+	else_if = {
+	limit = { 15 = { check_variable = { scene_id = 4 } } }
+	set_variable = { saddam_pose = 10 }
+		}
+	else_if = {
+	limit = { 15 = { check_variable = { scene_id = 5 } } }
+	set_variable = { saddam_pose = 3 }
+	set_country_flag = story_end
+	set_country_flag = tutorial_completed
+	clr_country_flag = special_plot_going
+		}
+	}
+}
+
+
+
+option_1_outcomes = {
+if = {
+limit = { check_variable = { story_line = 1 } } #The demo story line
+	if = {
+	limit = { 1 = { check_variable = { scene_id = 7 } } }
+	set_variable = { saddam_pose = 8 }
+	var:story_line = {
+	set_variable = {
+	var = scene_id
+	value = 8
+			}
+		}
+	}
+}
+clr_country_flag = SCENE_HAS_OPTIONS
+}
+
+option_2_outcomes = {
+clr_country_flag = SCENE_HAS_OPTIONS
+clr_country_flag = SCENE_HAS_ONE_OPTION	
+if = {
+limit = { check_variable = { story_line = 1 } } #The demo story line
+	if = {
+	limit = { 1 = { check_variable = { scene_id = 7 } } }
+	set_variable = { saddam_pose = 10 }
+	var:story_line = {
+	set_variable = {
+	var = scene_id
+	value = 10
+			}
+		}
+	}
+}
+else_if = {
+limit = { check_variable = { story_line = 3 } } #Introduction story
+	if = {
+	limit = { 3 = { check_variable = { scene_id = 15 } } }
+	var:story_line = {
+	add_to_variable = {
+	var = scene_id
+	value = 1
+		}
+	}
+	set_country_flag = SCENE_HAS_ONE_OPTION
+	set_variable = { saddam_pose = 12 }
+	}
+	else_if = {
+	limit = { 3 = { check_variable = { scene_id = 16 } } }
+	var:story_line = {
+	add_to_variable = {
+	var = scene_id
+	value = 1
+				}
+			}
+		}
+	}
+}

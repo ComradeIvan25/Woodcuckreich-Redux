@@ -1,0 +1,225 @@
+VIN_woodcuck_heart_momento = {
+	VN_first_objective = {
+		icon = generic_decision
+
+		available = {
+		controls_state = 266
+		has_country_flag = VN_screen_open
+		NOT = { has_country_flag = special_plot_going }
+		}
+
+		cost = 0
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove VN_first_objective"
+			1 = { set_variable = { character_id = 1 } }
+			set_variable = { character_speaking = 1 }
+			set_variable = { story_line = 4 }
+			4 = { set_variable = { scene_id = 1 } }
+			set_variable = { saddam_pose = 8 }
+			set_country_flag = special_plot_going
+		}
+	}
+	VN_ask_about_life = {
+		icon = oppression
+		fire_only_once = yes
+		allowed = { tag = IRQ }
+
+		available = {
+		has_country_flag = VN_screen_open
+		NOT = { has_country_flag = special_plot_going }
+		}
+		cost = 0
+		ai_will_do = {
+			factor = 10
+		}
+		visible = {
+		NOT = {
+		AND = {
+		has_country_flag = two_story_ended_note
+
+				}
+			}
+		}
+		is_good = yes
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision VN_ask_about_life"
+			hidden_effect = {
+			random_list = {
+			50 = {
+			modifier = {
+			factor = 0
+			has_country_flag = two_story_ended_note
+			}
+			1 = { set_variable = { character_id = 1 } }
+			set_variable = { character_speaking = 1 }
+			set_variable = { story_line = 2 }
+			2 = { set_variable = { scene_id = 1 } }
+			set_variable = { saddam_pose = 6 }
+			set_country_flag = special_plot_going
+			}
+				}
+			}
+		}
+	}
+	VN_ask_about_mod = {
+		icon = oppression
+		fire_only_once = yes
+		allowed = { tag = IRQ }
+
+		available = {
+		has_country_flag = VN_screen_open
+		NOT = { has_country_flag = special_plot_going }
+		}
+		cost = 0
+		ai_will_do = {
+			factor = 10
+		}
+		visible = {
+		NOT = {
+		AND = {
+		has_country_flag = two_story_ended_note
+
+				}
+			}
+		}
+		is_good = yes
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision VN_ask_about_mod"
+			hidden_effect = {
+			1 = { set_variable = { character_id = 1 } }
+			set_variable = { character_speaking = 1 }
+			set_variable = { story_line = 15 }
+			15 = { set_variable = { scene_id = 1 } }
+			set_variable = { saddam_pose = 6 }
+			set_country_flag = special_plot_going
+			}
+		}
+	}
+	VN_romance = {
+		icon = oppression
+		fire_only_once = yes
+		allowed = { tag = IRQ }
+
+		available = {
+		has_country_flag = VN_screen_open
+		NOT = { has_country_flag = special_plot_going }
+		}
+		cost = 0
+		ai_will_do = {
+			factor = 10
+		}
+		visible = {
+		1 = {
+    	check_variable = { ROMANCE_VARIABLE > -4 }
+			}
+		}
+		is_good = yes
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision VN_romance"
+			custom_effect_tooltip = THIS_DOES_NOTHING_SO_FAR
+		}
+	}
+	VN_insult = {
+		icon = oppression
+		fire_only_once = yes
+		allowed = { tag = IRQ }
+
+		available = {
+		has_country_flag = VN_screen_open
+		NOT = { has_country_flag = special_plot_going }
+		}
+		cost = 0
+		ai_will_do = {
+			factor = 10
+		}
+		visible = {
+		}
+
+		is_good = no
+		fire_only_once = no
+		days_re_enable = 15
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision VN_insult"
+			hidden_effect = {
+			add_to_variable = {
+    		var = ROMANCE_VARIABLE
+    		value = -1
+    		}
+			random_list = {
+			25 = {
+			set_variable = { character_speaking = 1 }
+			set_variable = { scene_id = 22 }
+			set_variable = { saddam_pose = 2 }
+					}
+			25 = {
+			set_variable = { character_speaking = 1 }
+			set_variable = { scene_id = 23 }
+			set_variable = { saddam_pose = 2 }
+					}
+			25 = {
+			set_variable = { character_speaking = 1 }
+			set_variable = { scene_id = 24 }
+			set_variable = { saddam_pose = 13 }
+					}
+			25 = {
+			set_variable = { character_speaking = 1 }
+			set_variable = { scene_id = 25 }
+			set_variable = { saddam_pose = 7 }
+					}
+				}
+
+			}
+		}
+	}
+	VN_listen_to_saddam = {
+		icon = oppression
+		fire_only_once = yes
+		allowed = { tag = IRQ }
+
+		available = {
+		has_country_flag = VN_screen_open
+		NOT = { has_country_flag = special_plot_going }
+		}
+		cost = 0
+		ai_will_do = {
+			factor = 10
+		}
+		visible = {
+		NOT = {
+		AND = {
+		has_country_flag = one_story_ended_note
+				}
+			}
+		}
+		is_good = yes
+		fire_only_once = no
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision VN_listen_to_saddam"
+			hidden_effect = {
+			random_list = {
+			20 = {
+			modifier = {
+			factor = 0
+			has_country_flag = one_story_ended_note
+			}
+			1 = { set_variable = { character_id = 1 } }
+			set_variable = { character_speaking = 1 }
+			set_variable = { story_line = 1 }
+			1 = { set_variable = { scene_id = 1 } }
+			set_variable = { saddam_pose = 4 }
+			set_country_flag = special_plot_going
+			}
+				}
+			}
+		}
+	}
+}
