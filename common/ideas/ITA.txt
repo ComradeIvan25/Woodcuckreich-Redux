@@ -14,8 +14,40 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_factor = -0.02
-				stability_factor = 0.07
+				stability_factor = 0.1
+			}
+		}
+
+		ITA_conspiracy = {
+			name = ITA_conspiracy_name
+
+			removal_cost = -1
+
+			picture = ITA_conspiracy_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.2
+				stability_factor = -0.1
+			}
+		}
+
+		ITA_shellshocked = {
+			name = ITA_shellshocked_name
+
+			removal_cost = -1
+
+			picture = ITA_shellshocked_military_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				conscription_factor = -0.5
 			}
 		}
 
@@ -31,8 +63,13 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_factor = 0.07
-				war_support_factor = 0.05
+				political_power_gain = -0.05
+				war_support_factor = 0.2
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = 0.15
+				consumer_goods_factor = 0.15
+			        production_speed_industrial_complex_factor = -0.1
 			}
 		}
 
@@ -66,9 +103,8 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_factor = -0.05
-				war_support_factor = -0.1
-			        production_speed_industrial_complex_factor = 0.05
+				consumer_goods_factor = 0.25
+			        production_speed_industrial_complex_factor = -0.1
 			        production_speed_arms_factory_factor = -0.1
 			}
 		}
@@ -85,9 +121,26 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_factor = -0.1
-				war_support_factor = -0.05
-			        production_speed_industrial_complex_factor = 0.2
+				consumer_goods_factor = 0.15
+			        production_speed_industrial_complex_factor = -0.05
+			        production_speed_arms_factory_factor = 0.00
+			}
+		}
+
+		ITA_bordiga_2 = {
+			name = ITA_bordiga_name
+
+			removal_cost = -1
+
+			picture = ITA_economy_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				consumer_goods_factor = 0.2
+			        production_speed_industrial_complex_factor = 0.05
 			        production_speed_arms_factory_factor = -0.05
 			}
 		}

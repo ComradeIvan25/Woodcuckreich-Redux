@@ -6,6 +6,22 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/ITA_woodcock.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_PAL_increased_garrisons_icon"
+		texturefile = "gfx/interface/ideas/PAL_increased_garrisons.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_shellshocked_military_icon"
+		texturefile = "gfx/interface/ideas/ITA_shellshocked_military.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_conspiracy_icon"
+		texturefile = "gfx/interface/ideas/ITA_conspiracy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_regia_marina_icon"
+		texturefile = "gfx/interface/ideas/ITA_regia_marina.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_IRQ_woodcucktuber_icon"
 		texturefile = "gfx/interface/ideas/IRQ_woodcucktuber.dds"
 	}
@@ -47,7 +63,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_idea_ITA_masters_icon"
-		texturefile = "gfx/interface/ideas/ITA_masters.dds"
+		texturefile = "gfx/interface/ideas/ITA_overfunded.dds"
 	}
 	spriteType = {
 		name = "GFX_idea_ITA_woodbordiga_icon"

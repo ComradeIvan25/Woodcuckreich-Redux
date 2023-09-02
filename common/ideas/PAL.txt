@@ -55,5 +55,39 @@ ideas = {
 				army_org_factor = 0.1
 			}
 		}
+
+		PAL_reinforcements = {
+			name = PAL_reinforcements_name
+
+			removal_cost = -1
+
+			picture = PAL_increased_garrisons_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				conscription_factor = 0.3
+			}
+		}
+
+		ETH_reinforcements = {
+			name = PAL_reinforcements_name
+
+			removal_cost = -1
+
+			picture = PAL_increased_garrisons_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = 0.1
+				army_org_factor = 0.1
+				conscription_factor = 0.3
+			}
+		}
 	}
 }

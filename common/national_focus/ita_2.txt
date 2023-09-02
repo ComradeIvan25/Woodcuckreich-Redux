@@ -1,0 +1,109 @@
+﻿focus_tree = {
+	id = ita_2_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = ITA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = ITA_emergency
+		icon = GFX_focus_ITA_rome
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.1 }
+			}
+			add_political_power = 15
+		}
+	}
+	
+	focus = {
+		id = ITA_reserves
+		icon = GFX_focus_ITA_reality_check
+		x = 7
+		y = 1
+
+		prerequisite = {focus = ITA_emergency}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_air
+		icon = GFX_focus_ITA_reality_check
+		x = 9
+		y = 1
+
+		prerequisite = {focus = ITA_emergency}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_navy
+		icon = GFX_focus_ITA_reality_check
+		x = 11
+		y = 1
+
+		prerequisite = {focus = ITA_emergency}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+}

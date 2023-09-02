@@ -20,9 +20,6 @@ country_event = {
 		    }	
             }
 
-          ITA = {end_puppet = PAL}
-          PAL = {leave_faction = yes}
-
             		if = {
 	            		limit = { 
 		            		554 = { controller = PAL }
@@ -118,7 +115,28 @@ country_event = {
 
 
 
+#nigga#
+country_event = {
+	id = pal.5
+	title = pal.5.t
+	desc = pal.5.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.5.a	
 
+          ITA = {end_puppet = PAL}
+          PAL = {leave_faction = yes}
+
+          PAL = {
+		country_event = { id = pal.2 days = 1 }
+	  }
+
+	}
+}
 
 
 

@@ -3,8 +3,32 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_report_event_roma"
+		texturefile = "gfx/event_pictures/report_event_roma.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_ss1"
+		texturefile = "gfx/event_pictures/report_event_ss1.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_ss"
+		texturefile = "gfx/event_pictures/report_event_ss.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_turks_invde"
+		texturefile = "gfx/event_pictures/report_event_turks_invde.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_p2"
+		texturefile = "gfx/event_pictures/report_event_p2.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_speech"
 		texturefile = "gfx/event_pictures/report_event_speech.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_dvce"
+		texturefile = "gfx/event_pictures/report_event_dvce.dds"
 	}
 	spriteType = {
 		name = "GFX_report_event_desk"
@@ -73,6 +97,18 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_report_event_himmler"
 		texturefile = "gfx/event_pictures/report_event_himmler.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_ita_troops"
+		texturefile = "gfx/event_pictures/report_event_ita_troops.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_ita_planes"
+		texturefile = "gfx/event_pictures/report_event_ita_planes.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_paco"
+		texturefile = "gfx/event_pictures/report_event_paco.dds"
 	}
 
 
@@ -170,5 +206,13 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_CCW"
 		texturefile = "gfx/event_pictures/news_chinese_civil_war.dds"
+	}
+	spriteType = {
+		name = "GFX_news_blockade"
+		texturefile = "gfx/event_pictures/news_blockade.dds"
+	}
+	spriteType = {
+		name = "GFX_news_trade_war"
+		texturefile = "gfx/event_pictures/news_italo_german_trade_war.dds"
 	}
 }

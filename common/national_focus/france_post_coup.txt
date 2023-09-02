@@ -58,6 +58,9 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			add_manpower = 20000
+			FRA = {
+				country_event = { id = fra.10 }
+			}
 		}
 	}
 	focus = {
@@ -105,6 +108,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			FRA = {
+				country_event = { id = fra.11 }
+			}
                                 add_popularity = {
                                     ideology = essoteric_liberalism
                                     popularity = -0.1

@@ -32,18 +32,81 @@ country_event = {
 	}
 }
 
+#germanoids#
+country_event = {
+	id = ita.9
+	title = ita.9.t
+	desc = ita.9.d
+	picture = GFX_report_event_ja
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.9.a	
+	}
+}
+
+#turks invade#
+country_event = {
+	id = ita.12
+	title = ita.12.t
+	desc = ita.12.d
+	picture = GFX_report_event_turks_invde
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.12.a	
+	}
+}
+
 #italia#
 country_event = {
 	id = ita.1
 	title = ita.1.t
 	desc = ita.1.d
-	picture = GFX_report_event_desk
+	picture = GFX_report_event_roma
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = ita.1.a	
+	}
+}
+
+#spain#
+country_event = {
+	id = ita.11
+	title = ita.11.t
+	desc = ita.11.d
+	picture = GFX_report_event_paco
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.11.a	
+	}
+}
+
+#reports#
+country_event = {
+	id = ita.10
+	title = ita.10.t
+	desc = ita.10.d
+	picture = GFX_report_event_ita_troops
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.10.a	
+		PAL = {
+		country_event = { id = pal.5 days = 1 }
+		}
 	}
 }
 
@@ -67,7 +130,7 @@ country_event = {
 	id = ita.3
 	title = ita.3.t
 	desc = ita.3.d
-	picture = GFX_report_event_001
+	picture = GFX_report_event_dvce
 	
 	is_triggered_only = yes
 	

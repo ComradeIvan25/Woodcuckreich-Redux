@@ -1,0 +1,10 @@
+opinion_modifiers = {
+
+	ITA_blockade_opinion = {
+		value = -40
+	}
+	ITA_trade_war_opinion = {
+		value = -20
+	}
+	
+}

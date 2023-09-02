@@ -20,7 +20,7 @@
 		prerequisite = {}
 		mutually_exclusive = { }
 		
-		cost = 3
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
@@ -33,19 +33,18 @@
 			ITA = {
 				country_event = { id = ita.1 }
 			}
-			add_political_power = 5
+			add_political_power = 15
 		}
 	}
 	
 	focus = {
-		id = ITA_woodcock
-		icon = GFX_focus_ITA_hour
-		x = 0
+		id = ITA_reality_check
+		icon = GFX_focus_ITA_reality_check
+		x = 9
 		y = 1
 
 		prerequisite = {focus = ITA_roman}
 		mutually_exclusive = { }
-		relative_position_id = ITA_roman
 		
 		cost = 2
 		ai_will_do = {
@@ -57,21 +56,344 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			add_political_power = -25
+		}
+	}
+	
+	
+	focus = {
+		id = ITA_rivals
+		icon = GFX_focus_ITA_rivals
+		x = 9
+		y = 2
+
+		prerequisite = {focus = ITA_reality_check}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 15
+		}
+	}
+
+	focus = {
+		id = ITA_iberia
+		icon = GFX_focus_ITA_espana
+		x = 7
+		y = 3
+
+		prerequisite = {focus = ITA_rivals}
+		mutually_exclusive = { focus = ITA_retards }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.11 }
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_gibraltar
+		icon = GFX_focus_ITA_blockade
+		x = 7
+		y = 4
+
+		prerequisite = {focus = ITA_iberia}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
 			add_political_power = 20
+			add_opinion_modifier = {
+			target = SPR
+			modifier = ITA_blockade_opinion 
+			}
+			swap_ideas = {
+				remove_idea = ITA_bordiga
+				add_idea = ITA_bordiga_1 
+			}
+		news_event = { id = wnews.23 days = 1 }
+
+		}
+	}
+
+	focus = {
+		id = ITA_retards
+		icon = GFX_focus_ITA_teutons
+		x = 9
+		y = 3
+
+		prerequisite = {focus = ITA_rivals}
+		mutually_exclusive = { focus = ITA_iberia }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.9 }
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_euro
+		icon = GFX_focus_ITA_strangle_euro
+		x = 9
+		y = 4
+
+		prerequisite = {focus = ITA_retards}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_opinion_modifier = {
+			target = GER
+			modifier = ITA_trade_war_opinion 
+			}
+			swap_ideas = {
+				remove_idea = ITA_bordiga
+				add_idea = ITA_bordiga_2 
+			}
+		news_event = { id = wnews.24 days = 1 }
+		}
+	}
+
+	focus = {
+		id = ITA_kedi_empire
+		icon = GFX_focus_ITA_turkey
+		x = 11
+		y = 3
+
+		prerequisite = {focus = ITA_rivals}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = ITA_talks
+		icon = GFX_focus_ITA_talks_with_turks
+		x = 11
+		y = 4
+
+		prerequisite = {focus = ITA_kedi_empire}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+
+
+	focus = {
+		id = ITA_imperium_cracks
+		icon = GFX_focus_ITA_empire_cracks
+		x = 4
+		y = 2
+
+		prerequisite = {focus = ITA_reality_check}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = ITA_pride
+		icon = GFX_focus_ITA_nigger
+		x = 3
+		y = 3
+
+		prerequisite = {focus = ITA_imperium_cracks}
+		mutually_exclusive = {focus = ITA_levant}
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.7 }
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_money
+		icon = GFX_focus_ITA_funding_rodolfo
+		x = 3
+		y = 4
+
+		prerequisite = {focus = ITA_pride}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ETH = {add_ideas = ETH_reinforcements}
+		}
+	}
+
+	focus = {
+		id = ITA_levant
+		icon = GFX_focus_ITA_troubles_in_palestine
+		x = 5
+		y = 3
+
+		prerequisite = {focus = ITA_imperium_cracks}
+		mutually_exclusive = {focus = ITA_pride}
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = ITA_garrison
+		icon = GFX_focus_ITA_reinforce_garrisons
+		x = 5
+		y = 4
+
+		prerequisite = {focus = ITA_levant}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			PAL = {add_manpower = 2500}
+			PAL = {add_ideas = PAL_reinforcements}
 		}
 	}
 	
 	focus = {
-		id = ITA_bordiga
-		icon = GFX_focus_ITA_bordiga
-		x = 0
+		id = ITA_cabinet
+		icon = GFX_focus_ITA_si
+		x = 13
 		y = 2
 
-		prerequisite = {focus = ITA_woodcock}
+		prerequisite = {focus = ITA_reality_check}
 		mutually_exclusive = { }
-		relative_position_id = ITA_roman
 		
 		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+			add_stability = -0.02
+		}
+	}
+
+	focus = {
+		id = ITA_bordiga
+		icon = GFX_focus_ITA_bordiga
+		x = 13
+		y = 3
+
+		prerequisite = {focus = ITA_cabinet}
+		mutually_exclusive = { }
+		
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -86,16 +408,15 @@
 			}
 		}
 	}
-	
+
 	focus = {
-		id = ITA_administration
-		icon = GFX_focus_ITA_kill
-		x = -1
-		y = 3
+		id = ITA_jews
+		icon = GFX_focus_ITA_judeo_bolshevik
+		x = 13
+		y = 4
 
 		prerequisite = {focus = ITA_bordiga}
 		mutually_exclusive = { }
-		relative_position_id = ITA_roman
 		
 		cost = 3
 		ai_will_do = {
@@ -107,160 +428,38 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			ITA = {
+				country_event = { id = ita.3 }
+			}
 		}
 	}
-	
-	focus = {
-		id = ITA_reforms
-		icon = GFX_focus_ITA_dengism
-		x = 1
-		y = 3
 
-		prerequisite = {focus = ITA_bordiga}
+
+	focus = {
+		id = ITA_dominos
+		icon = GFX_focus_ITA_dominos
+		x = 9
+		y = 5
+
+		prerequisite = {focus = ITA_money focus = ITA_garrison}
+		prerequisite = {focus = ITA_gibraltar focus = ITA_euro}
+		prerequisite = {focus = ITA_talks}
+		prerequisite = {focus = ITA_jews}
 		mutually_exclusive = { }
-		relative_position_id = ITA_roman
 		
 		cost = 5
 		ai_will_do = {
-			factor = 10
+			factor = 1
 		}
-
+		
 		bypass = {
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-				swap_ideas = {
-					remove_idea = ITA_bordiga
-					add_idea = ITA_bordiga_1
-				}
-		}
-	}
-
-	focus = {
-        	id = ITA_pride
-        	icon = GFX_focus_ITA_nigger
-        	x = 0
-        	y = 4
-		prerequisite = {focus = ITA_reforms}
-		prerequisite = {focus = ITA_administration}
-		relative_position_id = ITA_roman
-               
-		cost = 3
-		ai_will_do = {
-			factor = 100
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
 			ITA = {
-				country_event = { id = ita.7 }
+				country_event = { id = ita.10 }
 			}
-		}
-	}
-
-	focus = {
-		id = ITA_speech
-		icon = GFX_focus_ITA_speak
-		x = 0
-		y = 5
-
-		prerequisite = {focus = ITA_pride}
-		mutually_exclusive = { }
-		relative_position_id = ITA_roman
-		
-		cost = 2
-		ai_will_do = {
-			factor = 100
-		}
-
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-			ITA = {
-				country_event = { id = ita.3 }
-			}			
-		}
-	}
-
-	focus = {
-		id = ITA_security
-		icon = GFX_focus_ITA_army
-		x = -1
-		y = 6
-
-		prerequisite = {focus = ITA_speech}
-		mutually_exclusive = { }
-		relative_position_id = ITA_roman
-		
-		cost = 3
-		ai_will_do = {
-			factor = 100
-		}
-
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-			add_stability = 0.05
-			
-		}
-	}
-
-	focus = {
-		id = ITA_agents
-		icon = GFX_focus_ITA_spies
-		x = 1
-		y = 6
-
-		prerequisite = {focus = ITA_speech}
-		mutually_exclusive = { }
-		relative_position_id = ITA_roman
-		
-		cost = 3
-		ai_will_do = {
-			factor = 100
-		}
-
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-			add_stability = 0.1
-			
-		}
-	}
-
-	focus = {
-		id = ITA_kill
-		icon = GFX_focus_ITA_speech
-		x = 0
-		y = 7
-
-		prerequisite = {focus = ITA_agents}
-		prerequisite = {focus = ITA_security}
-		mutually_exclusive = { }
-		relative_position_id = ITA_roman
-		
-		cost = 1
-		ai_will_do = {
-			factor = 100
-		}
-
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-			ITA = {
-				country_event = { id = ita.4 }
-			}
-			
 		}
 	}
 

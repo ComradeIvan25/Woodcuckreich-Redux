@@ -42,6 +42,66 @@ spriteTypes = {
 		name = "GFX_focus_ITA_nigger"
 		texturefile = "gfx/interface/goals/focus_ITA_pride.png"
 	}
+	SpriteType = {
+		name = "GFX_focus_ITA_rivals"
+		texturefile = "gfx/interface/goals/focus_ITA_rivals.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_teutons"
+		texturefile = "gfx/interface/goals/focus_ITA_teutons.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_talks_with_turks"
+		texturefile = "gfx/interface/goals/focus_ITA_talks_with_turks.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_reality_check"
+		texturefile = "gfx/interface/goals/focus_ITA_reality_check.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_strangle_euro"
+		texturefile = "gfx/interface/goals/focus_ITA_strangle_euro.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_reinforce_garrisons"
+		texturefile = "gfx/interface/goals/focus_ITA_reinforce_garrisons.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_espana"
+		texturefile = "gfx/interface/goals/focus_ITA_espana.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_dominos"
+		texturefile = "gfx/interface/goals/focus_ITA_dominos.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_funding_rodolfo"
+		texturefile = "gfx/interface/goals/focus_ITA_funding_rodolfo.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_judeo_bolshevik"
+		texturefile = "gfx/interface/goals/focus_ITA_judeo_bolshevik.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_blockade"
+		texturefile = "gfx/interface/goals/focus_ITA_blockade.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_troubles_in_palestine"
+		texturefile = "gfx/interface/goals/focus_ITA_troubles_in_palestine.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_turkey"
+		texturefile = "gfx/interface/goals/focus_ITA_turkey.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_si"
+		texturefile = "gfx/interface/goals/focus_ITA_si.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_empire_cracks"
+		texturefile = "gfx/interface/goals/focus_ITA_empire_cracks.png"
+	}		
 
         ###ITA CIVIL WAR##
 
