@@ -10,8 +10,8 @@ on_actions = {
 		}
 
 		effect = {
-			PAL = {	
-				country_event = {id = pal.5 days = 75}	
+			PRC = {	
+				country_event = {id = prc.5 days = 250}	
 			}
 		}
 		

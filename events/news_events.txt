@@ -8,7 +8,7 @@ news_event = {
 	id = wnews.1
 	title = wnews.1.t
 	desc = wnews.1.d
-	picture = GFX_news_event_gcw
+	picture = GFX_news_gcw
 
 	major = yes
 
@@ -24,6 +24,59 @@ news_event = {
 
 	option ={
 		name = wnews.1.a
+	}
+}
+
+news_event = {
+	id = wnews.26
+	title = wnews.26.t
+	desc = wnews.26.d
+	picture = GFX_news_american_war
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = american_war
+		play_song = "super_american_war"
+		}
+	}
+
+	option ={
+		name = wnews.26.a
+	}
+}
+
+news_event = {
+	id = wnews.27
+	title = wnews.27.t
+	desc = wnews.27.d
+	picture = GFX_news_american_crisis_2
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.27.a
+	}
+}
+
+news_event = {
+	id = wnews.28
+	title = wnews.28.t
+	desc = wnews.28.d
+	picture = GFX_news_american_crisis
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.28.a
 	}
 }
 
@@ -63,6 +116,21 @@ news_event = {
 
 	option ={
 		name = wnews.2.a
+	}
+}
+
+news_event = {
+	id = wnews.25
+	title = wnews.25.t
+	desc = wnews.25.d
+	picture = GFX_news_ita_protests
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.25.a
 	}
 }
 

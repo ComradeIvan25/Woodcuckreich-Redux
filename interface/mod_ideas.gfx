@@ -6,6 +6,38 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/ITA_woodcock.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_CSB_anti_yankeeism_icon"
+		texturefile = "gfx/interface/ideas/CSB_anti_yankeeism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_TEX_unpopular_icon"
+		texturefile = "gfx/interface/ideas/TEX_unpopular.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_TEX_unsung_icon"
+		texturefile = "gfx/interface/ideas/TEX_unsung.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_USA_remenant_icon"
+		texturefile = "gfx/interface/ideas/USA_remenant.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_USA_biden_rule_icon"
+		texturefile = "gfx/interface/ideas/USA_biden_rule.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CSB_american_vanguard_icon"
+		texturefile = "gfx/interface/ideas/CSB_american_vanguard.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WAS_american_socialism_icon"
+		texturefile = "gfx/interface/ideas/WAS_american_socialism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WAS_long_march_icon"
+		texturefile = "gfx/interface/ideas/WAS_long_march.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_PAL_increased_garrisons_icon"
 		texturefile = "gfx/interface/ideas/PAL_increased_garrisons.dds"
 	}
@@ -14,8 +46,20 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/ITA_shellshocked_military.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_VVS_drugs_icon"
+		texturefile = "gfx/interface/ideas/VVS_drugs.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_VVS_loyalty_icon"
+		texturefile = "gfx/interface/ideas/VVS_loyalty.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_ITA_conspiracy_icon"
 		texturefile = "gfx/interface/ideas/ITA_conspiracy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_levant_war_icon"
+		texturefile = "gfx/interface/ideas/ITA_levant_war.dds"
 	}
 	spriteType = {
 		name = "GFX_idea_ITA_regia_marina_icon"
@@ -56,6 +100,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_TUR_armenians_icon"
 		texturefile = "gfx/interface/ideas/TUR_armenians.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_TUR_karaboga_icon"
+		texturefile = "gfx/interface/ideas/TUR_karaboga.dds"
 	}
 	spriteType = {
 		name = "GFX_idea_MOR_nazbol_icon"

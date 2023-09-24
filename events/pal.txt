@@ -20,6 +20,56 @@ country_event = {
 		    }	
             }
 
+		TUR = {
+		add_ideas = TUR_karaboga
+		}
+
+		PAL = {
+		country_event = { id = pal.7 days = 30 }
+		}
+
+	}
+}
+
+#war2#
+country_event = {
+	id = pal.7
+	title = pal.7.t
+	desc = pal.7.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.7.a	
+		news_event = { id = wnews.20 days = 1 }
+            TUR = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PAL
+		    }	
+            }
+
+		PAL = {
+		country_event = { id = pal.6 days = 10 }
+		}
+
+	}
+}
+
+#jover#
+country_event = {
+	id = pal.6
+	title = pal.6.t
+	desc = pal.6.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.6.a	
             		if = {
 	            		limit = { 
 		            		554 = { controller = PAL }

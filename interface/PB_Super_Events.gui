@@ -27,6 +27,12 @@ guiTypes = {
 		}
 
 		iconType = {
+			name ="Super_Event_Image_American_War"
+			spriteType = "GFX_SPEVNT_american_war"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
 			name ="Super_Event_Image_Paco_Morokkkan_Hyperwar"
 			spriteType = "GFX_SPEVNT_paco_morokkkan_hyperwar"
 			position = { x = 35 y = 0 }

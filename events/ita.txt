@@ -32,6 +32,21 @@ country_event = {
 	}
 }
 
+#levant#
+country_event = {
+	id = ita.13
+	title = ita.13.t
+	desc = ita.13.d
+	picture = GFX_report_event_ita_troops
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.13.a	
+	}
+}
+
 #germanoids#
 country_event = {
 	id = ita.9
@@ -58,7 +73,11 @@ country_event = {
 	
 	
 	option = {
-		name = ita.12.a	
+		name = ita.12.a
+			ITA = {
+		              load_focus_tree = ita_2_focus
+			}
+			add_ideas = ITA_war
 	}
 }
 

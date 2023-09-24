@@ -179,11 +179,6 @@ set_war_support = 0.3
 	}
 	
 	
-	
-	set_autonomy = {
-		target = SLO
-		autonomous_state = autonomy_puppet
-	}
 
 	#BUILDINGS
 	

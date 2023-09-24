@@ -101,7 +101,59 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_ITA_empire_cracks"
 		texturefile = "gfx/interface/goals/focus_ITA_empire_cracks.png"
-	}		
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_crete"
+		texturefile = "gfx/interface/goals/focus_ITA_crete.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_scapegoat"
+		texturefile = "gfx/interface/goals/focus_ITA_scapegoat.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_analyze_loses"
+		texturefile = "gfx/interface/goals/focus_ITA_analyze_loses.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_suez"
+		texturefile = "gfx/interface/goals/focus_ITA_suez.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_reward_berlusconi"
+		texturefile = "gfx/interface/goals/focus_ITA_reward_berlusconi.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_rush"
+		texturefile = "gfx/interface/goals/focus_ITA_rush.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_air_war"
+		texturefile = "gfx/interface/goals/focus_ITA_air_war.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_state_of_emergency"
+		texturefile = "gfx/interface/goals/focus_ITA_state_of_emergency.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_battleship"
+		texturefile = "gfx/interface/goals/focus_ITA_battleship.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_propaganda"
+		texturefile = "gfx/interface/goals/focus_ITA_propaganda.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_failure_in_levant"
+		texturefile = "gfx/interface/goals/focus_ITA_failure_in_levant.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_victory_in_levant"
+		texturefile = "gfx/interface/goals/focus_ITA_victory_in_levant.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_border"
+		texturefile = "gfx/interface/goals/focus_ITA_border.png"
+	}			
 
         ###ITA CIVIL WAR##
 

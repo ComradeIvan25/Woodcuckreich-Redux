@@ -12,12 +12,40 @@
  ITA_conspiracy_name:0 "Conspiracy from Within?"
  ITA_conspiracy_name_desc:0 "§RSEGRETISSIMO§!"
 
+ ITA_war_name:0 "The Levant War"
+ ITA_war_name_desc:0 ""
+
  ITA_hate_name:0 "Fueled by Hate"
  ITA_hate_name_desc:0 ""
  ITA_the_great_trial_name:0 "The Great Trial Awaits"
  ITA_the_great_trial_name_desc:0 ""
  ITA_woodcocks_sanity_name:0 "Woodstock's Sanity: Low"
  ITA_woodcocks_sanity_name_desc:0 ""
+
+ VVS_drugs_name:0 "Best Drugs the Wasteland Can Provide"
+ VVS_drugs_name_desc:0 "Of what use is a soldier if he cannot fight the enemy 24/7? None! But we must face reality that all our soldiers are still human, weak, breakable, hopeless. However, to our luck, there exists a cure for that - drugs. Crack, Speed, Perventin? All the drugs your heart can think of, we have them, and so do our soldiers. While this might have severe consenquences for their health in a long run, they will fight 'till the bitter end now."
+ VVS_vanguard_name:0 "Vanguard of American Socialism"
+ VVS_vanguard_name_desc:0 "Socialism in America won't come easy it seems... When we voted for Biden, he did his best, but he was of no match for those damn Red Fascist tankies. Seems that it is finally time that we do the most soccdem thing soccdems do! Become fascist!"
+
+ CSB_based_name:0 "Anti-Yankeeism"
+ CSB_based_name_desc:0 "The Internationale unites the human race... except for the Americans.\n\nThese wild dogs of capitalism have no brain capacity or even sapience to accept socialism, therefor they must be destroyed!"
+ CSB_vanguard_name:0 "Vanguard of Judeo-Bolshevism in America"
+ CSB_vanguard_name_desc:0 "Judeo-Bolshevism in America won't come easy it seems... When we revolted, we did his best, but it seems that the American lands are more reactionary than previously thought. Liberals, Sokkkdems, Maoists, all of them rejected the rightfull revolution that was brought to them, and for that, they shall pay!"
+
+ WAS_new_vanguard_name:0 "New Vanguard of Maoism"
+ WAS_vanguard_name_desc:0 "While comrade Nixon lead our party through tough times of the American collapse, he is no longer in state to lead it perfectly as Chairman Gonzalo would have wanted it. Therefor new vanguard shall take place, comrade Reagan shall lead American people to the victory in the Protracted People's War!"
+ WAS_long_march_name:0 "Memories of the Long March"
+ WAS_long_march_name_desc:0 "In the wake of the Great Woodcuckkrieg, all order collapsed in America as many warlords saw to take their place on its land. One of them was president Biden, who declared his unquestioned rule in Washington, thus beginning the bloody July which saw martial law, murder and arrest of thousands of our fellow Maoist resistance fighters. In such tough conditions, central committee, lead by comrade Nixon, made a decision to undergo the "Long March" to the more favorable positions in Ohio. More than 20 000 of fighters followed the central committee on this dangerous journey, scoring several victories against our enemies and securing the survival of our revolutionary cause."
+
+ USA_dark_biden_name:0 "Dvrk Biden"
+ USA_dark_biden_name_desc:0 ""
+ USA_the_last_name:0 "The Last Remenant"
+ USA_the_last_name_desc:0 ""
+
+ TEX_unpopular_name:0 "Unpopular Occupation"
+ TEX_unpopular_name_desc:0 "In the wake of American collapse, Louisiana governor Huey "Senpai" Long ordered the newly formed National Guard units to secure peace in the neighboring state of Texas. What ensued was a three month long bloody conflict with Texan rednecks, but after those three months of brutal, almost unending war, we won. Louisianian flag flew over Alamo. It was the end, or so we thought.\n\nRoadblocks, ambushes, insurgencies became frequent thing. Our already exhausted troops now needed to guard every town, every road, every damn piece of this shithole, hoping that some random lunatic with room temperature IQ wouldn't shoot at them from an unknown position. Even after Long and his goons backstabbed and left us in the dark, the situation didn't change. We are not welcome here, that is clear, but it is now up to us to decide how shall we proceed."
+ TEX_unsung_name:0 "The Unsung Heroes"
+ TEX_unsung_name_desc:0 "During the collapse of central authority from Washington, Long was the one who united Louisiana and speared it the madness of anarchy. He was the liberator, the great uniter... He was a fucking fraud.\n\nHe was the one who sent us all into Texas. "To protect freedom and unity of America" he said... He fucking lied. Three months, three whole months of bloodshed and untold numbers of casulties were not enough for him. When we asked to be discharged home, he sent his fucking legions to arrest us all. That was when we lost it...\n\nAs of this moment, thousands of soldiers, unsung heroes of the Texan war are stranded, left to rot in this bloody desert, all the while that bastard is celebrated as a hero. §RWell, we can promise him... We'll be back, one way or another.§!"
 
  MAN_emperor_soviets_name:0 "Emperor And All His Soviets"
  MAN_emperor_soviets_name_desc:0 "To some - an emperor, to others - a devoted communist.\n\nPuyi has had a strange life, one starting as an emperor of China and ending as a communist warlord of Manchuria. Some deem him an opportunist who uses Jewish help to remain in power, while the others praise him as a new savior of socialist China.\n\nHe is a contradiction, §Rbut maybe just that is nessecary for China to be united.§!"
@@ -76,6 +104,9 @@
  TUR_ataturk_name_desc:0 ""I am jews and greece." - Mustafa Kemal Atatürk"
  TUR_armenians_name:0 "Armenians? Never heard of them."
  TUR_armenians_name_desc:0 "lmao"
+
+ TUR_karaboga_name:0 "Karaboga Soldiers"
+ TUR_karaboga_name_desc:0 ""
 
  MOR_nazbol_name:0 "Unorthodox Synthesys"
  MOR_nazbol_name_desc:0 ""

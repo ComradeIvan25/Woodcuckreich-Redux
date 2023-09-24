@@ -259,4 +259,11 @@ GLU = "countries/German Legalist Union.txt"
 SSK = "countries/Spartakkkist Sokkkdem KKKommune.txt"
 OGA = "countries/Ogas.txt"
 
+CSB = "countries/Comined Syndicates of Boston.txt"
+WAS = "countries/Washington People's Commune.txt"
+VVS = "countries/Vaush Brigade.txt"
+FLO = "countries/Republic of Florida.txt"
+TEX = "countries/Faggotist Republic of Texas.txt"
+LUS = "countries/Louisiana Protectorate.txt"
+
 #NOTE: Useful to add a basic default loc entry for each tag in 00_countries.txt so that hovering over a tag will show the tag's name in loc (ie. PAP: "Papal States")

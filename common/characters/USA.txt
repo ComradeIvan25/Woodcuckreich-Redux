@@ -1,10 +1,10 @@
 characters = {
 
-	USA_bomb = {
-		name = "Tyunmen"
+	USA_biden = {
+		name = "Joe Biden"
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/USA/Tynmen.dds"
+				large = "gfx/leaders/USA/joe_biden.png"
 			}
 		}
 		country_leader = {
@@ -12,6 +12,85 @@ characters = {
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
+		}
+	}
+
+###GENERALS
+
+
+
+	USA_lucian_truscott={
+		name=USA_lucian_truscott
+		portraits={
+			army={
+				large=GFX_portrait_USA_lucian_truscott
+				small=GFX_portrait_USA_lucian_truscott_small
+			}
+		}
+		corps_commander={
+			traits={ cavalry_officer trait_engineer commando }
+			skill=3
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+
+	USA_oscar_griswold={
+		name=USA_oscar_griswold
+		portraits={
+			army={
+				large=GFX_portrait_USA_oscar_griswold
+				small=GFX_portrait_USA_oscar_griswold_small
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer }
+			skill=2
+			attack_skill=2
+			defense_skill=1
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=0
+		}
+	}
+
+	USA_mark_clark={
+		name=USA_mark_clark
+		portraits={
+			army={
+				small="GFX_idea_mark_clark"
+			}
+			army={
+				large=GFX_portrait_USA_mark_clark
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = mark_clark
+			ledger = army
+				allowed = {
+					original_tag = USA
+				}
+				traits = {
+					army_infantry_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		
+		field_marshal={
+			traits={ trait_reckless infantry_officer }
+			skill=4
+			attack_skill=5
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=3
+			legacy_id=0
 		}
 	}
 

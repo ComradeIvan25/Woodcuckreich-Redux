@@ -30,6 +30,21 @@ country_event = {
 	}
 }
 
+#lmao death to germans#
+country_event = {
+	id = sov.6
+	title = sov.6.t
+	desc = sov.6.d
+	picture = GFX_report_event_soviet_marines
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.6.a	
+	}
+}
+
 #morning#
 country_event = {
 	id = sov.3

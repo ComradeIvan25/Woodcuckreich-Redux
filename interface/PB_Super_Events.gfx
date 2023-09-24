@@ -18,6 +18,12 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_SPEVNT_american_war"
+		texturefile = "gfx/super_events/SPEVNT_american_war.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
 		name = "GFX_SPEVNT_German_Civil_War"
 		texturefile = "gfx/super_events/SPEVNT_German_Civil_War.dds"
 		legacy_lazy_load = no

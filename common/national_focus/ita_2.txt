@@ -13,7 +13,7 @@
 	default = no
 	focus = {
 		id = ITA_emergency
-		icon = GFX_focus_ITA_rome
+		icon = GFX_focus_ITA_state_of_emergency
 		x = 9
 		y = 0
 
@@ -30,16 +30,13 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			ITA = {
-				country_event = { id = ita.1 }
-			}
 			add_political_power = 15
 		}
 	}
 	
 	focus = {
 		id = ITA_reserves
-		icon = GFX_focus_ITA_reality_check
+		icon = GFX_focus_ITA_rush
 		x = 7
 		y = 1
 
@@ -62,8 +59,8 @@
 
 	focus = {
 		id = ITA_air
-		icon = GFX_focus_ITA_reality_check
-		x = 9
+		icon = GFX_focus_ITA_air_war
+		x = 11
 		y = 1
 
 		prerequisite = {focus = ITA_emergency}
@@ -85,12 +82,175 @@
 
 	focus = {
 		id = ITA_navy
-		icon = GFX_focus_ITA_reality_check
-		x = 11
-		y = 1
+		icon = GFX_focus_ITA_battleship
+		x = 8
+		y = 2
 
 		prerequisite = {focus = ITA_emergency}
 		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_propaganda
+		icon = GFX_focus_ITA_propaganda
+		x = 10
+		y = 2
+
+		prerequisite = {focus = ITA_emergency}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+###VICTORY
+
+	focus = {
+		id = ITA_l
+		icon = GFX_focus_ITA_failure_in_levant
+		x = 12
+		y = 3
+
+		prerequisite = {focus = ITA_propaganda}
+		mutually_exclusive = {focus =  ITA_w}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_w
+		icon = GFX_focus_ITA_victory_in_levant
+		x = 6
+		y = 3
+
+		prerequisite = {focus = ITA_propaganda}
+		mutually_exclusive = {focus =  ITA_l}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_analyze
+		icon = GFX_focus_ITA_analyze_loses
+		x = 12
+		y = 4
+
+		prerequisite = {focus = ITA_l}
+		mutually_exclusive = {}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_scapegoat
+		icon = GFX_focus_ITA_scapegoat
+		x = 12
+		y = 5
+
+		prerequisite = {focus = ITA_analyze}
+		mutually_exclusive = {}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_suez
+		icon = GFX_focus_ITA_suez
+		x = 14
+		y = 4
+
+		prerequisite = {focus = ITA_l}
+		mutually_exclusive = {}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_crete
+		icon = GFX_focus_ITA_crete
+		x = 14
+		y = 5
+
+		prerequisite = {focus = ITA_suez}
+		mutually_exclusive = {}
 		
 		cost = 2
 		ai_will_do = {

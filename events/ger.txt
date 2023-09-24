@@ -257,6 +257,7 @@ country_event = {
 				add_state_core = 814
 		}
 		PSY = {load_oob = "PSY_1936"}
+		PSY = {load_oob = "PSY_1936_air_bba"}
 
             PSY = {
 		    declare_war_on = {

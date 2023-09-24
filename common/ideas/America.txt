@@ -1,0 +1,192 @@
+ideas = {
+	
+	country = {
+	
+
+		VVS_drugs = {
+			name = VVS_drugs_name
+
+			removal_cost = -1
+
+			picture = VVS_drugs_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = 0.05
+				army_attack_factor = 0.07
+				army_org_factor = -0.1
+			}
+		}
+
+		VVS_vanguard = {
+			name = VVS_vanguard_name
+
+			removal_cost = -1
+
+			picture = VVS_loyalty_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.03
+				stability_factor = -0.05
+				war_support_factor = 0.1
+			}
+		}
+
+		CSB_based = {
+			name = CSB_based_name
+
+			removal_cost = -1
+
+			picture = CSB_anti_yankeeism_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = -0.05
+				army_attack_factor = 0.1
+				army_org_factor = -0.1
+				compliance_gain = -0.50
+			}
+		}
+
+		CSB_vanguard = {
+			name = CSB_vanguard_name
+
+			removal_cost = -1
+
+			picture = CSB_american_vanguard_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = 0.1
+				war_support_factor = 0.1
+			}
+		}
+
+		WAS_vanguard = {
+			name = WAS_vanguard_name
+
+			removal_cost = -1
+
+			picture = WAS_american_socialism_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = -0.05
+				war_support_factor = 0.1
+			}
+		}
+
+		WAS_long_march = {
+			name = WAS_long_march_name
+
+			removal_cost = -1
+
+			picture = WAS_long_march_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = 0.1
+				army_attack_factor = -0.05
+				army_org_factor = -0.05
+			}
+		}
+
+		USA_dark_biden = {
+			name = USA_dark_biden_name
+
+			removal_cost = -1
+
+			picture = USA_biden_rule_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.3
+				stability_factor = 0.1
+				war_support_factor = 0.1
+			}
+		}
+
+		USA_the_last = {
+			name = USA_the_last_name
+
+			removal_cost = -1
+
+			picture = USA_remenant_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = 0.1
+				army_attack_factor = -0.05
+				army_org_factor = 0.1
+				compliance_gain = 0.50
+			}
+		}
+
+		TEX_unpopular = {
+			name = TEX_unpopular_name
+
+			removal_cost = -1
+
+			picture = TEX_unpopular_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				compliance_gain = -0.50
+			}
+		}
+
+		TEX_unsung = {
+			name = TEX_unsung_name
+
+			removal_cost = -1
+
+			picture = TEX_unsung_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = -0.05
+				army_attack_factor = 0.07
+				army_org_factor = -0.05
+			}
+		}
+
+
+	}
+
+}

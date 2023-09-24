@@ -35,5 +35,24 @@ ideas = {
 				conscription_factor = -0.2
 			}
 		}
+
+		TUR_karaboga = {
+			name = TUR_karaboga_name
+
+			removal_cost = -1
+
+			picture = TUR_karaboga_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.1
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				conscription_factor = 0.1
+			}
+		}
 	}
 }

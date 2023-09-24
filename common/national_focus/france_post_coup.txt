@@ -270,7 +270,7 @@ focus_tree = {
 
 		prerequisite = {focus = FRA_france_rises}
 		availible = {has_country_flag = FRA_army}
-		mutually_exclusive = { }
+		mutually_exclusive = {focus = FRA_train_to_death}
 		relative_position_id = FRA_dawn
 		
 		cost = 3
@@ -324,7 +324,7 @@ focus_tree = {
 		y = 5
 
 		prerequisite = {focus = FRA_france_rises}
-		mutually_exclusive = { }
+		mutually_exclusive = {focus = FRA_charlmange}
 		relative_position_id = FRA_dawn
 		
 		cost = 3
@@ -379,8 +379,7 @@ focus_tree = {
 		y = 7
 
 		prerequisite = {focus = FRA_ban_reddit}
-		prerequisite = {focus = FRA_frances_finest}
-		prerequisite = {focus = FRA_perventin}
+		prerequisite = {focus = FRA_frances_finest focus = FRA_perventin}
 		mutually_exclusive = { }
 		relative_position_id = FRA_dawn
 		

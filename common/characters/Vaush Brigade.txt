@@ -1,0 +1,36 @@
+characters = {
+
+	VVS_vuvsh = {
+		name = "Vaush"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/America/vuvsh.png"
+			}
+		}
+		country_leader = {
+			ideology = essoteric_democracy
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	VVS_dirlewanger = {
+		name = "Oskar Dirlewanger"
+		portraits = {
+			army = {
+				large = "gfx/leaders/America/Diggle_Wiggle.dds"
+			}
+		}
+		corps_commander={
+			traits={ }
+			skill=2
+			attack_skill=3
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+
+}

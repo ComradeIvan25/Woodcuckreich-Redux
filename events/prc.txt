@@ -1,0 +1,91 @@
+add_namespace = prc
+
+#war#
+country_event = {
+	id = prc.1
+	title = prc.1.t
+	desc = prc.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = prc.1.a	
+
+            PRC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CHI
+		    }	
+			PRC = {
+				country_event = { id = prc.2 days = 20 }
+			}
+
+	}
+}
+
+#war#
+country_event = {
+	id = prc.2
+	title = prc.2.t
+	desc = prc.2.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = prc.2.a	
+
+            MAN = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CHI
+		    }
+	    }		
+            MAN = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PRC
+		    }	
+	    }
+            SHX = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CHI
+		    }
+	    }	
+            SHX = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PRC
+		    }
+	    }	
+            GXC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CHI
+		    }
+	    }	
+            GXC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = SHX
+		    }
+	    }	
+            GXC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = MAN
+		    }
+	    }	
+
+	}
+}
+
+
+
+
+
+
