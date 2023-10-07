@@ -2,8 +2,28 @@ spriteTypes = {
 
 	## MOD ##
 	spriteType = {
+		name = "GFX_idea_FLO_castro_icon"
+		texturefile = "gfx/interface/ideas/FLO_castro.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_TUR_airwar_icon"
+		texturefile = "gfx/interface/ideas/TUR_airwar.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_propaganda_war_icon"
+		texturefile = "gfx/interface/ideas/ITA_propaganda_war.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FLO_csa_icon"
+		texturefile = "gfx/interface/ideas/FLO_csa.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_ITA_wawa_icon"
 		texturefile = "gfx/interface/ideas/ITA_woodcock.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_propaganda_war_icon"
+		texturefile = "gfx/interface/ideas/ITA_propaganda_war.dds"
 	}
 	spriteType = {
 		name = "GFX_idea_CSB_anti_yankeeism_icon"
@@ -16,6 +36,14 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_TEX_unsung_icon"
 		texturefile = "gfx/interface/ideas/TEX_unsung.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LUS_rightful_icon"
+		texturefile = "gfx/interface/ideas/LUS_rightful.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LUS_texan_war_icon"
+		texturefile = "gfx/interface/ideas/LUS_texan_war.dds"
 	}
 	spriteType = {
 		name = "GFX_idea_USA_remenant_icon"

@@ -66,6 +66,36 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.29
+	title = wnews.29.t
+	desc = wnews.29.d
+	picture = GFX_news_texas_war
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.29.a
+	}
+}
+
+news_event = {
+	id = wnews.30
+	title = wnews.30.t
+	desc = wnews.30.d
+	picture = GFX_news_boston_war
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.30.a
+	}
+}
+
+news_event = {
 	id = wnews.28
 	title = wnews.28.t
 	desc = wnews.28.d

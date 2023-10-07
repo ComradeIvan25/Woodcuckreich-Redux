@@ -1,0 +1,136 @@
+add_namespace = america
+#texan war#
+country_event = {
+	id = america.1
+	title = america.1.t
+	desc = america.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = america.1.a	
+		news_event = { id = wnews.29 days = 1 }
+		news_event = { id = wnews.28 days = 40 }
+		WAS = {
+		country_event = { id = america.2 days = 45 }
+		}
+            TEX = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = LUS
+		    }	
+            }
+	}
+}
+
+#boston war#
+country_event = {
+	id = america.2
+	title = america.2.t
+	desc = america.2.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = america.2.a	
+		news_event = { id = wnews.30 days = 1 }
+		news_event = { id = wnews.27 days = 5 }
+		USA = {
+		country_event = { id = america.3 days = 15 }
+		}
+		VVS = {
+		country_event = { id = america.4 days = 20 }
+		}
+            WAS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CSB
+		    }	
+            }
+	}
+}
+
+#biden joins#
+country_event = {
+	id = america.3
+	title = america.3.t
+	desc = america.3.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = america.3.a	
+            USA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CSB
+		    }	
+            }
+            USA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = WAS
+		    }	
+            }
+	}
+}
+
+#other wars#
+country_event = {
+	id = america.4
+	title = america.4.t
+	desc = america.4.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = america.4.a
+	
+		news_event = { id = wnews.26 days = 1 }
+            VVS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = TEX
+		    }	
+            }
+            VVS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = LUS
+		    }	
+            }
+            VVS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLO
+		    }	
+            }
+            FLO = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = TEX
+		    }	
+            }
+            FLO = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = LUS
+		    }	
+            }
+	}
+}
+
+
+
+
+
+
+

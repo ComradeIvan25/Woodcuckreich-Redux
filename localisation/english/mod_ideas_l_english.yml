@@ -22,6 +22,13 @@
  ITA_woodcocks_sanity_name:0 "Woodstock's Sanity: Low"
  ITA_woodcocks_sanity_name_desc:0 ""
 
+ TUR_bombing_name:0 "Italian Bombing Runs"
+ TUR_bombing_name_desc:0 ""
+ PAL_war_name:0 "For Every Inch"
+ PAL_war_name_desc:0 ""
+ ITA_propaganda_name:0 "Propaganda War"
+ ITA_propaganda_name_desc:0 ""
+
  VVS_drugs_name:0 "Best Drugs the Wasteland Can Provide"
  VVS_drugs_name_desc:0 "Of what use is a soldier if he cannot fight the enemy 24/7? None! But we must face reality that all our soldiers are still human, weak, breakable, hopeless. However, to our luck, there exists a cure for that - drugs. Crack, Speed, Perventin? All the drugs your heart can think of, we have them, and so do our soldiers. While this might have severe consenquences for their health in a long run, they will fight 'till the bitter end now."
  VVS_vanguard_name:0 "Vanguard of American Socialism"
@@ -32,15 +39,25 @@
  CSB_vanguard_name:0 "Vanguard of Judeo-Bolshevism in America"
  CSB_vanguard_name_desc:0 "Judeo-Bolshevism in America won't come easy it seems... When we revolted, we did his best, but it seems that the American lands are more reactionary than previously thought. Liberals, Sokkkdems, Maoists, all of them rejected the rightfull revolution that was brought to them, and for that, they shall pay!"
 
- WAS_new_vanguard_name:0 "New Vanguard of Maoism"
+ WAS_vanguard_name:0 "New Vanguard of Maoism"
  WAS_vanguard_name_desc:0 "While comrade Nixon lead our party through tough times of the American collapse, he is no longer in state to lead it perfectly as Chairman Gonzalo would have wanted it. Therefor new vanguard shall take place, comrade Reagan shall lead American people to the victory in the Protracted People's War!"
  WAS_long_march_name:0 "Memories of the Long March"
  WAS_long_march_name_desc:0 "In the wake of the Great Woodcuckkrieg, all order collapsed in America as many warlords saw to take their place on its land. One of them was president Biden, who declared his unquestioned rule in Washington, thus beginning the bloody July which saw martial law, murder and arrest of thousands of our fellow Maoist resistance fighters. In such tough conditions, central committee, lead by comrade Nixon, made a decision to undergo the "Long March" to the more favorable positions in Ohio. More than 20 000 of fighters followed the central committee on this dangerous journey, scoring several victories against our enemies and securing the survival of our revolutionary cause."
 
- USA_dark_biden_name:0 "Dvrk Biden"
- USA_dark_biden_name_desc:0 ""
+ USA_dark_biden_name:0 "Hail to the Chief"
+ USA_dark_biden_name_desc:0 "What would America be without its president? That's right, nothing!\n\nSo many came before, Washington, Lincoln, Teddy, FDR, Eisenhower and many more. Now, it is time for Biden to take to the stage and show all the illegitimate pretenders what trying to destroy America will end! There can be only one, legitimate and God given president in this country!"
  USA_the_last_name:0 "The Last Remenant"
- USA_the_last_name_desc:0 ""
+ USA_the_last_name_desc:0 "Greatest civilizations did not fall because of some outside force or because of stupid leaders. They fell because of betrayal, a betrayal from within.\n\nAmerica was one of these civilizations, but when both the economic crisis and the rebellions of treacherous elements broke out, what few patriots were left gathered to save our way of life, our civilization. Thus, the American dream lives on and its greatest patriots march on as we remain the only legitimate government in this wasteland."
+
+ LUS_rightful_name:0 "The Perl of the South"
+ LUS_rightful_name_desc:0 ""
+ LUS_texan_war_name:0 "Memories of the Texan War"
+ LUS_texan_war_name_desc:0 ""
+
+ FLO_castro_name:0 "In Footsteps of Cuba"
+ FLO_castro_name_desc:0 ""
+ FLO_csa_name:0 "Vanguard of Confederate Thought"
+ FLO_csa_name_desc:0 ""
 
  TEX_unpopular_name:0 "Unpopular Occupation"
  TEX_unpopular_name_desc:0 "In the wake of American collapse, Louisiana governor Huey "Senpai" Long ordered the newly formed National Guard units to secure peace in the neighboring state of Texas. What ensued was a three month long bloody conflict with Texan rednecks, but after those three months of brutal, almost unending war, we won. Louisianian flag flew over Alamo. It was the end, or so we thought.\n\nRoadblocks, ambushes, insurgencies became frequent thing. Our already exhausted troops now needed to guard every town, every road, every damn piece of this shithole, hoping that some random lunatic with room temperature IQ wouldn't shoot at them from an unknown position. Even after Long and his goons backstabbed and left us in the dark, the situation didn't change. We are not welcome here, that is clear, but it is now up to us to decide how shall we proceed."

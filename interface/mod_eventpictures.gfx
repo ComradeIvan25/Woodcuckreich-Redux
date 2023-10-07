@@ -124,8 +124,16 @@ spriteTypes = {
 
 
 	spriteType = {
+		name = "GFX_news_texas_war"
+		texturefile = "gfx/event_pictures/news_texas_war.dds"
+	}
+	spriteType = {
 		name = "GFX_news_ita_protests"
 		texturefile = "gfx/event_pictures/news_ita_protests.dds"
+	}
+	spriteType = {
+		name = "GFX_news_boston_war"
+		texturefile = "gfx/event_pictures/news_boston_war.dds"
 	}
 	spriteType = {
 		name = "GFX_news_turk_w"

@@ -186,6 +186,78 @@ ideas = {
 			}
 		}
 
+		LUS_rightful = {
+			name = LUS_rightful_name
+
+			removal_cost = -1
+
+			picture = LUS_rightful_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.05
+				war_support_factor = -0.2
+			}
+		}
+
+		LUS_texan_war = {
+			name = LUS_texan_war_name
+
+			removal_cost = -1
+
+			picture = LUS_texan_war_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = 0.05
+				army_attack_factor = -0.1
+				army_org_factor = 0.1
+			}
+		}
+
+		FLO_castro = {
+			name = FLO_castro_name
+
+			removal_cost = -1
+
+			picture = FLO_castro_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = -0.1
+				army_attack_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+
+		FLO_csa = {
+			name = FLO_csa_name
+
+			removal_cost = -1
+
+			picture = FLO_csa_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.03
+				stability_factor = 0.05
+				war_support_factor = 0.1
+			}
+		}
+
 
 	}
 

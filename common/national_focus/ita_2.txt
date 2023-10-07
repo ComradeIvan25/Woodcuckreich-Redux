@@ -53,7 +53,13 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+		   PAL = {
+			add_mapower = 15000
+		   }
+		   swap_ideas = {
+				remove_idea = ITA_war
+				add_idea = ITA_war1
+		   }
 		}
 	}
 
@@ -76,7 +82,12 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+		   TUR = {
+			add_timed_idea = {
+ 			    idea = TUR_bombing
+			    days = 30
+			}
+		   }
 		}
 	}
 
@@ -99,7 +110,7 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+			add_navy_xp = 10
 		}
 	}
 
@@ -122,16 +133,18 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+			add_political_power = 20
+			add_timed_idea = {
+ 			    idea = ITA_propaganda
+			    days = 45
+			}
 		}
 	}
-
-###VICTORY
 
 	focus = {
 		id = ITA_l
 		icon = GFX_focus_ITA_failure_in_levant
-		x = 12
+		x = 11
 		y = 3
 
 		prerequisite = {focus = ITA_propaganda}
@@ -154,7 +167,7 @@
 	focus = {
 		id = ITA_w
 		icon = GFX_focus_ITA_victory_in_levant
-		x = 6
+		x = 7
 		y = 3
 
 		prerequisite = {focus = ITA_propaganda}
@@ -174,10 +187,12 @@
 		}
 	}
 
+###LOSS
+
 	focus = {
 		id = ITA_analyze
 		icon = GFX_focus_ITA_analyze_loses
-		x = 12
+		x = 11
 		y = 4
 
 		prerequisite = {focus = ITA_l}
@@ -200,7 +215,7 @@
 	focus = {
 		id = ITA_scapegoat
 		icon = GFX_focus_ITA_scapegoat
-		x = 12
+		x = 11
 		y = 5
 
 		prerequisite = {focus = ITA_analyze}
@@ -223,7 +238,7 @@
 	focus = {
 		id = ITA_suez
 		icon = GFX_focus_ITA_suez
-		x = 14
+		x = 13
 		y = 4
 
 		prerequisite = {focus = ITA_l}
@@ -246,10 +261,104 @@
 	focus = {
 		id = ITA_crete
 		icon = GFX_focus_ITA_crete
-		x = 14
+		x = 13
 		y = 5
 
 		prerequisite = {focus = ITA_suez}
+		mutually_exclusive = {}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+###VICTORY
+
+	focus = {
+		id = ITA_new_tact
+		icon = GFX_focus_ITA_new_tactics
+		x = 7
+		y = 4
+
+		prerequisite = {focus = ITA_w}
+		mutually_exclusive = {}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_promote
+		icon = GFX_focus_ITA_reward_berlusconi
+		x = 7
+		y = 5
+
+		prerequisite = {focus = ITA_new_tact}
+		mutually_exclusive = {}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_border
+		icon = GFX_focus_ITA_border
+		x = 5
+		y = 4
+
+		prerequisite = {focus = ITA_w}
+		mutually_exclusive = {}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = ITA_reparations
+		icon = GFX_focus_ITA_turkish_war_reperations
+		x = 5
+		y = 5
+
+		prerequisite = {focus = ITA_border}
 		mutually_exclusive = {}
 		
 		cost = 2

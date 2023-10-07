@@ -911,3 +911,28 @@ OGA = {
 	color = rgb { 0 0 0 }
 	color_ui = rgb { 0 0 0 }
 }
+
+WAS = {
+	color = rgb { 124 47 47 }
+	color_ui = rgb { 124 47 47 }
+}
+LUS = {
+	color = rgb { 91 91 91 }
+	color_ui = rgb { 91 91 91 }
+}
+TEX = {
+	color = rgb { 181 172 132 }
+	color_ui = rgb { 181 172 132 }
+}
+CSB = {
+	color = rgb { 175 66 66 }
+	color_ui = rgb { 175 66 66 }
+}
+VVS = {
+	color = rgb { 53 49 56 }
+	color_ui = rgb { 53 49 56 }
+}
+FLO = {
+	color = rgb { 47 60 135 }
+	color_ui = rgb { 47 60 135 }
+}

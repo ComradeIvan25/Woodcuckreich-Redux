@@ -60,6 +60,8 @@
  ITA_new_tact_desc:0 ""
  ITA_promote:0 "Promotion for Berlusconi"
  ITA_promote_desc:0 ""
+
+
  ITA_analyze:0 "Analyzing Our Loses"
  ITA_analyze_desc:0 ""
  ITA_scapegoat:0 "Finding a Scapegoat"
@@ -68,11 +70,6 @@
  ITA_suez_desc:0 ""
  ITA_crete:0 "Protecting Crete"
  ITA_crete_desc:0 ""
-
- ITA_w:0 "An Unexpected Victory"
- ITA_w_desc:0 ""
- ITA_l:0 "Yet Another Failure"
- ITA_l_desc:0 ""
 
 
 ##WAR##

@@ -5,7 +5,13 @@ on_actions = {
 
 		effect = {
 			IRQ = {	
-				country_event = {id = irq.1 days = 390}	
+				country_event = {id = irq.1 days = 170}	
+			}
+		}
+
+		effect = {
+			TEX = {	
+				country_event = {id = america.1 days = 400}	
 			}
 		}
 

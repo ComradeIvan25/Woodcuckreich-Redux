@@ -47,6 +47,8 @@ set_research_slots = 3
 	}
 
 add_ideas = {
+LUS_rightful
+LUS_texan_war
 }
 
 set_politics = {

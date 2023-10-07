@@ -125,7 +125,15 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_ITA_rush"
 		texturefile = "gfx/interface/goals/focus_ITA_rush.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_turkish_war_reperations"
+		texturefile = "gfx/interface/goals/focus_ITA_turkish_war_reperations.png"
 	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_new_tactics"
+		texturefile = "gfx/interface/goals/focus_ITA_new_tactics.png"
+	}
 	SpriteType = {
 		name = "GFX_focus_ITA_air_war"
 		texturefile = "gfx/interface/goals/focus_ITA_air_war.png"

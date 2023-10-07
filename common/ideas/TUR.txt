@@ -54,5 +54,22 @@ ideas = {
 				conscription_factor = 0.1
 			}
 		}
+
+		TUR_bombing = {
+			name = TUR_bombing_name
+
+			removal_cost = -1
+
+			picture = TUR_airwar_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = -0.05
+				army_org_factor = -0.1
+			}
+		}
 	}
 }
