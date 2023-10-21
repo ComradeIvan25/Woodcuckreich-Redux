@@ -154,6 +154,7 @@ country_event = {
                 add_ideas = GER_true
                 add_ideas = GER_gazprom
            	end_puppet = POL
+           	end_puppet = FRA
 		dismantle_faction = yes
 
 		GLU = {

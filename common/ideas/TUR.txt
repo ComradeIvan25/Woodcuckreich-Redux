@@ -71,5 +71,22 @@ ideas = {
 				army_org_factor = -0.1
 			}
 		}
+
+		TUR_blockade = {
+			name = TUR_blockade_name
+
+			removal_cost = -1
+
+			picture = ITA_regia_marina_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				navy_attack_factor = -0.05
+				consumer_goos_factor = 0.1
+			}
+		}
 	}
 }

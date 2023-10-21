@@ -158,6 +158,7 @@ country_event = {
 	option = {
 		name = pal.4.a	
 		news_event = { id = wnews.21 days = 1 }
+		news_event = { id = wnews.32 days = 6 }
 		PAL = {
 		 white_peace = TUR
 		}

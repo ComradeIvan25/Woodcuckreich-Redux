@@ -95,6 +95,9 @@ country_event = {
 		name = america.4.a
 	
 		news_event = { id = wnews.26 days = 1 }
+		USA = {
+		country_event = { id = america.4 days = 30 }
+		}
             VVS = {
 		    declare_war_on = {
 		    type = annex_everything
@@ -125,6 +128,114 @@ country_event = {
 		    target = LUS
 		    }	
             }
+	}
+}
+
+#final war#
+country_event = {
+	id = america.4
+	title = america.4.t
+	desc = america.4.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = america.4.a	
+
+
+          if = {
+	        limit = { 
+			 CSB = { exists = yes }
+	            	}
+            CSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = VVS
+		    }	
+            }
+            CSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLO
+		    }	
+            }
+            CSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = LUS
+		    }	
+            }
+            CSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = TEX
+		    }	
+            }
+        }
+
+
+          if = {
+	        limit = { 
+			 WAS = { exists = yes }
+	            	}
+            WAS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = VVS
+		    }	
+            }
+            WAS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLO
+		    }	
+            }
+            WAS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = LUS
+		    }	
+            }
+            WAS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = TEX
+		    }	
+            }
+        }
+
+          if = {
+	        limit = { 
+			 USA = { exists = yes }
+	            	}
+	   USA = {
+		   declare_war_on = {
+		   type = annex_everything
+		   target = VVS
+		}	
+	    }
+            USA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLO
+		    }	
+            }
+            USA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = LUS
+		    }	
+            }
+            USA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = TEX
+		    }	
+            }
+        }
+
 	}
 }
 

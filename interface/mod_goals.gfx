@@ -161,6 +161,14 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_ITA_border"
 		texturefile = "gfx/interface/goals/focus_ITA_border.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_eagle_flies"
+		texturefile = "gfx/interface/goals/focus_ITA_eagle_flies.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_all_well"
+		texturefile = "gfx/interface/goals/focus_ITA_all_well.png"
 	}			
 
         ###ITA CIVIL WAR##

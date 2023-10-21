@@ -32,6 +32,71 @@ country_event = {
 	}
 }
 
+#protests#
+country_event = {
+	id = ita.16
+	title = ita.16.t
+	desc = ita.16.d
+	picture = GFX_report_event_italian_protests
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.16.a	
+		news_event = { id = wnews.25 days = 1 }
+	}
+}
+
+#planes#
+country_event = {
+	id = ita.15
+	title = ita.15.t
+	desc = ita.15.d
+	picture = GFX_report_event_ita_planes
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.15.a	
+	}
+}
+
+#cabinet#
+country_event = {
+	id = ita.14
+	title = ita.14.t
+	desc = ita.14.d
+	picture = GFX_report_event_desk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.14.a	
+			ITA = {
+				country_event = { id = ita.16 days = 6 }
+			}
+	}
+}
+
+#bombing#
+country_event = {
+	id = ita.17
+	title = ita.17.t
+	desc = ita.17.d
+	picture = GFX_report_event_desk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.17.a	
+		news_event = { id = wnews.31 days = 1 }
+	}
+}
+
 #levant#
 country_event = {
 	id = ita.13
@@ -108,6 +173,27 @@ country_event = {
 	
 	option = {
 		name = ita.11.a	
+	}
+}
+
+#inferno#
+country_event = {
+	id = ita.18
+	title = ita.18.t
+	desc = ita.18.d
+	picture = GFX_report_event_paco
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.18.a	
+	}
+	option = {
+		name = ita.18.b	
+	}
+	option = {
+		name = ita.18.c	
 	}
 }
 

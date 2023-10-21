@@ -1,0 +1,18 @@
+characters = {
+
+	CAM_pol_pot = {
+		name = "Pol Pot"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/China/the_bordiganist.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

@@ -71,6 +71,29 @@
  ITA_crete:0 "Protecting Crete"
  ITA_crete_desc:0 ""
 
+ ITA_eagle:0 "Eagle Flies Again"
+ ITA_eagle_desc:0 ""
+ ITA_all_well:0 "All's Well That Ends Well"
+ ITA_all_well_desc:0 ""
+ ITA_conspiracy:0 "Conspiracy from Withing"
+ ITA_conspiracy_desc:0 ""
+
+##BORDIGA##
+
+ ITA_ideologue:0 "The Ideologue"
+ ITA_ideologue_desc:0 ""
+ ITA_reaching_a_compromise:0 "Reaching a Compromise"
+ ITA_reaching_a_compromise_desc:0 ""
+ ITA_consult_the_council:0 "Consult the Grand Council of Fascism"
+ ITA_consult_the_council_desc:0 ""
+ ITA_polpot:0 "Follow the Kampuchean Example"
+ ITA_polpot_desc:0 ""
+ ITA_theory:0 "You Write the Theory..."
+ ITA_theory_desc:0 ""
+ ITA_praxis:0 "...and I'll Do the Praxis"
+ ITA_praxis_desc:0 ""
+
+
 
 ##WAR##
 

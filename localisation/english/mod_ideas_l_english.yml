@@ -24,6 +24,8 @@
 
  TUR_bombing_name:0 "Italian Bombing Runs"
  TUR_bombing_name_desc:0 ""
+ TUR_blockade_name:0 "Italian Naval Interference"
+ TUR_blockade_name_desc:0 ""
  PAL_war_name:0 "For Every Inch"
  PAL_war_name_desc:0 ""
  ITA_propaganda_name:0 "Propaganda War"

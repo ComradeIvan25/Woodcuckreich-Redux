@@ -7,6 +7,10 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_roma.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_italian_protests"
+		texturefile = "gfx/event_pictures/report_event_italian_protests.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_ss1"
 		texturefile = "gfx/event_pictures/report_event_ss1.dds"
 	}
@@ -118,11 +122,27 @@ spriteTypes = {
 		name = "GFX_report_event_soviet_marines"
 		texturefile = "gfx/event_pictures/report_event_soviet_marines.dds"
 	}
+	spriteType = {
+		name = "GFX_report_event_soldier_ptsd"
+		texturefile = "gfx/event_pictures/report_event_soldier_ptsd.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_mussolini"
+		texturefile = "gfx/event_pictures/report_event_mussolini.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_soviet_marines"
+		texturefile = "gfx/event_pictures/report_event_soviet_marines.dds"
+	}
 
 
 ### NEWS ###
 
 
+	spriteType = {
+		name = "GFX_news_rape_of_jerusalum"
+		texturefile = "gfx/event_pictures/news_rape_of_jerusalum.dds"
+	}
 	spriteType = {
 		name = "GFX_news_texas_war"
 		texturefile = "gfx/event_pictures/news_texas_war.dds"
@@ -250,5 +270,9 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_american_crisis_2"
 		texturefile = "gfx/event_pictures/news_american_crisis_2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_bombing"
+		texturefile = "gfx/event_pictures/news_bombing.dds"
 	}
 }

@@ -1,0 +1,7 @@
+﻿l_english:
+ italy_powerstruggle_category:0 "The Great Conspiracy"
+ italy_powerstruggle_category_desc:0 "While Italy on the surfice is seen as chaotic mess, following the Rome bombing, on the inside the things are much worse."
+ DECISION_EFFECT_YAY:0 "Player will get 1000 PP, yay!"
+ italy_powerstruggle_decision:0 "Begin the Investigation"
+ italy_powerstruggle_decision_effect:0 "§RThe Pandora's Box has been opened, now we wait and see what it will throw at us...§!"
+ italy_powerstruggle_decision_1:0 "Increase Influence within the Party"
