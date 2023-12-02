@@ -51,6 +51,29 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.37
+	title = wnews.37.t
+	desc = wnews.37.d
+	picture = GFX_news_french_invasion
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = French_Invasion
+		play_song = "super_shwarz"
+		}
+	}
+
+	option ={
+		name = wnews.37.a
+	}
+}
+
+news_event = {
 	id = wnews.27
 	title = wnews.27.t
 	desc = wnews.27.d

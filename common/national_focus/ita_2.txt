@@ -232,7 +232,11 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+		   swap_ideas = {
+				remove_idea = ITA_rule
+				add_idea = ITA_rule2
+		   }
+		   ITA = {add_ideas = ITA_recovery}
 		}
 	}
 
@@ -256,6 +260,12 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = -25
+
+		   swap_ideas = {
+				remove_idea = ITA_recovery
+				add_idea = ITA_recovery1
+		   }
+
 		}
 	}
 
@@ -330,6 +340,7 @@
 				remove_idea = ITA_rule
 				add_idea = ITA_rule1
 		   }
+		   ITA = {add_ideas = ITA_recovery}
 		}
 	}
 
@@ -398,7 +409,10 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+		   swap_ideas = {
+				remove_idea = ITA_recovery
+				add_idea = ITA_recovery2
+		   }
 		}
 	}
 
@@ -422,7 +436,8 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+			add_political_power = 25
+			add_stability = 0.1
 		}
 	}
 

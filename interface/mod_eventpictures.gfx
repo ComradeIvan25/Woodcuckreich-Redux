@@ -144,6 +144,10 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/news_rape_of_jerusalum.dds"
 	}
 	spriteType = {
+		name = "GFX_news_french_invasion"
+		texturefile = "gfx/event_pictures/news_french_invasion.dds"
+	}
+	spriteType = {
 		name = "GFX_news_texas_war"
 		texturefile = "gfx/event_pictures/news_texas_war.dds"
 	}
@@ -180,7 +184,7 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/news_iraq.dds"
 	}
 	spriteType = {
-		name = "GFX_news_event_gcw"
+		name = "GFX_news_gcw"
 		texturefile = "gfx/event_pictures/news_gcw.dds"
 	}
 	spriteType = {

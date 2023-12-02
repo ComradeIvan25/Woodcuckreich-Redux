@@ -4,6 +4,8 @@ oob = "POL_1936"
 
 set_research_slots = 3
 
+add_ideas = POL_nationality
+
 # Starting tech
 set_technology = {
 	infantry_weapons = 1

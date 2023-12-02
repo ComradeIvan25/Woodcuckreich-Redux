@@ -408,8 +408,11 @@ focus_tree = {
 		y = 0
 
 		prerequisite = {}
-		availible = {has_country_flag = FRA_gcw}
 		mutually_exclusive = { }
+
+		available = {
+			has_country_flag = FRA_gcw
+		}
 		
 		cost = 1
 		ai_will_do = {

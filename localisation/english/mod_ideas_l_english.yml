@@ -13,7 +13,11 @@
  ITA_conspiracy_name_desc:0 "§RSEGRETISSIMO§!"
 
  ITA_war_name:0 "The Levant War"
- ITA_war_name_desc:0 ""
+ ITA_war_name_desc:0 "Those filthy Turks have dared to cross into the Levant to take what we have rightfully stolen!"
+
+ ITA_recovery_name:0 "War Recovery"
+ ITA_recovery_name_desc:0 ""
+
 
  ITA_hate_name:0 "Fueled by Hate"
  ITA_hate_name_desc:0 ""
@@ -23,13 +27,13 @@
  ITA_woodcocks_sanity_name_desc:0 ""
 
  TUR_bombing_name:0 "Italian Bombing Runs"
- TUR_bombing_name_desc:0 ""
+ TUR_bombing_name_desc:0 "Our planes are guided by the hand of Allah and will bomb every refugee convoy they want!"
  TUR_blockade_name:0 "Italian Naval Interference"
  TUR_blockade_name_desc:0 ""
  PAL_war_name:0 "For Every Inch"
  PAL_war_name_desc:0 ""
  ITA_propaganda_name:0 "Propaganda War"
- ITA_propaganda_name_desc:0 ""
+ ITA_propaganda_name_desc:0 "Quickly! Spam #historical-content with Italian propaganda!"
 
  VVS_drugs_name:0 "Best Drugs the Wasteland Can Provide"
  VVS_drugs_name_desc:0 "Of what use is a soldier if he cannot fight the enemy 24/7? None! But we must face reality that all our soldiers are still human, weak, breakable, hopeless. However, to our luck, there exists a cure for that - drugs. Crack, Speed, Perventin? All the drugs your heart can think of, we have them, and so do our soldiers. While this might have severe consenquences for their health in a long run, they will fight 'till the bitter end now."
@@ -213,5 +217,8 @@
 
  FRA_arms_name:0 "Lords of War"
  FRA_arms_name_desc:0 ""
+
+ POL_nationality_name:0 "A Nation Erased"
+ POL_nationality_name_desc:0 "§RPoland doesn't deserve to exist.§!"
 
 "§R§!"

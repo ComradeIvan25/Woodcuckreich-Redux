@@ -21,6 +21,12 @@ scripted_gui = {
 		}
 
 		triggers = {
+			Super_Event_French_Invasion_visible = {
+				has_global_flag  = French_Invasion
+			}
+		}
+
+		triggers = {
 			Super_Event_Image_American_War_visible = {
 				has_global_flag  = american_war
 			}
@@ -171,6 +177,13 @@ scripted_gui = {
 						has_global_flag = trashi
 					}
 					clr_global_flag  = trashi
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = French_Invasion
+					}
+					clr_global_flag  = French_Invasion
 				}
 			}
 		}

@@ -42,3 +42,7 @@ music = {
 	name = "super_american_war"
 	file = "super_american_war.ogg"
 }
+music = {
+	name = "super_shwarz"
+	file = "TNO-Super-Events_-Fall-Schwarz.ogg"
+}

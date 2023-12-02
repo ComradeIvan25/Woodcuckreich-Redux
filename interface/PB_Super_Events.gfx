@@ -89,6 +89,12 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 
+	spriteType = {
+		name = "GFX_SPEVNT_french_invasion"
+		texturefile = "gfx/super_events/SPEVNT_french_invasion.dds"
+		legacy_lazy_load = no
+	}
+
 	corneredTileSpriteType = {
 		name = "GFX_tiled_window_thin_border"
 		size= { x=192 y=192 }

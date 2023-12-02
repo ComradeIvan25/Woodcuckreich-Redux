@@ -6,6 +6,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/FLO_castro.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_POL_its_over_icon"
+		texturefile = "gfx/interface/ideas/POL_its_over.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_recovery_icon"
+		texturefile = "gfx/interface/ideas/ITA_recovery.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_TUR_airwar_icon"
 		texturefile = "gfx/interface/ideas/TUR_airwar.dds"
 	}
