@@ -258,7 +258,34 @@ country_event = {
 				add_state_core = 814
 		}
 		PSY = {load_oob = "PSY_1936"}
-		PSY = {load_air_oob = "PSY_1936_air_bba"}
+		PSY = {
+				air_wings = {
+    				   1346 = {
+    					fighter_equipment_0 = {
+    					owner = "PSY"
+    					amount = 150
+    				        }
+    		                    }
+                                }
+
+				air_wings = {
+    				   1346 = {
+    					CAS_equipment_1 = {
+    					owner = "PSY"
+    					amount = 80
+    				        }
+    		                    }
+                                }
+
+				air_wings = {
+    				   1346 = {
+    					tac_bomber_equipment_1 = {
+    					owner = "PSY"
+    					amount = 50
+    				        }
+    		                    }
+                                }
+                }
 
             PSY = {
 		    declare_war_on = {
@@ -308,6 +335,34 @@ country_event = {
 		}
 
 		GLU = {load_oob = "GLU_1936"}
+		GLU = {
+				air_wings = {
+    				   28 = {
+    					fighter_equipment_0 = {
+    					owner = "GLU"
+    					amount = 150
+    				        }
+    		                    }
+                                }
+
+				air_wings = {
+    				   28 = {
+    					CAS_equipment_1 = {
+    					owner = "GLU"
+    					amount = 80
+    				        }
+    		                    }
+                                }
+
+				air_wings = {
+    				   28 = {
+    					tac_bomber_equipment_1 = {
+    					owner = "GLU"
+    					amount = 50
+    				        }
+    		                    }
+                                }
+                }
 
             GLU = {
 		    declare_war_on = {
@@ -361,6 +416,34 @@ country_event = {
 		}
 
 		SSK = {load_oob = "SSK_1936"}
+		SSK = {
+				air_wings = {
+    				   28 = {
+    					fighter_equipment_0 = {
+    					owner = "SSK"
+    					amount = 150
+    				        }
+    		                    }
+                                }
+
+				air_wings = {
+    				   28 = {
+    					CAS_equipment_1 = {
+    					owner = "SSK"
+    					amount = 80
+    				        }
+    		                    }
+                                }
+
+				air_wings = {
+    				   28 = {
+    					tac_bomber_equipment_1 = {
+    					owner = "SSK"
+    					amount = 50
+    				        }
+    		                    }
+                                }
+                }
 
             SSK = {
 		    declare_war_on = {

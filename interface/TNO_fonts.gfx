@@ -1,0 +1,533 @@
+bitmapfonts = {
+
+	# Global text colors used in the entire game, for use in loc files ex: "§G Text Text§!"
+
+	bitmapfont = {
+		name = "vt323_22_outline"
+		path = "gfx/fonts/vt323_22_outline"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 47 138 135 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			J = { 89 199 194 } #jaabn
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_24_outline"
+		path = "gfx/fonts/vt323_24_outline"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 47 138 135 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			J = { 89 199 194 } #jaabn
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_72_WT_glow"
+		path = "gfx/fonts/vt323_72_WT_glow"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 255 255 255 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_36_glow"
+		path = "gfx/fonts/vt323_36_glow"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 255 255 255 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_32_glow"
+		path = "gfx/fonts/vt323_32_glow"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 255 255 255 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_30_glow"
+		path = "gfx/fonts/vt323_30_glow"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 255 255 255 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_24_glow"
+		path = "gfx/fonts/vt323_24_glow"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 255 255 255 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_22_glow"
+		path = "gfx/fonts/vt323_22_glow"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 255 255 255 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+
+			###Japan GUI Special Colors###
+			U = { 125 145 142 }
+			X = { 74 110 158 }
+			A = { 125 169 109 }
+			Z = { 210 131 183 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_20_glow"
+		path = "gfx/fonts/vt323_20_glow"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 255 255 255 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_18_glow"
+		path = "gfx/fonts/vt323_18_glow"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 255 255 255 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "vt323_16_glow"
+		path = "gfx/fonts/vt323_16_glow"
+		color = 0xff66ebf5
+		textcolors = {
+			M = { 35 206 255 }
+			L = { 195 176 145 }
+			W = { 255 255 255 }
+			B = { 47 138 135 }
+			G = { 133 234 142 }
+			R = { 125 66 66 }
+			b = { 0 0 0 }
+			g = { 176 176 176 }
+			Y = { 220 218 80 }
+			H = { 220 218 80 }
+			T = { 47 138 135 }
+			O = { 234 161 14 } #orange, for npp
+			P = { 169 27 79 } #pink, for c-npp
+			r = { 132 50 0 } #brown, for yockeys
+			w = { 211 201 0 } #yellow, for republicans (different from other yellow)
+			e = { 146 0 0 } #red, for l-npp (different from other red)
+			p = { 204 0 204 }
+			j = { 153 102 51 } #Brown-ish
+			S = { 255 128 114 } #Salmon
+			x = { 255 0 0 } #uber-red
+			y = { 0 255 0} #uber-green
+			z = { 0 0 255 } #uber-blu
+			l = { 147 112 219 } #Lavender, per Pacifica request
+			n = { 60 180 60 } #Dark Green
+			q = { 65 65 65 } #Dark Grey
+			k = { 210 180 140 } #Light Brown
+			D = { 102 235 245 } #Default color I think
+			###Tomsk GUI Colors###
+			d = { 225 225 225 }
+			m = { 0 174 239 }
+			h = { 161 16 107 }
+			s = { 137 137 137 }
+		}
+	}
+
+	bitmapfont = {
+		name = "Bomb_16"
+		path = "gfx/fonts/Bomb_16"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+
+	bitmapfont = {
+		name = "Bomb_18"
+		path = "gfx/fonts/Bomb_18"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+
+	bitmapfont = {
+		name = "Bomb_20"
+		path = "gfx/fonts/Bomb_20"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+
+	bitmapfont = {
+		name = "Bomb_24"
+		path = "gfx/fonts/Bomb_24"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+
+	bitmapfont = {
+		name = "Bomb_28"
+		path = "gfx/fonts/Bomb_28"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+
+	bitmapfont = {
+		name = "Bomb_32"
+		path = "gfx/fonts/Bomb_32"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+
+	bitmapfont = {
+		name = "Bomb_36"
+		path = "gfx/fonts/Bomb_36"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+
+	#CPR's debugging font
+	bitmapfont = {
+		name = "Blank"
+		path = "gfx/fonts/Blank"
+		color = 0xffffffff
+		textcolors = {
+			W = { 255 255 255 }
+			b = { 0 0 0 }
+		}
+	}
+}

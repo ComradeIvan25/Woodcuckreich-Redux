@@ -5,3 +5,6 @@
  italy_powerstruggle_decision:0 "Begin the Investigation"
  italy_powerstruggle_decision_effect:0 "§RThe Pandora's Box has been opened, now we wait and see what it will throw at us...§!"
  italy_powerstruggle_decision_1:0 "Increase Influence within the Party"
+ italy_powerstruggle_decision_2:0 "Buy Out Meloni's Faction"
+ italy_powerstruggle_decision_3:0 "Buy Out Bordiga's Faction"
+ italy_powerstruggle_decision_4:0 "Focus on Party Stability"

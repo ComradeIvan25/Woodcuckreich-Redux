@@ -207,7 +207,7 @@ focus_tree = {
 		completion_reward = {
                                 add_popularity = {
                                     ideology = fascism
-                                    popularity = 0.1
+                                    popularity = 0.2
                                 }
 		}
 	}
@@ -284,7 +284,7 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 				swap_ideas = {
-					remove_idea = FRA_new_army_2
+					remove_idea = FRA_new_army
 					add_idea = FRA_new_army_3
 				}
 		}
@@ -579,8 +579,11 @@ focus_tree = {
 		y = 0
 
 		prerequisite = {}
-		availible = {has_country_flag = FRA_expansion}
 		mutually_exclusive = { }
+
+		available = {
+			has_country_flag = FRA_expansion
+		}
 
 		cost = 1
 		ai_will_do = {
@@ -592,7 +595,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-                                add_political_power = 25
+                                add_political_power = 50
 
 		}
 	}

@@ -1,0 +1,3 @@
+saturation to 80
+brigness to -15
+copy the layer, set it as overlay, set transperency to 50

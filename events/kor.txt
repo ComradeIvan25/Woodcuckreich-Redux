@@ -1,0 +1,26 @@
+add_namespace = kor
+
+#war#
+country_event = {
+	id = kor.1
+	title = kor.1.t
+	desc = kor.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = kor.1.a	
+		retire_country_leader = yes
+		promote_character = KOR_aurinoko
+	}
+}
+
+
+
+
+
+
+
+
