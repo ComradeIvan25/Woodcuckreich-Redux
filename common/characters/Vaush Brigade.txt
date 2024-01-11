@@ -22,13 +22,31 @@ characters = {
 				large = "gfx/leaders/America/Diggle_Wiggle.dds"
 			}
 		}
-		corps_commander={
+		field_marshal={
 			traits={ }
 			skill=2
 			attack_skill=3
 			defense_skill=1
 			planning_skill=1
 			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+
+	VVS_some_guy = {
+		name = "German Officer from "Come and See""
+		portraits = {
+			army = {
+				large = "gfx/leaders/America/german_officer_come_and_see.png"
+			}
+		}
+		corps_commander={
+			traits={ }
+			skill=2
+			attack_skill=2
+			defense_skill=3
+			planning_skill=1
+			logistics_skill=1
 			legacy_id=-1
 		}
 	}

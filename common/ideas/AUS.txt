@@ -57,6 +57,25 @@ ideas = {
 				conscription_factor = 0.3
 			}
 		}
+
+		AUS_fehlinger = {
+			name = AUS_fehlinger_name
+
+			removal_cost = -1
+
+			picture = AUS_fehlinger_doctrine_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.1
+				war_support_factor = 0.45
+				army_attack_against_major_factor = 0.5
+			}
+		}
 	}
 
 }

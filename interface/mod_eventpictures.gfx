@@ -87,6 +87,10 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_investigation.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_bordiga_2"
+		texturefile = "gfx/event_pictures/report_event_bordiga_2.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_pacification"
 		texturefile = "gfx/event_pictures/report_event_pacification.dds"
 	}
@@ -278,5 +282,33 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_bombing"
 		texturefile = "gfx/event_pictures/news_bombing.dds"
+	}
+	spriteType = {
+		name = "GFX_news_american_unification"
+		texturefile = "gfx/event_pictures/news_american_unification.dds"
+	}
+	spriteType = {
+		name = "GFX_news_reagan"
+		texturefile = "gfx/event_pictures/news_reagan.dds"
+	}
+	spriteType = {
+		name = "GFX_news_biden"
+		texturefile = "gfx/event_pictures/news_biden.dds"
+	}
+	spriteType = {
+		name = "GFX_news_vaush"
+		texturefile = "gfx/event_pictures/news_vaush.dds"
+	}
+	spriteType = {
+		name = "GFX_news_american_unification_2"
+		texturefile = "gfx/event_pictures/news_american_unification_2.dds"
+	}
+	spriteType = {
+		name = "GFX_news_american_unification_1"
+		texturefile = "gfx/event_pictures/news_american_unification_1.dds"
+	}
+	spriteType = {
+		name = "GFX_news_huey"
+		texturefile = "gfx/event_pictures/news_huey.dds"
 	}
 }

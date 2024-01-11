@@ -1,0 +1,474 @@
+﻿focus_tree = {
+	id = ita_3_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = ITA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = ITA_happening
+		icon = GFX_focus_ITA_wtf_happened
+		x = 18
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -10
+			add_stability = -0.05
+
+		}
+	}
+	
+	focus = {
+		id = ITA_conspiracy
+		icon = GFX_focus_ITA_who_to_blame
+		x = 18
+		y = 1
+
+		prerequisite = {focus = ITA_happening}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = -0.05
+		   swap_ideas = {
+				remove_idea = ITA_conspiracy
+				add_idea = ITA_conspiracy_1
+		   }
+		set_country_flag = woodcuck
+		mark_focus_tree_layout_dirty = yes
+		}
+	}
+
+	focus = {
+		id = ITA_boss
+		icon = GFX_focus_ITA_woodcuck
+		x = 18
+		y = 2
+
+		prerequisite = {focus = ITA_conspiracy}
+		mutually_exclusive = { }
+		allow_branch = {has_country_flag = woodcuck}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_house_of_cards
+		icon = GFX_focus_ITA_house_of_cards
+		x = 18
+		y = 3
+
+		prerequisite = {focus = ITA_boss}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.19 }
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_falling_apart
+		icon = GFX_focus_ITA_falling_apart
+		x = 18
+		y = 4
+
+		prerequisite = {focus = ITA_house_of_cards}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		set_country_flag = woodcuck_1
+		mark_focus_tree_layout_dirty = yes
+		}
+	}
+
+	focus = {
+		id = ITA_scorza
+		icon = GFX_focus_ITA_woodcuck
+		x = 18
+		y = 5
+
+		prerequisite = {focus = ITA_falling_apart}
+		mutually_exclusive = { }
+		allow_branch = {has_country_flag = woodcuck_1}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_p2
+		icon = GFX_focus_ITA_house_of_cards
+		x = 18
+		y = 6
+
+		prerequisite = {focus = ITA_scorza}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.19 }
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_agents
+		icon = GFX_focus_ITA_falling_apart
+		x = 17
+		y = 7
+
+		prerequisite = {focus = ITA_p2}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_hard
+		icon = GFX_focus_ITA_falling_apart
+		x = 17
+		y = 8
+
+		prerequisite = {focus = ITA_agents}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_wiretap
+		icon = GFX_focus_ITA_falling_apart
+		x = 19
+		y = 7
+
+		prerequisite = {focus = ITA_p2}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_mole 
+		icon = GFX_focus_ITA_falling_apart
+		x = 19
+		y = 8
+
+		prerequisite = {focus = ITA_wiretap}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_increase_sec
+		icon = GFX_focus_ITA_falling_apart
+		x = 18
+		y = 9
+
+		prerequisite = {focus = ITA_hard}
+		prerequisite = {focus = ITA_mole}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+
+###BORDIGA###
+
+	focus = {
+		id = ITA_pol_front
+		icon = GFX_focus_ITA_woodcuck
+		x = 22
+		y = 5
+
+		prerequisite = {focus = ITA_falling_apart}
+		mutually_exclusive = { }
+		allow_branch = {has_country_flag = woodcuck_1}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_initiative
+		icon = GFX_focus_ITA_house_of_cards
+		x = 22
+		y = 6
+
+		prerequisite = {focus = ITA_pol_front}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.19 }
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_jews
+		icon = GFX_focus_ITA_falling_apart
+		x = 21
+		y = 7
+
+		prerequisite = {focus = ITA_initiative}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_leftcom_line
+		icon = GFX_focus_ITA_falling_apart
+		x = 21
+		y = 8
+
+		prerequisite = {focus = ITA_jews}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_theory
+		icon = GFX_focus_ITA_falling_apart
+		x = 23
+		y = 7
+
+		prerequisite = {focus = ITA_initiative}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_praxis
+		icon = GFX_focus_ITA_falling_apart
+		x = 23
+		y = 8
+
+		prerequisite = {focus = ITA_theory}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_specter
+		icon = GFX_focus_ITA_falling_apart
+		x = 22
+		y = 9
+
+		prerequisite = {focus = ITA_leftcom_line}
+		prerequisite = {focus = ITA_praxis}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+}

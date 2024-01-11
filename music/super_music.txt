@@ -71,3 +71,33 @@ music = {
 		factor = 0
 	}
 }
+music = {
+	song = "super_vuvsh"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "super_otto"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "super_reagan"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "super_shisponk"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "super_bvden"
+	chance = {
+		factor = 0
+	}
+}

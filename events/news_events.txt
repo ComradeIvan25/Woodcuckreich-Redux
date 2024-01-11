@@ -587,3 +587,142 @@ news_event = {
 		name = wnews.22.a
 	}
 }
+
+news_event = {
+	id = wnews.35
+	title = wnews.35.t
+	desc = wnews.35.d
+	picture = GFX_news_vaush
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = vaush
+		play_song = "super_vuvsh"
+		}
+	}
+
+	option ={
+		name = wnews.35.a
+	}
+}
+
+news_event = {
+	id = wnews.36
+	title = wnews.36.t
+	desc = wnews.36.d
+	picture = GFX_news_american_unification_2
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = otto
+		play_song = "super_otto"
+		}
+	}
+
+	option ={
+		name = wnews.36.a
+	}
+}
+
+news_event = {
+	id = wnews.34
+	title = wnews.34.t
+	desc = wnews.34.d
+	picture = GFX_news_reagan
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = reagan
+		play_song = "super_reagan"
+		}
+	}
+
+	option ={
+		name = wnews.34.a
+	}
+}
+
+news_event = {
+	id = wnews.39
+	title = wnews.39.t
+	desc = wnews.39.d
+	picture = GFX_news_huey
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = huey
+		play_song = "super_reagan"
+		}
+	}
+
+	option ={
+		name = wnews.39.a
+	}
+}
+
+
+news_event = {
+	id = wnews.38
+	title = wnews.38.t
+	desc = wnews.38.d
+	picture = GFX_news_american_unification_1
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = shisponk
+		play_song = "super_shisponk"
+		}
+	}
+
+	option ={
+		name = wnews.38.a
+	}
+}
+
+news_event = {
+	id = wnews.33
+	title = wnews.33.t
+	desc = wnews.33.d
+	picture = GFX_news_biden
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = biden
+		play_song = "super_bvden"
+		}
+	}
+
+	option ={
+		name = wnews.33.a
+	}
+}

@@ -46,3 +46,23 @@ music = {
 	name = "super_shwarz"
 	file = "TNO-Super-Events_-Fall-Schwarz.ogg"
 }
+music = {
+	name = "super_vuvsh"
+	file = "vuvsh.ogg"
+}
+music = {
+	name = "super_otto"
+	file = "otto.ogg"
+}
+music = {
+	name = "super_reagan"
+	file = "reagan.ogg"
+}
+music = {
+	name = "super_bvden"
+	file = "bvden.ogg"
+}
+music = {
+	name = "super_shisponk"
+	file = "shisponk.ogg"
+}

@@ -169,7 +169,30 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_ITA_all_well"
 		texturefile = "gfx/interface/goals/focus_ITA_all_well.png"
-	}			
+	}	
+
+
+	SpriteType = {
+		name = "GFX_focus_ITA_wtf_happened"
+		texturefile = "gfx/interface/goals/focus_ITA_wtf_happened.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_who_to_blame"
+		texturefile = "gfx/interface/goals/focus_ITA_who_to_blame.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_woodcuck"
+		texturefile = "gfx/interface/goals/focus_ITA_woodcuck.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_falling_apart"
+		texturefile = "gfx/interface/goals/focus_ITA_falling_apart.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_house_of_cards"
+		texturefile = "gfx/interface/goals/focus_ITA_house_of_cards.png"
+	}	
+		
 
         ###ITA CIVIL WAR##
 

@@ -20,6 +20,11 @@ spriteTypes = {
 		name = "GFX_TNO_opening_emergencybutton"
 		textureFile = "gfx/interface/opening_screen/emergencystop_button.dds"
 	}
+
+	spriteType = {
+		name = "GFX_demo_star_button"
+		textureFile = "gfx/interface/topbar/demo_star_button.dds"
+	}
 	
 	corneredTileSpriteType = {
 		name = "GFX_TNO_opening_blank_bg"

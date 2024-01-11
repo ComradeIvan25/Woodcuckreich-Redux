@@ -1,6 +1,8 @@
 ﻿capital = 361
 
-oob = "USA_1936"
+1939.1.1 = {
+oob = "USA_1936_w"
+}
 
 set_research_slots = 3
 set_stability = 0.5
@@ -14,6 +16,8 @@ recruit_character = USA_oscar_griswold
 recruit_character = USA_lucian_truscott
 
 add_ideas = {
+service_by_requirement
+partial_economic_mobilisation
 USA_dark_biden
 USA_the_last
 }

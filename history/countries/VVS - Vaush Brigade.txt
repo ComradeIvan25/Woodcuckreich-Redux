@@ -12,6 +12,7 @@ set_war_support = 0.7
 
 recruit_character = VVS_vuvsh
 recruit_character = VVS_dirlewanger
+recruit_character = VVS_some_guy
 
 
 set_research_slots = 3

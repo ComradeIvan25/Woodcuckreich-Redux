@@ -10,7 +10,9 @@
  ITA_regia_marina_name:0 "Ruler of Mediterranean"
  ITA_regia_marina_name_desc:0 ""
  ITA_conspiracy_name:0 "Conspiracy from Within?"
- ITA_conspiracy_name_desc:0 "§RSEGRETISSIMO§!"
+ ITA_conspiracy_name_desc:0 "§R SEGRETISSIMO §!"
+ ITA_game_name:0 "The Great Game"
+ ITA_game_name_desc:0 "Treason and deceit is all around me. Every friend turned into a foe and every foe into an unknown threat. Now the final showdown for Italy begins, for its biggest threat is not an outside force,§R but itself.§!"
 
  ITA_war_name:0 "The Levant War"
  ITA_war_name_desc:0 "Those filthy Turks have dared to cross into the Levant to take what we have rightfully stolen!"
@@ -135,6 +137,8 @@
  MOR_nazbol_name_desc:0 ""
  MOR_cross_name:0 "Under a Hooked Cross"
  MOR_cross_name_desc:0 ""
+ MOR_ss_name:0 "SS of Afrikkka"
+ MOR_ss_name_desc:0 ""
 
  SOV_terror_name:0 "The Red Terror"
  SOV_terror_name_desc:0 "So zased. Kill the enemies of the revolution and reactionary children."
@@ -173,6 +177,9 @@
  HOL_com_name_desc:0 "KILL MURDER CHECKA KILL REACTIONARIES IN THE STREETS VGH"
  HOL_zeal_name:0 "Legalist Revolutionary Zeal"
  HOL_zeal_name_desc:0 "What is legalism? An idea? No, it's hope, it's life, it's a new world. It's a thing worth dying for!"
+
+ AUS_fehlinger_name:0 "Fehlinger Doctrine"
+ AUS_fehlinger_name_desc:0 ""
 
  ALB_bunker_name:0 "Land of Bunkers"
  ALB_bunker_name_desc:0 "Trought Albania there are thousands of bunker postions. They all have one and simple duty, defend the Albanian Socialism from the Revisionist influence."

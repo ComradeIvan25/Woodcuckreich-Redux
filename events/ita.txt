@@ -22,13 +22,30 @@ country_event = {
 	id = ita.7
 	title = ita.7.t
 	desc = ita.7.d
-	picture = GFX_report_event_001
+	picture = GFX_report_event_bordiga
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = ita.7.a	
+	}
+}
+
+#game begins#
+country_event = {
+	id = ita.19
+	title = ita.19.t
+	desc = ita.19.d
+	picture = GFX_report_event_documents
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.19.a	
+			add_political_power = -10
+			add_ideas = ITA_game
 	}
 }
 
@@ -94,6 +111,9 @@ country_event = {
 	option = {
 		name = ita.17.a	
 		news_event = { id = wnews.31 days = 1 }
+			ITA = {
+		              load_focus_tree = ita_3_focus
+			}
 	}
 }
 

@@ -82,6 +82,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/ITA_shellshocked_military.dds"
 	}
 	spriteType = {
+		name = "GFX_idea_ITA_game_icon"
+		texturefile = "gfx/interface/ideas/ITA_game.dds"
+	}
+	spriteType = {
 		name = "GFX_idea_VVS_drugs_icon"
 		texturefile = "gfx/interface/ideas/VVS_drugs.dds"
 	}
@@ -116,6 +120,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_MOR_under_a_cross_icon"
 		texturefile = "gfx/interface/ideas/MOR_under_a_cross.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MOR_ss_of_afrikkka_icon"
+		texturefile = "gfx/interface/ideas/MOR_ss_of_afrikkka.dds"
 	}
 	spriteType = {
 		name = "GFX_idea_FRA_lord_of_war_icon"
@@ -333,5 +341,9 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_PAL_zionist_influence_icon"
 		texturefile = "gfx/interface/ideas/PAL_zionist_influence.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_AUS_fehlinger_doctrine_icon"
+		texturefile = "gfx/interface/ideas/AUS_fehlinger_doctrine.dds"
 	}
 }

@@ -92,6 +92,42 @@ scripted_gui = {
 			}
 		}
 
+		triggers = {
+			Super_Event_American_Reunif_Vaush_visible = {
+				has_global_flag  = vaush
+			}
+		}
+
+		triggers = {
+			Super_Event_American_Reunif_Oto_visible = {
+				has_global_flag  = otto
+			}
+		}
+
+		triggers = {
+			Super_Event_American_Reunif_Mao_visible = {
+				has_global_flag  = reagan
+			}
+		}
+
+		triggers = {
+			Super_Event_American_Reunif_Dvrk_Bvden_visible = {
+				has_global_flag  = biden
+			}
+		}
+
+		triggers = {
+			Super_Event_American_Reunif_Shisponk_visible = {
+				has_global_flag  = shisponk
+			}
+		}
+
+		triggers = {
+			Super_Event_American_Reunif_Huey_visible = {
+				has_global_flag  = huey
+			}
+		}
+
 		properties = {
 			Super_Event_Image_Default = {
 				image = "[get_my_superevent_texture]"
@@ -101,6 +137,49 @@ scripted_gui = {
 		effects = {
 			Super_Event_Close_click = {
 				clr_global_flag = Super_Event_Visible
+
+
+				if = {
+					limit = {	
+						has_global_flag = huey
+					}
+					clr_global_flag  = huey
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = shisponk
+					}
+					clr_global_flag  = shisponk
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = biden
+					}
+					clr_global_flag  = biden
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = otto
+					}
+					clr_global_flag  = otto
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = reagan
+					}
+					clr_global_flag  = reagan
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = vaush
+					}
+					clr_global_flag  = vaush
+				}
 
 				if = {
 					limit = {	

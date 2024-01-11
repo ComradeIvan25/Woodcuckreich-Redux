@@ -16,7 +16,6 @@ ideas = {
 			modifier = {
 				stability_factor = 0.1
 				war_support_factor = 0.15
-				army_attack_factor = 0.05
 			}
 		}
 
@@ -34,6 +33,24 @@ ideas = {
 			modifier = {
 				political_power_gain = 0.1
 				war_support_factor = 0.1
+			}
+		}
+
+		MOR_ss = {
+			name = MOR_ss_name
+
+			removal_cost = -1
+
+			picture = MOR_ss_of_afrikkka_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_org_factor = 0.05
 			}
 		}
 	}

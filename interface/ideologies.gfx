@@ -32,7 +32,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideologies/marxism.dds"	
 }
 	SpriteType = {
-		name = "GFX_ideology_klaus_schwaism"
+		name = "GFX_ideology_klaus_schwabism"
 		texturefile = "gfx/interface/ideologies/klaus_schwabism.dds"	
 }
 	SpriteType = {
@@ -54,4 +54,24 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_ideology_ultra_maoism_group"
 		texturefile = "gfx/interface/ideologies/ultra_maoism_group.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_nazism"
+		texturefile = "gfx/interface/ideologies/nazism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_rexism"
+		texturefile = "gfx/interface/ideologies/rexism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_gen_nazism"
+		texturefile = "gfx/interface/ideologies/gen_nazism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_leninism"
+		texturefile = "gfx/interface/ideologies/leninism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_jdpon"
+		texturefile = "gfx/interface/ideologies/jdpon.dds"	
 }

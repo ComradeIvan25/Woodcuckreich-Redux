@@ -35,6 +35,39 @@ ideas = {
 			}
 		}
 
+		ITA_conspiracy_1 = {
+			name = ITA_conspiracy_name
+
+			removal_cost = -1
+
+			picture = ITA_conspiracy_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.3
+				stability_factor = -0.15
+			}
+		}
+
+		ITA_game = {
+			name = ITA_game_name
+
+			removal_cost = -1
+
+			picture = ITA_game_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.1
+			}
+		}
+
 		ITA_shellshocked = {
 			name = ITA_shellshocked_name
 

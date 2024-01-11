@@ -19,13 +19,19 @@ on_actions = {
 
 		effect = {
 			TEX = {	
-				country_event = {id = america.1 days = 400}	
+				country_event = {id = america.1 days = 550}	
 			}
 		}
 
 		effect = {
 			PRC = {	
-				country_event = {id = prc.5 days = 250}	
+				country_event = {id = prc.5 days = 400}	
+			}
+		}
+
+		effect = {
+			MOR = {	
+				country_event = {id = mor.1 days = 230}	
 			}
 		}
 		

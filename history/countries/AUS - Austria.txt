@@ -30,6 +30,8 @@ set_technology = {
 	basic_train = 1
 }
 
+add_ideas = AUS_fehlinger
+
 recruit_character = AUS_gunther
 recruit_character = AUS_karl_renner
 recruit_character = AUS_arthur_seyss-inquart

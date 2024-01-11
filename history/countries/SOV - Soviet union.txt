@@ -624,7 +624,7 @@ set_popularities = {
 	communism = 100
 }
 
-create_faction = Comintern
+create_faction = Jewintern
 add_to_faction = SOV
 
 if = {

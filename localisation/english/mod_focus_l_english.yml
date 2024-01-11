@@ -75,8 +75,52 @@
  ITA_eagle_desc:0 ""
  ITA_all_well:0 "All's Well That Ends Well"
  ITA_all_well_desc:0 ""
- ITA_conspiracy:0 "Conspiracy from Withing"
+
+##3rd TREE##
+
+ ITA_happening:0 "What the Hell Just Hppened?!"
+ ITA_happening_desc:0 ""
+ ITA_conspiracy:0 "Conspiracy from Within?"
  ITA_conspiracy_desc:0 ""
+ ITA_boss:0 "I am the Boss..."
+ ITA_boss_desc:0 ""
+ ITA_house_of_cards:0 "...In This House of Cards..."
+ ITA_house_of_cards_desc:0 ""
+ ITA_falling_apart:0 "...That is Falling Apart"
+ ITA_falling_apart_desc:0 ""
+
+ ITA_scorza:0 "The Scorza Plan"
+ ITA_scorza_desc:0 ""
+ ITA_p2:0 "The P2 Case"
+ ITA_p2_desc:0 ""
+ ITA_agents:0 "Agent on Every Corner"
+ ITA_agents_desc:0 ""
+ ITA_hard:0 "And a Hard Knock Approach"
+ ITA_hard_desc:0 ""
+ ITA_wiretap:0 "Wiretap the Phonelines"
+ ITA_wiretap_desc:0 ""
+ ITA_mole:0 "Planting the Mole"
+ ITA_mole_desc:0 ""
+ ITA_increase_sec:0 "Increase the Secret Police Funding"
+ ITA_increase_sec_desc:0 ""
+
+
+
+
+ ITA_pol_front:0 "On the Political Front"
+ ITA_pol_front_desc:0 ""
+ ITA_initiative:0 "Amadeo's Initiative"
+ ITA_initiative_desc:0 ""
+ ITA_jews:0 "Discredit the Jewish Revisionists"
+ ITA_jews_desc:0 ""
+ ITA_leftcom_line:0 "Uphold Leftcom Line"
+ ITA_leftcom_line_desc:0 ""
+ ITA_theory:0 "In The Theory..."
+ ITA_theory_desc:0 ""
+ ITA_praxis:0 "...and the Praxis"
+ ITA_praxis_desc:0 ""
+ ITA_specter:0 "The Specter That Haunts Italy"
+ ITA_specter_desc:0 ""
 
 ##BORDIGA##
 

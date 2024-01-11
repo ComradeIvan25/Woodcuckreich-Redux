@@ -95,6 +95,42 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 
+	spriteType = {
+		name = "GFX_SPEVNT_American_Reunif_vaush"
+		texturefile = "gfx/super_events/SPEVNT_American_Reunif_vaush.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_American_Reunif_oto"
+		texturefile = "gfx/super_events/SPEVNT_American_Reunif_oto.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_American_Reunif_Mao"
+		texturefile = "gfx/super_events/SPEVNT_American_Reunif_Mao.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_American_Reunif_Dvrk_Bvden"
+		texturefile = "gfx/super_events/SPEVNT_American_Reunif_Dvrk_Bvden.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_American_Reunif_Huey"
+		texturefile = "gfx/super_events/SPEVNT_American_Reunif_Huey.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_American_Reunif_Shisponk"
+		texturefile = "gfx/super_events/SPEVNT_American_Reunif_Shisponk.dds"
+		legacy_lazy_load = no
+	}
+
 	corneredTileSpriteType = {
 		name = "GFX_tiled_window_thin_border"
 		size= { x=192 y=192 }

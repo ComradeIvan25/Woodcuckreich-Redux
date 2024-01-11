@@ -54,6 +54,7 @@ set_convoys = 20
 
 add_ideas = MOR_nazbol
 add_ideas = MOR_cross
+add_ideas = MOR_ss
 
 set_politics = {
 	ruling_party = fascism

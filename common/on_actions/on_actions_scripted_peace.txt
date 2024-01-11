@@ -1,0 +1,403 @@
+on_actions = {
+	
+	### SCRIPTED PEACE DEALS ###
+	
+	### FROM is the country that wins the war and the tag listed below is the country that wins it ###
+	### ROOT is the county that loses the war and the tag below should the country that loses ###
+	
+	on_capitulation = {
+		effect = {	
+					
+					### SPR VS MOR ###
+					
+					### MOR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = MOR
+							}
+							ROOT = {
+								original_tag = SPR
+							}
+						}
+
+						MOR = {
+							white_peace = SPR
+						}
+	
+						MOR = {
+							annex_country = {
+							target = SPR
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### SPR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SPR
+							}
+							ROOT = {
+								original_tag = MOR
+							}
+						}
+
+						SPR = {
+							white_peace = MOR
+						}
+						
+						SPR = {
+							annex_country = {
+							target = MOR
+							transfer_troops = no
+							}
+						}
+						
+					}	
+
+					### GERMAN CIVIL WAR ###
+					
+					### SSK VS PSY - SSK W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SSK
+							}
+							ROOT = {
+								original_tag = PSY
+							}
+						}
+
+						SSK = {
+							white_peace = PSY
+						}
+	
+						SSK = {
+							annex_country = {
+							target = PSY
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### SSK VS PSY - PSY W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSY
+							}
+							ROOT = {
+								original_tag = SSK
+							}
+						}
+
+						PSY = {
+							white_peace = SSK
+						}
+						
+						PSY = {
+							annex_country = {
+							target = SSK
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### SSK VS GER - SSK W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SSK
+							}
+							ROOT = {
+								original_tag = GER
+							}
+						}
+
+						SSK = {
+							white_peace = GER
+						}
+	
+						SSK = {
+							annex_country = {
+							target = GER
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### SSK VS GER - GER W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GER
+							}
+							ROOT = {
+								original_tag = SSK
+							}
+						}
+
+						GER = {
+							white_peace = SSK
+						}
+						
+						GER = {
+							annex_country = {
+							target = SSK
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### SSK VS GLU - SSK W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SSK
+							}
+							ROOT = {
+								original_tag = GLU
+							}
+						}
+
+						SSK = {
+							white_peace = GLU
+						}
+	
+						SSK = {
+							annex_country = {
+							target = GLU
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### SSK VS GLU - GLU W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLU
+							}
+							ROOT = {
+								original_tag = SSK
+							}
+						}
+
+						GLU = {
+							white_peace = SSK
+						}
+						
+						GLU = {
+							annex_country = {
+							target = SSK
+							transfer_troops = no
+							}
+						}
+						
+					}	
+
+					### GER VS GLU - GER W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GER
+							}
+							ROOT = {
+								original_tag = GLU
+							}
+						}
+
+						GER = {
+							white_peace = GLU
+						}
+	
+						GER = {
+							annex_country = {
+							target = GLU
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### GLU VS GER - GLU W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLU
+							}
+							ROOT = {
+								original_tag = GER
+							}
+						}
+
+						GLU = {
+							white_peace = GER
+						}
+						
+						GLU = {
+							annex_country = {
+							target = GER
+							transfer_troops = no
+							}
+						}
+						
+					}	
+
+					### GER VS PSY - GER W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GER
+							}
+							ROOT = {
+								original_tag = PSY
+							}
+						}
+
+						GER = {
+							white_peace = PSY
+						}
+	
+						GER = {
+							annex_country = {
+							target = PSY
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### GER VS PSY - PSY W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSY
+							}
+							ROOT = {
+								original_tag = GER
+							}
+						}
+
+						PSY = {
+							white_peace = GER
+						}
+						
+						PSY = {
+							annex_country = {
+							target = GER
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### GLU VS PSY - GLU W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLU
+							}
+							ROOT = {
+								original_tag = PSY
+							}
+						}
+
+						GLU = {
+							white_peace = PSY
+						}
+	
+						GLU = {
+							annex_country = {
+							target = PSY
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### GLU VS PSY - PSY W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSY
+							}
+							ROOT = {
+								original_tag = GLU
+							}
+						}
+
+						PSY = {
+							white_peace = GLU
+						}
+						
+						PSY = {
+							annex_country = {
+							target = GLU
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					
+					### AMERICAN CIVIL WAR ###
+					
+					### LUS VS TEX - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = LUS
+							}
+							ROOT = {
+								original_tag = TEX
+							}
+						}
+
+						LUS = {
+							white_peace = TEX
+						}
+	
+						LUS = {
+							annex_country = {
+							target = TEX
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### LUS VS TEX - TEX WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TEX
+							}
+							ROOT = {
+								original_tag = LUS
+							}
+						}
+
+						TEX = {
+							white_peace = LUS
+						}
+						
+						TEX = {
+							annex_country = {
+							target = LUS
+							transfer_troops = no
+							}
+						}
+						
+					}			
+	
+	}
+}

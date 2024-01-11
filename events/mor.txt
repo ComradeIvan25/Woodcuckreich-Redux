@@ -1,0 +1,28 @@
+add_namespace = mor
+
+#war#
+country_event = {
+	id = mor.1
+	title = mor.1.t
+	desc = mor.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = mor.1.a	
+
+            MOR = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = SPR
+		    }	
+		news_event = { id = wnews.15 days = 1 }
+
+	}
+}
+
+
+
+

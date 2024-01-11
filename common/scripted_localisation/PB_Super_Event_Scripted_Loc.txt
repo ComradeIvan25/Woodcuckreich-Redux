@@ -17,6 +17,13 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = reagan
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Mao"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = arab_jew_war
         }
         localization_key = "GFX_SPEVNT_Arabs"
@@ -91,6 +98,41 @@ defined_text = { #SUPER EVENT TITLES
         }
         localization_key = "GFX_SPEVNT_Legalist"
     }
+
+    text = { 
+        trigger = {
+            has_global_flag = vaush
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Vaush"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = otto
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Otto"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = biden
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Bvden"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = huey
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Long"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = shisponk
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Shisponk"
+    }
 }
 #SUPER EVENT QUOTES
 defined_text = { 
@@ -101,6 +143,24 @@ defined_text = {
             has_global_flag = GER_Civil_War
         }
         localization_key = "GFX_SPEVNT_German_Civil_War_TEXT"
+    }
+    text = { 
+        trigger = {
+            has_global_flag = vaush
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Vaush_TEXT"
+    }
+    text = { 
+        trigger = {
+            has_global_flag = reagan
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Mao_TEXT"
+    }
+    text = { 
+        trigger = {
+            has_global_flag = otto
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Otto_TEXT"
     }
     text = { 
         trigger = {
@@ -180,5 +240,26 @@ defined_text = {
             has_global_flag = HOL_legalist_win
         }
         localization_key = "GFX_SPEVNT_Legalist_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = biden
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Bvden_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = huey
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Long_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = shisponk
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Shisponk_TEXT"
     }
 }

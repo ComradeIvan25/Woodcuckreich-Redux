@@ -88,6 +88,9 @@ ideologies = {
 
 			juche = {
 			}
+
+			jdpon = {
+			}
 		}
 		
 		dynamic_faction_names = {
