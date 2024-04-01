@@ -4,80 +4,290 @@
 # Decisions MUST be visible for the AI to execute them, if in doubt, switch tag to the AI country and check if they can see/execute the mission.
 #####################################################################################################################
 italy_powerstruggle_category = {		#Name of category that decisions will appear under, decisions MUST have a category to work properly.
-	italy_powerstruggle_decision = {		#ID of the decision, must not contain spaces!
+	italy_powerstruggle_meloni_influence_gain_mission = {
 
-		icon = GFX_decision_icon_default		#The left side icon to show for this decision.
-		
-		# CONDITIONS TO MAKE THIS DECISION/MISSION APPEAR AND EXECUTE
-		
-		available = {		#Conditions that will allow the player/AI to click the decision and execute its effect.
+		icon = generic_ignite_civil_war
+
+		available = {
+			hidden_trigger = { always = no }
 		}
-		
-		fire_only_once = yes		#If set to yes, the decision will only appear once, after execution will not appear again.
-		days_re_enable = 15	#The amount of days of days it will take for the decision to reappear. Not valid if fire_only_once is set to yes
 
-		visible = {	
-			has_country_flag = powerstruggle	#Conditions to make this decision visible, can be left blank to make it always appear.
-			ROOT = {
-				is_ai = no
-			}
-			is_debug = yes
-		}		
+		days_mission_timeout = 14
 
-		cost = 10		#The cost to execute the decision, by default its political power.
+		fire_only_once = no
 
-		# EFFECTS OF THIS DECISION/MISSION
-
-		complete_effect = {		#The effects to execute once the envelope icon is clicked.
-			custom_effect_tooltip = "italy_powerstruggle_decision_effect"
-			hidden_effect = {
-			ITA = {country_event = { id = ita.18 }}
-			set_country_flag = ITA_game_begins
-			}
+		activation = {
+			tag = ITA
 		}
-		
-		# AI LOGIC FOR THIS DECISION/MISSION
 
-		ai_will_do = {	#Modifiers for the AI to decide when to execute the decision.
-			factor = 0			
+		visible = {
+			always = yes
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+			IF = {
+				limit = {
+					ROOT = {
+						has_country_flag = italy_powerstruggle_countryflag_meloni_bonus
+					}
+				}
+				add_to_variable = { var = meloni_influence_var value = 15 }
+				custom_effect_tooltip = meloni_influence_gain_15
+				ELSE = {
+					add_to_variable = { var = meloni_influence_var value = 10 }
+					custom_effect_tooltip = meloni_influence_gain_10
+				}
+			}
 		}
 	}
+	
+	italy_powerstruggle_bordiga_influence_gain_mission = {
 
+		icon = generic_ignite_civil_war
 
-	italy_powerstruggle_decision_1 = {		#ID of the decision, must not contain spaces!
+		available = {
+			hidden_trigger = { always = no }
+		}
 
-		icon = GFX_decision_icon_default		#The left side icon to show for this decision.
-		
-		# CONDITIONS TO MAKE THIS DECISION/MISSION APPEAR AND EXECUTE
-		
-		available = {		#Conditions that will allow the player/AI to click the decision and execute its effect.
+		days_mission_timeout = 14
+
+		fire_only_once = no
+
+		activation = {
+			tag = ITA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+			IF = {
+				limit = {
+					ROOT = {
+						has_country_flag = italy_powerstruggle_countryflag_bordiga_bonus
+					}
+				}
+				add_to_variable = { var = bordiga_influence_var value = 15 }
+				custom_effect_tooltip = bordiga_influence_gain_15
+				ELSE = {
+					add_to_variable = { var = bordiga_influence_var value = 10 }
+					custom_effect_tooltip = bordiga_influence_gain_10
+				}
+			}
+		}
+	}
+	
+	italy_powerstruggle_p2_influence_gain_mission = {
+
+		icon = generic_ignite_civil_war
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 14
+
+		fire_only_once = no
+
+		activation = {
+			tag = ITA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+			add_to_variable = { var = p2_influence_var value = 10 }
+			custom_effect_tooltip = p2_influence_gain_10
+		}
+	}
+	
+	italy_powerstruggle_bribe_party_members = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			tag = ITA
+		}
+
+		available = {
+			always = yes
+		}
+
+		cost = 25
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+		}
+
+		days_remove = 7
+
+		visible = {
+			tag = ITA
 		}
 		
-		fire_only_once = no		#If set to yes, the decision will only appear once, after execution will not appear again.
-		days_re_enable = 15	#The amount of days of days it will take for the decision to reappear. Not valid if fire_only_once is set to yes
-
-		visible = {		#Conditions to make this decision visible, can be left blank to make it always appear.
-			has_country_flag = ITA_game_begins
-			ROOT = {
-				is_ai = no
-			}
-			is_debug = yes
-		}		
-
-		cost = 10		#The cost to execute the decision, by default its political power.
-
-		# EFFECTS OF THIS DECISION/MISSION
-
-		complete_effect = {		#The effects to execute once the envelope icon is clicked.
-			custom_effect_tooltip = "italy_powerstruggle_decision_effect"
-			hidden_effect = {
-			}
+		modifier = {
 		}
 		
-		# AI LOGIC FOR THIS DECISION/MISSION
+		remove_effect = {
+			add_to_variable = { var = woodcuck_influence_var value = 5 }
+			custom_effect_tooltip = woodcuck_influence_gain_5
+		}
+	}
+	
+	italy_powerstruggle_secure_military_support = {
 
-		ai_will_do = {	#Modifiers for the AI to decide when to execute the decision.
-			factor = 0			
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			tag = ITA
+		}
+
+		available = {
+			always = yes
+		}
+
+		cost = 75
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+		}
+
+		days_remove = 14
+
+		visible = {
+			tag = ITA
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			add_to_variable = { var = woodcuck_influence_var value = 10 }
+			custom_effect_tooltip = woodcuck_influence_gain_10
+		}
+	}
+	
+	italy_powerstruggle_investigate_p2 = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			tag = ITA
+		}
+
+		available = {
+			always = yes
+		}
+
+		cost = 100
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+		}
+
+		days_remove = 21
+
+		visible = {
+			tag = ITA
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			add_to_variable = { var = p2_influence_var value = -15 }
+			custom_effect_tooltip = p2_influence_loss_15
+		}
+	}
+	
+	italy_powerstruggle_kill_meloni_politician = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			tag = ITA
+		}
+
+		available = {
+			always = yes
+		}
+
+		cost = 75
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+		}
+
+		days_remove = 14
+
+		visible = {
+			tag = ITA
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			add_to_variable = { var = meloni_influence_var value = -10 }
+			custom_effect_tooltip = meloni_influence_loss_10
+		}
+	}
+	
+	italy_powerstruggle_kill_bordiga_politician = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			tag = ITA
+		}
+
+		available = {
+			always = yes
+		}
+
+		cost = 75
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+		}
+
+		days_remove = 14
+
+		visible = {
+			tag = ITA
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			add_to_variable = { var = bordiga_influence_var value = -10 }
+			custom_effect_tooltip = bordiga_influence_loss_10
 		}
 	}
 	
@@ -99,6 +309,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		days_re_enable = 5	#The amount of days of days it will take for the decision to reappear. Not valid if fire_only_once is set to yes
 
 		visible = {		#Conditions to make this decision visible, can be left blank to make it always appear.
+			always = no
 			ROOT = {
 				is_ai = no
 			}		
