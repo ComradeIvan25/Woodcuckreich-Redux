@@ -13,10 +13,11 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		available = {		#Conditions that will allow the player/AI to click the decision and execute its effect.
 		}
 		
-		fire_only_once = no		#If set to yes, the decision will only appear once, after execution will not appear again.
+		fire_only_once = yes		#If set to yes, the decision will only appear once, after execution will not appear again.
 		days_re_enable = 15	#The amount of days of days it will take for the decision to reappear. Not valid if fire_only_once is set to yes
 
-		visible = {		#Conditions to make this decision visible, can be left blank to make it always appear.
+		visible = {	
+			has_country_flag = powerstruggle	#Conditions to make this decision visible, can be left blank to make it always appear.
 			ROOT = {
 				is_ai = no
 			}

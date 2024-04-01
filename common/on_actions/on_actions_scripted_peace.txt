@@ -397,7 +397,1031 @@ on_actions = {
 							}
 						}
 						
-					}			
+					}
+
+					### LUS VS FLO - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = LUS
+							}
+							ROOT = {
+								original_tag = FLO
+							}
+						}
+
+						LUS = {
+							white_peace = FLO
+						}
+	
+						LUS = {
+							annex_country = {
+							target = FLO
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### LUS VS FLO - FLO WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLO
+							}
+							ROOT = {
+								original_tag = LUS
+							}
+						}
+
+						FLO = {
+							white_peace = LUS
+						}
+						
+						FLO = {
+							annex_country = {
+							target = LUS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### LUS VS VVS - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = LUS
+							}
+							ROOT = {
+								original_tag = VVS
+							}
+						}
+
+						LUS = {
+							white_peace = VVS
+						}
+	
+						LUS = {
+							annex_country = {
+							target = VVS
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### LUS VS VVS - VVS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = VVS
+							}
+							ROOT = {
+								original_tag = LUS
+							}
+						}
+
+						VVS = {
+							white_peace = LUS
+						}
+						
+						VVS = {
+							annex_country = {
+							target = LUS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### LUS VS USA - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = LUS
+							}
+							ROOT = {
+								original_tag = USA
+							}
+						}
+
+						LUS = {
+							white_peace = USA
+						}
+	
+						LUS = {
+							annex_country = {
+							target = USA
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### LUS VS USA - USA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = USA
+							}
+							ROOT = {
+								original_tag = LUS
+							}
+						}
+
+						USA = {
+							white_peace = LUS
+						}
+						
+						USA = {
+							annex_country = {
+							target = LUS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### LUS VS WAS - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = LUS
+							}
+							ROOT = {
+								original_tag = WAS
+							}
+						}
+
+						LUS = {
+							white_peace = WAS
+						}
+	
+						LUS = {
+							annex_country = {
+							target = WAS
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### LUS VS WAS - WAS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WAS
+							}
+							ROOT = {
+								original_tag = LUS
+							}
+						}
+
+						WAS = {
+							white_peace = LUS
+						}
+						
+						WAS = {
+							annex_country = {
+							target = LUS
+							transfer_troops = no
+							}
+						}
+						
+					}	
+
+					### LUS VS CSB - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = LUS
+							}
+							ROOT = {
+								original_tag = CSB
+							}
+						}
+
+						LUS = {
+							white_peace = CSB
+						}
+	
+						LUS = {
+							annex_country = {
+							target = CSB
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### LUS VS CSB - CSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CSB
+							}
+							ROOT = {
+								original_tag = LUS
+							}
+						}
+
+						CSB = {
+							white_peace = LUS
+						}
+						
+						CSB = {
+							annex_country = {
+							target = LUS
+							transfer_troops = no
+							}
+						}
+						
+					}	
+
+
+###TEXAS###	
+
+
+					### TEX VS FLO - TEX WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TEX
+							}
+							ROOT = {
+								original_tag = FLO
+							}
+						}
+
+						TEX = {
+							white_peace = FLO
+						}
+	
+						TEX = {
+							annex_country = {
+							target = FLO
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### TEX VS FLO - FLO WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLO
+							}
+							ROOT = {
+								original_tag = TEX
+							}
+						}
+
+						FLO = {
+							white_peace = TEX
+						}
+						
+						FLO = {
+							annex_country = {
+							target = TEX
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### TEX VS VVS - TEX WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TEX
+							}
+							ROOT = {
+								original_tag = VVS
+							}
+						}
+
+						TEX = {
+							white_peace = VVS
+						}
+	
+						TEX = {
+							annex_country = {
+							target = VVS
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### TEX VS VVS - VVS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = VVS
+							}
+							ROOT = {
+								original_tag = TEX
+							}
+						}
+
+						VVS = {
+							white_peace = TEX
+						}
+						
+						VVS = {
+							annex_country = {
+							target = TEX
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### TEX VS USA - TEX WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TEX
+							}
+							ROOT = {
+								original_tag = USA
+							}
+						}
+
+						TEX = {
+							white_peace = USA
+						}
+	
+						TEX = {
+							annex_country = {
+							target = USA
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### TEX VS USA - USA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = USA
+							}
+							ROOT = {
+								original_tag = TEX
+							}
+						}
+
+						USA = {
+							white_peace = TEX
+						}
+						
+						USA = {
+							annex_country = {
+							target = TEX
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### TEX VS WAS - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TEX
+							}
+							ROOT = {
+								original_tag = WAS
+							}
+						}
+
+						TEX = {
+							white_peace = WAS
+						}
+	
+						TEX = {
+							annex_country = {
+							target = WAS
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### TEX VS WAS - WAS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WAS
+							}
+							ROOT = {
+								original_tag = TEX
+							}
+						}
+
+						WAS = {
+							white_peace = TEX
+						}
+						
+						WAS = {
+							annex_country = {
+							target = TEX
+							transfer_troops = no
+							}
+						}
+						
+					}	
+
+					### TEX VS CSB - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TEX
+							}
+							ROOT = {
+								original_tag = CSB
+							}
+						}
+
+						TEX = {
+							white_peace = CSB
+						}
+	
+						TEX = {
+							annex_country = {
+							target = CSB
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### TEX VS CSB - CSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CSB
+							}
+							ROOT = {
+								original_tag = TEX
+							}
+						}
+
+						CSB = {
+							white_peace = TEX
+						}
+						
+						CSB = {
+							annex_country = {
+							target = TEX
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+
+###FLORIDA###
+					
+					### FLO VS TEX - FLO WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLO
+							}
+							ROOT = {
+								original_tag = TEX
+							}
+						}
+
+						FLO = {
+							white_peace = TEX
+						}
+	
+						FLO = {
+							annex_country = {
+							target = TEX
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### FLO VS TEX - TEX WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TEX
+							}
+							ROOT = {
+								original_tag = FLO
+							}
+						}
+
+						TEX = {
+							white_peace = FLO
+						}
+						
+						TEX = {
+							annex_country = {
+							target = LUS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### FLO VS VVS - FLO WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLO
+							}
+							ROOT = {
+								original_tag = VVS
+							}
+						}
+
+						FLO = {
+							white_peace = VVS
+						}
+	
+						FLO = {
+							annex_country = {
+							target = VVS
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### FLO VS VVS - VVS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = VVS
+							}
+							ROOT = {
+								original_tag = FLO
+							}
+						}
+
+						VVS = {
+							white_peace = FLO
+						}
+						
+						VVS = {
+							annex_country = {
+							target = FLO
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### FLO VS USA - FLO WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLO
+							}
+							ROOT = {
+								original_tag = USA
+							}
+						}
+
+						FLO = {
+							white_peace = USA
+						}
+	
+						FLO = {
+							annex_country = {
+							target = USA
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### FLO VS USA - USA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = USA
+							}
+							ROOT = {
+								original_tag = FLO
+							}
+						}
+
+						USA = {
+							white_peace = FLO
+						}
+						
+						USA = {
+							annex_country = {
+							target = FLO
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### FLO VS WAS - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLO
+							}
+							ROOT = {
+								original_tag = WAS
+							}
+						}
+
+						FLO = {
+							white_peace = WAS
+						}
+	
+						FLO = {
+							annex_country = {
+							target = WAS
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### FLO VS WAS - WAS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WAS
+							}
+							ROOT = {
+								original_tag = FLO
+							}
+						}
+
+						WAS = {
+							white_peace = FLO
+						}
+						
+						WAS = {
+							annex_country = {
+							target = FLO
+							transfer_troops = no
+							}
+						}
+						
+					}	
+
+					### FLO VS CSB - LUS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLO
+							}
+							ROOT = {
+								original_tag = CSB
+							}
+						}
+
+						FLO = {
+							white_peace = CSB
+						}
+	
+						FLO = {
+							annex_country = {
+							target = CSB
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### FLO VS CSB - CSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CSB
+							}
+							ROOT = {
+								original_tag = FLO
+							}
+						}
+
+						CSB = {
+							white_peace = FLO
+						}
+						
+						CSB = {
+							annex_country = {
+							target = FLO
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+###VUVSH###
+					
+
+					### VVS VS USA - VVS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = VVS
+							}
+							ROOT = {
+								original_tag = USA
+							}
+						}
+
+						VVS = {
+							white_peace = USA
+						}
+	
+						VVS = {
+							annex_country = {
+							target = USA
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### VVS VS USA - USA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = USA
+							}
+							ROOT = {
+								original_tag = VVS
+							}
+						}
+
+						USA = {
+							white_peace = VVS
+						}
+						
+						USA = {
+							annex_country = {
+							target = VVS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### VVS VS WAS - VVS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = VVS
+							}
+							ROOT = {
+								original_tag = WAS
+							}
+						}
+
+						VVS = {
+							white_peace = WAS
+						}
+	
+						VVS = {
+							annex_country = {
+							target = WAS
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### VVS VS WAS - WAS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WAS
+							}
+							ROOT = {
+								original_tag = VVS
+							}
+						}
+
+						WAS = {
+							white_peace = VVS
+						}
+						
+						WAS = {
+							annex_country = {
+							target = VVS
+							transfer_troops = no
+							}
+						}
+						
+					}	
+
+					### VVS VS CSB - VVS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = VVS
+							}
+							ROOT = {
+								original_tag = CSB
+							}
+						}
+
+						VVS = {
+							white_peace = CSB
+						}
+	
+						VVS = {
+							annex_country = {
+							target = CSB
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### VVS VS CSB - CSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CSB
+							}
+							ROOT = {
+								original_tag = VVS
+							}
+						}
+
+						CSB = {
+							white_peace = VVS
+						}
+						
+						CSB = {
+							annex_country = {
+							target = VVS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+###BVDEN###
+					
+
+					### USA VS WAS - USA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = USA
+							}
+							ROOT = {
+								original_tag = WAS
+							}
+						}
+
+						USA = {
+							white_peace = WAS
+						}
+	
+						USA = {
+							annex_country = {
+							target = WAS
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### USA VS WAS - WAS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WAS
+							}
+							ROOT = {
+								original_tag = USA
+							}
+						}
+
+						WAS = {
+							white_peace = USA
+						}
+						
+						WAS = {
+							annex_country = {
+							target = USA
+							transfer_troops = no
+							}
+						}
+						
+					}	
+
+					### USA VS CSB - USA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = USA
+							}
+							ROOT = {
+								original_tag = CSB
+							}
+						}
+
+						USA = {
+							white_peace = CSB
+						}
+	
+						USA = {
+							annex_country = {
+							target = CSB
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### USA VS CSB - CSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CSB
+							}
+							ROOT = {
+								original_tag = USA
+							}
+						}
+
+						CSB = {
+							white_peace = USA
+						}
+						
+						CSB = {
+							annex_country = {
+							target = USA
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+###WAS###
+					
+
+					### WAS VS CSB - WAS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WAS
+							}
+							ROOT = {
+								original_tag = CSB
+							}
+						}
+
+						WAS = {
+							white_peace = CSB
+						}
+	
+						WAS = {
+							annex_country = {
+							target = CSB
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### WAS VS CSB - CSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CSB
+							}
+							ROOT = {
+								original_tag = WAS
+							}
+						}
+
+						CSB = {
+							white_peace = WAS
+						}
+						
+						CSB = {
+							annex_country = {
+							target = WAS
+							transfer_troops = no
+							}
+						}
+						
+					}		
 	
 	}
 }

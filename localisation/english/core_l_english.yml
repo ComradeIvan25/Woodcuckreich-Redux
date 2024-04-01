@@ -1431,7 +1431,7 @@
  DLC_POLISH_UNIT_PACK:0 "Polish unit pack"
  DLC_TOGETHER_FOR_VICTORY:0 "Together for Victory"
  SURRENDERED_TITLE:0 "$TAG_ADJ$ equipment seized"
- SURRENDERED_DESC:0 "$TAG|H$ has capitulated giving us access to $VALUE|0H%$ of their stockpiled equipment"
+ SURRENDERED_DESC:0 "$TAG|H$ has capitulated giving us access to $VALUE|0H%$ of their goyslop"
  SURRENDERED_OTHER:0 "Other"
  SURRENDERED_SPECIAL_TITLE:1 "We also seized:"
  SURRENDERED_SPECIAL_ITEM:0 "$AMOUNT|0H$ $EQUIPMENT|H$($TYPE|H$)"

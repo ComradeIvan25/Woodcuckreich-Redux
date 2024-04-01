@@ -15,4 +15,25 @@ characters = {
 		}
 	}
 
+###GENERALS###
+
+	GER_sans_spiedel={
+		name= "Hans Spiedel"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/spiedel.png"
+				small="gfx/leaders/GER/spiedel_small.png"
+			}
+		}
+		corps_commander={
+			traits={}
+			skill=2
+			attack_skill=2
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=2
+			legacy_id=7
+		}
+	}
+
 }

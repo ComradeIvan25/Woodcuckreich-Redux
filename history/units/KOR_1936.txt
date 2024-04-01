@@ -14,7 +14,31 @@
 
 ### OOB ###
 units = {
-	#Releaseable only
+	##### Eighth Route Army (CO: Mao Zedong, Zhu De) #####
+	division = {
+		name = "115 Eternal Leader's Guard Division"
+		location = 848
+		division_template = "Daehanminguk Yuk-gun"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+
+	}
+	division = {
+		name = "120 Glorious Seoul Liberatior Division"
+		location = 848
+		division_template = "Daehanminguk Yuk-gun"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+
+	}
+	division = {
+		name = "129 Japanese Curmbstomping Red Regiment"
+		location = 848
+		division_template = "Daehanminguk Yuk-gun"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.8
+
+	}
 }
 
 ### STARTING PRODUCTION ###

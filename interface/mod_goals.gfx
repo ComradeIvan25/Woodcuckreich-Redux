@@ -192,6 +192,63 @@ spriteTypes = {
 		name = "GFX_focus_ITA_house_of_cards"
 		texturefile = "gfx/interface/goals/focus_ITA_house_of_cards.png"
 	}	
+
+	SpriteType = {
+		name = "GFX_focus_ITA_agents_on_every_corner"
+		texturefile = "gfx/interface/goals/focus_ITA_agents_on_every_corner.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_praxis"
+		texturefile = "gfx/interface/goals/focus_ITA_praxis.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_theory"
+		texturefile = "gfx/interface/goals/focus_ITA_theory.png"
+	}	
+	SpriteType = {
+		name = "GFX_focus_ITA_cultural_revolution"
+		texturefile = "gfx/interface/goals/focus_ITA_cultural_revolution.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_specter_of_jb"
+		texturefile = "gfx/interface/goals/focus_ITA_specter_of_jb.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_increase_funding"
+		texturefile = "gfx/interface/goals/focus_ITA_increase_funding.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_scorzas_plan"
+		texturefile = "gfx/interface/goals/focus_ITA_scorzas_plan.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_p2"
+		texturefile = "gfx/interface/goals/focus_ITA_p2.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_condemn_jews"
+		texturefile = "gfx/interface/goals/focus_ITA_condemn_jews.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_political_front"
+		texturefile = "gfx/interface/goals/focus_ITA_political_front.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_hard_knock_approach"
+		texturefile = "gfx/interface/goals/focus_ITA_hard_knock_approach.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_cut_comms"
+		texturefile = "gfx/interface/goals/focus_ITA_cut_comms.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_uphold_leftcom"
+		texturefile = "gfx/interface/goals/focus_ITA_uphold_leftcom.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_p2_case"
+		texturefile = "gfx/interface/goals/focus_ITA_p2_case.png"
+	}
 		
 
         ###ITA CIVIL WAR##

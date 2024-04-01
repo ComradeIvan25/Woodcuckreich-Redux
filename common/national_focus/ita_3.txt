@@ -140,7 +140,7 @@
 
 	focus = {
 		id = ITA_scorza
-		icon = GFX_focus_ITA_woodcuck
+		icon = GFX_focus_ITA_scorzas_plan
 		x = 18
 		y = 5
 
@@ -164,7 +164,7 @@
 
 	focus = {
 		id = ITA_p2
-		icon = GFX_focus_ITA_house_of_cards
+		icon = GFX_focus_ITA_p2_case
 		x = 18
 		y = 6
 
@@ -189,7 +189,7 @@
 
 	focus = {
 		id = ITA_agents
-		icon = GFX_focus_ITA_falling_apart
+		icon = GFX_focus_ITA_agents_on_every_corner
 		x = 17
 		y = 7
 
@@ -212,7 +212,7 @@
 
 	focus = {
 		id = ITA_hard
-		icon = GFX_focus_ITA_falling_apart
+		icon = GFX_focus_ITA_hard_knock_approach
 		x = 17
 		y = 8
 
@@ -258,7 +258,7 @@
 
 	focus = {
 		id = ITA_mole 
-		icon = GFX_focus_ITA_falling_apart
+		icon = GFX_focus_ITA_cut_comms
 		x = 19
 		y = 8
 
@@ -281,7 +281,7 @@
 
 	focus = {
 		id = ITA_increase_sec
-		icon = GFX_focus_ITA_falling_apart
+		icon = GFX_focus_ITA_increase_funding
 		x = 18
 		y = 9
 
@@ -308,7 +308,7 @@
 
 	focus = {
 		id = ITA_pol_front
-		icon = GFX_focus_ITA_woodcuck
+		icon = GFX_focus_ITA_political_front
 		x = 22
 		y = 5
 
@@ -356,8 +356,8 @@
 	}
 
 	focus = {
-		id = ITA_jews
-		icon = GFX_focus_ITA_falling_apart
+		id = ITA_jewrevs
+		icon = GFX_focus_ITA_condemn_jews
 		x = 21
 		y = 7
 
@@ -380,11 +380,11 @@
 
 	focus = {
 		id = ITA_leftcom_line
-		icon = GFX_focus_ITA_falling_apart
+		icon = GFX_focus_ITA_uphold_leftcom
 		x = 21
 		y = 8
 
-		prerequisite = {focus = ITA_jews}
+		prerequisite = {focus = ITA_jewrevs}
 		mutually_exclusive = { }
 		
 		cost = 2
@@ -403,7 +403,7 @@
 
 	focus = {
 		id = ITA_theory
-		icon = GFX_focus_ITA_falling_apart
+		icon = GFX_focus_ITA_theory
 		x = 23
 		y = 7
 
@@ -426,7 +426,7 @@
 
 	focus = {
 		id = ITA_praxis
-		icon = GFX_focus_ITA_falling_apart
+		icon = GFX_focus_ITA_praxis
 		x = 23
 		y = 8
 
@@ -449,7 +449,7 @@
 
 	focus = {
 		id = ITA_specter
-		icon = GFX_focus_ITA_falling_apart
+		icon = GFX_focus_ITA_specter_of_jb
 		x = 22
 		y = 9
 

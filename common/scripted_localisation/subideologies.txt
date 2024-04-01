@@ -54,6 +54,13 @@ defined_text = {
 		localization_key = ultras
 		
 	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = maoist_nixonism
+		}
+		localization_key = maoist_nixonism
+		
+	}
 }
 defined_text = {
 	name = GetSubIdeologySer
@@ -91,6 +98,12 @@ defined_text = {
 			has_country_leader_ideology = lysenkoism
 		}
 		localization_key = lysenkoism
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = hoholism
+		}
+		localization_key = hoholism
 	}
 }
 defined_text = {

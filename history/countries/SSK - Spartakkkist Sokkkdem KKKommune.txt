@@ -299,6 +299,8 @@ set_war_support = 0.3
 }
 
 recruit_character = BEL_soccdem
+recruit_character = SSK_erich_honecker
+recruit_character = SSK_mielke
 
 set_politics = {
 	ruling_party = democratic

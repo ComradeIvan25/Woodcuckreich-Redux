@@ -111,6 +111,7 @@ country_event = {
 	option = {
 		name = ita.17.a	
 		news_event = { id = wnews.31 days = 1 }
+		set_country_flag = powerstruggle
 			ITA = {
 		              load_focus_tree = ita_3_focus
 			}

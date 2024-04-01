@@ -137,6 +137,9 @@ ideologies = {
 		
 			ultras = {
 			}
+
+			maoist_nixonism = {
+			}
 			
 		}
 		
@@ -245,6 +248,9 @@ ideologies = {
 			}
 
 			lysenkoism = {
+			}
+
+			hoholism = {
 			}
 		}
 		

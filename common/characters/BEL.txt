@@ -15,4 +15,42 @@ characters = {
 		}
 	}
 
+	SSK_erich_honecker = {
+		name="Erich Honecker"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/honecker.png"
+			}
+		}
+		
+		field_marshal={
+			traits={ brilliant_strategist urban_assault_specialist defensive_doctrine }
+			skill=4
+			attack_skill=2
+			defense_skill=4
+			planning_skill=4
+			logistics_skill=3
+			legacy_id=6
+		}
+	}
+
+	SSK_mielke = {
+		name="Erich Mielke"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/mielke.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ trait_reckless infantry_officer politically_connected }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=4
+			legacy_id=6
+		}
+	}
+
 }

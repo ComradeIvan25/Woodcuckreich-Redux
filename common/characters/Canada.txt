@@ -1,0 +1,18 @@
+characters = {
+
+	CAN_batko_nash_bandera = {
+		name = "Stepan Bandera"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/America/bandera.png"
+			}
+		}
+		country_leader = {
+			ideology = hoholism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}
