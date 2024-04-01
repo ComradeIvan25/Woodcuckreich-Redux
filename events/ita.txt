@@ -208,10 +208,12 @@ country_event = {
 	
 	
 	option = {
-		name = ita.18.a	
+		name = ita.18.a	#meloni
+		set_country_flag = italy_powerstruggle_countryflag_meloni_bonus
 	}
 	option = {
 		name = ita.18.b	
+		set_country_flag = italy_powerstruggle_countryflag_bordiga_bonus
 	}
 	option = {
 		name = ita.18.c	
