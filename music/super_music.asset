@@ -66,3 +66,7 @@ music = {
 	name = "super_shisponk"
 	file = "shisponk.ogg"
 }
+music = {
+	name = "super_huey"
+	file = "huey.ogg"
+}

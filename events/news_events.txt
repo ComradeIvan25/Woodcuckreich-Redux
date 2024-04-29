@@ -671,7 +671,7 @@ news_event = {
 		hidden_effect = {
         	set_global_flag = Super_Event_Visible
         	set_global_flag = huey
-		play_song = "super_reagan"
+		play_song = "super_huey"
 		}
 	}
 

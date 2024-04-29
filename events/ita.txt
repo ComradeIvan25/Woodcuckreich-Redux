@@ -46,6 +46,9 @@ country_event = {
 		name = ita.19.a	
 			add_political_power = -10
 			add_ideas = ITA_game
+			ITA = {
+				country_event = { id = ita.18 days = 3 }
+			}
 	}
 }
 

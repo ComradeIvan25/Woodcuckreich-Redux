@@ -235,7 +235,7 @@
 
 	focus = {
 		id = ITA_wiretap
-		icon = GFX_focus_ITA_falling_apart
+		icon = GFX_focus_ITA_map
 		x = 19
 		y = 7
 
@@ -332,7 +332,7 @@
 
 	focus = {
 		id = ITA_initiative
-		icon = GFX_focus_ITA_house_of_cards
+		icon = GFX_focus_ITA_amadeos_initiative
 		x = 22
 		y = 6
 

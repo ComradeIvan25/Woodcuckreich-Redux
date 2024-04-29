@@ -53,6 +53,14 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_ITA_talks_with_turks"
 		texturefile = "gfx/interface/goals/focus_ITA_talks_with_turks.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_map"
+		texturefile = "gfx/interface/goals/focus_ITA_map.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_amadeos_initiative"
+		texturefile = "gfx/interface/goals/focus_ITA_amadeos_initiative.png"
 	}	
 	SpriteType = {
 		name = "GFX_focus_ITA_reality_check"
