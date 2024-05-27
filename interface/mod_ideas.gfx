@@ -1,9 +1,26 @@
 spriteTypes = {	
 
 	## MOD ##
+
+	spriteType = {
+		name = "GFX_idea_ETH_skull_throne_icon"
+		texturefile = "gfx/interface/ideas/ETH_skull_throne.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ETH_graziani_icon"
+		texturefile = "gfx/interface/ideas/ETH_graziani.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SWE_goyslop_icon"
+		texturefile = "gfx/interface/ideas/SWE_goyslop.png"
+	}
 	spriteType = {
 		name = "GFX_idea_FLO_castro_icon"
 		texturefile = "gfx/interface/ideas/FLO_castro.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BUL_founding_fathers_icon"
+		texturefile = "gfx/interface/ideas/BUL_founding_fathers.png"
 	}
 	spriteType = {
 		name = "GFX_idea_POL_its_over_icon"

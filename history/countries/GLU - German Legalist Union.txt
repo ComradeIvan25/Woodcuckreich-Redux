@@ -299,6 +299,12 @@ set_war_support = 0.3
 }
 
 recruit_character = HOL_unbenannt
+recruit_character = GLU_friedrichs_paulus
+recruit_character = GLU_renn
+recruit_character = GLU_willy_leow 
+recruit_character = GLU_ernst_schneller
+recruit_character = GLU_wilhelm_zaisser
+recruit_character = GLU_albert_schreiner
 
 set_politics = {
 	ruling_party = communism

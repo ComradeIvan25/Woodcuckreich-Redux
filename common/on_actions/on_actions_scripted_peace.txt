@@ -1421,7 +1421,201 @@ on_actions = {
 							}
 						}
 						
-					}		
+					}	
+
+###AUSTRIAN INTERVENTION###
+
+					### AUS VS PSY - AUS W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = PSY
+							}
+						}
+
+						AUS = {
+							white_peace = PSY
+						}
+	
+						AUS = {
+							annex_country = {
+							target = PSY
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### AUS VS PSY - PSY W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSY
+							}
+							ROOT = {
+								original_tag = AUS
+							}
+						}
+
+						PSY = {
+							white_peace = AUS
+						}
+						
+						PSY = {
+							annex_country = {
+							target = AUS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### AUS VS GER - AUS W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = GER
+							}
+						}
+
+						AUS = {
+							white_peace = GER
+						}
+	
+						AUS = {
+							annex_country = {
+							target = GER
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### AUS VS GER - GER W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GER
+							}
+							ROOT = {
+								original_tag = AUS
+							}
+						}
+
+						GER = {
+							white_peace = AUS
+						}
+						
+						GER = {
+							annex_country = {
+							target = AUS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### AUS VS GLU - AUS W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = GLU
+							}
+						}
+
+						AUS = {
+							white_peace = GLU
+						}
+	
+						AUS = {
+							annex_country = {
+							target = GLU
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### AUS VS GLU - GLU W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLU
+							}
+							ROOT = {
+								original_tag = AUS
+							}
+						}
+
+						GLU = {
+							white_peace = AUS
+						}
+						
+						GLU = {
+							annex_country = {
+							target = AUS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### AUS VS SSK - AUS W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = SSK
+							}
+						}
+
+						AUS = {
+							white_peace = SSK
+						}
+	
+						AUS = {
+							annex_country = {
+							target = SSK
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### AUS VS SSK - SSK W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SSK
+							}
+							ROOT = {
+								original_tag = AUS
+							}
+						}
+
+						SSK = {
+							white_peace = AUS
+						}
+						
+						SSK = {
+							annex_country = {
+							target = AUS
+							transfer_troops = no
+							}
+						}
+						
+					}	
 	
 	}
 }

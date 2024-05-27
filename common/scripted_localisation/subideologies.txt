@@ -95,9 +95,9 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_country_leader_ideology = lysenkoism
+			has_country_leader_ideology = natoism
 		}
-		localization_key = lysenkoism
+		localization_key = natoism
 	}
 	text = {
 		trigger = {
@@ -356,6 +356,13 @@ defined_text = {
 			has_country_leader_ideology = jdpon
 		}
 		localization_key = jdpon
+	}
+
+	text = {
+		trigger = {
+			has_country_leader_ideology = lysenkoism
+		}
+		localization_key = lysenkoism
 	}
 	
 }

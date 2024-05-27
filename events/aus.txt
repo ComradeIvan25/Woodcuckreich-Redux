@@ -1,0 +1,54 @@
+add_namespace = aus
+#texan war#
+country_event = {
+	id = aus.1
+	title = aus.1.t
+	desc = aus.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = aus.1.a	
+		news_event = { id = wnews.40 days = 1 }
+			add_equipment_to_stockpile = {
+				type = infantry_weapons
+				amount = 1000
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 300
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 150
+			}
+            AUS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = GER
+		    }	
+            }
+            AUS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = SSK
+		    }	
+            }
+            AUS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = GLU
+		    }	
+            }
+            AUS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PSY
+		    }	
+            }
+	}
+}
+
+

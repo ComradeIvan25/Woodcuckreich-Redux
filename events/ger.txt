@@ -88,6 +88,9 @@ country_event = {
 		name = ger.1.a
 		custom_effect_tooltip = GER_begins
 		hidden_effect = {
+			AUS = {
+				country_event = { id = aus.1 days = 150 }
+			}
 		GER = {country_lock_all_division_template = no}
 		PSY = {country_lock_all_division_template = no}
 		GLU = {country_lock_all_division_template = no}
@@ -169,7 +172,6 @@ country_event = {
 		       add_equipment_to_stockpile = {
 		       	type = light_tank_chassis_1
 		       	amount = 50
-		       	variant_name = "Panzer I Ausf. A"
 		       }
 		       add_equipment_to_stockpile = {
 		       	type = artillery_equipment
@@ -416,6 +418,7 @@ country_event = {
 		}
 
 		SSK = {load_oob = "SSK_1936"}
+		SSK = {load_air_oob = "SSK_1936_air_bba"}
 		SSK = {
 				air_wings = {
     				   28 = {

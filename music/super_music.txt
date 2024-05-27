@@ -107,3 +107,9 @@ music = {
 		factor = 0
 	}
 }
+music = {
+	song = "super_fehlinger_doctrine"
+	chance = {
+		factor = 0
+	}
+}

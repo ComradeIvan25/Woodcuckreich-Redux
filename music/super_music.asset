@@ -70,3 +70,7 @@ music = {
 	name = "super_huey"
 	file = "huey.ogg"
 }
+music = {
+	name = "super_fehlinger_doctrine"
+	file = "super_fehlinger_doctrine.ogg"
+}

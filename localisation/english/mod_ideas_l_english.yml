@@ -37,6 +37,9 @@
  ITA_propaganda_name:0 "Propaganda War"
  ITA_propaganda_name_desc:0 "Quickly! Spam #historical-content with Italian propaganda!"
 
+ BUL_founding_fathers_name:0 "The Founding Fathers"
+ BUL_founding_fathers_name_desc:0 ""
+
  VVS_drugs_name:0 "Best Drugs the Wasteland Can Provide"
  VVS_drugs_name_desc:0 "Of what use is a soldier if he cannot fight the enemy 24/7? None! But we must face reality that all our soldiers are still human, weak, breakable, hopeless. However, to our luck, there exists a cure for that - drugs. Crack, Speed, Perventin? All the drugs your heart can think of, we have them, and so do our soldiers. While this might have severe consenquences for their health in a long run, they will fight 'till the bitter end now."
  VVS_vanguard_name:0 "Vanguard of American Socialism"
@@ -227,5 +230,16 @@
 
  POL_nationality_name:0 "A Nation Erased"
  POL_nationality_name_desc:0 "§RPoland doesn't deserve to exist.§!"
+
+ SWE_slop_name:0 "Swedish Slop"
+ SWE_slop_name_desc:0 "Sweden is like a a tumor upon Europe, a blight of God awful cuisine spreading to its closest countries. A good rule of thumb is that the closer to Sweden you get the more bland and uninspired the food is, the more it tastes like a sack of dirt than anything else. The only thing holding Swedish society together is out-sourcing IKEA work to African children and an autistic inclination towards governance. Your country is shaped like a dick with no balls, which is fitting. Bottom yourself to a Montenegrin chad already, you clearly need it with your whining."
+
+ ETH_butcher_name:0 "Graziani's Prize"
+ ETH_butcher_name_desc:0 "Rodolfo Graziani, Italy's best general, has been Dvce's most loyal for a long time. Now, all his efforts in war and in peace have been rewarded by his own fiefdom. Ethiopia, the land of the damned and conquered has recieved her new ruler and tyrant."
+ ETH_skull_name:0 "Throne of Skulls"
+ ETH_skull_name_desc:0 "Hey nigger..."
+
+ JAP_red_army_name:0 "Japanese Red Army"
+ JAP_red_army_name_desc:0 ""
 
 "§R§!"

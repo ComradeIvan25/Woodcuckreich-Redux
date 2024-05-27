@@ -23,8 +23,12 @@
   GFX_SPEVNT_CW_TEXT:0 "Everything under heaven is in utter chaos; the situation is excellent.\n §Y-Mao Zedong-§!"
   GFX_SPEVNT_Arabs:0 "ARAB-JEWISH WAR"
   GFX_SPEVNT_Arabs_TEXT:0 "Oh great Rais al-Sisi, revive the spirit of the Pharaoh, of Salahuddin, of Nasser, now is the time to unleash the sons of Egypt and once again conquer the Jews.\n §Y-The Woodstock-§!"
-  GFX_SPEVNT_French_Invasion:0 "Fall Schwarz"
+  GFX_SPEVNT_French_Invasion:0 "FALL SCHWARZ"
   GFX_SPEVNT_French_Invasion_TEXT:0 "Right action is better than knowledge; but in order to do what is right, we must know what is right.\n§Y-Charlemagne-§!"
+  GFX_SPEVNT_Austrian_Invasion:0 "AUSTRIAN INTERVENTION"
+  GFX_SPEVNT_Austrian_Invasion_TEXT:0 "I will destroy Austrian Neutrality now!\n§Y-Gunther Fehlinger-§!"
+  GFX_SPEVNT_Russo_Afghan_War:0 "RUSSO-AFGHAN WAR"
+  GFX_SPEVNT_Russo_Afghan_War_TEXT:0 "Why fly all the way to Germany? They are Afghan, just dump them in ocean.\n §Y-Bonty48-§!"
 
 
   GFX_SPEVNT_America:0 "AMERIKKKAN WAR"
@@ -44,5 +48,3 @@
 
 
 
-
-Hell is empty and all the devils are here.

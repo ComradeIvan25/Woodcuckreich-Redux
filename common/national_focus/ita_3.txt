@@ -145,7 +145,7 @@
 		y = 5
 
 		prerequisite = {focus = ITA_falling_apart}
-		mutually_exclusive = { }
+		mutually_exclusive = {focus = ITA_cultural focus = ITA_pol_front}
 		allow_branch = {has_country_flag = woodcuck_1}
 		
 		cost = 2
@@ -313,7 +313,7 @@
 		y = 5
 
 		prerequisite = {focus = ITA_falling_apart}
-		mutually_exclusive = { }
+		mutually_exclusive = { focus = ITA_cultural focus = ITA_scorza}
 		allow_branch = {has_country_flag = woodcuck_1}
 		
 		cost = 2
@@ -455,6 +455,197 @@
 
 		prerequisite = {focus = ITA_leftcom_line}
 		prerequisite = {focus = ITA_praxis}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+
+###MELONI###
+
+	focus = {
+		id = ITA_cultural
+		icon = GFX_focus_ITA_cultural_front
+		x = 14
+		y = 5
+
+		prerequisite = {focus = ITA_falling_apart}
+		mutually_exclusive = {focus = ITA_pol_front focus = ITA_scorza}
+		allow_branch = {has_country_flag = woodcuck_1}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_girlboss
+		icon = GFX_focus_ITA_girlboss
+		x = 14
+		y = 6
+
+		prerequisite = {focus = ITA_cultural}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.19 }
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_red_bok
+		icon = GFX_focus_ITA_d'annuzio's_red_book
+		x = 13
+		y = 7
+
+		prerequisite = {focus = ITA_girlboss}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_red_gvards
+		icon = GFX_focus_ITA_blackshirts_lol
+		x = 13
+		y = 8
+
+		prerequisite = {focus = ITA_red_bok}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_hand
+		icon = GFX_focus_ITA_strong_hand
+		x = 15
+		y = 7
+
+		prerequisite = {focus = ITA_girlboss}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_iron_fist
+		icon = GFX_focus_ITA_iron_fist
+		x = 15
+		y = 8
+
+		prerequisite = {focus = ITA_hand}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_cult_rev
+		icon = GFX_focus_ITA_cultural_revolution
+		x = 14
+		y = 9
+
+		prerequisite = {focus = ITA_red_gvards}
+		prerequisite = {focus = ITA_iron_fist}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_new_future
+		icon = GFX_focus_ITA_future
+		x = 18
+		y = 10
+
+		prerequisite = {focus = ITA_cult_rev focus = ITA_specter focus = ITA_increase_sec}
 		mutually_exclusive = { }
 		
 		cost = 2

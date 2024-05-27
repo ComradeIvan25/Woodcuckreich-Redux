@@ -332,6 +332,7 @@ if = {
 }
 
 add_ideas = YUG_bomb
+add_ideas = BUL_founding_fathers
 
 ##############
 #### 1939 ####

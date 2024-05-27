@@ -91,6 +91,9 @@ ideologies = {
 
 			jdpon = {
 			}
+
+			lysenkoism = {
+			}
 		}
 		
 		dynamic_faction_names = {
@@ -247,7 +250,7 @@ ideologies = {
 			vucic_cult = {
 			}
 
-			lysenkoism = {
+			natoism = {
 			}
 
 			hoholism = {

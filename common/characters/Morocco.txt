@@ -16,7 +16,7 @@ characters = {
 	}
 
 	MOR_sanches = {
-		name = "Random Moroccan"
+		name = "Pedro Sánchez"
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/Morocco/sanches.png"

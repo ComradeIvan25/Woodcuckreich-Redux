@@ -1,0 +1,22 @@
+ideas = {
+	
+	country = {
+	
+		BUL_founding_fathers = {
+			name = BUL_founding_fathers_name
+
+			removal_cost = -1
+
+			picture = BUL_founding_fathers_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = 0.02
+				stability_factor = 0.1
+			}
+		}
+	}
+}

@@ -83,3 +83,11 @@ spriteTypes = {
 		name = "GFX_ideology_hoholism"
 		texturefile = "gfx/interface/ideologies/hoholism.dds"	
 }
+	SpriteType = {
+		name = "GFX_ideology_natoism"
+		texturefile = "gfx/interface/ideologies/natoism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_liberalism"
+		texturefile = "gfx/interface/ideologies/bidenism.dds"	
+}

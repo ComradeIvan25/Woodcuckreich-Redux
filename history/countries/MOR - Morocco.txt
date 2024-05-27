@@ -67,4 +67,4 @@ set_popularities = {
 }
 
 recruit_character = MOR_rm
-recruit_character = MOR_sanches
+recruit_character = MOR_sanches 

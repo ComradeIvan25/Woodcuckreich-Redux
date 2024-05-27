@@ -53,4 +53,99 @@ characters = {
 		}
 	}
 
+	SSK_heinz_hoffmann = {
+		name="Heinz Hoffmann"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/224th_portrait_-_Heinz_Hoffmann.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ armor_officer offensive_doctrine }
+			skill=2
+			attack_skill=3
+			defense_skill=1
+			planning_skill=2
+			logistics_skill=1
+			legacy_id=6
+		}
+	}
+
+	SSK_erich_wollenberg = {
+		name="Erich Wollenberg"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/86th_portrait_-_Erich_Wollenberg.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ infantry_officer trait_cautious }
+			skill=2
+			attack_skill=2
+			defense_skill=3
+			planning_skill=4
+			logistics_skill=2
+			legacy_id=6
+		}
+	}
+
+	SSK_seydlitz = {
+		name="Walther von Seydlitz-Kurzbach"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/Walther_von_Seydlitz-Kurzbach_portrait.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ infantry_officer media_personality }
+			skill=2
+			attack_skill=1
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=6
+		}
+	}
+
+	SSK_otto_braun = {
+		name="Otto Braun"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/223rd_portrait_-_Otto_Braun.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ defensive_doctrine trait_cautious war_hero }
+			skill=2
+			attack_skill=2
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=1
+			legacy_id=6
+		}
+	}
+
+	SSK_hans_kahle = {
+		name="Hans Kahle"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/42nd_portrait_-_Hans_Kahle.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ infantry_officer }
+			skill=1
+			attack_skill=1
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=2
+			legacy_id=6
+		}
+	}
+
 }

@@ -311,4 +311,8 @@ spriteTypes = {
 		name = "GFX_news_huey"
 		texturefile = "gfx/event_pictures/news_huey.dds"
 	}
+	spriteType = {
+		name = "GFX_news_austrian_intervention"
+		texturefile = "gfx/event_pictures/news_austrian_intervention.dds"
+	}
 }

@@ -1,0 +1,25 @@
+ideas = {
+	
+	country = {
+	
+		SWE_slop = {
+			name = SWE_slop_name
+
+			removal_cost = -1
+
+			picture = SWE_goyslop_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.15
+				war_support_factor = -0.25
+				stability_factor = -0.25
+				consumer_goods_factor = 0.4
+			        production_speed_industrial_complex_factor = -0.15
+			}
+		}
+	}
+}

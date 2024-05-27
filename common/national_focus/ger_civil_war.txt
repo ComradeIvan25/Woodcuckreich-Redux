@@ -94,6 +94,10 @@ focus_tree = {
 				type = artillery_equipment
 				amount = 150
 			}
+			add_equipment_to_stockpile = {
+				type = early_fighter
+				amount = 150
+			}
 		}
 	}
 

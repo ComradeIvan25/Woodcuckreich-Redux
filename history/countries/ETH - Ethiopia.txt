@@ -153,7 +153,8 @@ set_convoys = 5
 	}
 }
 
-
+add_ideas = ETH_butcher
+add_ideas = ETH_skull
 set_politics = {
 	ruling_party = fascism
 	last_election = "1934.3.26"

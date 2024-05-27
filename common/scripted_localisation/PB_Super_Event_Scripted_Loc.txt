@@ -17,6 +17,13 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = Fehlinger
+        }
+        localization_key = "GFX_SPEVNT_Austrian_Invasion"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = reagan
         }
         localization_key = "GFX_SPEVNT_America_Reunif_Mao"
@@ -261,5 +268,12 @@ defined_text = {
             has_global_flag = shisponk
         }
         localization_key = "GFX_SPEVNT_America_Reunif_Shisponk_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = Fehlinger
+        }
+        localization_key = "GFX_SPEVNT_Austrian_Invasion_TEXT"
     }
 }

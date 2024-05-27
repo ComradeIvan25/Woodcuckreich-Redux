@@ -1,10 +1,10 @@
 characters = {
 
-	JAP_shisponk = {
-		name = "ShiSPonk"
+	JAP_starlight_Z = {
+		name = "Starlight"
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/JAP/shisponk.dds"
+				large = "gfx/leaders/JAP/starlight_Z.png"
 			}
 		}
 		country_leader = {

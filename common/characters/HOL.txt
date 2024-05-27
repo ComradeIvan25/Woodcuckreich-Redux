@@ -15,4 +15,119 @@ characters = {
 		}
 	}
 
+
+	GLU_friedrichs_paulus = {
+		name="Friedrichs Paulus"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/Friedrichs_Paulus_1931_-_portrait_-_reichswehr.png"
+			}
+		}
+		
+		field_marshal={
+			traits={ brilliant_strategist armor_officer war_hero politically_connected }
+			skill=4
+			attack_skill=4
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=3
+			legacy_id=6
+		}
+	}
+
+	GLU_renn = {
+		name="Ludwig Renn"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/34th_portrait_-_Ludwig_Renn.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ trickster infantry_officer career_officer }
+			skill=2
+			attack_skill=2
+			defense_skill=3
+			planning_skill=1
+			logistics_skill=2
+			legacy_id=6
+		}
+	}
+
+	GLU_willy_leow = {
+		name="Willy Leow"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/126th_portrait_-_Willy_Leow.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ armor_officer panzer_leader offensive_doctrine }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=3
+			logistics_skill=2
+			legacy_id=6
+		}
+	}
+
+	GLU_ernst_schneller = {
+		name="Ernst Schneller"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/161st_portrait_-_Ernst_Schneller.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ infantry_officer trait_cautious defensive_doctrine}
+			skill=2
+			attack_skill=1
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=3
+			legacy_id=6
+		}
+	}
+
+	GLU_wilhelm_zaisser = {
+		name="Wilhelm Zaisser"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/219th_portrait_-_Wilhelm_Zaisser.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ politically_connected harsh_leader}
+			skill=1
+			attack_skill=1
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=1
+			legacy_id=6
+		}
+	}
+
+	GLU_albert_schreiner = {
+		name="Albert Schreiner"
+		portraits={
+			army={
+				large = "gfx/leaders/GER/227th_portrait_-_Albert_Schreiner.png"
+			}
+		}
+		
+		corps_commander={
+			traits={ infantry_officer trait_reckless }
+			skill=2
+			attack_skill=2
+			defense_skill=2
+			planning_skill=3
+			logistics_skill=3
+			legacy_id=6
+		}
+	}
+
 }

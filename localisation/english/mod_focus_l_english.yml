@@ -122,6 +122,23 @@
  ITA_specter:0 "The Specter That Haunts Italy"
  ITA_specter_desc:0 ""
 
+ ITA_cultural:0 "On the Cultural Front"
+ ITA_cultural_desc:0 ""
+ ITA_girlboss:0 "The Girlboss Fascist"
+ ITA_girlboss_desc:0 ""
+ ITA_hand:0 "A Strong Hand..."
+ ITA_hand_desc:0 ""
+ ITA_iron_fist:0 "...and an Iron Fist"
+ ITA_iron_fist_desc:0 ""
+ ITA_red_bok:0 "D'Annuzio's Little Red Book"
+ ITA_red_bok_desc:0 ""
+ ITA_red_gvards:0 "Empower the Italian "Red" Gvards"
+ ITA_red_gvards_desc:0 ""
+ ITA_cult_rev:0 "Geat Italian Cultural Revolution"
+ ITA_cult_rev_desc:0 ""
+
+ ITA_new_future:0 "A Decision for the Future"
+ ITA_new_future_desc:0 ""
 
 
 ##WAR##

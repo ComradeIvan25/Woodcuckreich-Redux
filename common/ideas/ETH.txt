@@ -1,0 +1,42 @@
+ideas = {
+	
+	country = {
+	
+		ETH_butcher = {
+			name = ETH_butcher_name
+
+			removal_cost = -1
+
+			picture = ETH_graziani_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.25
+			}
+		}
+
+		ETH_skull = {
+			name = ETH_skull_name
+
+			removal_cost = -1
+
+			picture = ETH_skull_throne_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+			        production_speed_industrial_complex_factor = -0.05
+			        production_speed_arms_factory_factor = -0.05
+		                research_speed_factor = -0.1
+				conscription_factor = -0.5
+			}
+		}
+
+	}
+}

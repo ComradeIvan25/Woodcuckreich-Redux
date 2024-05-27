@@ -1,21 +1,22 @@
 ﻿capital = 63
+set_air_oob = "SSK_1936"
 
 ### STOCKPILE ###
 add_equipment_to_stockpile = {
-	type = infantry_weapons_1
+	type = infantry_equipment_1
 	amount = 1000
 }
 add_equipment_to_stockpile = {
-	type = support_equipment
+	type = support_equipment_1
 	amount = 200
 }
 add_equipment_to_stockpile = {
-	type = light_tank_chassis_1
+	type = light_tank_equipment_1
 	amount = 50
 	variant_name = "Panzer I Ausf. A"
 }
 add_equipment_to_stockpile = {
-	type = artillery_equipment
+	type = artillery_equipment_1
 	amount = 100
 }
 
@@ -301,6 +302,11 @@ set_war_support = 0.3
 recruit_character = BEL_soccdem
 recruit_character = SSK_erich_honecker
 recruit_character = SSK_mielke
+recruit_character = SSK_heinz_hoffmann
+recruit_character = SSK_erich_wollenberg
+recruit_character = SSK_seydlitz
+recruit_character = SSK_otto_braun
+recruit_character = SSK_hans_kahle
 
 set_politics = {
 	ruling_party = democratic

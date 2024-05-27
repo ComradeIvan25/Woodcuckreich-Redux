@@ -7,6 +7,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_ITA_rome.png"
 	}
 	SpriteType = {
+		name = "GFX_focus_ITA_future"
+		texturefile = "gfx/interface/goals/focus_ITA_future.png"
+	}
+	SpriteType = {
 		name = "GFX_focus_ITA_hour"
 		texturefile = "gfx/interface/goals/focus_ITA_hour.png"
 	}	
@@ -256,6 +260,34 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_ITA_p2_case"
 		texturefile = "gfx/interface/goals/focus_ITA_p2_case.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_women_of_fascism"
+		texturefile = "gfx/interface/goals/focus_ITA_women_of_fascism.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_cultural_front"
+		texturefile = "gfx/interface/goals/focus_ITA_cultural_front.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_girlboss"
+		texturefile = "gfx/interface/goals/focus_ITA_girlboss.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_d'annuzio's_red_book"
+		texturefile = "gfx/interface/goals/focus_ITA_d'annuzio's_red_book.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_iron_fist"
+		texturefile = "gfx/interface/goals/focus_ITA_iron_fist.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_strong_hand"
+		texturefile = "gfx/interface/goals/focus_ITA_strong_hand.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_blackshirts_lol"
+		texturefile = "gfx/interface/goals/focus_ITA_blackshirts_lol.png"
 	}
 		
 

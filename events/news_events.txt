@@ -726,3 +726,26 @@ news_event = {
 		name = wnews.33.a
 	}
 }
+
+news_event = {
+	id = wnews.40
+	title = wnews.40.t
+	desc = wnews.40.d
+	picture = GFX_news_austrian_intervention
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = Fehlinger
+		play_song = "super_fehlinger_doctrine"
+		}
+	}
+
+	option ={
+		name = wnews.40.a
+	}
+}

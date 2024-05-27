@@ -1,0 +1,32 @@
+characters = {
+
+	ICE_gobels = {
+		name = "Joseph Goebbels"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SWE/goebbels.png"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	SWE_hitler = {
+		name = "High Council of Nordic (((Socialism)))"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SWE/high_council_of_hitlerism.png"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+}

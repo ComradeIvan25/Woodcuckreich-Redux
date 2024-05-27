@@ -21,6 +21,12 @@ scripted_gui = {
 		}
 
 		triggers = {
+			Super_Event_Austrian_Intervention_visible = {
+				has_global_flag  = Fehlinger
+			}
+		}
+
+		triggers = {
 			Super_Event_French_Invasion_visible = {
 				has_global_flag  = French_Invasion
 			}
@@ -263,6 +269,13 @@ scripted_gui = {
 						has_global_flag = French_Invasion
 					}
 					clr_global_flag  = French_Invasion
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = Fehlinger
+					}
+					clr_global_flag  = Fehlinger
 				}
 			}
 		}
