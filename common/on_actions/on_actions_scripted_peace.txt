@@ -7,6 +7,59 @@ on_actions = {
 	
 	on_capitulation = {
 		effect = {	
+
+
+					### FRA VS OCC ###
+					### FRA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+							}
+							ROOT = {
+								original_tag = OCC
+							}
+						}
+
+						FRA = {
+							white_peace = OCC
+						}
+						
+						FRA = {
+							annex_country = {
+							target = OCC
+							transfer_troops = no
+							}
+							country_event = { id = fra.14 days = 1 }
+
+						}
+						
+					}
+
+					### FRA VS OCC ###
+					### OCC WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = OCC
+							}
+							ROOT = {
+								original_tag = FRA
+							}
+						}
+
+						OCC = {
+							white_peace = FRA
+						}
+						
+						OCC = {
+							annex_country = {
+							target = FRA
+							transfer_troops = no
+							}
+						}
+						
+					}
 					
 					### SPR VS MOR ###
 					
@@ -26,10 +79,13 @@ on_actions = {
 						}
 	
 						MOR = {
-							annex_country = {
-							target = SPR
-							transfer_troops = no
-							}
+							transfer_state = 118
+							transfer_state = 173
+							transfer_state = 697
+						}
+
+						SPR = {
+							country_event = { id = spr.2 days 15 }
 						}
 						
 					}
@@ -50,10 +106,7 @@ on_actions = {
 						}
 						
 						SPR = {
-							annex_country = {
-							target = MOR
-							transfer_troops = no
-							}
+							puppet = MOR
 						}
 						
 					}	

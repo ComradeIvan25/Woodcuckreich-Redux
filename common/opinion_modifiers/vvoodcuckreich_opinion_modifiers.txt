@@ -6,5 +6,8 @@ opinion_modifiers = {
 	ITA_trade_war_opinion = {
 		value = -20
 	}
+	FRA_niggers_opinion = {
+		value = -30
+	}
 	
 }

@@ -15,3 +15,23 @@ italy_powerstruggle_category = {
 	}
 }
 
+america_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_america		#Left side picture to be used for the category, defined in decisions_graphics.gfx or other .gfx file you create. Category MUST have a description localisation for the image to show up.
+	priority = 1		#Determines the order of display in the decisions tab, the higher the number, the higher it will show up.
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		original_tag = USA
+		original_tag = LUS
+		original_tag = CSA
+		original_tag = BOS
+		original_tag = WAS
+		original_tag = TEX
+		original_tag = VVS
+		original_tag = FLO 
+	}
+}
+

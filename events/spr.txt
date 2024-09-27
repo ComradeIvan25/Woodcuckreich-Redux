@@ -1,0 +1,275 @@
+add_namespace = spr
+
+#war#
+country_event = {
+	id = spr.1
+	title = spr.1.t
+	desc = spr.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = spr.1.a	
+		SPR = {
+			add_ideas = SPR_juche
+		}
+		FLA = {
+				transfer_state = 790
+				transfer_state = 174
+				transfer_state = 791
+				transfer_state = 176
+
+				add_state_core = 790
+				add_state_core = 174
+				add_state_core = 791
+				add_state_core = 176
+		}
+		NAV = {
+				transfer_state = 792
+				transfer_state = 172
+
+				add_state_core = 790
+				add_state_core = 172
+		}
+		POR = {
+		load_oob = "POR_1936"
+				transfer_state = 112
+				transfer_state = 795
+				transfer_state = 179
+
+				add_state_core = 112
+				add_state_core = 795
+				add_state_core = 179
+		}
+		PSB = {
+				transfer_state = 168
+				transfer_state = 169
+				transfer_state = 175
+				transfer_state = 789
+
+				add_state_core = 789
+				add_state_core = 168
+				add_state_core = 169
+				add_state_core = 175
+		}
+		CAT = {
+				transfer_state = 165
+				transfer_state = 177
+
+				add_state_core = 165
+				add_state_core = 177
+		}
+		GLC = {
+				transfer_state = 180
+				transfer_state = 171
+
+				add_state_core = 180
+				add_state_core = 171
+		}
+		FZA = {
+				transfer_state = 170
+				transfer_state = 181
+				transfer_state = 788
+
+				add_state_core = 170
+				add_state_core = 181
+				add_state_core = 788
+		}
+		FZA = {load_oob = "FZA_1936_cw"}
+		GLC = {load_oob = "GLC_1936_cw"}
+		CAT = {load_oob = "CAT_1936_cw"}
+		PSB = {load_oob = "PSB_1936_cw"}
+		FLA = {load_oob = "FLA_1936_cw"}
+            SPR = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLA
+		    }	
+            }
+            SPR = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CAT
+		    }	
+            }
+            SPR = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = GLC
+		    }	
+            }
+            SPR = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = POR
+		    }	
+            }
+            SPR = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PSB
+		    }	
+            }
+            GLC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLA
+		    }	
+            }
+            GLC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CAT
+		    }	
+            }
+            PSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLA
+		    }	
+            }
+            PSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = GLC
+		    }	
+            }
+            PSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = POR
+		    }	
+            }
+            PSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CAT
+		    }	
+            }
+            PSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = NAV
+		    }	
+            }
+            PSB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FZA
+		    }	
+            }
+            NAV = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLA
+		    }	
+            }
+            NAV = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CAT
+		    }	
+            }
+            NAV = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = GLC
+		    }	
+            }
+
+            FZA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLA
+		    }	
+            }
+            FZA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CAT
+		    }	
+            }
+            FZA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = GLC
+		    }	
+            }
+            FZA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = SPR
+		    }	
+            }
+
+	}
+}
+
+#paco dead#
+country_event = {
+	id = spr.2
+	title = spr.2.t
+	desc = spr.2.d
+	picture = GFX_report_event_paco_ded
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = spr.2.a	
+		retire_country_leader = yes
+		promote_character = SPR_junta 
+            	SPR = {
+		set_cosmetic_tag = SPR_junta_cosmetic
+            	add_ideas = SPR_fall_of_cavdilo
+            	}
+		SPR = {
+			country_event = { id = spr.4 days = 5}
+		}
+	}
+}
+
+#jvche#
+country_event = {
+	id = spr.3
+	title = spr.3.t
+	desc = spr.3.d
+	picture = GFX_report_event_paco_ded
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = spr.3.a	
+		retire_country_leader = yes
+		promote_character = SPR_benos 
+            	SPR = {
+		set_cosmetic_tag = SPR_juche_cosmetic
+            	remove_ideas = SPR_fall_of_cavdilo
+            	}
+	}
+}
+
+#before the storm#
+country_event = {
+	id = spr.4
+	title = spr.4.t
+	desc = spr.4.d
+	picture = GFX_report_event_paco_ded
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = spr.4.a	
+		SPR = {
+			country_event = { id = spr.1 days = 3}
+		}
+	}
+}
+
+
+
+

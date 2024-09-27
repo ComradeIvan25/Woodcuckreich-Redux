@@ -136,6 +136,9 @@ country_event = {
 		TUR = {
 		 white_peace = PAL
 		}
+		GRE = {
+		 white_peace = PAL
+		}
 		PAL = {
 		country_event = { id = pal.2 days = 20 }
 		}

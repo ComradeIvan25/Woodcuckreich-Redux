@@ -8,6 +8,8 @@ set_convoys = 2
 
 recruit_character = MON_deng 
 
+add_ideas = MON_hyperborea
+
 set_politics = {
 	ruling_party = communism
 	last_election = "1936.1.1"

@@ -124,6 +124,8 @@ focus_tree = {
 			add_stability = 0.05
 			add_political_power = -75
 			add_war_support = 0.05
+			add_offsite_building = { type = arms_factory level = 1 }
+			add_offsite_building = { type = civilian_factory level = 2 }
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
 				amount = 500

@@ -19,7 +19,7 @@ country_event = {
 country_event = {
 	id = sov.2
 	title = sov.2.t
-	desc = ussr.2.d
+	desc = sov.2.d
 	picture = GFX_report_event_nkvd
 	
 	is_triggered_only = yes

@@ -4,6 +4,14 @@ GER = {
 	color = rgb { 60 60 60 }
 	color_ui = rgb { 60 60 60 }
 }
+FLA = {
+	color = rgb { 112 61 50 }
+	color_ui = rgb { 112 61 50 }
+}
+OCC = {
+	color = rgb { 57  113  228 }
+	color_ui = rgb { 57  113  228 }
+}
 ENG = {
 	color = rgb { 119 33 33 }
 	color_ui = rgb {119 33 33 }
@@ -78,8 +86,8 @@ TUR = {
 	color_ui = rgb { 161 69 69 }
 }
 GRE = {
-	color = rgb { 121 159 153 }
-	color_ui = rgb { 121 159 153 }
+	color = rgb { 161 69 69 }
+	color_ui = rgb { 161 69 69 }
 }
 ALB = {
 	color = rgb { 135 77 77 }
@@ -935,4 +943,20 @@ VVS = {
 FLO = {
 	color = rgb { 47 60 135 }
 	color_ui = rgb { 47 60 135 }
+}
+CAT = {
+	color = rgb { 0 0 0 }
+	color_ui = rgb { 0 0 0 }
+}
+GLC = {
+	color = rgb { 85 153 153 }
+	color_ui = rgb { 85 153 153 }
+}
+FZA = {
+	color = rgb { 168 95 47 }
+	color_ui = rgb { 168 95 47 }
+}
+PSB = {
+	color = rgb { 76 132 173 }
+	color_ui = rgb { 76 132 173 }
 }

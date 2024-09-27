@@ -91,3 +91,23 @@ spriteTypes = {
 		name = "GFX_ideology_liberalism"
 		texturefile = "gfx/interface/ideologies/bidenism.dds"	
 }
+	SpriteType = {
+		name = "GFX_ideology_bidenism"
+		texturefile = "gfx/interface/ideologies/bidenism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_falangism_real"
+		texturefile = "gfx/interface/ideologies/falangism_real.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_conservatism"
+		texturefile = "gfx/interface/ideologies/conservatism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_anarchism"
+		texturefile = "gfx/interface/ideologies/anarchism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_niggerism_group"
+		texturefile = "gfx/interface/ideologies/niggerism_group.dds"	
+}

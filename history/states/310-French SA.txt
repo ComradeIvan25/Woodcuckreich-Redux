@@ -7,8 +7,8 @@ state={
 	state_category = pastoral
 
 	history={
-		owner = BRA
-		add_core_of = BRA
+		owner = OGA
+		add_core_of = OGA
 		buildings = {
 			infrastructure = 1
 			12885 = {

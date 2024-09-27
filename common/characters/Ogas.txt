@@ -15,4 +15,19 @@ characters = {
 		}
 	}
 
+	MAD_nguema = {
+		name = "Francisco Macías Nguema"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MAD/nguema.png"
+			}
+		}
+		country_leader = {
+			ideology = we_love_black_people 
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 }

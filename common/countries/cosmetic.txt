@@ -968,4 +968,8 @@ SOV_islam_cosmetic = {
 	color_ui = rgb { 25 96 32 }
 }
 
+SPR_juche_cosmetic = {
+    color = rgb { 124 39 39 }
+    color_ui = rgb { 124 39 39 }
+}
 

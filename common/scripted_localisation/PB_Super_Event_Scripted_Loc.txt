@@ -10,6 +10,13 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = Spanish_CW
+        }
+        localization_key = "GFX_SPEVNT_SCW"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = French_Invasion
         }
         localization_key = "GFX_SPEVNT_French_Invasion"
@@ -140,6 +147,13 @@ defined_text = { #SUPER EVENT TITLES
         }
         localization_key = "GFX_SPEVNT_America_Reunif_Shisponk"
     }
+
+    text = { 
+        trigger = {
+            has_global_flag = florida
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Conf"
+    }
 }
 #SUPER EVENT QUOTES
 defined_text = { 
@@ -150,6 +164,18 @@ defined_text = {
             has_global_flag = GER_Civil_War
         }
         localization_key = "GFX_SPEVNT_German_Civil_War_TEXT"
+    }
+    text = { 
+        trigger = {
+            has_global_flag = florida
+        }
+        localization_key = "GFX_SPEVNT_America_Reunif_Conf_TEXT"
+    }
+    text = { 
+        trigger = {
+            has_global_flag = Spanish_CW
+        }
+        localization_key = "GFX_SPEVNT_SCW_TEXT"
     }
     text = { 
         trigger = {

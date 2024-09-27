@@ -58,6 +58,33 @@ ideas = {
 			}
 		}
 
+		PSY_tanks = {
+			name = PSY_tanks_name
+
+			removal_cost = -1
+
+			picture = PSY_burgundian_armor_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = 0.05
+			research_bonus = {
+				armor = 0.50
+			}
+			equipment_bonus = {
+				medium_tank_chassis = {
+					build_cost_ic = -0.2
+					reliability = 0.05 instant = yes
+					armor_value = 0.05
+				}
+			 }
+
+			}
+		}
+
 		AUS_fehlinger = {
 			name = AUS_fehlinger_name
 

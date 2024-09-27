@@ -210,7 +210,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 19
 		}
-		location = 3509
+		location = 9490
 		division_template = "Division d'Infanterie" 	# Frontline, best equipment
 		start_experience_factor = 0.3
 	}
@@ -221,21 +221,11 @@ units = {
 			is_name_ordered = yes
 			name_order = 9
 		}
-		location = 3509
+		location = 3669
 		division_template = "Division d'Infanterie Motorisée" 	# All motorized are frontline, best equipment
 		start_experience_factor = 0.3
 	}
-	division= {	# "1ère Division de Cavalerie"
-		division_name = {
-			is_name_ordered = yes
-			name_order = 1
-		}
-		location = 3509
-		division_template = "Division de Cavalerie" 	
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.5
 
-	}
 
 	# IXe Corps d'Armée (Région Militaire in 1936) -- Tours
 	division= {	# "23ème Division d'Infanterie"
@@ -243,7 +233,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 23
 		}
-		location = 3671
+		location = 11516
 		division_template = "Division d'Infanterie" 	# Frontline, best equipment
 		start_experience_factor = 0.3
 	}
@@ -252,7 +242,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 43
 		}
-		location = 3671
+		location = 11516
 		division_template = "Division Coloniale"	 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
@@ -265,7 +255,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 16
 		}
-		location = 3552
+		location = 641
 		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
@@ -276,13 +266,13 @@ units = {
 			is_name_ordered = yes
 			name_order = 21
 		}
-		location = 6536
+		location = 641
 		division_template = "Division d'Infanterie" 	# Frontline, best equipment
 		start_experience_factor = 0.3
 	}
 	division= {	
 		name = "5ème Brigade de Chars de Combat"
-		location = 11465
+		location = 9434
 		division_template = "Brigade de Chars de Combat" 		# R-35s
 		start_experience_factor = 0.2
 		force_equipment_variants = { light_tank_equipment_1 = { owner = "FRA" } }
@@ -294,7 +284,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 10
 		}
-		location = 11506
+		location = 9434
 		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
@@ -377,7 +367,7 @@ units = {
 	division= {	
 		name = "Longuyon Div. d'Inf. de Forteresse"
 		location = 5291
-		division_template = "Brigade Coloniale" 	# Garrison unit, reserve equipment
+		division_template = "Division d'Infanterie" 	# Garrison unit, reserve equipment
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.3
 
@@ -390,7 +380,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 4
 		}
-		location = 11576
+		location = 9434
 		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
@@ -401,7 +391,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 18
 		}
-		location = 11576
+		location = 485
 		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
@@ -412,7 +402,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 25
 		}
-		location = 11576
+		location = 485
 		division_template = "Division d'Infanterie Motorisée" 	# All motorized are frontline, best equipment
 		start_experience_factor = 0.3
 	}
@@ -423,7 +413,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 22
 		}
-		location = 6766
+		location = 11548
 		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
@@ -434,8 +424,8 @@ units = {
 			is_name_ordered = yes
 			name_order = 4
 		}
-		location = 6766
-		division_template = "Division Coloniale"	 	# Second line, reserve equipment
+		location = 11420
+		division_template = "Division d'Infanterie"	 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
 
@@ -447,7 +437,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 36
 		}
-		location = 9737
+		location = 11420
 		division_template = "Division d'Infanterie" 	# Frontline, best equipment
 		start_experience_factor = 0.3
 	}
@@ -456,8 +446,8 @@ units = {
 			is_name_ordered = yes
 			name_order = 1
 		}
-		location = 6657
-		division_template = "Division Coloniale"	 	# Second line, reserve equipment
+		location = 6698
+		division_template = "Division d'Infanterie"	 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
 

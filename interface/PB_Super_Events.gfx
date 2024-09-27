@@ -18,6 +18,18 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_SPEVNT_spanish_dissaster"
+		texturefile = "gfx/super_events/SPEVNT_spanish_dissaster.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_American_Reunif_Florida"
+		texturefile = "gfx/super_events/SPEVNT_American_Reunif_Florida.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
 		name = "GFX_SPEVNT_american_war"
 		texturefile = "gfx/super_events/SPEVNT_american_war.dds"
 		legacy_lazy_load = no

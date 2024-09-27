@@ -1,3 +1,18 @@
 ﻿l_english:
  SOV_islam_cosmetic:0 "Union of Soviet Islamic Republics"
  SOV_islam_cosmetic_DEF:0 "the Union of Soviet Islamic Republics"
+ VVS_realm_cosmetic:0 "Eternal Realm of Kharkov Kid Finder"
+ VVS_realm_cosmetic_DEF:0 "the Eternal Realm of Kharkov Kid Finder"
+ CSA_wasteland_cosmetic:0 "Amerikkkan Wasteland"
+ CSA_wasteland_cosmetic_DEF:0 "the Amerikkkan Wasteland"
+ TEX_free_cosmetic:0 "Free Amerikkkan Teritories"
+ TEX_free_cosmetic_DEF:0 "the Free Amerikkkan Teritories"
+ LUS_const_cosmetic:0 "Constitutional States of Amerikkka"
+ LUS_const_cosmetic_DEF:0 "the Constitutional States of Amerikkka"
+ WAS_prc_cosmetic:0 "People's Republikkk of Amerikkka"
+ WAS_prc_cosmetic_DEF:0 "the People's Republikkk of Amerikkka"
+
+ SPR_junta_cosmetic:0 "People's Armed Forces Junta"
+ SPR_junta_cosmetic_DEF:0 "the People's Armed Forces Junta"
+ SPR_juche_cosmetic:0 "Democratic People's Republic of Iberia"
+ SPR_juche_cosmetic_DEF:0 "the Democratic People's Republic of Iberia"

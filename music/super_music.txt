@@ -113,3 +113,9 @@ music = {
 		factor = 0
 	}
 }
+music = {
+	song = "super_espana"
+	chance = {
+		factor = 0
+	}
+}

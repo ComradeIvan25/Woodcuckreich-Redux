@@ -1,0 +1,26 @@
+state={
+	id=912
+	name="STATE_912"
+	history={
+		owner = FRA
+		victory_points = {
+			641 5
+		}
+		buildings = {
+			infrastructure = 4
+			arms_factory = 2
+			industrial_complex = 3
+			air_base = 4
+
+		}
+		add_core_of = FRA
+
+	}
+	provinces={
+		641 3650 6639 6668 9590 
+	}
+	manpower=1973200
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=3.000
+}

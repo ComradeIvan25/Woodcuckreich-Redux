@@ -74,3 +74,7 @@ music = {
 	name = "super_fehlinger_doctrine"
 	file = "super_fehlinger_doctrine.ogg"
 }
+music = {
+	name = "super_espana"
+	file = "super_espana.ogg"
+}

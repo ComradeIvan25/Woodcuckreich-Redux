@@ -3,6 +3,78 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_idea_FRA_macron_legacy_icon"
+		texturefile = "gfx/interface/ideas/FRA_macron_legacy.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PSB_spain_icon"
+		texturefile = "gfx/interface/ideas/PSB_spain.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FZA_spain_icon"
+		texturefile = "gfx/interface/ideas/FZA_spain.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLZ_spain_icon"
+		texturefile = "gfx/interface/ideas/GLZ_spain.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLZ_drugs_icon"
+		texturefile = "gfx/interface/ideas/GLZ_drugs.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLZ_galician_ties_icon"
+		texturefile = "gfx/interface/ideas/GLZ_galician_ties.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_juche_spain_icon"
+		texturefile = "gfx/interface/ideas/SPR_juche_spain.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_10_1_icon"
+		texturefile = "gfx/interface/ideas/FRA_10_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MOL_lysenko_icon"
+		texturefile = "gfx/interface/ideas/MOL_lysenko.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MON_vanguard_icon"
+		texturefile = "gfx/interface/ideas/MON_vanguard.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FAL_falange_icon"
+		texturefile = "gfx/interface/ideas/FAL_falange.png"
+	}
+	spriteType = {
+		name = "GFX_idea_CAT_spain_icon"
+		texturefile = "gfx/interface/ideas/CAT_spain.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_death_of_cavdillo_icon"
+		texturefile = "gfx/interface/ideas/SPR_death_of_cavdillo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BSQ_kill_icon"
+		texturefile = "gfx/interface/ideas/BSQ_kill.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_fdp_soldiers_icon"
+		texturefile = "gfx/interface/ideas/FRA_fdp_soldiers.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PSY_burgundian_armor_icon"
+		texturefile = "gfx/interface/ideas/PSY_burgundian_armor.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_lib_system_icon"
+		texturefile = "gfx/interface/ideas/FRA_lib_system.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_shadow_state_icon"
+		texturefile = "gfx/interface/ideas/FRA_shadow_state.png"
+	}
+	spriteType = {
 		name = "GFX_idea_ETH_skull_throne_icon"
 		texturefile = "gfx/interface/ideas/ETH_skull_throne.png"
 	}

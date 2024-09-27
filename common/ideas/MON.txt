@@ -1,0 +1,22 @@
+ideas = {
+	
+	country = {
+	
+		MON_hyperborea = {
+			name = MON_hyperborea_name
+
+			removal_cost = -1
+
+			picture = MON_vanguard_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.15
+			}
+		}
+	}
+}

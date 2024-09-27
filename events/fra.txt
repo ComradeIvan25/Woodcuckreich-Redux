@@ -4,7 +4,7 @@ add_namespace = fra
 country_event = {
 	id = fra.1
 	title = fra.1.t
-	desc = france.1.d
+	desc = fra.1.d
 	picture = GFX_report_event_paris
 	
 	is_triggered_only = yes
@@ -25,7 +25,7 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = france.2.a
+		name = france.3.a
 	}
 }
 
@@ -68,6 +68,24 @@ country_event = {
 	
 	option = {
 		name = fra.5.a
+		FRA = {
+			country_event = { id = fra.12 days = 2 }
+		}
+	}
+}
+
+#cw#
+country_event = {
+	id = fra.12
+	title = fra.12.t
+	desc = fra.12.d
+	picture = GFX_report_event_germania
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.12.a
+		load_focus_tree = france_himmler_focus
 	}
 }
 
@@ -85,7 +103,7 @@ country_event = {
 		load_focus_tree = france_post_coup_focus
                                 add_popularity = {
                                     ideology = fascism
-                                    popularity = 0.1
+                                    popularity = 0.3
                                 }
             			 FRA = {
             				set_politics = {
@@ -98,13 +116,7 @@ country_event = {
             			    }
             			}
                   add_ideas = FRA_ss_insurgency
-                  remove_ideas = FRA_eagle
-                  remove_ideas = FRA_loyalty
                   remove_ideas = FRA_pacification
-		29 = { set_demilitarized_zone = no }
-		785 = { set_demilitarized_zone = no }
-		18 = { set_demilitarized_zone = no }
-		17 = { set_demilitarized_zone = no }
 		news_event = { id = wnews.13 days = 1 }
 	}
 }
@@ -166,6 +178,20 @@ country_event = {
 	}
 }
 
+#radio silence#
+country_event = {
+	id = fra.13
+	title = fra.13.t
+	desc = fra.13.d
+	picture = GFX_report_event_radio
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.13.a
+	}
+}
+
 #niggaSS#
 country_event = {
 	id = fra.11
@@ -177,5 +203,48 @@ country_event = {
 	
 	option = {
 		name = fra.11.a
+	}
+}
+
+#new focus tree#
+country_event = {
+	id = fra.14
+	title = fra.14.t
+	desc = fra.14.d
+	picture = GFX_report_event_radio
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.14.a
+		load_focus_tree = france_himmler_two_focus
+	}
+}
+
+#industry#
+country_event = {
+	id = fra.15
+	title = fra.15.t
+	desc = fra.15.d
+	picture = GFX_report_event_bugundy_factory
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.15.a
+	}
+}
+
+#internal state#
+country_event = {
+	id = fra.16
+	title = fra.16.t
+	desc = fra.16.d
+	picture = GFX_report_event_ss_ministry
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.16.a
 	}
 }

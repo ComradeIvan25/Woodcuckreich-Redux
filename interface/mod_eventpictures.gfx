@@ -7,6 +7,22 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_roma.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_paco_ded"
+		texturefile = "gfx/event_pictures/report_event_paco_ded.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_radio"
+		texturefile = "gfx/event_pictures/report_event_radio.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_bugundy_factory"
+		texturefile = "gfx/event_pictures/report_event_bugundy_factory.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_ss_ministry"
+		texturefile = "gfx/event_pictures/report_event_ss_ministry.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_italian_protests"
 		texturefile = "gfx/event_pictures/report_event_italian_protests.dds"
 	}
@@ -314,5 +330,21 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_austrian_intervention"
 		texturefile = "gfx/event_pictures/news_austrian_intervention.dds"
+	}
+	spriteType = {
+		name = "GFX_news_franco_burgundian_war"
+		texturefile = "gfx/event_pictures/news_franco_burgundian_war.dds"
+	}
+	spriteType = {
+		name = "GFX_news_france_falls"
+		texturefile = "gfx/event_pictures/news_france_falls.dds"
+	}
+	spriteType = {
+		name = "GFX_news_spain_cw"
+		texturefile = "gfx/event_pictures/news_spain_cw.dds"
+	}
+	spriteType = {
+		name = "GFX_news_confederates"
+		texturefile = "gfx/event_pictures/news_confederates.dds"
 	}
 }

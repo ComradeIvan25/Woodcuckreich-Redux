@@ -19,5 +19,32 @@ ideas = {
 				army_defence_factor = 0.1
 			}
 		}
+
+		MOL_lysenko = {
+			name = MOL_lysenko_name
+
+			removal_cost = -1
+
+			picture = MOL_lysenko_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				add_tech_bonus = {
+				    bonus = 0.5
+				    uses = 1
+				    category = synth_resources
+				}
+				add_tech_bonus = {
+				    bonus = 0.5
+				    uses = 1
+				    category = industry
+				}
+			}
+		}
 	}
 }

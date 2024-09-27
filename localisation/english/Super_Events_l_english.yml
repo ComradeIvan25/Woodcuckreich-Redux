@@ -29,6 +29,8 @@
   GFX_SPEVNT_Austrian_Invasion_TEXT:0 "I will destroy Austrian Neutrality now!\n§Y-Gunther Fehlinger-§!"
   GFX_SPEVNT_Russo_Afghan_War:0 "RUSSO-AFGHAN WAR"
   GFX_SPEVNT_Russo_Afghan_War_TEXT:0 "Why fly all the way to Germany? They are Afghan, just dump them in ocean.\n §Y-Bonty48-§!"
+  GFX_SPEVNT_SCW:0 "SPANISH CIVIL WAR"
+  GFX_SPEVNT_SCW_TEXT:0 "It is better to be the widow of a hero than the wife of a coward.\n §Y-Dolores Ibárruri-§!"
 
 
   GFX_SPEVNT_America:0 "AMERIKKKAN WAR"
@@ -45,6 +47,8 @@
   GFX_SPEVNT_America_Reunif_Long_TEXT:0 "I used to get things done by saying please. Now I dynamite 'em out of my path.\n §Y-Huey Long-§!"
   GFX_SPEVNT_America_Reunif_Shisponk:0 "AMERIKKKAN REUNIFICATION"
   GFX_SPEVNT_America_Reunif_Shisponk_TEXT:0 "I don't see much future for the Americans... it's a decayed country... my feelings against Americanism are feelings of hatred and deep repugnance.\n §Y-Adolf Hitler-§!"
+  GFX_SPEVNT_America_Reunif_Conf:0 "AMERIKKKAN REUNIFICATION"
+  GFX_SPEVNT_America_Reunif_Conf_TEXT:0 "Did you know that Stalin was from the sweet sweet land of Georgia? That's right liberal, Stalin was a proud confederate!\n §Y-Turning Point CSA-§!"
 
 
 

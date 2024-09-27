@@ -40,6 +40,9 @@
  BUL_founding_fathers_name:0 "The Founding Fathers"
  BUL_founding_fathers_name_desc:0 ""
 
+ MON_hyperborea_name:0 "Socialist Hyperborea"
+ MON_hyperborea_name_desc:0 ""
+
  VVS_drugs_name:0 "Best Drugs the Wasteland Can Provide"
  VVS_drugs_name_desc:0 "Of what use is a soldier if he cannot fight the enemy 24/7? None! But we must face reality that all our soldiers are still human, weak, breakable, hopeless. However, to our luck, there exists a cure for that - drugs. Crack, Speed, Perventin? All the drugs your heart can think of, we have them, and so do our soldiers. While this might have severe consenquences for their health in a long run, they will fight 'till the bitter end now."
  VVS_vanguard_name:0 "Vanguard of American Socialism"
@@ -87,6 +90,9 @@
 
  FRA_new_army_name:0 "New French Army"
  FRA_new_army_name_desc:0 ""
+
+ OCC_macron_name:0 "Macron's Legacy"
+ OCC_macron_name_desc:0 ""
 
  PAL_finest_name:0 "Italia's Finest"
  PAL_finest_name_desc:0 ""
@@ -175,6 +181,8 @@
  AUS_fdp_name_desc:0 "Least fascist FDP meeting :trashiemote2:"
  AUS_libs_name:0 "Completely Liberal Army"
  AUS_libs_name_desc:0 "Psycho be like: "Here come our liberal youth volunteers.""
+ PSY_tanks_name:0 "Burgundian Armor"
+ PSY_tanks_name_desc:0 ""
 
  HOL_com_name:0 "Based Red Terror Commissars"
  HOL_com_name_desc:0 "KILL MURDER CHECKA KILL REACTIONARIES IN THE STREETS VGH"
@@ -188,7 +196,7 @@
  ALB_bunker_name_desc:0 "Trought Albania there are thousands of bunker postions. They all have one and simple duty, defend the Albanian Socialism from the Revisionist influence."
 
  YUG_bomb_name:0 "Italian Terror Bombings"
- YUG_bomb_name_desc:0 "From many airfields in the Balkans and Greece, thousands of Italian bombers take off to bomb the last remaining industrial and military centers in the territories of the former Balkan United Front. Entire generation has been born and raised under the bombings. We just wait the day the iron storm will stop..."
+ YUG_bomb_name_desc:0 "From many airfields in the Balkans and Greece, thousands of Italian bombers take off to bomb the last remaining industrial and military centers in the territories of the former Serbian Empire. Entire generation has been born and raised under the bombings. We just wait the day the iron storm will stop..."
  YUG_admin_name:0 "Administrative Mess"
  YUG_admin_name_desc:0 "Ever since the dissapearance of Aleksandar Vučić during the chaos of the West Balkan War, the administrative and political structure of the Krug-Dvojke has been a complete chaos. Corruption, backstabbing, political violence have become a new norm in the government.\n\nIt is obvious something will have to change or we risk loosing this little what we have left."
  YUG_vet_name:0 "Veterans of the Long War"
@@ -198,7 +206,7 @@
  HUN_terror_name:0 "Gas Terror Campaign"
  HUN_terror_name_desc:0 "Despite our most noble cause, many Bulgarians do not accept our rule here. That is why we must utilize the chemical weapons to purify and pacify the area."
 
- MAC_shield_name:0 "The Shield of the Front"
+ MAC_shield_name:0 "The Shield of Serbia"
  MAC_shield_name_desc:0 "To the far south, in the land commonly known as Macedonia lies Fork's personal state. Run by him and his clique, it is supposed to be shield of the front against Italian, Bulgarian and Albanian menace."
 
  ROM_sabotage_name:0 "Serbian Sabotage"
@@ -212,6 +220,15 @@
 
  FRA_pacification_name:0 "Countryside Pacification"
  FRA_pacification_name_desc:0 "While the cities remain mostly peacefl under the German rule, the rest of the country is on fire, both metaphorically and literally.\n\nSkirmishes between garrisons and the partisans are very much common. This has lead the government in Ost Paris to increase the "pacification" process, which includes many peaceful acts such as burning villages."
+
+ FRA_burgundian_system_name:0 "True Liberal System"
+ FRA_burgundian_system_name_desc:0 ""
+
+ FRA_shadow_state_name:0 "Shadow State"
+ FRA_shadow_state_name_desc:0 "Within the Ordensstaat, if we do not have total control then we have nothing. All information leaving our territory is closely monitored and highly restricted, with all media sources within controlled by the state. Foreign visitors are non existent, with access only rarely granted to high ranking officials from the wider Reich. They will know us only from what we want them to know. We are the Schattenstaat, or Shadow State, in the heart of Europe."
+
+ FRA_fdp_officers_name:0 "Integrated Bundeswehr"
+ FRA_fdp_officers_name_desc:0 ""
 
  FRA_ss_insurgency_name:0 "SS Insurgency"
  FRA_ss_insurgency_name_desc:0 ""
@@ -228,8 +245,14 @@
  FRA_arms_name:0 "Lords of War"
  FRA_arms_name_desc:0 ""
 
+ FRA_10_1_name:0 "10:1"
+ FRA_10_1_name_desc:0 "Despite our best efforts at increasing our manpower, it seems that we still find ourselves in deficit. While our Ordenstaat was holding only one part of France, we were able to establish German superiority in numbers, with roughly 2 German colonists to 1 French civilian. Now, with out recent expansion, the situation is different. We find oursevles outnumbered and despite our best efforts at recruiting native collaborators, our soldiers find themselves outnumbered 10 to 1, and even if only half of those civilians turn out to be resitance fighters, we are in grave trouble..."
+
  POL_nationality_name:0 "A Nation Erased"
  POL_nationality_name_desc:0 "§RPoland doesn't deserve to exist.§!"
+
+ MOL_lysenko_name:0 "Advanced Proletarian Biology"
+ MOL_lysenko_name_desc:0 "While Mendeloids sees biology from the lens of bourgeois and reactionary politics, Comrade Lysenko sees biology from the only real perspective of Marxism. As such he is dedicated to refining and improving everything in nature, from the seeds that grow in the fields to man itself. And if that requires a few sacrifices to the greater good, then so be it."
 
  SWE_slop_name:0 "Swedish Slop"
  SWE_slop_name_desc:0 "Sweden is like a a tumor upon Europe, a blight of God awful cuisine spreading to its closest countries. A good rule of thumb is that the closer to Sweden you get the more bland and uninspired the food is, the more it tastes like a sack of dirt than anything else. The only thing holding Swedish society together is out-sourcing IKEA work to African children and an autistic inclination towards governance. Your country is shaped like a dick with no balls, which is fitting. Bottom yourself to a Montenegrin chad already, you clearly need it with your whining."
@@ -241,5 +264,38 @@
 
  JAP_red_army_name:0 "Japanese Red Army"
  JAP_red_army_name_desc:0 ""
+
+ BSQ_pacification_name:0 "Basque Pacification"
+ BSQ_pacification_name_desc:0 "§RKill Basques, behead basques, roundhouse kick basques into the concrete, slam dunk a basques baby into the trash can, crucify filthy basques, defecate into basques food, launch basques into the sun, stir fry basques in a wok, toss basques into active volcanoes, urinate into basques' gas tank, Judo throw basques into a wood chipper, twist basques heads off, report basques to the IRS, karate chop basques in half, curb stomp pregnant basques, trap basques in quicksand, Crush basques in the trash compactor, liquify basques in a vat of acid, eat basques , dissect basques, exterminate basques in the gas chamber, stomp basques skulls with steel-toed boots, cremate basques in the oven, lobotomized basques, mandatory abortions for basques, grind basques fetuses in the garbage disposal, drown basques in fried chicken grease, vaporize basques with a raygun, kick old basques down the stairs, feed basques to alligators, slice basques with a katana.§!"
+
+ SPR_fall_of_cavdilo_name:0 "Muerte del Caudillo"
+ SPR_fall_of_cavdilo_name_desc:0 "Paco lies dead, and with him so does the future of Spain..."
+
+ SPR_juche_name:0 "Juche Spain"
+ SPR_juche_name_desc:0 ""
+
+ FLA_spain_name:0 "Spain, Reborn"
+ FLA_spain_name_desc:0 ""
+ FLA_fvlvngv_cvnny_name:0 "Fvlvngv Cvnny"
+ FLA_fvlvngv_cvnny_name_desc:0 ""
+ FLA_traditional_spanish_name:0 "Traditional Spanish Army Cvstoms"
+ FLA_traditional_spanish_name_desc:0 ""
+
+ CAT_spain_name:0 "Spain, Free"
+ CAT_spain_name_desc:0 ""
+
+ PSB_spain_name:0 "Spain, Sokkkdem"
+ PSB_spain_name_desc:0 ""
+
+ GLC_spain_name:0 "Spain, Strong"
+ GLC_spain_name_desc:0 ""
+ GLC_connection_name:0 "Galician Connection"
+ GLC_drugs_name:0 "Drug Deals"
+
+ PSB_spain_name:0 "Spain, Sokkkdem"
+ PSB_spain_name_desc:0 ""
+ FZA_spain_name:0 "Spain, Undead"
+ FZA_spain_name_desc:0 ""
+
 
 "§R§!"

@@ -497,6 +497,114 @@ spriteTypes = {
 		name = "GFX_focus_focus_focus_FRA_shambala1"
 		texturefile = "gfx/interface/goals/focus_FRA_shambala1.png"
 	}
+	SpriteType = {
+		name = "GFX_focus_FRA_eagle_falls_2"
+		texturefile = "gfx/interface/goals/focus_FRA_eagle_falls_2.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_all_eyes_on_himmler"
+		texturefile = "gfx/interface/goals/focus_FRA_all_eyes_on_himmler.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_finishing_job"
+		texturefile = "gfx/interface/goals/focus_FRA_finishing_job.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_himmler_sevent_circle"
+		texturefile = "gfx/interface/goals/focus_FRA_himmler_sevent_circle.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_bunkers"
+		texturefile = "gfx/interface/goals/focus_FRA_bunkers.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_iron_clad_discipline"
+		texturefile = "gfx/interface/goals/focus_FRA_iron_clad_discipline.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_watch_am_sene"
+		texturefile = "gfx/interface/goals/focus_FRA_watch_am_sene.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_prepare_troops"
+		texturefile = "gfx/interface/goals/focus_FRA_prepare_troops.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_incorporate"
+		texturefile = "gfx/interface/goals/focus_FRA_incorporate.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_blacksuns_arsenals"
+		texturefile = "gfx/interface/goals/focus_FRA_blacksuns_arsenals.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_inner_buisness"
+		texturefile = "gfx/interface/goals/focus_FRA_inner_buisness.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRAA_burgundische_industrie"
+		texturefile = "gfx/interface/goals/focus_FRAA_burgundische_industrie.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_on_clock"
+		texturefile = "gfx/interface/goals/focus_FRA_on_clock.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_fdp_officers"
+		texturefile = "gfx/interface/goals/focus_FRA_fdp_officers.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_trucks_into_the_germany"
+		texturefile = "gfx/interface/goals/focus_FRA_trucks_into_the_germany.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_burg_tanks"
+		texturefile = "gfx/interface/goals/focus_FRA_burg_tanks.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_fall_of_germany"
+		texturefile = "gfx/interface/goals/focus_FRA_fall_of_germany.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_taste_of_victory"
+		texturefile = "gfx/interface/goals/focus_FRA_taste_of_victory.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_masters_of_west"
+		texturefile = "gfx/interface/goals/focus_FRA_masters_of_west.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_meet_new_masters"
+		texturefile = "gfx/interface/goals/focus_FRA_meet_new_masters.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_job_for_charlemagne"
+		texturefile = "gfx/interface/goals/focus_FR_job_for_charlemagne.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_disarm_the_army"
+		texturefile = "gfx/interface/goals/focus_FRA_disarm_the_army.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_collabs"
+		texturefile = "gfx/interface/goals/focus_FRA_collabs.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_heil_liberty"
+		texturefile = "gfx/interface/goals/focus_FRA_heil_liberty.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_new_zones"
+		texturefile = "gfx/interface/goals/focus_FRA_new_zones.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_resistance"
+		texturefile = "gfx/interface/goals/focus_FRA_resistance.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_collabs"
+		texturefile = "gfx/interface/goals/focus_FRA_collabs.png"
+	}
 
 
         ###GER###

@@ -1,0 +1,37 @@
+spriteTypes = {
+	
+	
+
+	spriteType = {
+		name = "GFX_idea_BRG_Joachim_von_Ribbentrop"
+		texturefile = "gfx/interface/ideas/ministers/BRG/BRG_minister_joachim_von_ribbentrop.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BRG_Bert_Erikson"
+		texturefile = "gfx/interface/ideas/ministers/BRG/BRG_minister_bert_erikkson.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BRG_Klaus_Barbie"
+		texturefile = "gfx/interface/ideas/ministers/BRG/BRG_minister_klaus_barbie.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BRG_Adolf_Eichmann"
+		texturefile = "gfx/interface/ideas/ministers/BRG/BRG_minister_adolf_eichmann.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BRG_Walter_Schellenberg"
+		texturefile = "gfx/interface/ideas/ministers/BRG/BRG_minister_Walter_Schellenberg.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BRG_Oswald_Pohl"
+		texturefile = "gfx/interface/ideas/ministers/BRG/BRG_minister_oswald_pohl.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BRG_Karl_Wolff"
+		texturefile = "gfx/interface/ideas/ministers/BRG/BRG_minister_karl_wolff.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_BRG_Franz_Novak"
+		texturefile = "gfx/interface/ideas/ministers/BRG/BRG_minister_franz_novak.dds"
+	}
+}

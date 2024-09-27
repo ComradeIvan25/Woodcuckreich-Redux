@@ -15,6 +15,157 @@ characters = {
 		}
 	}
 
+	SPR_junta = {
+		name = "People's Army Junta"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/spanish_junta.png"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	POR_raKKKam = {
+		name = "MemriTV"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/RaKKKam.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	SPR_benos = {
+		name = "Alejandro Cao de Benós"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/spanish_juche.png"
+			}
+		}
+		country_leader = {
+			ideology = juche
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	FLA_jose_anotnio = {
+		name = "José Antonio Primo de Rivera"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/José_Antonio_Primo_de_Rivera.png"
+			}
+		}
+		country_leader = {
+			ideology = falangism_real
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	NAV_gc = {
+		name = "Commissar "TBD""
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/gvardia_civila.png"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	PSB_suzana_diaz = {
+		name = "Suzana Diaz"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/Suzana_Diaz.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+
+	CAT_buenaventura_durruti = {
+		name = "Buenaventura Durruti"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/Buenaventura_Durruti.png"
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	GLC_mariano_rajoy = {
+		name = "Mariano Rajoy"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/Mariano_Rajoy.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	FZA_franco_zombie = {
+		name = "Francisco Franco"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/franco_zombie.png"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	PSO_suzana_diaz = {
+		name = "Suzana Diaz"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/Suzana_Diaz.png"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 ####GENERALS#####
 
 	SPR_vicente_rojo_lluch={

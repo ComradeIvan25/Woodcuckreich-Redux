@@ -2,6 +2,8 @@
 
 set_convoys = 5
 
+add_ideas = MOL_lysenko 
+
 recruit_character = MOL_lysenko
 
 set_politics = {

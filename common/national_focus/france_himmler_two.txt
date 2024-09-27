@@ -1,0 +1,279 @@
+focus_tree = {
+	id = france_himmler_two_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = FRA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = FRA_taste
+		icon = GFX_focus_FRA_taste_of_victory
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		custom_effect_tooltip = FRA_alone
+		hidden_effect = {
+			FRA = {
+				country_event = { id = fra.13 }
+			}
+ 			add_political_power = 30
+			add_stability = 0.1
+		   }
+		}
+	}
+	
+	focus = {
+		id = FRA_west
+		icon = GFX_focus_FRA_masters_of_west
+		x = 0
+		y = 1
+
+		prerequisite = {focus = FRA_taste}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.2 }
+			}
+		}
+	}
+	focus = {
+		id = FRA_resistance
+		icon = GFX_focus_FRA_resistance
+		x = 0
+		y = 2
+
+		prerequisite = {focus = FRA_west}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+				swap_ideas = {
+					remove_idea = FRA_pacification
+					add_idea = FRA_pacification_1
+				}
+		}
+	}
+
+	focus = {
+		id = FRA_collabs
+		icon = GFX_focus_FRA_collabs
+		x = 0
+		y = 3
+
+		prerequisite = {focus = FRA_resistance}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+ 			add_political_power = -15
+ 			add_manpower = 10000
+			add_stability = 0.05
+			add_ideas = FRA_10_1
+		}
+	}
+
+	focus = {
+		id = FRA_disarm
+		icon = GFX_focus_FRA_disarm_the_army
+		x = -2
+		y = 2
+
+		prerequisite = {focus = FRA_west}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 300
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 150
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_new_masters
+		icon = GFX_focus_FRA_meet_new_masters
+		x = -2
+		y = 3
+
+		prerequisite = {focus = FRA_disarm}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+ 			add_political_power = 20
+			add_stability = 0.05
+			FRA = {
+				country_event = { id = fra.4 }
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_perfect_job
+		icon = GFX_focus_FRA_job_for_charlemagne
+		x = 2
+		y = 2
+
+		prerequisite = {focus = FRA_west}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+				swap_ideas = {
+					remove_idea = FRA_loyalty
+					add_idea = FRA_loyalty_1
+				}
+		}
+	}
+
+	focus = {
+		id = FRA_zones
+		icon = GFX_focus_FRA_new_zones
+		x = 2
+		y = 3
+
+		prerequisite = {focus = FRA_perfect_job}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		FRA = {
+				add_state_core = 15
+				add_state_core = 909
+				add_state_core = 27
+				add_state_core = 20
+				add_state_core = 22
+				add_state_core = 31
+				add_state_core = 806
+				add_state_core = 19
+				add_state_core = 23
+				add_state_core = 25
+				add_state_core = 26
+				add_state_core = 24
+				add_state_core = 30
+				add_state_core = 14
+		}
+		}
+	}
+
+	focus = {
+		id = FRA_triumph
+		icon = GFX_focus_FRA_heil_liberty
+		x = 0
+		y = 4
+
+		prerequisite = {focus = FRA_new_masters}
+		prerequisite = {focus = FRA_collabs}
+		prerequisite = {focus = FRA_zones}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.6 }
+			}
+		}
+	}
+}

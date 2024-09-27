@@ -43,7 +43,30 @@ defined_text = {
 		}
 		localization_key = "[GetSubIdeologySer]"
 	}
+	text = {
+		trigger = {
+			has_government = niggerism
+		}
+		localization_key = "[GetSubIdeologyNig]"
+	}
 	
+}
+defined_text = {
+	name = GetSubIdeologyNig
+	text = {
+		trigger = {
+			has_country_leader_ideology = we_love_black_people
+		}
+		localization_key = we_love_black_people
+		
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = bidenism
+		}
+		localization_key = bidenism
+		
+	}
 }
 defined_text = {
 	name = GetSubIdeologyMao
@@ -296,6 +319,12 @@ defined_text = {
 			has_country_leader_ideology = islamism
 		}
 		localization_key = islamism
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = falangism_real
+		}
+		localization_key = falangism_real
 	}
 	
 }

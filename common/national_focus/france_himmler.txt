@@ -1,0 +1,447 @@
+focus_tree = {
+	id = france_himmler_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = FRA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = FRA_eagle
+		icon = GFX_focus_FRA_fall_of_germany
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		custom_effect_tooltip = FRA_alone
+		hidden_effect = {
+			FRA = {
+				country_event = { id = fra.13 }
+			}
+ 			add_political_power = 20
+			add_stability = -0.1
+		   swap_ideas = {
+				remove_idea = FRA_shadow_state
+				add_idea = FRA_shadow_state_1
+		   }
+		   }
+		}
+	}
+	
+	focus = {
+		id = FRA_eyes
+		icon = GFX_focus_FRA_all_eyes_on_himmler
+		x = 0
+		y = 1
+
+		prerequisite = {focus = FRA_eagle}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.2 }
+			}
+		}
+	}
+	focus = {
+		id = FRA_seine
+		icon = GFX_focus_FRA_watch_am_sene
+		x = 0
+		y = 2
+
+		prerequisite = {focus = FRA_eyes}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_opinion_modifier = {
+			target = OCC
+			modifier = FRA_niggers_opinion 
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_present
+		icon = GFX_focus_FRA_blacksuns_arsenals
+		x = 0
+		y = 3
+
+		prerequisite = {focus = FRA_seine}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 250
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 100
+			}
+			add_equipment_to_stockpile = {
+				type = early_fighter
+				amount = 50
+			}
+			add_equipment_to_stockpile = {
+				type = early_cas
+				amount = 50
+			}
+			add_equipment_to_stockpile = {
+				type = basic_medium_tank_chassis
+				amount = 100
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_ready_units
+		icon = GFX_focus_FRA_prepare_troops
+		x = 0
+		y = 4
+
+		prerequisite = {focus = FRA_present}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 25
+			add_manpower = 20000
+			add_war_support = 0.1
+			add_stability = 0.1
+		}
+	}
+
+	focus = {
+		id = FRA_finish_job
+		icon = GFX_focus_FRA_finishing_job
+		x = 0
+		y = 5
+
+		prerequisite = {focus = FRA_ready_units}
+		prerequisite = {focus = FRA_clock}
+		prerequisite = {focus = FRA_fdp}
+		prerequisite = {focus = FRA_cavalry}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		custom_effect_tooltip = FRA_invasion
+		 hidden_effect = {
+			FRA = {
+		    		declare_war_on = {
+		    		type = annex_everything
+		    		target = OCC
+		    		}	
+            		}
+		  }
+
+		}
+	}
+
+	focus = {
+		id = FRA_buisness
+		icon = GFX_focus_FRA_inner_buisness
+		x = -2
+		y = 2
+
+		prerequisite = {focus = FRA_eyes}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.16 }
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_iron_heart
+		icon = GFX_focus_FRAA_burgundische_industrie
+		x = -4
+		y = 3
+
+		prerequisite = {focus = FRA_buisness}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.15 }
+			}
+			add_offsite_building = { type = arms_factory level = 1 }
+			add_offsite_building = { type = industrial_complex level = 2 }
+		}
+	}
+
+	focus = {
+		id = FRA_clock
+		icon = GFX_focus_FRA_on_clock
+		x = -4
+		y = 4
+
+		prerequisite = {focus = FRA_iron_heart}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		   swap_ideas = {
+				remove_idea = FRA_burgundian_system
+				add_idea = FRA_burgundian_system1
+		   }
+		}
+	}
+
+	focus = {
+		id = FRA_bundeswehr
+		icon = GFX_focus_FRA_incorporate
+		x = -2
+		y = 3
+
+		prerequisite = {focus = FRA_buisness}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_mapower = 35000
+			FRA = {
+				country_event = { id = fra.4 }
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_fdp
+		icon = GFX_focus_FRA_fdp_officers
+		x = -2
+		y = 4
+
+		prerequisite = {focus = FRA_bundeswehr}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_war_support = 0.07
+			army_experience = 25
+			air_experience = 20
+			navy_experience = 15
+		}
+	}
+
+	focus = {
+		id = FRA_our_pawns
+		icon = GFX_focus_FRA_move_pawns1
+		x = 2
+		y = 2
+
+		prerequisite = {focus = FRA_eyes}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		custom_effect_tooltip = FRA_psycho
+		hidden_effect = {
+			diplomatic_relation = {
+			    country = PSY
+			    relation = non_aggression_pact
+			    active = no
+			}
+		   }
+		}
+	}
+
+	focus = {
+		id = FRA_rat_lines
+		icon = GFX_focus_FRA_trucks_into_the_germany
+		x = 2
+		y = 3
+
+		prerequisite = {focus = FRA_our_pawns}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = -200
+			}
+
+		    PSY = {
+			add_equipment_to_stockpile = {
+				type = infantry_weapons
+				amount = 500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 200
+			}
+		    }
+			create_import = {
+			    resource = steel
+			    amount = 150
+			    exporter = PSY
+			}	
+			add_fuel = 300
+		}
+	}
+
+	focus = {
+		id = FRA_cavalry
+		icon = GFX_focus_FRA_burg_tanks
+		x = 2
+		y = 4
+
+		prerequisite = {focus = FRA_rat_lines}
+		mutually_exclusive = { }
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		   PSY = {add_ideas = PSY_tanks}
+		}
+	}
+}

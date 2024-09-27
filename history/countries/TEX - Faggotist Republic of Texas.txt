@@ -74,3 +74,4 @@ add_ideas = {
 
 
 add_opinion_modifier = { target = USA modifier = hostile_status }
+add_opinion_modifier = { target = LUS modifier = hostile_status }

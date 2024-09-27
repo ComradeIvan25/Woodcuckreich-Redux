@@ -72,6 +72,190 @@ ideas = {
 			}
 		}
 
+		SPR_fall_of_cavdilo = {
+			name = SPR_fall_of_cavdilo_name
+
+			removal_cost = -1
+
+			picture = SPR_death_of_cavdillo_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = -0.25
+			}
+		}
+
+		FLA_spain = {
+			name = FLA_spain_name
+
+			removal_cost = -1
+
+			picture = FAL_falange_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.1
+				war_support_factor = 0.15
+				army_attack_factor = 0.075
+			}
+		}
+
+		FZA_spain = {
+			name = FZA_spain_name
+
+			removal_cost = -1
+
+			picture = FZA_spain_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				stability_factor = 0.1
+				war_support_factor = 0.2
+				army_attack_factor = 0.075
+			}
+		}
+
+		CAT_spain = {
+			name = CAT_spain_name
+
+			removal_cost = -1
+
+			picture = CAT_spain_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.1
+				war_support_factor = 0.15
+				army_defence_factor = 0.05
+			}
+		}
+
+		SPR_juche = {
+			name = SPR_juche_name
+
+			removal_cost = -1
+
+			picture = SPR_juche_spain_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.075
+				war_support_factor = 0.1
+				army_defence_factor = 0.25
+			}
+		}
+
+		GLC_spain = {
+			name = GLC_spain_name
+
+			removal_cost = -1
+
+			picture = GLZ_spain_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.1
+				army_attack_factor = 0.1
+			}
+		}
+
+		GLC_connection = {
+			name = GLC_connection_name
+
+			removal_cost = -1
+
+			picture = GLZ_galician_ties_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				political_advisor_cost_factor = -0.1
+		                agency_upgrade_time = 0.15
+		                intel_network_gain_factor = 0.25
+			}
+		}
+
+		GLC_drugs = {
+			name = GLC_drugs_name
+
+			removal_cost = -1
+
+			picture = GLZ_drugs_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.1
+		                research_speed_factor = -0.1
+				production_factory_efficiency_gain_factor = 0.05
+				army_attack_factor = 0.05
+			}
+		}
+
+		PSB_spain = {
+			name = PSB_spain_name
+
+			removal_cost = -1
+
+			picture = PSB_spain_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.1
+				war_support_factor = 0.15
+				army_defence_factor = 0.1
+			}
+		}
+
+		BSQ_pacification = {
+			name = BSQ_pacification_name
+
+			removal_cost = -1
+
+			picture = BSQ_kill_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.15
+				conscription_factor = -0.3
+			}
+		}
+
 	}
 
 }

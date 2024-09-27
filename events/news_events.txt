@@ -28,6 +28,29 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.43
+	title = wnews.43.t
+	desc = wnews.43.d
+	picture = GFX_news_spain_cw
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = Spanish_CW
+		play_song = "super_espana"
+		}
+	}
+
+	option ={
+		name = wnews.43.a
+	}
+}
+
+news_event = {
 	id = wnews.26
 	title = wnews.26.t
 	desc = wnews.26.d
@@ -47,6 +70,29 @@ news_event = {
 
 	option ={
 		name = wnews.26.a
+	}
+}
+
+news_event = {
+	id = wnews.44
+	title = wnews.44.t
+	desc = wnews.44.d
+	picture = GFX_news_confederates
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = florida
+		play_song = "super_american_war"
+		}
+	}
+
+	option ={
+		name = wnews.44.a
 	}
 }
 
@@ -85,6 +131,36 @@ news_event = {
 
 	option ={
 		name = wnews.27.a
+	}
+}
+
+news_event = {
+	id = wnews.41
+	title = wnews.41.t
+	desc = wnews.41.d
+	picture = GFX_news_franco_burgundian_war
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.41.a
+	}
+}
+
+news_event = {
+	id = wnews.42
+	title = wnews.42.t
+	desc = wnews.42.d
+	picture = GFX_news_france_falls
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.42.a
 	}
 }
 
@@ -570,6 +646,7 @@ news_event = {
 
 	option ={
 		name = wnews.21.a
+		news_event = { id = wnews.32 days = 7 }
 	}
 }
 

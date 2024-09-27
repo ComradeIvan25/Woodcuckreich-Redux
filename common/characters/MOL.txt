@@ -1,7 +1,7 @@
 characters = {
 
 	MOL_lysenko = {
-		name = "The Mad Scientist"
+		name = "Undying Spirit of Torfim Lysenko"
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/MOL/the_scientist.png"
