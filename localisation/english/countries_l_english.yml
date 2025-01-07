@@ -20,6 +20,18 @@
  FLO_democratic_DEF:0 "the Confederate States of America"
  FLO_democratic_ADJ:0 "American"
 
+ KAU_democratic:0 "Reichskommissariat Kaukasien"
+ KAU_democratic_DEF:0 "the Reichskommissariat Kaukasien"
+ KAU_democratic_ADJ:0 "Kaukasian"
+
+ BLR_niggerism:0 "Reichskommissariat Weissrussland"
+ BLR_niggerism_DEF:0 "Reichskommissariat Weissrussland"
+ BLR_niggerism_ADJ:0 "Belarussian"
+
+ MOS_niggerism:0 "Reichskommissariat Moskowien"
+ MOS_niggerism_DEF:0 "Reichskommissariat Moskowien"
+ MOS_niggerism_ADJ:0 "Moskowien"
+
  LUS_fascism:0 "Louisiana Protectorate"
  LUS_fascism_DEF:0 "the Louisiana Protectorate"
  LUS_fascism_ADJ:0 "American"
@@ -35,6 +47,10 @@
  PSB_neutrality:0 "PSOE Barons"
  PSB_neutrality_DEF:0 "the PSOE Barons"
  PSB_neutrality_ADJ:0 "Spanish"
+
+ UKR_essoteric_liberalism:0 "Reichskommissariat Ukraine"
+ UKR_essoteric_liberalism_DEF:0 "Reichskommissariat Ukraine"
+ UKR_essoteric_liberalism_ADJ:0 "Ukrainian"
 
  GLU_communism:0 "German Legalist Union"
  GLU_communism_DEF:0 "the German Legalist Union"

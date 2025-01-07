@@ -80,7 +80,7 @@ country_event = {
 	id = ger.1
 	title = ger.1.t
 	desc = ger.1.d
-	picture = GFX_report_event_speech
+	picture = GFX_report_event_urban_fight
 	
 	is_triggered_only = yes
 	
@@ -89,12 +89,16 @@ country_event = {
 		custom_effect_tooltip = GER_begins
 		hidden_effect = {
 			AUS = {
-				country_event = { id = aus.1 days = 150 }
+				country_event = { id = aus.1 days = 230 }
+			}
+			BLR = {
+				country_event = { id = rk.1 days = 15 }
 			}
 		GER = {country_lock_all_division_template = no}
 		PSY = {country_lock_all_division_template = no}
 		GLU = {country_lock_all_division_template = no}
 		SSK = {country_lock_all_division_template = no}
+
 
 		GER = {
 		       delete_unit_template_and_units = {
@@ -158,7 +162,21 @@ country_event = {
                 add_ideas = GER_gazprom
            	end_puppet = POL
            	end_puppet = FRA
+           	end_puppet = BLR
+           	end_puppet = MOS
+           	end_puppet = UKR
+           	end_puppet = KAU
 		dismantle_faction = yes
+
+		UKR = {
+				transfer_state = 196
+				transfer_state = 137
+		}
+
+		UKR = {
+				add_state_core = 196
+				add_state_core = 137
+		}
 
 		GLU = {
 		       add_equipment_to_stockpile = {

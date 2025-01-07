@@ -3,6 +3,54 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_idea_FAL_weed_icon"
+		texturefile = "gfx/interface/ideas/FAL_weed.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MOS_porus_border_icon"
+		texturefile = "gfx/interface/ideas/MOS_porus_border.png"
+	}
+	spriteType = {
+		name = "GFX_idea_KAU_stratified_society_icon"
+		texturefile = "gfx/interface/ideas/KAU_stratified_society.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ISR_baltic_delenda_est_icon"
+		texturefile = "gfx/interface/ideas/ISR_baltic_delenda_est.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MOS_autonomy_icon"
+		texturefile = "gfx/interface/ideas/MOS_autonomy.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MOS_generalplan_ost_icon"
+		texturefile = "gfx/interface/ideas/MOS_generalplan_ost.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BLR_batka_icon"
+		texturefile = "gfx/interface/ideas/BLR_batka.png"
+	}
+	spriteType = {
+		name = "GFX_idea_KAU_germanias_coalmine_icon"
+		texturefile = "gfx/interface/ideas/KAU_germanias_coalmine.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FAL_cunny_icon"
+		texturefile = "gfx/interface/ideas/FAL_cunny.png"
+	}
+	spriteType = {
+		name = "GFX_idea_UKR_comedians_last_laugh_icon"
+		texturefile = "gfx/interface/ideas/UKR_comedians_last_laugh.png"
+	}
+	spriteType = {
+		name = "GFX_idea_UKR_tragedy_and_comedy_icon"
+		texturefile = "gfx/interface/ideas/UKR_tragedy_and_comedy.png"
+	}
+	spriteType = {
+		name = "GFX_idea_UKR_donetsk_icon"
+		texturefile = "gfx/interface/ideas/UKR_donetsk.png"
+	}
+	spriteType = {
 		name = "GFX_idea_FRA_macron_legacy_icon"
 		texturefile = "gfx/interface/ideas/FRA_macron_legacy.png"
 	}

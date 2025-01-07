@@ -111,3 +111,7 @@ spriteTypes = {
 		name = "GFX_ideology_niggerism_group"
 		texturefile = "gfx/interface/ideologies/niggerism_group.dds"	
 }
+	SpriteType = {
+		name = "GFX_ideology_war_communism"
+		texturefile = "gfx/interface/ideologies/war_communism.dds"	
+}

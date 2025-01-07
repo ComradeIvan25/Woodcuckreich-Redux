@@ -973,3 +973,7 @@ SPR_juche_cosmetic = {
     color_ui = rgb { 124 39 39 }
 }
 
+BLR_batka_cosmetic = {
+    color = rgb { 124 39 39 }
+    color_ui = rgb { 124 39 39 }
+}

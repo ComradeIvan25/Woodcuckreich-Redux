@@ -103,6 +103,38 @@ ideas = {
 			modifier = {
 				political_power_gain = 0.05
 				stability_factor = 0.1
+			}
+		}
+
+		FLA_weed = {
+			name = FLA_weed_name
+
+			removal_cost = -1
+
+			picture = FAL_weed_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+			        production_speed_industrial_complex_factor = 0.1
+			        production_speed_arms_factory_factor = 0.15
+			}
+		}
+
+		FLA_fvlvngv_cvnny = {
+			name = FLA_fvlvngv_cvnny_name
+
+			removal_cost = -1
+
+			picture = FAL_cunny_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
 				war_support_factor = 0.15
 				army_attack_factor = 0.075
 			}

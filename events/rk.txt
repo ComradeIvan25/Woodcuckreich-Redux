@@ -1,0 +1,97 @@
+add_namespace = rk
+
+#belarus#
+country_event = {
+	id = rk.1
+	title = rk.1.t
+	desc = rk.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = rk.1.a
+		news_event = { id = wnews.45 days = 1 }
+		BLR = {
+		remove_ideas = BLR_batka	
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+		}
+		set_popularities = {
+			democratic = 10
+			essoteric_liberalism = 5
+			communism = 70
+			ultra_maoism = 15
+		}
+		set_cosmetic_tag = BLR_batka_cosmetic
+		}
+
+	}
+}
+
+#war#
+country_event = {
+	id = prc.2
+	title = prc.2.t
+	desc = prc.2.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = prc.2.a	
+		news_event = { id = wnews.16 days = 1 }
+            MAN = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CHI
+		    }
+	    }		
+            MAN = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PRC
+		    }	
+	    }
+            SHX = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CHI
+		    }
+	    }	
+            SHX = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PRC
+		    }
+	    }	
+            GXC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CHI
+		    }
+	    }	
+            GXC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = SHX
+		    }
+	    }	
+            GXC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = MAN
+		    }
+	    }	
+
+	}
+}
+
+
+
+
+
+

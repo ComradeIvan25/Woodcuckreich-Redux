@@ -60,6 +60,772 @@ on_actions = {
 						}
 						
 					}
+
+					### SPR VS FLA ###
+					### SPR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SPR
+							}
+							ROOT = {
+								original_tag = FLA
+							}
+						}
+
+						SPR = {
+							white_peace = FLA
+						}
+						
+						SPR = {
+							annex_country = {
+							target = FLA
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### SPR VS FLA ###
+					### FLA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLA
+							}
+							ROOT = {
+								original_tag = SPR
+							}
+						}
+
+						FLA = {
+							white_peace = SPR
+						}
+						
+						FLA = {
+							annex_country = {
+							target = SPR
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### SPR VS CAT ###
+					### SPR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SPR
+							}
+							ROOT = {
+								original_tag = CAT
+							}
+						}
+
+						SPR = {
+							white_peace = CAT
+						}
+						
+						SPR = {
+							annex_country = {
+							target = CAT
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### SPR VS CAT ###
+					### CAT WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CAT
+							}
+							ROOT = {
+								original_tag = SPR
+							}
+						}
+
+						CAT = {
+							white_peace = SPR
+						}
+						
+						CAT = {
+							annex_country = {
+							target = SPR
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### SPR VS GLC ###
+					### SPR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SPR
+							}
+							ROOT = {
+								original_tag = GLC
+							}
+						}
+
+						SPR = {
+							white_peace = GLC
+						}
+						
+						SPR = {
+							annex_country = {
+							target = GLC
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### SPR VS GLC ###
+					### GLC WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLC
+							}
+							ROOT = {
+								original_tag = SPR
+							}
+						}
+
+						GLC = {
+							white_peace = SPR
+						}
+						
+						GLC = {
+							annex_country = {
+							target = SPR
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### SPR VS FZA ###
+					### SPR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SPR
+							}
+							ROOT = {
+								original_tag = FZA
+							}
+						}
+
+						SPR = {
+							white_peace = FZA
+						}
+						
+						SPR = {
+							annex_country = {
+							target = FZA
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### SPR VS FZA ###
+					### FZA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FZA
+							}
+							ROOT = {
+								original_tag = SPR
+							}
+						}
+
+						FZA = {
+							white_peace = SPR
+						}
+						
+						FZA = {
+							annex_country = {
+							target = SPR
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### SPR VS PSB ###
+					### SPR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SPR
+							}
+							ROOT = {
+								original_tag = PSB
+							}
+						}
+
+						SPR = {
+							white_peace = PSB
+						}
+						
+						SPR = {
+							annex_country = {
+							target = PSB
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### SPR VS PSB ###
+					### PSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSB
+							}
+							ROOT = {
+								original_tag = SPR
+							}
+						}
+
+						PSB = {
+							white_peace = SPR
+						}
+						
+						PSB = {
+							annex_country = {
+							target = SPR
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### SPR VS POR ###
+					### SPR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SPR
+							}
+							ROOT = {
+								original_tag = POR
+							}
+						}
+
+						SPR = {
+							white_peace = POR
+						}
+						
+						SPR = {
+							annex_country = {
+							target = POR
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### SPR VS POR ###
+					### POR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = POR
+							}
+							ROOT = {
+								original_tag = SPR
+							}
+						}
+
+						POR = {
+							white_peace = SPR
+						}
+						
+						POR = {
+							annex_country = {
+							target = SPR
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### FLA VS CAT ###
+					### FLA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLA
+							}
+							ROOT = {
+								original_tag = CAT
+							}
+						}
+
+						FLA = {
+							white_peace = CAT
+						}
+						
+						FLA = {
+							annex_country = {
+							target = CAT
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### FLA VS CAT ###
+					### CAT WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CAT
+							}
+							ROOT = {
+								original_tag = FLA
+							}
+						}
+
+						CAT = {
+							white_peace = FLA
+						}
+						
+						CAT = {
+							annex_country = {
+							target = FLA
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### FLA VS GLC ###
+					### FLA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SPR
+							}
+							ROOT = {
+								original_tag = FLA
+							}
+						}
+
+						SPR = {
+							white_peace = FLA
+						}
+						
+						SPR = {
+							annex_country = {
+							target = FLA
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### FLA VS GLC ###
+					### GLC WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLC
+							}
+							ROOT = {
+								original_tag = FLA
+							}
+						}
+
+						GLC = {
+							white_peace = FLA
+						}
+						
+						GLC = {
+							annex_country = {
+							target = FLA
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### FLA VS FZA ###
+					### FLA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLA
+							}
+							ROOT = {
+								original_tag = FZA
+							}
+						}
+
+						FLA = {
+							white_peace = FZA
+						}
+						
+						FLA = {
+							annex_country = {
+							target = FZA
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### FLA VS FZA ###
+					### FZA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FZA
+							}
+							ROOT = {
+								original_tag = FLA
+							}
+						}
+
+						FZA = {
+							white_peace = FLA
+						}
+						
+						FZA = {
+							annex_country = {
+							target = FLA
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### FLA VS PSB ###
+					### FLA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLA
+							}
+							ROOT = {
+								original_tag = PSB
+							}
+						}
+
+						FLA = {
+							white_peace = PSB
+						}
+						
+						FLA = {
+							annex_country = {
+							target = PSB
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### FLA VS PSB ###
+					### PSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSB
+							}
+							ROOT = {
+								original_tag = FLA
+							}
+						}
+
+						PSB = {
+							white_peace = FLA
+						}
+						
+						PSB = {
+							annex_country = {
+							target = FLA
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### FLA VS POR ###
+					### FLA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FLA
+							}
+							ROOT = {
+								original_tag = POR
+							}
+						}
+
+						FLA = {
+							white_peace = POR
+						}
+						
+						FLA = {
+							annex_country = {
+							target = POR
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### FLA VS POR ###
+					### POR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = POR
+							}
+							ROOT = {
+								original_tag = FLA
+							}
+						}
+
+						POR = {
+							white_peace = FLA
+						}
+						
+						POR = {
+							annex_country = {
+							target = FLA
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+
+					### CAT VS GLC ###
+					### CAT WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CAT
+							}
+							ROOT = {
+								original_tag = GLC
+							}
+						}
+
+						CAT = {
+							white_peace = GLC
+						}
+						
+						CAT = {
+							annex_country = {
+							target = GLC
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### CAT VS GLC ###
+					### GLC WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLC
+							}
+							ROOT = {
+								original_tag = CAT
+							}
+						}
+
+						GLC = {
+							white_peace = CAT
+						}
+						
+						GLC = {
+							annex_country = {
+							target = CAT
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### CAT VS FZA ###
+					### CAT WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CAT
+							}
+							ROOT = {
+								original_tag = FZA
+							}
+						}
+
+						CAT = {
+							white_peace = FZA
+						}
+						
+						CAT = {
+							annex_country = {
+							target = FZA
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### CAT VS FZA ###
+					### FZA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FZA
+							}
+							ROOT = {
+								original_tag = CAT
+							}
+						}
+
+						FZA = {
+							white_peace = CAT
+						}
+						
+						FZA = {
+							annex_country = {
+							target = SPR
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### CAT VS PSB ###
+					### CAT WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CAT
+							}
+							ROOT = {
+								original_tag = PSB
+							}
+						}
+
+						CAT = {
+							white_peace = PSB
+						}
+						
+						CAT = {
+							annex_country = {
+							target = PSB
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### CAT VS PSB ###
+					### PSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSB
+							}
+							ROOT = {
+								original_tag = CAT
+							}
+						}
+
+						PSB = {
+							white_peace = CAT
+						}
+						
+						PSB = {
+							annex_country = {
+							target = CAT
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### CAT VS POR ###
+					### CAT WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CAT
+							}
+							ROOT = {
+								original_tag = POR
+							}
+						}
+
+						CAT = {
+							white_peace = POR
+						}
+						
+						CAT = {
+							annex_country = {
+							target = POR
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### CAT VS POR ###
+					### POR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = POR
+							}
+							ROOT = {
+								original_tag = CAT
+							}
+						}
+
+						POR = {
+							white_peace = CAT
+						}
+						
+						POR = {
+							annex_country = {
+							target = CAT
+							transfer_troops = no
+							}
+						}
+						
+					}
 					
 					### SPR VS MOR ###
 					

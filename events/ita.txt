@@ -46,6 +46,8 @@ country_event = {
 		name = ita.19.a	
 			add_political_power = -10
 			add_ideas = ITA_game
+		set_country_flag = powerstruggle
+		set_country_flag = powerstruggle_begins
 			ITA = {
 				country_event = { id = ita.18 days = 3 }
 			}
@@ -114,7 +116,6 @@ country_event = {
 	option = {
 		name = ita.17.a	
 		news_event = { id = wnews.31 days = 1 }
-		set_country_flag = powerstruggle
 			ITA = {
 		              load_focus_tree = ita_3_focus
 			}

@@ -37,7 +37,7 @@ country_event = {
 	
 	option = {
 		name = prc.2.a	
-
+		news_event = { id = wnews.16 days = 1 }
             MAN = {
 		    declare_war_on = {
 		    type = annex_everything

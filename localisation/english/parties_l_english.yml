@@ -46,6 +46,8 @@
  jdpon_desc:0 "Unlimited genocide on the first world."
  leninism:0 "Judeo - Leninism"
  leninism_desc:0 "Some call it Marxism - I call it Judaism.\n\n- Genrikh Yagoda -"
+ war_communism:0 "Stratocratic Judeo-Bolshevism"
+ war_communism_desc:0 ""Triple the defence budget."\n\n- Dmitry Ustinov -"
  stalinism:0 "Bolshevik-Francoism"
  stalinism_desc:1 "We kill Morrocans, simple as."
  islamism:0 "Islamo-Bolshevism"
@@ -1003,6 +1005,14 @@
  FZA_communism_party_long:0 "Military Zombie Junta"
  PSB_neutrality_party:0 "PSOE-Susanista"
  PSB_neutrality_party_long:0 "PSOE-Susanista"
-
+ MOS_niggerism_party:0 "AOdSPD"
+ MOS_niggerism_party_long:0 "Arbeitsbereich Osten der Sozialdemokratische Partei Deutschlands"
+ BLR_niggerism_party:0 "AOdSPD"
+ BLR_niggerism_party_long:0 "Arbeitsbereich Osten der Sozialdemokratische Partei Deutschlands"
+ UKR_essoteric_liberalism_party:0 "AOdSPD - Himmlerites"
+ UKR_essoteric_liberalism_party_long:0 "Arbeitsbereich Osten der Sozialdemokratische Partei Deutschlands - Himmlerites"
+ KAU_democratic_party:0 "AOdSPD"
+ BLR_democratic_party_long:0 "Arbeitsbereich Osten der Sozialdemokratische Partei Deutschlands"
+ 
  
  

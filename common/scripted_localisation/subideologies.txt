@@ -393,5 +393,12 @@ defined_text = {
 		}
 		localization_key = lysenkoism
 	}
+
+	text = {
+		trigger = {
+			has_country_leader_ideology = war_communism
+		}
+		localization_key = war_communism
+	}
 	
 }

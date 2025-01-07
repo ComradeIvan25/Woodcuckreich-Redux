@@ -45,6 +45,10 @@ POL = {
 	color = rgb { 46 41 61 }
 	color_ui = rgb { 46 41 61 }
 }
+KAU = {
+	color = rgb { 46 41 61 }
+	color_ui = rgb { 46 41 61 }
+}
 AUS = {
 	color = rgb { 194 198 215 }
 	color_ui = rgb { 255 255 255 }
@@ -74,6 +78,10 @@ ROM = {
 	color_ui = rgb { 231 223 162 }
 }
 YUG = {
+	color = rgb { 80 62 119 }
+	color_ui = rgb { 80 62 119 }
+}
+MAC = {
 	color = rgb { 80 62 119 }
 	color_ui = rgb { 80 62 119 }
 }
@@ -377,8 +385,13 @@ ICE = {
 }
 
 UKR = {
-	color = rgb { 89 120 135 }
-	color_ui = rgb { 89 120 135 }	
+	color = rgb { 46 41 61 }
+	color_ui = rgb { 46 41 61 }	
+}
+
+MOS = {
+	color = rgb { 46 41 61 }
+	color_ui = rgb { 46 41 61 }	
 }
 
 AZR = {
@@ -427,8 +440,8 @@ MNT = {
 }
 
 BLR = {
-	color = rgb { 136 10 65 }
-	color_ui = rgb { 136 10 65 }
+	color = rgb { 46 41 61 }
+	color_ui = rgb { 46 41 61 }
 }
 MAN = {
 	color = rgb { 179 66 96 }

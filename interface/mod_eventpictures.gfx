@@ -3,6 +3,10 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_report_event_urban_fight"
+		texturefile = "gfx/event_pictures/report_event_urban_fight.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_roma"
 		texturefile = "gfx/event_pictures/report_event_roma.dds"
 	}
@@ -346,5 +350,9 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_confederates"
 		texturefile = "gfx/event_pictures/news_confederates.dds"
+	}
+	spriteType = {
+		name = "GFX_news_liberation_of_belarus"
+		texturefile = "gfx/event_pictures/news_liberation_of_belarus.dds"
 	}
 }

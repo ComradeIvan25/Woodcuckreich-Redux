@@ -12,6 +12,7 @@ country_event = {
 	
 	option = {
 		name = spr.1.a	
+		news_event = { id = wnews.43 days = 1 }
 		SPR = {
 			add_ideas = SPR_juche
 		}

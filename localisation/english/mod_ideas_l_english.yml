@@ -277,9 +277,9 @@
  FLA_spain_name:0 "Spain, Reborn"
  FLA_spain_name_desc:0 ""
  FLA_fvlvngv_cvnny_name:0 "Fvlvngv Cvnny"
- FLA_fvlvngv_cvnny_name_desc:0 ""
- FLA_traditional_spanish_name:0 "Traditional Spanish Army Cvstoms"
- FLA_traditional_spanish_name_desc:0 ""
+ FLA_fvlvngv_cvnny_name_desc:0 ". . ."
+ FLA_weed_name:0 "Syndicalised Weed Joints"
+ FLA_weed_name_desc:0 ""
 
  CAT_spain_name:0 "Spain, Free"
  CAT_spain_name_desc:0 ""
@@ -295,7 +295,31 @@
  PSB_spain_name:0 "Spain, Sokkkdem"
  PSB_spain_name_desc:0 ""
  FZA_spain_name:0 "Spain, Undead"
- FZA_spain_name_desc:0 ""
+ FZA_spain_name_desc:0 "Spain has lost its soul, its strenght and its brain. As the situation seems bleak, it is time that the true sons of Iberia rise from their graves and unite it once again!"
 
+ UKR_comedian_name:0 "Comedian's Last Laugh"
+ UKR_comedian_name_desc:0 "For years many have thought that Ukraine was one of Germania's most rebellious colonies and that being a leader of it was equal to political suicide. For the officials in Germania this was true, but not for the lone actor from Kryvyi Rih.\n\nBorn to a Jewish family with a father serving in the Red Army, Volodymyr Zelensky was set to be a rather miserable comedian on local television. This was until he learned of the complex nature of German occupation. Zelensky quickly understood that German Reichskommissars were rather weak figures who had little to no understanding of Ukrainian politics or life, which lead him to switch his carrier from an actor to a politician. He soon started working with the German authorities and over the years climbed up the chain of command until Germania noticed him.\n\nAn official note and a firm handshake were enough for Zelensky to gain almost unlimited power over Ukraine and for Germania to gain a firm leader of its colony. Now it only remains to be seen how he will fair in the current circumstances."
+ UKR_tragedy_comedy_name:0 "Ukraine, A Tragedy And A Comedy"
+ UKR_tragedy_comedy_name_desc:0 "Ukraine, a dream of many Ukrainian writers and politicians for centuries was, until recently nothing more than a province in various empires. With the retreat of the Red Army to the east came the "liberation" which would soon turn out to be a farce.\n\nUkrainians have never been good at history. The fact that they were first ever invented by Lenin seems washed out of their memories, same with their whole national identity. For many Ukrainians, modern Ukraine represents a strong and firm nation, one free from Russian yoke, but in reality it is nothing more than a colony of Germania, created only for extraction of its natural resources. Such is the life for average Ukrainian, wrapped in ironic blindness and stupidity, comedic and tragic at the same time."
+ UKR_donetsk_name:0 "Unruly East"
+ UKR_donetsk_name_desc:0 "Flag of triumphant Germany may fly high over Kiev, but it still doesn't mean that all of Ukraine is under a firm boot of the Reichskommissariat's government. To the east of Dnieper lies the Donbass basin, once an important mining and economic heart of the Soviet Union, now only a source of trouble for Zelensky and Germania.\n\nDonbass was always a Russian majority region, despite becoming part of the Ukrainian SSR in 1918 and a part of the Reichskommessariat following the German victory in the east. The native Russian population did not mind being part of Ukraine up until its existence was threatened by Kiev's policies. This resistance was only aided by remaining Soviet partisans and Zelensky's incompetence. §RDonbass may be part of Ukraine, but for how much longer?§!"
+
+ KAU_coal_name:0 "Das Bergbaureich"
+ KAU_coal_name_desc:0 "Kaukasien is renowned not for its land, but for what lies beneath it. The earth offers up endless rivers of oil and tons upon tons of metals and minerals, and the German occupiers partake deeply and greedily in the bounty."
+ KAU_stratified_name:0 "A Stratified Society"
+ KAU_stratified_name_desc:0 "Just like in any other Reichskommissariat, a hierarchy of sorts has risen in Kaukasia. On the bottom of this hierarchy sit the "three pests" which include Georgians, Armenians and Russians, the most stubborn and rebellious groups in the Caucasus. Above them come other ethnic groups which are more or less open to a slightly higher level of collaboration. On the top of the hierarchy sit the skilled German workers, soldiers and engineers, while the very command structure of the Reichskommissariat is preserved only for Scholz an his personal elite of most uncompromising, hardline an pure Social-Democrats."
+
+ BLR_batka_name:0 "Belarus' Last Hope"
+ BLR_batka_name_desc:0 "As the eagle rises over the east, many have bowed down to its might, but the forests of Belarus continue to resist. Wether it is one German officer killed, one convoy ambushed or a village liberated, Belarussian partisans remain a thorn in the German side even as the Red Army is far beyond the AA line. Despite organization and preparation, no partisan movement can survive without a firm leader and Belarussian partisans found one in Batka. Former Red Army colonel, Alexander Lukashenko has refused to bow to the German authorities and continues to persist. Many have called his movement a doomed one, but the reports that make their way from Minsk to Germania prove that the Eagle's yoke may not be as firm as it seems."
+
+ ISR_baltic_name:0 "Baltoid Delenda Est"
+ ISR_baltic_name_desc:0 "The Republic of Indonesia is made up of 10s of thousands of islands hundreds of cultures and languages. Baltics is made up of beef and onion slop eating Hungarians who polished the cocks of German horses for 1000 years before being elevated to sapience by the USSR."
+
+ MOS_autonomy_name:0 "Colony in All but Name"
+ MOS_autonomy_name_desc:0 "While we might say that we are a free and independent liberal country, reality proves this to be nothing more than a libtard fantasy. Our government, institutions, military and much more is under total control of Germania. Our officials are subordinate to the Germans, our soldiers under command of German officers and our leader on a German paycheck.\n\nOne might say that all this foreign control is justified as a mere guidance from Germany aimed at democratization of Russian society after decades of Soviet totalitarianism, but millions of Russians now serving as slaves to Germany will disagree."
+ MOS_ost_name:0 "Generalplan Ost and Its Failures"
+ MOS_ost_name_desc:0 "The fall of Moscow marked the death of the Soviet Union and final triumph of Germany in the Great Woodcuckkrieg. Triumph over totalitarian Judeo-Bolshevik undemocratic Asiatic Horde was complete... or so we thought.\n\nAfter more than a decade of German rule, the east was not subjugated - conquered yes, but not subjugated. Millions of Russians were displaced, many Germans were re-settled to the east and a formal government was set up in Moscow, but the democratic values of the VVest were not brought to the east. Our failures in the West Russian War and many military victories of the Judeo-Bolsheviks only further cemented the idea that millions of dead Germans and Russians, billions of wasted Euros and re-building projects were all for nothing.\n\nAll this has lead to stagnation in Moskowien. Now, Germania no longer cares for democratization or human rights, only for the raw materials and millions of slaves we can provide. This has, of course, lead to ever obvious of underdevelopment of Moskowien and increase in partisan activity."
+ MOS_border_name:0 "The Porous Border"
+ MOS_border_name_desc:0 "Given Moskowien's rather precarious geographic location, we have unfortunately found ourselves to be in a near constant state of warfare as countless warlords and bandits regularly cross into our territory to raid, pillage and plunder. Regrettably we are unable to halt these raiders entry, as our vast border is incredibly difficult to maintain which has left large swathes of our frontiers completely unguarded from attack."
 
 "§R§!"

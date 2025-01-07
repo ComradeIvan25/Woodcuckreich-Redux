@@ -8,7 +8,7 @@ set_convoys = 5
 	add_command_power = 100
 
 recruit_character = ISR_jew
-
+add_ideas = ISR_baltic
 set_politics = {
 	ruling_party = essoteric_liberalism
 	last_election = "1936.1.1"

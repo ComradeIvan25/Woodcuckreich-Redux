@@ -1,0 +1,61 @@
+ideas = {
+
+	country = {
+	
+		 MOS_ost = {
+			name = MOS_ost_name
+
+			removal_cost = -1
+
+			picture = MOS_generalplan_ost_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				manpower_factor = -0.05
+				army_defense_factor = -0.2
+				consumer_goods_factor = -0.15
+				production_speed_industrial_complex_factor = -0.1
+			}
+		}
+
+		 MOS_border = {
+			name = MOS_border_name
+
+			removal_cost = -1
+
+			picture = MOS_porus_border_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.25
+				army_defense_factor = -0.2
+			}
+		}
+
+		 MOS_autonomy = {
+			name = MOS_autonomy_name
+
+			removal_cost = -1
+
+			picture = MOS_autonomy_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.1
+				war_support_factor = -0.25
+				political_advisor_cost_factor = 0.15
+			}
+		}
+				
+	}
+
+}

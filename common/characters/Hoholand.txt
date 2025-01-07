@@ -1,0 +1,78 @@
+characters = {
+
+	UKR_zelenskler = {
+		name = "Volodymyr Zelensky"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/zelenskler.png"
+			}
+		}
+		country_leader = {
+			ideology = hoholism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	KAU_olaf_scholz = {
+		name = "Olaf Scholz"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/olaf_scholz.png"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	BLR_baerbock = {
+		name = "Annalena Baerbock"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/Baerbock.png"
+			}
+		}
+		country_leader = {
+			ideology = we_love_black_people
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	MOS_navalny = {
+		name = "Alexei Navalny"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/navalny.png"
+			}
+		}
+		country_leader = {
+			ideology = we_love_black_people
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	BLR_batka = {
+		name = "Alexander 'Batka' Lukashenko"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/lukashenko.png"
+			}
+		}
+		country_leader = {
+			ideology = war_communism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

@@ -13,25 +13,25 @@ on_actions = {
 
 		effect = {
 			IRQ = {	
-				country_event = {id = irq.1 days = 170}	
+				country_event = {id = irq.1 days = 450}	
 			}
 		}
 
 		effect = {
 			TEX = {	
-				country_event = {id = america.1 days = 550}	
+				country_event = {id = america.1 days = 700}	
 			}
 		}
 
 		effect = {
 			PRC = {	
-				country_event = {id = prc.5 days = 400}	
+				country_event = {id = prc.5 days = 500}	
 			}
 		}
 
 		effect = {
 			MOR = {	
-				country_event = {id = mor.1 days = 230}	
+				country_event = {id = mor.1 days = 850}	
 			}
 		}
 		

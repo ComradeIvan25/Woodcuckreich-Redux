@@ -135,6 +135,21 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.45
+	title = wnews.45.t
+	desc = wnews.45.d
+	picture = GFX_news_liberation_of_belarus
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.45.a
+	}
+}
+
+news_event = {
 	id = wnews.41
 	title = wnews.41.t
 	desc = wnews.41.d

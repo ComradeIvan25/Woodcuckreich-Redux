@@ -12,6 +12,7 @@ italy_powerstruggle_category = {
 	}
 	visible = {
 		original_tag = ITA
+		ITA = {has_country_flag = powerstruggle_begins}
 	}
 }
 

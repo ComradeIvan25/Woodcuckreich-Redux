@@ -3,6 +3,8 @@
 recruit_character = FLA_jose_anotnio
 
 add_ideas = FLA_spain
+add_ideas = FLA_weed
+add_ideas = FLA_fvlvngv_cvnny
 
 oob = "FLA_1936_cw"
 

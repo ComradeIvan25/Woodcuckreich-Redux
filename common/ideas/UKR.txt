@@ -1,0 +1,126 @@
+ideas = {
+	
+	country = {
+	
+		UKR_comedian = {
+			name = UKR_comedian_name
+
+			removal_cost = -1
+
+			picture = UKR_comedians_last_laugh_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = 0.15
+			        production_speed_industrial_complex_factor = 0.1
+			}
+		}
+
+		UKR_tragedy_comedy = {
+			name = UKR_tragedy_comedy_name
+
+			removal_cost = -1
+
+			picture = UKR_tragedy_and_comedy_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.03
+				war_support_factor = -0.1
+			}
+		}
+
+		UKR_donetsk = {
+			name = UKR_donetsk_name
+
+			removal_cost = -1
+
+			picture = UKR_donetsk_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.2
+				war_support_factor = -0.1
+			}
+		}
+
+		ISR_baltic = {
+			name = ISR_baltic_name
+
+			removal_cost = -1
+
+			picture = ISR_baltic_delenda_est_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.2
+			}
+		}
+
+		BLR_batka = {
+			name = BLR_batka_name
+
+			removal_cost = -1
+
+			picture = BLR_batka_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.1
+			        war_support_factor = -0.15
+				communism_drift = 0.01
+			}
+		}
+
+		KAU_coal = {
+			name = KAU_coal_name
+
+			removal_cost = -1
+
+			picture = KAU_germanias_coalmine_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+			        consumer_goods_factor = -0.15
+			        production_speed_industrial_complex_factor = 0.1
+			}
+		}
+
+		KAU_stratified = {
+			name = KAU_stratified_name
+
+			removal_cost = -1
+
+			picture = KAU_stratified_society_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.15
+				drift_defence_factor = 0.3
+			}
+		}
+	}
+}
