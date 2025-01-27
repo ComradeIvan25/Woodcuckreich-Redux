@@ -239,6 +239,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			ITA = {
+				country_event = { id = ita.35 }
+			}
 		}
 	}
 

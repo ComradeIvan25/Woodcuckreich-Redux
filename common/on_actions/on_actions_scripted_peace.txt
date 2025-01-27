@@ -61,6 +61,179 @@ on_actions = {
 						
 					}
 
+
+					### ITA VS TUR ###
+					### ITA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ITA
+							}
+							ROOT = {
+								original_tag = TUR
+							}
+						}
+
+						ITA = {
+							white_peace = TUR
+						}
+						
+						ITA = {
+							puppet = TUR
+							puppet = GRE
+						}
+						
+					}
+
+					### ITA VS TUR ###
+					### TUR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TUR
+							}
+							ROOT = {
+								original_tag = ITA
+							}
+						}
+
+						TUR = {
+							white_peace = ITA
+							white_peace = PAL
+						}
+						
+						TUR = {
+							554 = { set_demilitarized_zone = yes }
+							553 = { set_demilitarized_zone = yes }
+						}
+						
+					}
+
+					### UKR VS DON ###
+					### UKR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = UKR
+							}
+							ROOT = {
+								original_tag = DNR
+							}
+						}
+
+						UKR = {
+							white_peace = DNR
+						}
+						
+						UKR = {
+							annex_country = {
+							target = DNR
+							transfer_troops = no
+							}
+
+						}
+						DNR = {
+							every_core_state = {
+								add_core_of = UKR
+							}
+						}
+						
+					}
+
+					### UKR VS DON ###
+					### DON WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = DNR
+							}
+							ROOT = {
+								original_tag = UKR
+							}
+						}
+
+						DNR = {
+							white_peace = UKR
+						}
+						
+						DNR = {
+							annex_country = {
+							target = UKR
+							transfer_troops = no
+							}
+						}
+						UKR = {
+							every_core_state = {
+								add_core_of = DNR
+							}
+						}
+						
+					}
+
+					### MOS VS RON ###
+					### MOS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = MOS
+							}
+							ROOT = {
+								original_tag = RON
+							}
+						}
+
+						MOS = {
+							white_peace = RON
+						}
+						
+						MOS = {
+							remove_ideas = MOS_war
+							annex_country = {
+							target = RON
+							transfer_troops = no
+							}
+
+						}
+						RON = {
+							every_core_state = {
+								add_core_of = MOS
+							}
+						}
+						
+					}
+
+					### MOS VS RON ###
+					### RON WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = RON
+							}
+							ROOT = {
+								original_tag = MOS
+							}
+						}
+
+						RON = {
+							white_peace = MOS
+							news_event = { id = wnews.50 days = 1 }
+						}
+						
+						RON = {
+							remove_ideas = MOS_war
+							annex_country = {
+							target = MOS
+							transfer_troops = no
+							}
+						}
+						MOS = {
+							every_core_state = {
+								add_core_of = RON
+							}
+						}
+						
+					}
+
 					### SPR VS FLA ###
 					### SPR WIN ###
 					if = {   
@@ -821,6 +994,161 @@ on_actions = {
 						POR = {
 							annex_country = {
 							target = CAT
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+
+					### FZA VS GLC ###
+					### FZA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FZA
+							}
+							ROOT = {
+								original_tag = GLC
+							}
+						}
+
+						FZA = {
+							white_peace = GLC
+						}
+						
+						FZA = {
+							annex_country = {
+							target = GLC
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### FZA VS GLC ###
+					### GLC WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLC
+							}
+							ROOT = {
+								original_tag = FZA
+							}
+						}
+
+						GLC = {
+							white_peace = FZA
+						}
+						
+						GLC = {
+							annex_country = {
+							target = FZA
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+
+					### FZA VS PSB ###
+					### FZA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FZA
+							}
+							ROOT = {
+								original_tag = PSB
+							}
+						}
+
+						FZA = {
+							white_peace = PSB
+						}
+						
+						FZA = {
+							annex_country = {
+							target = PSB
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### FZA VS PSB ###
+					### PSB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSB
+							}
+							ROOT = {
+								original_tag = FZA
+							}
+						}
+
+						PSB = {
+							white_peace = FZA
+						}
+						
+						PSB = {
+							annex_country = {
+							target = FZA
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### FZA VS POR ###
+					### FZA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FZA
+							}
+							ROOT = {
+								original_tag = POR
+							}
+						}
+
+						FZA = {
+							white_peace = POR
+						}
+						
+						FZA = {
+							annex_country = {
+							target = POR
+							transfer_troops = no
+							}
+
+						}
+						
+					}
+
+					### FZA VS POR ###
+					### POR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = POR
+							}
+							ROOT = {
+								original_tag = FZA
+							}
+						}
+
+						POR = {
+							white_peace = FZA
+						}
+						
+						POR = {
+							annex_country = {
+							target = FZA
 							transfer_troops = no
 							}
 						}
@@ -848,10 +1176,11 @@ on_actions = {
 							transfer_state = 118
 							transfer_state = 173
 							transfer_state = 697
+							transfer_state = 783
 						}
 
 						SPR = {
-							country_event = { id = spr.2 days 15 }
+							country_event = { id = spr.2 days 30 }
 						}
 						
 					}

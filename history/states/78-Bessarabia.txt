@@ -7,8 +7,8 @@ state=
 	state_category = town
 	
 	history= {
-		add_core_of = SLO
-		owner = SLO
+		add_core_of = MLV
+		owner = MLV
 		victory_points = {
 			3707 1
 		}

@@ -1,0 +1,63 @@
+characters = {
+
+	RHR_alpha = {
+		name = "Alpha"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/RHR/alpha1918.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	CHU_yeltsin = {
+		name = "Boris Yeltsin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/boris_yeltsin.png"
+			}
+		}
+		country_leader = {
+			ideology = we_love_black_people
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	MEL_pvtin = {
+		name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/MEL/pvtin.png"
+			}
+		}
+		country_leader = {
+			ideology = centrism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	WRS_voroshilov = {
+		name = "Kliment Voroshilov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/vor2.png"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+}

@@ -75,6 +75,10 @@ music = {
 	file = "super_fehlinger_doctrine.ogg"
 }
 music = {
+	name = "super_confederates"
+	file = "confederates.ogg"
+}
+music = {
 	name = "super_espana"
 	file = "super_espana.ogg"
 }

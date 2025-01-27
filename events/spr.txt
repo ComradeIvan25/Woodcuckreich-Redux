@@ -15,6 +15,10 @@ country_event = {
 		news_event = { id = wnews.43 days = 1 }
 		SPR = {
 			add_ideas = SPR_juche
+			set_autonomy = {
+				target = NAV
+				autonomous_state = autonomy_puppet
+			}
 		}
 		FLA = {
 				transfer_state = 790
@@ -202,6 +206,24 @@ country_event = {
 		    declare_war_on = {
 		    type = annex_everything
 		    target = SPR
+		    }	
+            }
+            FZA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = POR
+		    }	
+            }
+            FZA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PSB
+		    }	
+            }
+            FZA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = NAV
 		    }	
             }
 

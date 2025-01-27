@@ -107,6 +107,14 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_investigation.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_conference"
+		texturefile = "gfx/event_pictures/report_event_conference.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_bordiga"
+		texturefile = "gfx/event_pictures/report_event_bordiga.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_bordiga_2"
 		texturefile = "gfx/event_pictures/report_event_bordiga_2.dds"
 	}
@@ -354,5 +362,21 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_liberation_of_belarus"
 		texturefile = "gfx/event_pictures/news_liberation_of_belarus.dds"
+	}
+	spriteType = {
+		name = "GFX_news_ucw"
+		texturefile = "gfx/event_pictures/news_ucw.dds"
+	}
+	spriteType = {
+		name = "GFX_news_roa"
+		texturefile = "gfx/event_pictures/news_roa.dds"
+	}
+	spriteType = {
+		name = "GFX_news_italy_escalate"
+		texturefile = "gfx/event_pictures/news_italy_escalate.dds"
+	}
+	spriteType = {
+		name = "GFX_news_ostwall"
+		texturefile = "gfx/event_pictures/news_ostwall.dds"
 	}
 }

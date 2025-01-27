@@ -75,4 +75,34 @@ characters = {
 		}
 	}
 
+	DON_children = {
+		name = "Donetsk Children"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/Donetsk_Children.png"
+			}
+		}
+		country_leader = {
+			ideology = ultras
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	RON_san4ezzio = {
+		name = "San4ezzio"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/Sanchezzio.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 }

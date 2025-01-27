@@ -92,7 +92,10 @@ country_event = {
 				country_event = { id = aus.1 days = 230 }
 			}
 			BLR = {
-				country_event = { id = rk.1 days = 15 }
+				country_event = { id = rk.1 days = 20 }
+			}
+			UKR = {
+				country_event = { id = rk.2 days = 15 }
 			}
 		GER = {country_lock_all_division_template = no}
 		PSY = {country_lock_all_division_template = no}
@@ -167,7 +170,15 @@ country_event = {
            	end_puppet = UKR
            	end_puppet = KAU
 		dismantle_faction = yes
-
+		217 = {set_demilitarized_zone = yes }
+		829 = {set_demilitarized_zone = yes }
+		265 = {set_demilitarized_zone = yes }
+		245 = {set_demilitarized_zone = yes }
+		238 = {set_demilitarized_zone = yes }
+		237 = {set_demilitarized_zone = yes }
+		236 = {set_demilitarized_zone = yes }
+		239 = {set_demilitarized_zone = yes }
+		260 = {set_demilitarized_zone = yes }
 		UKR = {
 				transfer_state = 196
 				transfer_state = 137

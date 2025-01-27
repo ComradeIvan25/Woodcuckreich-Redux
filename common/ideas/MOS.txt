@@ -38,6 +38,24 @@ ideas = {
 			}
 		}
 
+		 MOS_war = {
+			name = MOS_war_name
+
+			removal_cost = -1
+
+			picture = MOS_war_of_bastards_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = -0.2
+				army_attack_factor = -0.15
+				army_defense_factor = -0.15
+			}
+		}
+
 		 MOS_autonomy = {
 			name = MOS_autonomy_name
 

@@ -15,4 +15,19 @@ characters = {
 		}
 	}
 
+	CRO_croatian = {
+		name = "African American(From Maryland)"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALB/babo.png"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 }

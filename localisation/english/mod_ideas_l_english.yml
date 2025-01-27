@@ -32,6 +32,8 @@
  TUR_bombing_name_desc:0 "Our planes are guided by the hand of Allah and will bomb every refugee convoy they want!"
  TUR_blockade_name:0 "Italian Naval Interference"
  TUR_blockade_name_desc:0 ""
+ TUR_die_name:0 "Death Before Dishonor"
+ TUR_die_name_desc:0 ""
  PAL_war_name:0 "For Every Inch"
  PAL_war_name_desc:0 ""
  ITA_propaganda_name:0 "Propaganda War"
@@ -272,20 +274,20 @@
  SPR_fall_of_cavdilo_name_desc:0 "Paco lies dead, and with him so does the future of Spain..."
 
  SPR_juche_name:0 "Juche Spain"
- SPR_juche_name_desc:0 ""
+ SPR_juche_name_desc:0 "Spain has lost its soul, its strenght and its brain. As the situation seems bleak, it is time that the true sons of Iberia take over and unite it under the symbol of Juche!"
 
  FLA_spain_name:0 "Spain, Reborn"
- FLA_spain_name_desc:0 ""
+ FLA_spain_name_desc:0 "Spain has lost its soul, its strenght and its brain. As the situation seems bleak, it is time that the true sons of Iberia take over and unite it under the weed flag!"
  FLA_fvlvngv_cvnny_name:0 "Fvlvngv Cvnny"
  FLA_fvlvngv_cvnny_name_desc:0 ". . ."
  FLA_weed_name:0 "Syndicalised Weed Joints"
  FLA_weed_name_desc:0 ""
 
  CAT_spain_name:0 "Spain, Free"
- CAT_spain_name_desc:0 ""
+ CAT_spain_name_desc:0 "Spain has lost its soul, its strenght and its brain. As the situation seems bleak, it is time that the true anarkkkists of Iberia free and unite it once again!"
 
  PSB_spain_name:0 "Spain, Sokkkdem"
- PSB_spain_name_desc:0 ""
+ PSB_spain_name_desc:0 "Spain has lost its soul, its strenght and its brain. As the situation seems bleak, it is time that the true social-demokkkrats of Iberia take over and unite it once again!"
 
  GLC_spain_name:0 "Spain, Strong"
  GLC_spain_name_desc:0 ""
@@ -293,7 +295,7 @@
  GLC_drugs_name:0 "Drug Deals"
 
  PSB_spain_name:0 "Spain, Sokkkdem"
- PSB_spain_name_desc:0 ""
+ PSB_spain_name_desc:0 "Spain has lost its soul, its strenght and its brain. As the situation seems bleak, it is time that the true social-demokkkrats of Iberia take over and unite it once again!"
  FZA_spain_name:0 "Spain, Undead"
  FZA_spain_name_desc:0 "Spain has lost its soul, its strenght and its brain. As the situation seems bleak, it is time that the true sons of Iberia rise from their graves and unite it once again!"
 
@@ -315,11 +317,22 @@
  ISR_baltic_name:0 "Baltoid Delenda Est"
  ISR_baltic_name_desc:0 "The Republic of Indonesia is made up of 10s of thousands of islands hundreds of cultures and languages. Baltics is made up of beef and onion slop eating Hungarians who polished the cocks of German horses for 1000 years before being elevated to sapience by the USSR."
 
+ DON_z_name:0 "Zigga Spirit"
+ DON_z_name_desc:0 "Kill Hohols for Pvtler. Slava Z."
+ DON_zigga_infighting_name:0 "Inner Rivalry"
+ DON_zigga_infighting_name_desc:0 "Despite forming a united front against Kiev regime, the rivalry between the two main Russian speaking regions of Ukraine, Donetsk and Lugansk remains an everpresent problem. This being the aftermath of several years of uncordinated resistance actions which lead to both regions forming seperate units, chains of command and leadership which both claim to be the only true Rvzzian qatriots."
+
  MOS_autonomy_name:0 "Colony in All but Name"
  MOS_autonomy_name_desc:0 "While we might say that we are a free and independent liberal country, reality proves this to be nothing more than a libtard fantasy. Our government, institutions, military and much more is under total control of Germania. Our officials are subordinate to the Germans, our soldiers under command of German officers and our leader on a German paycheck.\n\nOne might say that all this foreign control is justified as a mere guidance from Germany aimed at democratization of Russian society after decades of Soviet totalitarianism, but millions of Russians now serving as slaves to Germany will disagree."
  MOS_ost_name:0 "Generalplan Ost and Its Failures"
  MOS_ost_name_desc:0 "The fall of Moscow marked the death of the Soviet Union and final triumph of Germany in the Great Woodcuckkrieg. Triumph over totalitarian Judeo-Bolshevik undemocratic Asiatic Horde was complete... or so we thought.\n\nAfter more than a decade of German rule, the east was not subjugated - conquered yes, but not subjugated. Millions of Russians were displaced, many Germans were re-settled to the east and a formal government was set up in Moscow, but the democratic values of the VVest were not brought to the east. Our failures in the West Russian War and many military victories of the Judeo-Bolsheviks only further cemented the idea that millions of dead Germans and Russians, billions of wasted Euros and re-building projects were all for nothing.\n\nAll this has lead to stagnation in Moskowien. Now, Germania no longer cares for democratization or human rights, only for the raw materials and millions of slaves we can provide. This has, of course, lead to ever obvious of underdevelopment of Moskowien and increase in partisan activity."
  MOS_border_name:0 "The Porous Border"
  MOS_border_name_desc:0 "Given Moskowien's rather precarious geographic location, we have unfortunately found ourselves to be in a near constant state of warfare as countless warlords and bandits regularly cross into our territory to raid, pillage and plunder. Regrettably we are unable to halt these raiders entry, as our vast border is incredibly difficult to maintain which has left large swathes of our frontiers completely unguarded from attack."
+
+ MOS_war_name:0 "War of the Bastards"
+ MOS_war_name_desc:0 "The biggest irony of Moskowien is that, being Germania's most eastern outpost, it had to be cleaned of any possible resistance. The failure of the Russians in the West Russian War ended any and all hopes for organized anti-German resistance cells in the east and thus the people of Moskowien were left with only one organization to rally around - Committee for Liberation of Russia.\n\nBeing a collaborator organization, formed from former Red Army soldiers and willing Russian collaborators, it acted as an "informal" military force of the Reichskommissariat. Now that the link between Germania and Moscow has been cut, they have unsurprisingly turned their backs to their former commanders and have started fighting for the throne of the ruin that is Moskowien."
+
+ WRS_invincible_name:0 "Invincible and Legendary"
+ WRS_invincible_name_desc:0 ""
 
 "§R§!"

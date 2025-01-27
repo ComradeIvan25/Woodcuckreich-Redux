@@ -160,7 +160,7 @@
 		icon = GFX_focus_ITA_failure_in_levant
 		x = 11
 		y = 3
-
+		availible = {has_country_flag = woodcuckian_l}
 		prerequisite = {focus = ITA_propaganda}
 		prerequisite = {focus = ITA_navy}
 		prerequisite = {focus = ITA_air}
@@ -188,7 +188,7 @@
 		icon = GFX_focus_ITA_victory_in_levant
 		x = 7
 		y = 3
-
+		availible = {has_country_flag = woodcuckian_w}
 		prerequisite = {focus = ITA_propaganda}
 		prerequisite = {focus = ITA_navy}
 		prerequisite = {focus = ITA_air}

@@ -4,6 +4,18 @@ GER = {
 	color = rgb { 60 60 60 }
 	color_ui = rgb { 60 60 60 }
 }
+WRS = {
+	color = rgb { 163 66 76 }
+	color_ui = rgb { 163 66 76 }
+}
+RON = {
+	color = rgb { 121 141 155 }
+	color_ui = rgb { 121 141 155 }
+}
+RHR = {
+	color = rgb { 79 104 69 }
+	color_ui = rgb { 79 104 69 }
+}
 FLA = {
 	color = rgb { 112 61 50 }
 	color_ui = rgb { 112 61 50 }
@@ -310,9 +322,9 @@ OMA = {
 	color = rgb { 118 136 133 }
 	color_ui = rgb { 118 136 133 }
 }
-SLO = {
-	color = rgb { 214 208 196 }
-	color_ui = rgb { 214 208 196 }
+MLV = {
+	color = rgb { 114 91 124 }
+	color_ui = rgb { 114 91 124 }
 }
 RAJ = {
 	color = rgb { 226  135  40 }
@@ -442,6 +454,11 @@ MNT = {
 BLR = {
 	color = rgb { 46 41 61 }
 	color_ui = rgb { 46 41 61 }
+}
+
+DNR = {
+	color = rgb { 179 66 96 }
+	color_ui = rgb { 179 66 96 }
 }
 MAN = {
 	color = rgb { 179 66 96 }
@@ -813,8 +830,8 @@ VGE = {
 	color_ui = rgb { 89 89 89 }
 }
 BSK = {
-	color = rgb { 146 186 139 }
-	color_ui = rgb { 146 186 139 }
+	color = rgb { 88 124 108 }
+	color_ui = rgb { 88 124 108 }
 }
 BUK = {
 	color = rgb { 204 153 102 }
@@ -829,20 +846,21 @@ UDM = {
 	color_ui = rgb { 13 13 13 }
 }
 MEL = {
-	color = rgb { 255 230 230 }
-	color_ui = rgb { 255 153 153 }
+	color = rgb { 63 57 81 }
+	color_ui = rgb { 63 57 81 }
 }
 CHU = {
-	color = rgb { 191 128 64 }
-	color_ui = rgb { 134 89 45 }
+	color = rgb { 62 120 160 }
+	color_ui = rgb { 62 120 160 }
 }
 AFA = {
 	color = rgb { 153 0 51 }
 	color_ui = rgb { 77 0 25 }
 }
 BEG = {
-	color = rgb { 255 212 128 }
-	color_ui = rgb { 255 212 128 }
+	#color = HSV { 0.1 0.15 0.4 }
+	color = rgb { 62 120 160 }
+	color_ui = rgb { 62 120 160 }
 }
 GBA = {
 	color = rgb { 0 153 51 }

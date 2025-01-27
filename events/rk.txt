@@ -31,65 +31,95 @@ country_event = {
 	}
 }
 
-#war#
+#ookraina#
 country_event = {
-	id = prc.2
-	title = prc.2.t
-	desc = prc.2.d
+	id = rk.2
+	title = rk.2.t
+	desc = rk.2.d
 	picture = GFX_report_event_speech
 	
 	is_triggered_only = yes
 	
 	
 	option = {
-		name = prc.2.a	
-		news_event = { id = wnews.16 days = 1 }
-            MAN = {
+		name = rk.2.a
+		news_event = { id = wnews.46 days = 1 }
+		UKR = { remove_ideas = UKR_donetsk }
+		218 = {set_demilitarized_zone = no }
+		227 = {set_demilitarized_zone = no }
+		228 = {set_demilitarized_zone = no }
+		DNR = {
+				transfer_state = 218
+				transfer_state = 227
+				transfer_state = 228
+				load_oob = "DON_1939"
 		    declare_war_on = {
 		    type = annex_everything
-		    target = CHI
-		    }
-	    }		
-            MAN = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = PRC
+		    target = UKR
 		    }	
-	    }
-            SHX = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = CHI
-		    }
-	    }	
-            SHX = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = PRC
-		    }
-	    }	
-            GXC = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = CHI
-		    }
-	    }	
-            GXC = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = SHX
-		    }
-	    }	
-            GXC = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = MAN
-		    }
-	    }	
+                }
 
 	}
 }
 
+
+#moskva#
+country_event = {
+	id = rk.3
+	title = rk.3.t
+	desc = rk.3.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = rk.3.a
+		news_event = { id = wnews.47 days = 1 }
+		MOS = { 
+			remove_ideas = MOS_ost 
+			remove_ideas = MOS_autonomy 
+			remove_ideas = MOS_border 
+			add_ideas = MOS_war 
+		}
+		217 = {set_demilitarized_zone = no }
+		829 = {set_demilitarized_zone = no }
+		265 = {set_demilitarized_zone = no }
+		245 = {set_demilitarized_zone = no }
+		238 = {set_demilitarized_zone = no }
+		237 = {set_demilitarized_zone = no }
+		236 = {set_demilitarized_zone = no }
+		239 = {set_demilitarized_zone = no }
+		260 = {set_demilitarized_zone = no }
+		RON = {
+				transfer_state = 217
+				transfer_state = 829
+				transfer_state = 265
+				transfer_state = 245
+				transfer_state = 238
+				transfer_state = 237
+				transfer_state = 236
+				transfer_state = 239
+				transfer_state = 260
+
+				add_state_core = 217
+				add_state_core = 829
+				add_state_core = 265
+				add_state_core = 245
+				add_state_core = 238
+				add_state_core = 237
+				add_state_core = 236
+				add_state_core = 239
+				add_state_core = 260
+				load_oob = "RON_1939"
+		    declare_war_on = {
+		    type = annex_everything
+		    target = MOS
+		    }	
+                }
+
+	}
+}
 
 
 

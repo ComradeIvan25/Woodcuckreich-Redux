@@ -5,7 +5,7 @@ country_event = {
 	id = ita.2
 	title = ita.2.t
 	desc = ita.2.d
-	picture = GFX_report_event_001
+	picture = GFX_report_event_bordiga
 	
 	is_triggered_only = yes
 	
@@ -22,13 +22,90 @@ country_event = {
 	id = ita.7
 	title = ita.7.t
 	desc = ita.7.d
-	picture = GFX_report_event_bordiga
+	picture = GFX_report_event_bordiga_2
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = ita.7.a	
+	}
+}
+
+#w#
+country_event = {
+	id = ita.37
+	title = 37
+	desc = ita.37.d
+	picture = GFX_report_event_roma
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.37.a	
+		custom_effect_tooltip = ITA_c
+		ITA = {set_country_flag = woodcuckian_w}
+	}
+}
+
+#l#
+country_event = {
+	id = ita.38
+	title = 38
+	desc = ita.37.d
+	picture = GFX_report_event_turks_invde
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.38.a	
+		custom_effect_tooltip = ITA_c
+		ITA = {set_country_flag = woodcuckian_l}
+	}
+}
+
+#conference#
+country_event = {
+	id = ita.35
+	title = ita.35.t
+	desc = ita.35.d
+	picture = GFX_report_event_conference
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.35.a	
+	}
+}
+
+#escalation#
+country_event = {
+	id = ita.36
+	title = ita.36.t
+	desc = ita.36.d
+	picture = GFX_report_event_ita_troops
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.36.a	
+            ITA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = TUR
+		    }	
+            }
+		news_event = { id = wnews.49 days = 1 }
+	}
+	option = {
+		name = ita.36.b	
+		PAL = {
+		country_event = { id = pal.4 days = 20 }
+		}
 	}
 }
 

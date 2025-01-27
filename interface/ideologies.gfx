@@ -115,3 +115,7 @@ spriteTypes = {
 		name = "GFX_ideology_war_communism"
 		texturefile = "gfx/interface/ideologies/war_communism.dds"	
 }
+	SpriteType = {
+		name = "GFX_ideology_centrism"
+		texturefile = "gfx/interface/ideologies/centrism.dds"	
+}

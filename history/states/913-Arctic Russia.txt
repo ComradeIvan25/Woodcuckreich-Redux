@@ -1,0 +1,22 @@
+state={
+	id=913
+	name="STATE_913"
+	resources={
+		oil=6.000
+	}
+	history={
+		owner = YAM
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = YAM
+
+	}
+	provinces={
+		198 6040 9205 10723 11047 11119 11182 
+	}
+	manpower=55484
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

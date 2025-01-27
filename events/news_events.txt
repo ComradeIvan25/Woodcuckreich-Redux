@@ -87,7 +87,7 @@ news_event = {
 		hidden_effect = {
         	set_global_flag = Super_Event_Visible
         	set_global_flag = florida
-		play_song = "super_american_war"
+		play_song = "super_confederates"
 		}
 	}
 
@@ -135,6 +135,36 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.50
+	title = wnews.50.t
+	desc = wnews.50.d
+	picture = GFX_news_ostwall
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.50.a
+	}
+}
+
+news_event = {
+	id = wnews.49
+	title = wnews.49.t
+	desc = wnews.49.d
+	picture = GFX_news_italy_escalate
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.49.a
+	}
+}
+
+news_event = {
 	id = wnews.45
 	title = wnews.45.t
 	desc = wnews.45.d
@@ -146,6 +176,21 @@ news_event = {
 
 	option ={
 		name = wnews.45.a
+	}
+}
+
+news_event = {
+	id = wnews.46
+	title = wnews.46.t
+	desc = wnews.46.d
+	picture = GFX_news_ucw
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.46.a
 	}
 }
 
@@ -350,6 +395,21 @@ news_event = {
 
 	option ={
 		name = wnews.18.a
+	}
+}
+
+news_event = {
+	id = wnews.47
+	title = wnews.47.t
+	desc = wnews.47.d
+	picture = GFX_news_roa
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.47.a
 	}
 }
 

@@ -7,6 +7,26 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/FAL_weed.png"
 	}
 	spriteType = {
+		name = "GFX_idea_WRS_invincible_icon"
+		texturefile = "gfx/interface/ideas/WRS_invincible.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MOS_war_of_bastards_icon"
+		texturefile = "gfx/interface/ideas/MOS_war_of_bastards.png"
+	}
+	spriteType = {
+		name = "GFX_idea_TUR_fight_and_die_for_mars_icon"
+		texturefile = "gfx/interface/ideas/TUR_fight_and_die_for_mars.png"
+	}
+	spriteType = {
+		name = "GFX_idea_DON_zigga_infighting_icon"
+		texturefile = "gfx/interface/ideas/DON_zigga_infighting.png"
+	}
+	spriteType = {
+		name = "GFX_idea_DON_zigga_spirit_icon"
+		texturefile = "gfx/interface/ideas/DON_zigga_spirit.png"
+	}
+	spriteType = {
 		name = "GFX_idea_MOS_porus_border_icon"
 		texturefile = "gfx/interface/ideas/MOS_porus_border.png"
 	}

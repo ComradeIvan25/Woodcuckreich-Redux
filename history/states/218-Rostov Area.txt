@@ -21,7 +21,7 @@ state={
 			}
 		}
 		set_demilitarized_zone = yes
-		add_core_of = UKR
+		add_core_of = DNR
 		1939.1.1 = {
 			buildings = {
 				arms_factory = 2
