@@ -26,6 +26,7 @@ recruit_character = JAP_starlight_Z
 create_faction = "Greater Asian Co-prosperity Sphere"
 add_to_faction = JAP
 add_to_faction = KOR
+add_to_faction = FER
 
 set_technology = {
 	infantry_weapons = 1

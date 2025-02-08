@@ -1,0 +1,36 @@
+add_namespace = russia
+
+#polska#
+country_event = {
+	id = russia.1
+	title = russia.1.t
+	desc = russia.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = russia.1.a
+	        BUK = {	
+            	        set_politics = {
+            	        ruling_party = communism
+            	        elections_allowed = no
+            	        last_election = "1936.12.17"
+            	        election_frequency = 48
+            	        long_name = BUK_communism_party_long
+            	        name = BUK_communism_party
+            	       }
+	        }
+	}
+	option = {
+		name = russia.2.a
+	}
+}
+
+
+
+
+
+
+

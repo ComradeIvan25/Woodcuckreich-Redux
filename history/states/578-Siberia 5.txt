@@ -10,6 +10,8 @@ state={
 		owner = TAY
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 2
 		}
 		add_core_of = TAY
 		victory_points = {

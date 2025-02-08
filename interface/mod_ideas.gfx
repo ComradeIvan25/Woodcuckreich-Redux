@@ -7,8 +7,36 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/FAL_weed.png"
 	}
 	spriteType = {
+		name = "GFX_idea_ALT_a_just_war_icon"
+		texturefile = "gfx/interface/ideas/ALT_a_just_war.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ALT_man_who_fooled_the_world_icon"
+		texturefile = "gfx/interface/ideas/ALT_man_who_fooled_the_world.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ALT_soldiers_of_fortune_icon"
+		texturefile = "gfx/interface/ideas/ALT_soldiers_of_fortune.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BUK_first_army_icon"
+		texturefile = "gfx/interface/ideas/BUK_first_army.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BUK_not_yet_lost_icon"
+		texturefile = "gfx/interface/ideas/BUK_not_yet_lost.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BUK_jaruzelski_icon"
+		texturefile = "gfx/interface/ideas/BUK_jaruzelski.png"
+	}
+	spriteType = {
 		name = "GFX_idea_WRS_invincible_icon"
 		texturefile = "gfx/interface/ideas/WRS_invincible.png"
+	}
+	spriteType = {
+		name = "GFX_idea_WRS_agriculture_icon"
+		texturefile = "gfx/interface/ideas/WRS_agriculture.png"
 	}
 	spriteType = {
 		name = "GFX_idea_MOS_war_of_bastards_icon"

@@ -742,8 +742,8 @@ SHL = {
 	color_ui = rgb { 51 51 255 }
 }
 ALT = {
-	color = rgb { 94 125 136 }
-	color_ui = rgb { 94 125 136 }
+	color = rgb { 64 64 64 }
+	color_ui = rgb { 13 13 13 }
 }
 KAL = {
 	color = rgb { 255 204 0 }
@@ -774,16 +774,16 @@ BYA = {
 	color_ui = rgb { 0 45 179 }
 }
 FER = {
-	color = rgb { 179 45 0 }
-	color_ui = rgb { 128 32 0 }
+	color = rgb { 145 43 64 }
+	color_ui = rgb { 163 17 31 }
 }
 CKK = {
 	color = rgb { 179 179 0 }
 	color_ui = rgb { 128 128 0 }
 }
 YAK = {
-	color = rgb { 79 99 101 }
-	color_ui = rgb { 79 99 101 }
+	color = rgb { 181 41 41 }
+	color_ui = rgb { 181 41 41 }
 }
 VLA = {
 	color = rgb { 255 204 0 }
@@ -802,8 +802,8 @@ TAY = {
 	color_ui = rgb { 140 166 175 }
 }
 OVO = {
-	color = rgb { 193 196 150 }
-	color_ui = rgb { 193 196 150 }
+	color = rgb { 109 124 111 }
+	color_ui = rgb { 109 124 111 }
 }
 NEN = {
 	color = rgb { 204 255 204 }
@@ -834,8 +834,8 @@ BSK = {
 	color_ui = rgb { 88 124 108 }
 }
 BUK = {
-	color = rgb { 204 153 102 }
-	color_ui = rgb { 172 115 57 }
+	color = rgb { 198 79 79 }
+	color_ui = rgb { 198 79 79 }
 }
 KHI = {
 	color = rgb { 51 204 255 }
@@ -915,8 +915,8 @@ TTS = {
 	color_ui = rgb { 179 179 0 }
 }
 KAZ = {
-	color = rgb { 216 188 123 }
-	color_ui = rgb { 216 188 123 }
+	color = rgb { 181 52 52 }
+	color_ui = rgb { 181 52 52 }
 }
 UZB = {
 	color = rgb { 155 43 64 }

@@ -30,4 +30,19 @@ characters = {
 		}
 	}
 
+	SWI_uncle_joe = {
+		name = "Uncle Joe"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MAD/uncle_joe.png"
+			}
+		}
+		country_leader = {
+			ideology = essoteric_democracy 
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 }

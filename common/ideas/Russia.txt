@@ -15,10 +15,135 @@ ideas = {
 			}
 
 			modifier = {
-				war_support_factor = 0.1
-				army_attack_factor = 0.25
-				army_defence_factor = 0.25
-				army_org_factor = 0.2
+				army_attack_factor = 0.1
+				experience_gain_army_unit_factor = 0.2
+				experience_loss_factor = -0.1
+				army_org_factor = 0.15
+				army_morale_factor = 0.1
+				experience_gain_army = 0.05
+			}
+		}
+
+		WRS_agriculture = {
+			name = WRS_agriculture_name
+
+			removal_cost = -1
+
+			picture = WRS_agriculture_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.3
+				stability_factor = -0.1
+			}
+		}
+
+		ALT_just = {
+			name = ALT_just_name
+
+			removal_cost = -1
+
+			picture = ALT_a_just_war_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = 0.05	  
+			}
+		}
+
+		ALT_fortune = {
+			name = ALT_fortune_name
+
+			removal_cost = -1
+
+			picture = ALT_soldiers_of_fortune_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = 0.1
+				experience_gain_army_unit_factor = 0.1
+				army_org_factor = 0.15
+				experience_gain_army = 0.05
+				manpower_factor = 0.075
+			}
+		}
+
+		ALT_prigo = {
+			name = ALT_prigo_name
+
+			removal_cost = -1
+
+			picture = ALT_man_who_fooled_the_world_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.1
+				war_support_factor = 0.3
+			}
+		}
+
+		BUK_lost = {
+			name = BUK_lost_name
+
+			removal_cost = -1
+
+			picture = BUK_not_yet_lost_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.25
+				manpower_factor = 0.075
+			}
+		}
+
+		BUK_first = {
+			name = BUK_first_name
+
+			removal_cost = -1
+
+			picture = BUK_first_army_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_defence_factor = 0.15
+				army_org_factor = 0.1
+				experience_gain_army_unit_factor = 0.2
+			}
+		}
+
+		BUK_gambit = {
+			name = BUK_gambit_name
+
+			removal_cost = -1
+
+			picture = BUK_jaruzelski_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = 0.1
 			}
 		}
 	}

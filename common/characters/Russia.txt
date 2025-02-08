@@ -1,7 +1,7 @@
 characters = {
 
 	RHR_alpha = {
-		name = "Alpha"
+		name = "Alpha1918"
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SOV/RHR/alpha1918.png"
@@ -12,6 +12,90 @@ characters = {
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
+		}
+	}
+
+	ALT_prigozhin = {
+		name = "Yevgeny Prigozhin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Wagner/prigozhin.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	TAY_zhirk = {
+		name = "Vladimir Zhirinovsky"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/TAY/zhirk.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	BUK_realpsycho = {
+		name = "RealyPsycho(jewish(aryan(indian)"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Polska/realpsycho.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	OVO_fvtvs = {
+		name = "Fvtvs"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/OVO/fvtvs.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	BUK_jaruzelski = {
+		name = "Wojciech Jaruzelski"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Polska/jaruzelski.png"
+			}
+		}
+		country_leader = {
+			ideology = war_communism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { media_personality organizer aggressive_assaulter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = 303
 		}
 	}
 
@@ -45,11 +129,71 @@ characters = {
 		}
 	}
 
+	YAK_xi = {
+		name = "Xi Jinping"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/YAK/xi.png"
+			}
+		}
+		country_leader = {
+			ideology = ultras
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	YAM_sablin = {
+		name = "Valery Sablin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/sablin.png"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	WRS_voroshilov = {
 		name = "Kliment Voroshilov"
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SOV/vor2.png"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	KAZ_brezhnev = {
+		name = "Leonid Brzehnev"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/brezhnev.png"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	FER_yezhov = {
+		name = "Nikolai Yezhov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/yezhov.png"
 			}
 		}
 		country_leader = {

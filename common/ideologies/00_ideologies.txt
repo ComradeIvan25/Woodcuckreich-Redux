@@ -95,6 +95,9 @@ ideologies = {
 
 			war_communism = {
 			}
+
+			jiang = {
+			}
 		}
 		
 		dynamic_faction_names = {

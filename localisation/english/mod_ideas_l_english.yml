@@ -333,6 +333,22 @@
  MOS_war_name_desc:0 "The biggest irony of Moskowien is that, being Germania's most eastern outpost, it had to be cleaned of any possible resistance. The failure of the Russians in the West Russian War ended any and all hopes for organized anti-German resistance cells in the east and thus the people of Moskowien were left with only one organization to rally around - Committee for Liberation of Russia.\n\nBeing a collaborator organization, formed from former Red Army soldiers and willing Russian collaborators, it acted as an "informal" military force of the Reichskommissariat. Now that the link between Germania and Moscow has been cut, they have unsurprisingly turned their backs to their former commanders and have started fighting for the throne of the ruin that is Moskowien."
 
  WRS_invincible_name:0 "Invincible and Legendary"
- WRS_invincible_name_desc:0 ""
+ WRS_invincible_name_desc:0 "For decades, the Front has fought for the Old Union; against the German and the Russian alike. Thirty years of constant warfare, attrition, and training have steeled the Front's soldiers, backing them by experience and grim determination.\n\nThey are the Soviet Union's finest soldiers, forged in the furnaces of war, of iron will and steely muscle. In their hands are placed the guns of the Motherland, and beside them rolls the best armor available. They can not, will not surrender, for there is always the Long War against the Sokkkdems to fight, and if victory cannot be achieved, what is left for Russia?"
+ WRS_agriculture_name:0 "Agricultural Insecurity"
+ WRS_agriculture_name_desc:0 "Regardless of legitimacy, military strength, or the quality of the Front's leadership, farming in the desolate wastes of the Arctic Circle is not a viable pursuit. Rationing is getting stricter and stricter as supplies begin to run dry, and the bombs of the Luftwaffe wreck a significant toll on attempts at trade.\n\nIn order to secure food for the Front, greater and greater sacrifices, alongside more connections with reliable warlords, must be made."
+
+ BUK_lost_name:0 "Not Yet Lost"
+ BUK_lost_name_desc:0 "Originally a mere nation-building project initiated by the Soviet Union to create a Polish autonomy within the Kazakh SSR, the territory of the Polish ASSR became the promised land for thousands of Poles who were deported by the Nazis from their true homeland and Soviet Polish citizens who found themselves unwelcome by post-Soviet warlords; with every single one of them facing incredible suffering and hardships on the journey away from home.\n\nThe sons and daughters of Nowa Polska will stop at nothing to protect their new homeland from any invader."
+ BUK_first_name:0 "The First Army"
+ BUK_first_name_desc:0 ""
+ BUK_gambit_name:0 "General's Gambit"
+ BUK_gambit_name_desc:0 "Despite unity around a common goal, a free Polish homeland, Nowa Polska is no stranger to political divide on how that homeland is to be built.\n\nOne important actor in the politics of the First Army is general Jaruzelski. A veteran of both the Great Patriotic War and the West Russian War, Jaruzelski is a committed communist and a respected officer which gives him advantage over the other communist leaders within Polish emigration.\n\nDespite communism not being all that popular among Poles, Jaruzelski's gambit of tying himself up with the last free Polish state (despite it being a not so socialist one) and its military has paid off with many of the common soldiers, peasants and workers joining the ranks of the Polish United Workers' Party."
+
+ ALT_prigo_name:0 "The Man Who Fooled the World"
+ ALT_prigo_name_desc:0 ""
+ ALT_fortune_name:0 "Soldiers of Fortune"
+ ALT_fortune_name_desc:0 ""
+ ALT_just_name:0 "A Just War"
+ ALT_just_name_desc:0 "For Prigozhin, war is a business, a way to earn wealth for his soldiers and himself... but there exists only one war which for him is just. This war isn't about earning money, fame or territories; this war is the war for the very soul of Russia and everything that it stands for.\n\nTo the west of Wagner controlled territories lies a nation of traitors who betrayed Russia in its hour of need. Former generals Shoigu and Gerasimov, who now serve the self-proclaimed tsar Putin, cowered in the face of German hordes. While men like Prigozhin held the frontline, Shoigu and Gerasimov failed to even provide ammunition to the troops, their corruption and personal safety taking priority.\n\nUntil this war is over, until traitors are defeated, Prigozhin will not rest. After that, it is business as usual."
 
 "§R§!"

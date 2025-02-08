@@ -400,5 +400,12 @@ defined_text = {
 		}
 		localization_key = war_communism
 	}
+
+	text = {
+		trigger = {
+			has_country_leader_ideology = jiang
+		}
+		localization_key = jiang
+	}
 	
 }
