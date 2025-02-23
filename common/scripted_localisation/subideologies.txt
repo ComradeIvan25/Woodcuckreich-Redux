@@ -326,6 +326,12 @@ defined_text = {
 		}
 		localization_key = falangism_real
 	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = baathism
+		}
+		localization_key = baathism
+	}
 	
 }
 defined_text = {

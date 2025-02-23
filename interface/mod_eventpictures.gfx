@@ -7,6 +7,14 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_urban_fight.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_istambul"
+		texturefile = "gfx/event_pictures/report_event_istambul.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_tank"
+		texturefile = "gfx/event_pictures/report_event_tank.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_roma"
 		texturefile = "gfx/event_pictures/report_event_roma.dds"
 	}
@@ -378,5 +386,17 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_ostwall"
 		texturefile = "gfx/event_pictures/news_ostwall.dds"
+	}
+	spriteType = {
+		name = "GFX_news_ucw_zelensky"
+		texturefile = "gfx/event_pictures/news_ucw_zelensky.dds"
+	}
+	spriteType = {
+		name = "GFX_news_ucw_my_ziggas"
+		texturefile = "gfx/event_pictures/news_ucw_my_ziggas.dds"
+	}
+	spriteType = {
+		name = "GFX_news_palestinian_maoists"
+		texturefile = "gfx/event_pictures/news_palestinian_maoists.dds"
 	}
 }

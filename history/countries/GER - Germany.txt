@@ -26,6 +26,7 @@ add_to_faction = UKR
 add_to_faction = KAU
 add_to_faction = BLR
 add_to_faction = MOS
+add_to_faction = ISR
 
 country_lock_all_division_template = yes
 

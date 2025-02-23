@@ -70,7 +70,7 @@
 		prerequisite = {focus = ITA_reality_check}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
@@ -93,7 +93,7 @@
 		prerequisite = {focus = ITA_rivals}
 		mutually_exclusive = { focus = ITA_retards }
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -151,7 +151,7 @@
 		prerequisite = {focus = ITA_rivals}
 		mutually_exclusive = { focus = ITA_iberia }
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -207,7 +207,7 @@
 		prerequisite = {focus = ITA_rivals}
 		mutually_exclusive = { }
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -217,6 +217,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			ITA = {
+				country_event = { id = ita.41 }
+			}
 		}
 	}
 
@@ -256,7 +259,7 @@
 		prerequisite = {focus = ITA_reality_check}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
@@ -278,7 +281,7 @@
 		prerequisite = {focus = ITA_imperium_cracks}
 		mutually_exclusive = {focus = ITA_levant}
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -326,7 +329,7 @@
 		prerequisite = {focus = ITA_imperium_cracks}
 		mutually_exclusive = {focus = ITA_pride}
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -463,9 +466,12 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+		custom_effect_tooltip = ITA_turks
+		hidden_effect = {
 			ITA = {
 				country_event = { id = ita.10 }
 			}
+		}
 
 		}
 	}

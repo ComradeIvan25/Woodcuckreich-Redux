@@ -1,0 +1,50 @@
+add_namespace = tur
+
+
+country_event = {
+	id = tur.1
+	title = tur.1.t
+	desc = tur.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = tur.1.a	
+			11747 = {
+				create_unit = {
+					division = "name = \"Piyade Tümeni\" division_template = \"Piyade Tümeni\" start_experience_factor = 0.40 start_equipment_factor = 1"
+					owner = TUR
+				}
+				create_unit = {
+					division = "name = \"Piyade Tümeni\" division_template = \"Piyade Tümeni\" start_experience_factor = 0.40 start_equipment_factor = 1"
+					owner = TUR
+				}
+				create_unit = {
+					division = "name = \"Piyade Tümeni\" division_template = \"Piyade Tümeni\" start_experience_factor = 0.40 start_equipment_factor = 1"
+					owner = TUR
+				}
+				create_unit = {
+					division = "name = \"Piyade Tümeni\" division_template = \"Piyade Tümeni\" start_experience_factor = 0.40 start_equipment_factor = 1"
+					owner = TUR
+				}
+				create_unit = {
+					division = "name = \"Piyade Tümeni\" division_template = \"Piyade Tümeni\" start_experience_factor = 0.40 start_equipment_factor = 1"
+					owner = TUR
+				}
+				create_unit = {
+					division = "name = \"Piyade Tümeni\" division_template = \"Piyade Tümeni\" start_experience_factor = 0.40 start_equipment_factor = 1"
+					owner = TUR
+				}
+				create_unit = {
+					division = "name = \"Piyade Tümeni\" division_template = \"Piyade Tümeni\" start_experience_factor = 0.40 start_equipment_factor = 1"
+					owner = TUR
+				}
+				create_unit = {
+					division = "name = \"Piyade Tümeni\" division_template = \"Piyade Tümeni\" start_experience_factor = 0.40 start_equipment_factor = 1"
+					owner = TUR
+				}
+	        }
+	}
+}

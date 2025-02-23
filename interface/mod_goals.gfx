@@ -7,6 +7,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_ITA_rome.png"
 	}
 	SpriteType = {
+		name = "GFX_focus_ITA_war_plan_mussolini"
+		texturefile = "gfx/interface/goals/focus_ITA_war_plan_mussolini.png"
+	}
+	SpriteType = {
 		name = "GFX_focus_ITA_future"
 		texturefile = "gfx/interface/goals/focus_ITA_future.png"
 	}

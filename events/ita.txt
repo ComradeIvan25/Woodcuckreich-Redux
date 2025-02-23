@@ -17,6 +17,36 @@ country_event = {
 	}
 }
 
+#war with turks#
+country_event = {
+	id = ita.40
+	title = ita.40.t
+	desc = ita.40.d
+	picture = GFX_report_event_istambul
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.40.a	
+	}
+}
+
+#turks#
+country_event = {
+	id = ita.41
+	title = ita.41.t
+	desc = ita.41.d
+	picture = GFX_report_event_tank
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.41.a	
+	}
+}
+
 #bordiga#
 country_event = {
 	id = ita.7
@@ -35,7 +65,7 @@ country_event = {
 #w#
 country_event = {
 	id = ita.37
-	title = 37
+	title = ita.37.t
 	desc = ita.37.d
 	picture = GFX_report_event_roma
 	
@@ -52,7 +82,7 @@ country_event = {
 #l#
 country_event = {
 	id = ita.38
-	title = 38
+	title = ita.38.t
 	desc = ita.37.d
 	picture = GFX_report_event_turks_invde
 	
@@ -93,12 +123,18 @@ country_event = {
 	
 	option = {
 		name = ita.36.a	
+		TUR = {
+		country_event = { id = tur.1 }
+		}
             ITA = {
+		    puppet = PAL
 		    declare_war_on = {
 		    type = annex_everything
 		    target = TUR
 		    }	
+		    complete_national_focus = ITA_war_plan_benito
             }
+
 		news_event = { id = wnews.49 days = 1 }
 	}
 	option = {
@@ -314,7 +350,7 @@ country_event = {
 	option = {
 		name = ita.10.a	
 		PAL = {
-		country_event = { id = pal.5 days = 1 }
+		country_event = { id = pal.5 days = 3 }
 		}
 	}
 }

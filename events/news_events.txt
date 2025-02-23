@@ -150,6 +150,36 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.51
+	title = wnews.51.t
+	desc = wnews.51.d
+	picture = GFX_news_ucw_zelensky
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.51.a
+	}
+}
+
+news_event = {
+	id = wnews.52
+	title = wnews.52.t
+	desc = wnews.52.d
+	picture = GFX_news_ucw_my_ziggas
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.52.a
+	}
+}
+
+news_event = {
 	id = wnews.49
 	title = wnews.49.t
 	desc = wnews.49.d
@@ -158,6 +188,14 @@ news_event = {
 	major = yes
 
 	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = italoturk
+		play_song = "super_italoturk"
+		}
+	}
 
 	option ={
 		name = wnews.49.a
@@ -425,6 +463,21 @@ news_event = {
 
 	option ={
 		name = wnews.19.a
+	}
+}
+
+news_event = {
+	id = wnews.53
+	title = wnews.53.t
+	desc = wnews.53.d
+	picture = GFX_news_palestinian_maoists
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.53.a
 	}
 }
 

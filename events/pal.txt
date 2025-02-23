@@ -25,7 +25,11 @@ country_event = {
 		}
 
 		PAL = {
-		country_event = { id = pal.7 days = 30 }
+		country_event = { id = pal.6 days = 20 }
+		}
+
+		ITA = {
+		country_event = { id = ita.12 hours = 6 }
 		}
 
 		PAL = {
@@ -35,32 +39,6 @@ country_event = {
 	}
 }
 
-#war2#
-country_event = {
-	id = pal.7
-	title = pal.7.t
-	desc = pal.7.d
-	picture = GFX_report_event_speech
-	
-	is_triggered_only = yes
-	
-	
-	option = {
-		name = pal.7.a	
-		news_event = { id = wnews.20 days = 1 }
-            TUR = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = PAL
-		    }	
-            }
-
-		PAL = {
-		country_event = { id = pal.6 days = 10 }
-		}
-
-	}
-}
 
 #jover#
 country_event = {
@@ -111,16 +89,16 @@ country_event = {
 		name = pal.2.a	
 		news_event = { id = wnews.19 days = 1 }
 		ISR = {
-           			 annex_country = {
-           			 target = PAL
-           			 transfer_troops = yes
-           			 }
+           		annex_country = {
+           		target = PAL
+           		transfer_troops = yes
+           	 }
 		}
 
 	}
 }
 
-#peace#
+#w peace#
 country_event = {
 	id = pal.3
 	title = pal.3.t
@@ -140,7 +118,7 @@ country_event = {
 		 white_peace = PAL
 		}
 		PAL = {
-		country_event = { id = pal.2 days = 20 }
+		country_event = { id = pal.2 days = 30 }
 		}
 		ITA = {
 		country_event = { id = ita.37 days = 1 }
@@ -151,7 +129,7 @@ country_event = {
 	}
 }
 
-#peace2#
+#l peace2#
 country_event = {
 	id = pal.4
 	title = pal.4.t
@@ -196,7 +174,7 @@ country_event = {
           PAL = {leave_faction = yes}
 
           PAL = {
-		country_event = { id = pal.2 days = 1 }
+		country_event = { id = pal.1 days = 1 }
 	  }
 
 	}

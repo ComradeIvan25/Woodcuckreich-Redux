@@ -126,6 +126,12 @@ country_event = {
             GLC = {
 		    declare_war_on = {
 		    type = annex_everything
+		    target = POR
+		    }	
+            }
+            GLC = {
+		    declare_war_on = {
+		    type = annex_everything
 		    target = CAT
 		    }	
             }
@@ -171,7 +177,13 @@ country_event = {
 		    target = FLA
 		    }	
             }
-            NAV = {
+            FLA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = POR
+		    }	
+            }
+            FLA = {
 		    declare_war_on = {
 		    type = annex_everything
 		    target = CAT
@@ -180,10 +192,27 @@ country_event = {
             NAV = {
 		    declare_war_on = {
 		    type = annex_everything
+		    target = CAT
+		    }	
+            }
+            CAT = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = POR
+		    }	
+            }
+            NAV = {
+		    declare_war_on = {
+		    type = annex_everything
 		    target = GLC
 		    }	
             }
-
+            NAV = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = POR
+		    }	
+            }
             FZA = {
 		    declare_war_on = {
 		    type = annex_everything

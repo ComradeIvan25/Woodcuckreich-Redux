@@ -35,6 +35,35 @@
 			}
 		}
 	}
+
+	focus = {
+		id = ITA_war_plan_benito
+		icon = GFX_focus_ITA_war_plan_mussolini
+		x = 9
+		y = 4
+		available = {has_country_flag = ITA_war_with_tukkks}
+		prerequisite = {focus = ITA_emergency}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		custom_effect_tooltip = ITA_i_love_war
+		   hidden_effect = {
+                         set_country_flag = ITA_war_with_turks
+			ITA = {
+				country_event = { id = ita.40 }
+			}
+		   }
+		}
+	}
 	
 	focus = {
 		id = ITA_reserves
@@ -45,7 +74,7 @@
 		prerequisite = {focus = ITA_emergency}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
@@ -74,12 +103,13 @@
 		prerequisite = {focus = ITA_emergency}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
 		
 		bypass = {
+		    has_country_flag = ITA_war_with_turks
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -105,12 +135,13 @@
 		prerequisite = {focus = ITA_emergency}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
 		
 		bypass = {
+		    has_country_flag = ITA_war_with_turks
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -134,7 +165,7 @@
 		prerequisite = {focus = ITA_emergency}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
@@ -160,7 +191,7 @@
 		icon = GFX_focus_ITA_failure_in_levant
 		x = 11
 		y = 3
-		availible = {has_country_flag = woodcuckian_l}
+		available = {has_country_flag = woodcuckian_l}
 		prerequisite = {focus = ITA_propaganda}
 		prerequisite = {focus = ITA_navy}
 		prerequisite = {focus = ITA_air}
@@ -180,6 +211,7 @@
 			add_political_power = -25
 			add_stability = -0.1
 			remove_ideas = ITA_war1
+		   ITA = {add_ideas = ITA_recovery}
 		}
 	}
 
@@ -188,7 +220,7 @@
 		icon = GFX_focus_ITA_victory_in_levant
 		x = 7
 		y = 3
-		availible = {has_country_flag = woodcuckian_w}
+		available = {has_country_flag = woodcuckian_w}
 		prerequisite = {focus = ITA_propaganda}
 		prerequisite = {focus = ITA_navy}
 		prerequisite = {focus = ITA_air}
@@ -208,6 +240,7 @@
 			add_political_power = 25
 			add_stability = 0.1
 			remove_ideas = ITA_war1
+		   ITA = {add_ideas = ITA_recovery}
 		}
 	}
 
@@ -236,7 +269,6 @@
 				remove_idea = ITA_rule
 				add_idea = ITA_rule2
 		   }
-		   ITA = {add_ideas = ITA_recovery}
 		}
 	}
 
@@ -340,7 +372,6 @@
 				remove_idea = ITA_rule
 				add_idea = ITA_rule1
 		   }
-		   ITA = {add_ideas = ITA_recovery}
 		}
 	}
 

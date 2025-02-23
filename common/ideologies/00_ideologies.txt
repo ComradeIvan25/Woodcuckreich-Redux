@@ -265,6 +265,9 @@ ideologies = {
 
 			falangism_real = {
 			}
+
+			baathism = {
+			}
 		}
 		
 		dynamic_faction_names = {

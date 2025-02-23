@@ -76,6 +76,7 @@ on_actions = {
 
 						ITA = {
 							white_peace = TUR
+							country_event = { id = ita.37 hours = 6 }
 						}
 						
 						ITA = {
@@ -106,6 +107,10 @@ on_actions = {
 							554 = { set_demilitarized_zone = yes }
 							553 = { set_demilitarized_zone = yes }
 						}
+
+						ITA = {
+							country_event = { id = ita.38 hours = 6 }
+						}
 						
 					}
 
@@ -123,6 +128,7 @@ on_actions = {
 
 						UKR = {
 							white_peace = DNR
+							news_event = { id = wnews.51 days = 1 }
 						}
 						
 						UKR = {
@@ -154,6 +160,7 @@ on_actions = {
 
 						DNR = {
 							white_peace = UKR
+							news_event = { id = wnews.52 days = 1 }
 						}
 						
 						DNR = {

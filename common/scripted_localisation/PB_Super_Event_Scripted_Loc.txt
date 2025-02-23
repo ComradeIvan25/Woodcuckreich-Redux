@@ -24,6 +24,13 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = italoturk
+        }
+        localization_key = "GFX_SPEVNT_ITALOTURK"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = Fehlinger
         }
         localization_key = "GFX_SPEVNT_Austrian_Invasion"
@@ -301,5 +308,12 @@ defined_text = {
             has_global_flag = Fehlinger
         }
         localization_key = "GFX_SPEVNT_Austrian_Invasion_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = italoturk
+        }
+        localization_key = "GFX_SPEVNT_ITALOTURK_TEXT"
     }
 }

@@ -85,7 +85,7 @@ ideas = {
 
 			modifier = {
 				navy_attack_factor = -0.05
-				consumer_goos_factor = 0.1
+				consumer_goods_factor = 0.2
 			}
 		}
 	}

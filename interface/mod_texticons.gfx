@@ -1,0 +1,124 @@
+spriteTypes = {
+	### idealogies ###
+	
+	spriteType = {
+		name = "GFX_img_bordigaism"
+		texturefile = "gfx/texticons/ideologies/bordigaism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_francoism"
+		texturefile = "gfx/texticons/ideologies/francoism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_jdpon"
+		texturefile = "gfx/texticons/ideologies/jdpon.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_kemalism"
+		texturefile = "gfx/texticons/ideologies/kemalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_leninism"
+		texturefile = "gfx/texticons/ideologies/leninism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_putinism"
+		texturefile = "gfx/texticons/ideologies/putinism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_war_communism"
+		texturefile = "gfx/texticons/ideologies/war_communism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_dengism"
+		texturefile = "gfx/texticons/ideologies/dengism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_maoism"
+		texturefile = "gfx/texticons/ideologies/maoism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_juche"
+		texturefile = "gfx/texticons/ideologies/juche.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_socialism"
+		texturefile = "gfx/texticons/ideologies/socialism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_bidenism"
+		texturefile = "gfx/texticons/ideologies/bidenism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_lib"
+		texturefile = "gfx/texticons/ideologies/lib.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_jiang"
+		texturefile = "gfx/texticons/ideologies/jiang.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_lysenko"
+		texturefile = "gfx/texticons/ideologies/lysenko.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_vucic"
+		texturefile = "gfx/texticons/ideologies/vučić.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_bunkerism"
+		texturefile = "gfx/texticons/ideologies/bunkerism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_chud"
+		texturefile = "gfx/texticons/ideologies/chud.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_anarchy"
+		texturefile = "gfx/texticons/ideologies/anarchy.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_coomerism"
+		texturefile = "gfx/texticons/ideologies/coomerism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_baathism"
+		texturefile = "gfx/texticons/ideologies/baathism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_maoist_nixonism"
+		texturefile = "gfx/texticons/ideologies/maoist_nixonism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_natoism"
+		texturefile = "gfx/texticons/ideologies/natoism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_seseljism"
+		texturefile = "gfx/texticons/ideologies/šešeljism.png"
+		legacy_lazy_load = no
+	}
+}

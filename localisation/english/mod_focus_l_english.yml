@@ -25,8 +25,8 @@
  ITA_euro_desc:0 "Euro, the symbol of the Teutonic economic hegemony shall not pass the Alps! Their dirty jewish tricks to keep entire Europe chained to them shall not pass in Italy. We must do everything in our might to keep our economy free from the shackles of Teutonic barbarism."
  ITA_kedi_empire:0 "The Kedi Empire"
  ITA_kedi_empire_desc:0 "Perhaps our biggest trading partner and also the biggest rival in the Mediterranean are the Turks. While we have kept somewhat positive relations with them, their recent actions of expansionism over Syria, Greece and Bulgaria have put them into a position that threatens us and our interests." 
- ITA_talks:0 "Begin the Talks Over Greek Islands"
- ITA_talks_desc:0 ""
+ ITA_talks:0 "Begin the Talks Over Levant"
+ ITA_talks_desc:0 "As our trade with the Turks flourished, our relations have been worsening over the years with the main point of conflict being the Levant. We have agreed to start with talks in hopes of finally settling this issue."
  ITA_bordiga:0 "A Meal With Amadeo"
  ITA_bordiga_desc:0 "Result: famine."
  ITA_cabinet:0 "Dvce's Disloyal Cabinet"
@@ -35,6 +35,9 @@
  ITA_jews_desc:0 "I am surrounded by useless, cowardly, unproductive idiots! It seems as if everyone in my own cabinet is against me, even people like Bordiga! This can only mean one thing - they have all become puppets of the Judeo-Bolshevik conspiracy!"
  ITA_dominos:0 "The Dominoes Fall..."
  ITA_dominos_desc:0 "Oh God, oh fvck!"
+
+ ITA_war_plan_benito:0 "War Plan Mussolini"
+ ITA_war_plan_benito_desc:0 "It is enough. We tried with diplomacy, it failed. We tried to not get directly involved, it failed. It is time that we finish this dispute with the Turks through war."
 
 
  ITA_emergency:0 "State of Emergency"

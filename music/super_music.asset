@@ -11,6 +11,10 @@ music = {
 	file = "bella_ciao.ogg"
 }
 music = {
+	name = "super_italoturk"
+	file = "super_italoturk.ogg"
+}
+music = {
 	name = "super_pssykkko"
 	file = "psycho_win.ogg"
 }
