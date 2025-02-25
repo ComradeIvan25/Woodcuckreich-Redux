@@ -17,6 +17,43 @@ country_event = {
 	}
 }
 
+#silvios help#
+country_event = {
+	id = ita.42
+	title = ita.42.t
+	desc = ita.42.d
+	picture = GFX_report_event_berlusconi
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.42.a	
+		add_political_power = 15
+		add_to_variable = { var = woodcuck_influence_var value = 10 }
+		custom_effect_tooltip = woodcuck_influence_gain_10
+	}
+}
+
+#silvios help#
+country_event = {
+	id = ita.43
+	title = ita.43.t
+	desc = ita.43.d
+	picture = GFX_report_event_berlusconi
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.43.a	
+		custom_effect_tooltip = ITA_i_love_silvio
+		hidden_effect = {
+			set_country_flag = ITA_berlusconi_promoted
+		}
+	}
+}
+
 #war with turks#
 country_event = {
 	id = ita.40
@@ -37,7 +74,7 @@ country_event = {
 	id = ita.41
 	title = ita.41.t
 	desc = ita.41.d
-	picture = GFX_report_event_tank
+	picture = GFX_report_event_istambul
 	
 	is_triggered_only = yes
 	
@@ -319,21 +356,29 @@ country_event = {
 	id = ita.18
 	title = ita.18.t
 	desc = ita.18.d
-	picture = GFX_report_event_paco
+	picture = GFX_report_event_desk
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = ita.18.a	#meloni
+		add_political_power = -20
+		add_stability = 0.05
 		set_country_flag = italy_powerstruggle_countryflag_meloni_bonus
 	}
 	option = {
 		name = ita.18.b	
+		add_political_power = -40
+		add_stability = 0.1
 		set_country_flag = italy_powerstruggle_countryflag_bordiga_bonus
 	}
 	option = {
 		name = ita.18.c	
+		add_political_power = 25
+		add_stability = -0.15
+		add_to_variable = { var = woodcuck_influence_var value = 5 }
+		custom_effect_tooltip = woodcuck_influence_gain_5
 	}
 }
 

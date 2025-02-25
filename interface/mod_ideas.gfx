@@ -7,6 +7,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/FAL_weed.png"
 	}
 	spriteType = {
+		name = "GFX_idea_TUR_fight_and_die_for_mars_icon"
+		texturefile = "gfx/interface/ideas/TUR_fight_and_die_for_mars.png"
+	}
+	spriteType = {
 		name = "GFX_idea_ALT_a_just_war_icon"
 		texturefile = "gfx/interface/ideas/ALT_a_just_war.png"
 	}

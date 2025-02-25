@@ -3,6 +3,10 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_report_event_berlusconi"
+		texturefile = "gfx/event_pictures/report_event_berlusconi.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_urban_fight"
 		texturefile = "gfx/event_pictures/report_event_urban_fight.dds"
 	}

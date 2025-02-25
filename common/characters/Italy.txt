@@ -15,6 +15,29 @@ characters = {
 		}
 	}
 
+	ITA_berlusconi = {
+		name = "Silvio Berlusconi" 
+		portraits = {
+			civilian = {
+				small = "gfx/leaders/ITA/berlusconi_minister.png"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = political_advisor
+			idea_token = ITA_berlusconi
+			allowed = {
+				original_tag = ITA
+			}
+			available = {
+				has_country_flag = ITA_berlusconi_promoted
+			}
+			traits = {
+				useful_clown
+			}
+		}
+	}		
+
 	ITA_bordiga = {
 		name = "Amadeo Bordiga"
 		portraits = {

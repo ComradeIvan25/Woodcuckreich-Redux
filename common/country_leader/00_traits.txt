@@ -50,6 +50,15 @@ leader_traits = {
 		political_power_factor = 0.1
 	}
 
+	useful_clown = {
+		random = no
+		stability_factor = -0.05
+		war_support_factor = 0.1
+		political_power_factor = 0.1
+		resistance_damage_to_garrison = -0.25
+		foreign_subversive_activites = -0.3
+	}
+
 	collaborator_king = {
 		random = no
 		fascism_drift = 0.1

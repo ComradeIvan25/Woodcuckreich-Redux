@@ -98,6 +98,34 @@ country_event = {
 	}
 }
 
+#mao#
+country_event = {
+	id = pal.7
+	title = pal.7.t
+	desc = pal.7.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.7.a	
+		news_event = { id = wnews.53 days = 1 }
+				set_politics = {
+					ruling_party = ultra_maoism
+				}
+				set_popularities = {
+					essoteric_liberalism = 15
+					fascism = 10
+					ultra_maoism = 40
+					communism = 35
+				}
+		PAL = {
+		set_cosmetic_tag = PAL_mao_cosmetic
+	        }
+	}
+}
+
 #w peace#
 country_event = {
 	id = pal.3
@@ -147,7 +175,7 @@ country_event = {
 		 white_peace = TUR
 		}
 		PAL = {
-		country_event = { id = pal.2 days = 50 }
+		country_event = { id = pal.7 days = 30 }
 		}
 		ITA = {
 		country_event = { id = ita.38 days = 1 }

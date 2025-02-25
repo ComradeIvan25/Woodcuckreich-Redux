@@ -11,7 +11,8 @@ country_event = {
 	
 	
 	option = {
-		name = tur.1.a	
+		name = tur.1.a
+			add_ideas = TUR_live_n_die 
 			11747 = {
 				create_unit = {
 					division = "name = \"Piyade Tümeni\" division_template = \"Piyade Tümeni\" start_experience_factor = 0.40 start_equipment_factor = 1"

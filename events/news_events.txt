@@ -51,6 +51,21 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.53
+	title = wnews.53.t
+	desc = wnews.53.d
+	picture = GFX_news_palestinian_maoists
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.53.a
+	}
+}
+
+news_event = {
 	id = wnews.26
 	title = wnews.26.t
 	desc = wnews.26.d

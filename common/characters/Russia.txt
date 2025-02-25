@@ -114,6 +114,21 @@ characters = {
 		}
 	}
 
+	UDM_NFKRZ = {
+		name = "NFKRZ"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/UDM/NFKRZ.png"
+			}
+		}
+		country_leader = {
+			ideology = we_love_black_people
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	MEL_pvtin = {
 		name = "Vladimir Putin"
 		portraits = {

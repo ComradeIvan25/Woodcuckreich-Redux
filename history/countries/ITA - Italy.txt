@@ -444,6 +444,7 @@ set_autonomy = {
 }
 
 recruit_character = ITA_wawa_kill
+recruit_character = ITA_berlusconi
 recruit_character = ITA_hey_nigger
 recruit_character = ITA_collappsed_gov
 recruit_character = ITA_punished_woodstock

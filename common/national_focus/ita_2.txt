@@ -269,6 +269,10 @@
 				remove_idea = ITA_rule
 				add_idea = ITA_rule2
 		   }
+		   swap_ideas = {
+				remove_idea = ITA_recovery
+				add_idea = ITA_recovery3
+		   }
 		}
 	}
 
@@ -294,8 +298,8 @@
 			add_political_power = -25
 
 		   swap_ideas = {
-				remove_idea = ITA_recovery
-				add_idea = ITA_recovery1
+				remove_idea = ITA_recovery3
+				add_idea = ITA_recovery4
 		   }
 
 		}
@@ -310,7 +314,7 @@
 		prerequisite = {focus = ITA_l}
 		mutually_exclusive = {}
 		
-		cost = 3
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -333,7 +337,7 @@
 		prerequisite = {focus = ITA_suez}
 		mutually_exclusive = {}
 		
-		cost = 3
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -372,6 +376,10 @@
 				remove_idea = ITA_rule
 				add_idea = ITA_rule1
 		   }
+		   swap_ideas = {
+				remove_idea = ITA_shellshocked
+				add_idea = ITA_shellshocked1
+		   }
 		}
 	}
 
@@ -394,7 +402,14 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+			ITA = {
+				country_event = { id = ita.43 }
+			}
+		   add_political_power = 25
+		   swap_ideas = {
+				remove_idea = ITA_shellshocked1
+				add_idea = ITA_shellshocked2
+		   }
 		}
 	}
 
@@ -407,7 +422,7 @@
 		prerequisite = {focus = ITA_w}
 		mutually_exclusive = {}
 		
-		cost = 3
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -430,7 +445,7 @@
 		prerequisite = {focus = ITA_border}
 		mutually_exclusive = {}
 		
-		cost = 3
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -457,7 +472,7 @@
 		prerequisite = {focus = ITA_promote focus = ITA_scapegoat}
 		mutually_exclusive = {}
 		
-		cost = 5
+		cost = 6
 		ai_will_do = {
 			factor = 1
 		}
@@ -481,7 +496,7 @@
 		prerequisite = {focus = ITA_eagle}
 		mutually_exclusive = {}
 		
-		cost = 5
+		cost = 7
 		ai_will_do = {
 			factor = 1
 		}

@@ -6,27 +6,21 @@
  ITA_bordiga_name:0 "The Bordiganomics"
  ITA_bordiga_name_desc:0 "To keep the economy and Bordiga alive, we must focus most of our industry on production of Lasagna. This, while it keeps our industry somewhat afloat and Bordiga alive, has also made our economic situation very difficult, thus leaving the European markets in complete German control."
  ITA_shellshocked_name:0 "A Shellshocked Army"
- ITA_shellshocked_name_desc:0 "While our victory in the Woodcuckkreig overshadows all our past military defeats, West Balkan War isn't one of them.\n\nDespite ending in a so called 'victory' for us, our military might recieved a serious blow. Not only did a small and insignificant country of Serbia manage to push us back from its territory, but it also inspired Albanian revolt and thretened to spill over into Dalmatia. Thousands were lost, our military structure became even more stagnant and our populaion grew to resent even the thought of military service."
+ ITA_shellshocked_name_desc:0 "While our victory in the Woodcuckkreig overshadows all our past military defeats, Balkan War isn't one of them.\n\nDespite ending in a so called 'victory' for us, our military might recieved a serious blow. Not only did a small and insignificant country of Serbia manage to push us back from its territory, but it also inspired Albanian revolt and thretened to spill over into Dalmatia. Thousands were lost, our military structure became even more stagnant and our populaion grew to resent even the thought of military service."
  ITA_regia_marina_name:0 "Ruler of Mediterranean"
  ITA_regia_marina_name_desc:0 ""
  ITA_conspiracy_name:0 "Conspiracy from Within?"
  ITA_conspiracy_name_desc:0 "§R SEGRETISSIMO §!"
  ITA_game_name:0 "The Great Game"
  ITA_game_name_desc:0 "Treason and deceit is all around me. Every friend turned into a foe and every foe into an unknown threat. Now the final showdown for Italy begins, for its biggest threat is not an outside force,§R but itself.§!"
+ ITA_shellshocked1_name:0 "A Recovering Army"
+ ITA_shellshocked1_name_desc:0 "Despite our past military humiliation in the Balkan War, our victory against the Turks has perhaps brought a new era for our military."
 
  ITA_war_name:0 "The Levant War"
  ITA_war_name_desc:0 "Those filthy Turks have dared to cross into the Levant to take what we have rightfully stolen!"
 
  ITA_recovery_name:0 "War Recovery"
  ITA_recovery_name_desc:0 ""
-
-
- ITA_hate_name:0 "Fueled by Hate"
- ITA_hate_name_desc:0 ""
- ITA_the_great_trial_name:0 "The Great Trial Awaits"
- ITA_the_great_trial_name_desc:0 ""
- ITA_woodcocks_sanity_name:0 "Woodstock's Sanity: Low"
- ITA_woodcocks_sanity_name_desc:0 ""
 
  TUR_bombing_name:0 "Italian Bombing Runs"
  TUR_bombing_name_desc:0 "Our planes are guided by the hand of Allah and will bomb every refugee convoy they want!"
@@ -143,6 +137,9 @@
 
  TUR_karaboga_name:0 "Karaboga Soldiers"
  TUR_karaboga_name_desc:0 ""
+ TUR_live_n_die_name:0 "Figth and Die for Mars"
+ TUR_live_n_die_name_desc:0 ""
+
 
  MOR_nazbol_name:0 "Unorthodox Synthesys"
  MOR_nazbol_name_desc:0 ""

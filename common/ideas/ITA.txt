@@ -97,10 +97,62 @@ ideas = {
 			}
 
 			modifier = {
-				war_support_factor = -0.4
+				war_support_factor = -0.25
 				conscription_factor = -0.25
 			}
 		}
+
+		ITA_shellshocked2 = {
+			name = ITA_shellshocked1_name
+
+			removal_cost = -1
+
+			picture = ITA_shellshocked_military_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = -0.1
+				conscription_factor = -0.1
+			}
+		}
+
+		ITA_shellshocked3 = {
+			name = ITA_shellshocked_name
+
+			removal_cost = -1
+
+			picture = ITA_shellshocked_military_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = -0.6
+				conscription_factor = -0.5
+			}
+		}
+
+		ITA_shellshocked4 = {
+			name = ITA_shellshocked_name
+
+			removal_cost = -1
+
+			picture = ITA_shellshocked_military_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = -0.45
+				conscription_factor = -0.35
+			}
+		}
+
 
 		ITA_rule = {
 			name = ITA_victory_name
@@ -203,8 +255,8 @@ ideas = {
 				political_power_gain = -0.025
 				war_support_factor = -0.05
 				consumer_goods_factor = 0.2
-			        production_speed_industrial_complex_factor = -0.15
-			        production_speed_arms_complex_factor = -0.15
+			        production_speed_industrial_complex_factor = -0.1
+			        production_speed_arms_complex_factor = -0.1
 			}
 		}
 
@@ -220,11 +272,50 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_gain = -0.05
-				war_support_factor = -0.05
+				political_power_gain = 0.025
 				consumer_goods_factor = 0.1
 			        production_speed_industrial_complex_factor = -0.05
-			        production_speed_arms_complex_factor = -0.1
+			        production_speed_arms_complex_factor = -0.05
+			}
+		}
+
+		ITA_recovery3 = {
+			name = ITA_recovery_name
+
+			removal_cost = -1
+
+			picture = ITA_recovery_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				war_support_factor = -0.15
+				consumer_goods_factor = 0.1
+			        production_speed_industrial_complex_factor = -0.1
+			        production_speed_arms_complex_factor = -0.2
+			}
+		}
+
+		ITA_recovery4 = {
+			name = ITA_recovery_name
+
+			removal_cost = -1
+
+			picture = ITA_recovery_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				war_support_factor = -0.15
+				consumer_goods_factor = 0.1
+			        production_speed_industrial_complex_factor = -0.05
+			        production_speed_arms_complex_factor = -0.2
 			}
 		}
 
