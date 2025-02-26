@@ -7,6 +7,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/FAL_weed.png"
 	}
 	spriteType = {
+		name = "GFX_idea_YUG_patron_icon"
+		texturefile = "gfx/interface/ideas/YUG_patron.png"
+	}
+	spriteType = {
+		name = "GFX_idea_UDM_liberal_schematics_icon"
+		texturefile = "gfx/interface/ideas/UDM_liberal_schematics.png"
+	}
+	spriteType = {
 		name = "GFX_idea_TUR_fight_and_die_for_mars_icon"
 		texturefile = "gfx/interface/ideas/TUR_fight_and_die_for_mars.png"
 	}

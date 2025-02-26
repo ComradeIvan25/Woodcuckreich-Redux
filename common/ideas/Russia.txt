@@ -108,7 +108,7 @@ ideas = {
 
 			modifier = {
 				war_support_factor = 0.25
-				manpower_factor = 0.075
+				conscription_factor = 0.075
 			}
 		}
 
@@ -130,6 +130,7 @@ ideas = {
 			}
 		}
 
+
 		BUK_gambit = {
 			name = BUK_gambit_name
 
@@ -144,6 +145,24 @@ ideas = {
 			modifier = {
 				political_power_factor = -0.05
 				stability_factor = 0.1
+			}
+		}
+
+		UDM_libs = {
+			name = UDM_libs_name
+
+			removal_cost = -1
+
+			picture = UDM_liberal_schematics_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = 0.1
+				army_org_factor = 0.15
+				conscription_factor = -0.15
 			}
 		}
 	}

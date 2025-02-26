@@ -196,8 +196,8 @@
 
  YUG_bomb_name:0 "Italian Terror Bombings"
  YUG_bomb_name_desc:0 "From many airfields in the Balkans and Greece, thousands of Italian bombers take off to bomb the last remaining industrial and military centers in the territories of the former Serbian Empire. Entire generation has been born and raised under the bombings. We just wait the day the iron storm will stop..."
- YUG_admin_name:0 "Administrative Mess"
- YUG_admin_name_desc:0 "Ever since the dissapearance of Aleksandar Vučić during the chaos of the West Balkan War, the administrative and political structure of the Krug-Dvojke has been a complete chaos. Corruption, backstabbing, political violence have become a new norm in the government.\n\nIt is obvious something will have to change or we risk loosing this little what we have left."
+ YUG_patron_name:0 "Patron Lost"
+ YUG_patron_name_desc:0 "Ever since the dissapearance of Aleksandar Vučić during the chaos of the West Balkan War, the administrative and political structure of the Krug-Dvojke has been a complete chaos. Corruption, backstabbing, political violence have become a new norm in the government.\n\nIt is obvious something will have to change or we risk loosing this little what we have left."
  YUG_vet_name:0 "Veterans of the Long War"
  YUG_vet_name_desc:0 "For more than 20 years we have fought. We have been there, on the first lines of defence of our fatherland since the first days of the war, since the first Italian invader set foot on our holy land. We didn't give up during the 77th Discord Debate, we didn't give up during the West Balkan War and we sure as hell won't give up now!"
 
@@ -340,6 +340,10 @@
  BUK_first_name_desc:0 ""
  BUK_gambit_name:0 "General's Gambit"
  BUK_gambit_name_desc:0 "Despite unity around a common goal, a free Polish homeland, Nowa Polska is no stranger to political divide on how that homeland is to be built.\n\nOne important actor in the politics of the First Army is general Jaruzelski. A veteran of both the Great Patriotic War and the West Russian War, Jaruzelski is a committed communist and a respected officer which gives him advantage over the other communist leaders within Polish emigration.\n\nDespite communism not being all that popular among Poles, Jaruzelski's gambit of tying himself up with the last free Polish state (despite it being a not so socialist one) and its military has paid off with many of the common soldiers, peasants and workers joining the ranks of the Polish United Workers' Party."
+
+ UDM_libs_name:0 "Liberal Cult"
+ UDM_libs_name_desc:0 "The so-called Liberals have brought down the millenarian Motherland... but our neighbors are fools if they believe that they, the so-called Untermenschen, are capable of casting down this enemy. Clearly, they have proven themselves superior to us in all regards... and if you cannot beat them, join them. We will make ourselves into Liberals, and as the Liberals have proven themselves superior over the Russian, so shall we as Liberals prevail over our inferiors and join the Reich as rulers."
+
 
  ALT_prigo_name:0 "The Man Who Fooled the World"
  ALT_prigo_name_desc:0 ""

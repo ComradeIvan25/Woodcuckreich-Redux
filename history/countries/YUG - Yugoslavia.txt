@@ -146,8 +146,6 @@ if = {
 	}
 }
 
-	add_political_power = 1198
-	add_command_power = 100
 	
 	if = {
 	limit = {
@@ -268,7 +266,7 @@ if = {
 set_convoys = 10
 
 add_ideas = YUG_bomb
-add_ideas = YUG_admin
+add_ideas = YUG_patron
 add_ideas = YUG_vet
 
 

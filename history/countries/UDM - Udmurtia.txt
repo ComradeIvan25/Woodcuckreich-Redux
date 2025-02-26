@@ -80,6 +80,7 @@ if = {
 		basic_torpedo = 1
 	}
 }
+add_ideas = UDM_libs 
 set_politics = {
 	ruling_party = niggerism
 	last_election = "1936.1.1"
