@@ -91,6 +91,9 @@ country_event = {
 			AUS = {
 				country_event = { id = aus.1 days = 230 }
 			}
+			MOS = {
+				country_event = { id = rk.3 days = 30 }
+			}
 			BLR = {
 				country_event = { id = rk.1 days = 20 }
 			}
