@@ -1,22 +1,17 @@
-#####################################################################################################################
-# COMMENTS HAVE BEEN INCLUDED FOR SAKE OF EXPLANATION, CAN BE REMOVED #
-# ID's must not include spaces!
-# Decisions MUST be visible for the AI to execute them, if in doubt, switch tag to the AI country and check if they can see/execute the mission.
-#####################################################################################################################
-america_category = {		#Name of category that decisions will appear under, decisions MUST have a category to work properly.
+america_category = {	
 	
 	america_decision = {
 
 		icon = eng_propaganda_campaigns
 
 		allowed = {
-			original_tag = USA
-			original_tag = LUS
-			original_tag = CSA
-			original_tag = BOS
-			original_tag = WAS
-			original_tag = TEX
-			original_tag = VVS
+			tag = USA
+			tag = LUS
+			tag = CSA
+			tag = BOS
+			tag = WAS
+			tag = TEX
+			tag = VVS
 		}
 
 		available = {
@@ -34,88 +29,21 @@ america_category = {		#Name of category that decisions will appear under, decisi
 		days_remove = 0
 
 		visible = {
-			original_tag = USA
-			original_tag = LUS
-			original_tag = CSA
-			original_tag = BOS
-			original_tag = WAS
-			original_tag = TEX
-			original_tag = VVS
-			original_tag = FLO
+			tag = USA
+			tag = LUS
+			tag = CSA
+			tag = BOS
+			tag = WAS
+			tag = TEX
+			tag = VVS
+			tag = FLO
 		}
 		
 		modifier = {
 		}
 		
 		remove_effect = {
-			IF = {
-				limit = {
-					ROOT = {
-						has_country_tag = CSA
-					}
-				}
-				CSA = {set_cosmetic_tag = CSA_wasteland_cosmetic}
-				custom_effect_tooltip = CSA_uni
-				news_event = { id = wnews.38 }
-			}
-			IF = {
-				limit = {
-					ROOT = {
-						has_country_tag = WAS
-					}
-				}
-				WAS = {set_cosmetic_tag = WAS_prc_cosmetic}
-				custom_effect_tooltip = WAS_uni
-				news_event = { id = wnews.34 }
-			}
-			IF = {
-				limit = {
-					ROOT = {
-						has_country_tag = VVS
-					}
-				}
-				VVS = {set_cosmetic_tag = VVS_realm_cosmetic}
-				custom_effect_tooltip = VVS_uni
-				news_event = { id = wnews.35 }
-			}
-			IF = {
-				limit = {
-					ROOT = {
-						has_country_tag = TEX
-					}
-				}
-				TEX = {set_cosmetic_tag = TEX_free_cosmetic}
-				custom_effect_tooltip = TEX_uni
-				news_event = { id = wnews.36 }
-			}
-			IF = {
-				limit = {
-					ROOT = {
-						has_country_tag = LUS
-					}
-				}
-				LUS = {set_cosmetic_tag = LUS_const_cosmetic}
-				custom_effect_tooltip = LUS_uni
-				news_event = { id = wnews.39 }
-			}
-			IF = {
-				limit = {
-					ROOT = {
-						has_country_tag = USA
-					}
-				}
-				custom_effect_tooltip = USA_uni
-				news_event = { id = wnews.33 }
-			}
-			IF = {
-				limit = {
-					ROOT = {
-						has_country_tag = FLO
-					}
-				}
-				custom_effect_tooltip = FLO_uni
-				news_event = { id = wnews.34 }
-			}
+			add_political_power = 25
 		}
 	}
 	

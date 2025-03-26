@@ -25,6 +25,9 @@ bookmarks = {
                                 GER_power
 			}	
 			focuses = {
+                                GER_reichpolitik
+                                GER_spring
+                                GER_ost
 			}		
 		}
 		"FRA"={
@@ -36,8 +39,8 @@ bookmarks = {
                                 FRA_pacification
 			}	
 			focuses = {
-                                FRA_boot
                                 FRA_triumph
+                                FRA_boot
                                 FRA_ensrine
 			}		
 		}

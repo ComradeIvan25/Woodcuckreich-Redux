@@ -3,6 +3,38 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_report_event_spd"
+		texturefile = "gfx/event_pictures/report_event_spd.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_german_economy"
+		texturefile = "gfx/event_pictures/report_event_german_economy.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_hitler"
+		texturefile = "gfx/event_pictures/report_event_hitler.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_seine"
+		texturefile = "gfx/event_pictures/report_event_seine.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_psycho"
+		texturefile = "gfx/event_pictures/report_event_psycho.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_haus_in_neu_berlin"
+		texturefile = "gfx/event_pictures/report_event_haus_in_neu_berlin.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_ddr"
+		texturefile = "gfx/event_pictures/report_event_ddr.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_ost"
+		texturefile = "gfx/event_pictures/report_event_ost.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_berlusconi"
 		texturefile = "gfx/event_pictures/report_event_berlusconi.dds"
 	}
@@ -402,5 +434,9 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_palestinian_maoists"
 		texturefile = "gfx/event_pictures/news_palestinian_maoists.dds"
+	}
+	spriteType = {
+		name = "GFX_news_melenchon"
+		texturefile = "gfx/event_pictures/news_melenchon.dds"
 	}
 }

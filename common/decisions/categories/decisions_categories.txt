@@ -1,11 +1,7 @@
-#####################################################################################################################
-# COMMENTS HAVE BEEN INCLUDED FOR SAKE OF EXPLANATION, CAN BE REMOVED #
-# ID's must not include spaces!
-#####################################################################################################################
 italy_powerstruggle_category = {
 	icon = GFX_category_icon
-	picture = GFX_category_image_vtaly		#Left side picture to be used for the category, defined in decisions_graphics.gfx or other .gfx file you create. Category MUST have a description localisation for the image to show up.
-	priority = 1		#Determines the order of display in the decisions tab, the higher the number, the higher it will show up.
+	picture = GFX_category_image_vtaly	
+	priority = 1		
 	
 	allowed = {
 		always = yes
@@ -18,8 +14,8 @@ italy_powerstruggle_category = {
 
 america_category = {
 	icon = GFX_category_icon
-	picture = GFX_category_image_america		#Left side picture to be used for the category, defined in decisions_graphics.gfx or other .gfx file you create. Category MUST have a description localisation for the image to show up.
-	priority = 1		#Determines the order of display in the decisions tab, the higher the number, the higher it will show up.
+	picture = GFX_category_image_america	
+	priority = 1		
 	
 	allowed = {
 		always = yes

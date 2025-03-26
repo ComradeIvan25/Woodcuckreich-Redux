@@ -18,7 +18,15 @@ state={
 			6449 = {
 				naval_base = 3
 				coastal_bunker = 1
-
+			}
+			3549 = {
+				bunker = 2
+			}
+			9578 = {
+				bunker = 1
+			}
+			6599 = {
+				bunker = 1
 			}
 
 		}

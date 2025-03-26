@@ -20,7 +20,7 @@ focus_tree = {
 		prerequisite = {}
 		mutually_exclusive = { }
 		
-		cost = 8
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
@@ -30,22 +30,188 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 50
-			add_stability = 0.2
+			GER = {
+				country_event = { id = ger.13 }
+			}
 		}
 	}
-	
+
 	focus = {
-		id = GER_bruh
-		icon = GFX_focus_GER_incident
-		x = 0
+		id = GER_shrodernomics
+		icon = GFX_focus_GER_gerhardnomics
+		x = -1
 		y = 1
 
 		prerequisite = {focus = GER_spring}
 		mutually_exclusive = { }
 		relative_position_id = GER_spring
 		
-		cost = 8
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			GER = {
+				country_event = { id = ger.15 }
+			}
+		}
+	}
+
+	focus = {
+		id = GER_ost
+		icon = GFX_focus_GER_ost
+		x = -1
+		y = 2
+
+		prerequisite = {focus = GER_shrodernomics}
+		mutually_exclusive = { }
+		relative_position_id = GER_spring
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			GER = {
+				country_event = { id = ger.10 }
+			}
+		}
+	}
+
+	focus = {
+		id = GER_reichpolitik
+		icon = GFX_focus_GER_politik
+		x = 3
+		y = 1
+
+		prerequisite = {focus = GER_spring}
+		mutually_exclusive = { }
+		relative_position_id = GER_spring
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			GER = {
+				country_event = { id = ger.16 }
+			}
+			swap_ideas = {
+				remove_idea = GER_power
+				add_idea = GER_power1
+			}
+		}
+	}
+
+	focus = {
+		id = GER_contact
+		icon = GFX_focus_GER_contact_in_ost_paris
+		x = 1
+		y = 2
+
+		prerequisite = {focus = GER_reichpolitik}
+		mutually_exclusive = {focus = GER_ddr}
+		mutually_exclusive = {focus = GER_orthodoxy}
+		relative_position_id = GER_spring
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			GER = {
+				country_event = { id = ger.14 }
+			}
+		}
+	}
+
+	focus = {
+		id = GER_orthodoxy
+		icon = GFX_focus_GER_orthodoxy
+		x = 3
+		y = 2
+
+		prerequisite = {focus = GER_reichpolitik}
+		mutually_exclusive = {focus = GER_ddr}
+		mutually_exclusive = {focus = GER_contact}
+		relative_position_id = GER_spring
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			GER = {
+				country_event = { id = ger.11 }
+			}
+		}
+	}
+
+	focus = {
+		id = GER_ddr
+		icon = GFX_focus_GER_ddr_legacy
+		x = 5
+		y = 2
+
+		prerequisite = {focus = GER_reichpolitik}
+		mutually_exclusive = {focus = GER_orthodoxy}
+		mutually_exclusive = {focus = GER_contact}
+		relative_position_id = GER_spring
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			GER = {
+				country_event = { id = ger.12 }
+			}
+		}
+	}
+
+	
+	focus = {
+		id = GER_bruh
+		icon = GFX_focus_GER_incident
+		x = 0
+		y = 3
+
+		prerequisite = {focus = GER_ost}
+		prerequisite = {focus = GER_orthodoxy focus = GER_contact focus = GER_ddr}
+		mutually_exclusive = { }
+		relative_position_id = GER_spring
+		
+		cost = 6
 		ai_will_do = {
 			factor = 1
 		}

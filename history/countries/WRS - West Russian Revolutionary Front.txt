@@ -88,8 +88,8 @@ if = {
 }
 
 
-add_ideas = WRS_agriculture
 add_ideas = WRS_invincible
+add_ideas = WRS_agriculture
 
 recruit_character = WRS_voroshilov
 

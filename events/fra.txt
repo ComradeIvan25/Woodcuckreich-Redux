@@ -25,7 +25,7 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = france.3.a
+		name = fra.2.a
 	}
 }
 
@@ -146,6 +146,49 @@ country_event = {
 	
 	option = {
 		name = fra.8.a
+	}
+}
+
+#oath #
+country_event = {
+	id = fra.18
+	title = fra.18.t
+	desc = fra.18.d
+	picture = GFX_report_event_oath
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.18.a
+		add_manpower = 40000
+	}
+}
+
+#oath #
+country_event = {
+	id = fra.19
+	title = fra.19.t
+	desc = fra.19.d
+	picture = GFX_report_event_psycho
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.19.a
+	}
+}
+
+#seine#
+country_event = {
+	id = fra.17
+	title = fra.17.t
+	desc = fra.17.d
+	picture = GFX_report_event_seine
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.17.a
 	}
 }
 

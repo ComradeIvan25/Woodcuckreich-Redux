@@ -22,6 +22,9 @@
  ITA_recovery_name:0 "War Recovery"
  ITA_recovery_name_desc:0 ""
 
+ OGA_no_name:0 "O.G.A.S."
+ OGA_no_name_desc:0 ""
+
  TUR_bombing_name:0 "Italian Bombing Runs"
  TUR_bombing_name_desc:0 "Our planes are guided by the hand of Allah and will bomb every refugee convoy they want!"
  TUR_blockade_name:0 "Italian Naval Interference"
@@ -59,8 +62,8 @@
  USA_the_last_name:0 "The Last Remenant"
  USA_the_last_name_desc:0 "Greatest civilizations did not fall because of some outside force or because of stupid leaders. They fell because of betrayal, a betrayal from within.\n\nAmerica was one of these civilizations, but when both the economic crisis and the rebellions of treacherous elements broke out, what few patriots were left gathered to save our way of life, our civilization. Thus, the American dream lives on and its greatest patriots march on as we remain the only legitimate government in this wasteland."
 
- LUS_rightful_name:0 "The Peril of the South"
- LUS_rightful_name_desc:0 "When the American dream collapsed and all hell broke lose, there was but one ma- I mean woman, who stood her ground!\n\nHuey Long started out as nothing but a proud Louisianian, a woman with patriotism and a dream, who quickly built up a career as a politician. Under her tenure as a governor New Orleans became the peril of the Mexican Gulf, the New York of the south, the capital of the sweet sweet land of cotton and cattle. Yet, despite her best efforts, preventing the events in Washington that broke the United States was an impossible task for any ordinary red blooded patriot. In the times of crisis and unrest that followed, her leadership ensured peace in the region and she managed to turn Louisiana into a military power ready to restore order to America. Despite several setbacks in the recent past, her rule remains unquestioned and firm as the peril of the south looks towards the uncertain future."
+ LUS_rightful_name:0 "The Pearl of the South"
+ LUS_rightful_name_desc:0 "When the American dream collapsed and all hell broke lose, there was but one ma- I mean woman, who stood her ground!\n\nHuey Long started out as nothing but a proud Louisianian, a woman with patriotism and a dream, who quickly built up a career as a politician. Under her tenure as a governor New Orleans became the pearl of the Mexican Gulf, the New York of the south, the capital of the sweet sweet land of cotton and cattle. Yet, despite her best efforts, preventing the events in Washington that broke the United States was an impossible task for any ordinary red blooded patriot. In the times of crisis and unrest that followed, her leadership ensured peace in the region and she managed to turn Louisiana into a military power ready to restore order to America. Despite several setbacks in the recent past, her rule remains unquestioned and firm as the pearl of the south looks towards the uncertain future."
  LUS_texan_war_name:0 "Memories of the Texan War"
  LUS_texan_war_name_desc:0 ""
 
@@ -157,12 +160,12 @@
  SOV_nkvd_name:0 "NKVD Jewish State"
  SOV_nkvd_name_desc:0 "KILL MURDER CHECKA IS CONTROLLED BY DA JOOOOS!"
 
- GER_phoenix_name:0 "The German Phoenix"
- GER_phoenix_name_desc:0 "Like Phoenix, Germany rises from the ashes of its past. Despite loosing in the 77th discord server debate, we march on. We rebuild and we become stronger, WE WILL BECOME GREAT AGAIN!"
+ GER_phoenix_name:0 "Endsieg?"
+ GER_phoenix_name_desc:0 "Like Phoenix, Germany rises from the ashes of its past.\n\nGermany shaped its destiny with the iron clad will of the Volk and the social benefits of SSocial Demokkkracy. Its army marched victoriously to the west and to the east and now its empire spams from the Atlantic to the steppes of Russia.\n\nHowever... Many have begun to question if this victory has been hollow from its start. Germany conquered Russia, but the Asiatic hordes gave her a beating during the West Russian War, a beating for which it will take time to heal. Italy stands as a defiant power to the South, controlling both the Suez and the oil rich Arab lands. As its economy begins to stagnate, Germany wonders if this Endsieg was worth all the sacrifice?"
  GER_euro_name:0 "The Euro"
- GER_euro_name_desc:0 "With this we control European economy."
- GER_power_name:0 "Secret Power Struggle"
- GER_power_name_desc:0 "On the surfice Germany appears whole, but on the inside, battle lines are being drawn."
+ GER_euro_name_desc:0 "With this we control the Evropean economy."
+ GER_power_name:0 "Trouble in the Halls of Power"
+ GER_power_name_desc:0 "Power is an ugly thing, it corrupts the very soul of a person, no matter how noble its cause or goal may be. Despite all, it always finds a shoulder on which to rest its head.\n\nGermany gained its power through its hard fought victory in the Great Woodcuckkrieg, and one who rules over it wields this power. It is thus no wonder why so many look at the Chancellor's seat with inextinguishable thirst.\n\nGerhard Schröder wields the power of the German nation, but despite his iron fisted rule, there exist many within his inner circle, ready to betray all their promises and oaths just to grab even the small glimpse of this power. §RThey will stop at nothing, even if it means that Germany will perish in a flame of war.§!"
  GER_war_name:0 "The German Civil War"
  GER_war_name_desc:0 "Mom, the retards broke Germany again!"
  GER_true_name:0 "Unser Gerhard"
@@ -197,9 +200,9 @@
  YUG_bomb_name:0 "Italian Terror Bombings"
  YUG_bomb_name_desc:0 "From many airfields in the Balkans and Greece, thousands of Italian bombers take off to bomb the last remaining industrial and military centers in the territories of the former Serbian Empire. Entire generation has been born and raised under the bombings. We just wait the day the iron storm will stop..."
  YUG_patron_name:0 "Patron Lost"
- YUG_patron_name_desc:0 "Ever since the dissapearance of Aleksandar Vučić during the chaos of the West Balkan War, the administrative and political structure of the Krug-Dvojke has been a complete chaos. Corruption, backstabbing, political violence have become a new norm in the government.\n\nIt is obvious something will have to change or we risk loosing this little what we have left."
+ YUG_patron_name_desc:0 "Ever since the dissapearance of Aleksandar Vučić during the chaos of the Revolt, the administrative and political structure of the Krug-Dvojke has been a complete chaos. Corruption, backstabbing, political violence have become a new norm in the government.\n\nIt is obvious something will have to change or we risk loosing this little what we have left."
  YUG_vet_name:0 "Veterans of the Long War"
- YUG_vet_name_desc:0 "For more than 20 years we have fought. We have been there, on the first lines of defence of our fatherland since the first days of the war, since the first Italian invader set foot on our holy land. We didn't give up during the 77th Discord Debate, we didn't give up during the West Balkan War and we sure as hell won't give up now!"
+ YUG_vet_name_desc:0 "For more than 20 years we have fought. We have been there, on the first lines of defence of our fatherland since the first days of the war, since the first Italian invader set foot on our holy land. We didn't give up during the Great Woodcuckkrieg, we didn't give up during the Revolt and we sure as hell won't give up now!"
 
 
  HUN_terror_name:0 "Gas Terror Campaign"
@@ -343,6 +346,13 @@
 
  UDM_libs_name:0 "Liberal Cult"
  UDM_libs_name_desc:0 "The so-called Liberals have brought down the millenarian Motherland... but our neighbors are fools if they believe that they, the so-called Untermenschen, are capable of casting down this enemy. Clearly, they have proven themselves superior to us in all regards... and if you cannot beat them, join them. We will make ourselves into Liberals, and as the Liberals have proven themselves superior over the Russian, so shall we as Liberals prevail over our inferiors and join the Reich as rulers."
+
+ RHR_tsaritsa_name:0 "God Save the Tsaritsa"
+ RHR_tsaritsa_name_desc:0 ""
+ RHR_stain_name:0 "Stained Legacy"
+ RHR_stain_name_desc:0 ""
+ RHR_opposition_name:0 "Underground Worker's Opposition"
+ RHR_opposition_name_desc:0 ""
 
 
  ALT_prigo_name:0 "The Man Who Fooled the World"

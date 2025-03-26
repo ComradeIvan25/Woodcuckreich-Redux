@@ -81,6 +81,9 @@ if = {
 		basic_torpedo = 1
 	}
 }
+
+recruit_character = BSK_italian_expedition
+
 set_politics = {
 	ruling_party = fascism
 	last_election = "1936.1.1"

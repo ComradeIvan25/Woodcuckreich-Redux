@@ -66,6 +66,21 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.54
+	title = wnews.54.t
+	desc = wnews.54.d
+	picture = GFX_news_melenchon
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.54.a
+	}
+}
+
+news_event = {
 	id = wnews.26
 	title = wnews.26.t
 	desc = wnews.26.d

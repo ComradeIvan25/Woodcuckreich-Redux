@@ -19,6 +19,126 @@ country_event = {
 	}
 }
 
+#ost#
+country_event = {
+	id = ger.10
+	title = ger.10.t
+	desc = ger.10.d
+	picture = GFX_report_event_ost
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.10.a
+
+	}
+}
+
+#spd#
+country_event = {
+	id = ger.16
+	title = ger.16.t
+	desc = ger.16.d
+	picture = GFX_report_event_spd
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.16.a
+	}
+}
+
+#economy#
+country_event = {
+	id = ger.15
+	title = ger.15.t
+	desc = ger.15.d
+	picture = GFX_report_event_german_economy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.15.a
+			swap_ideas = {
+				remove_idea = GER_euro
+				add_idea = GER_euro1
+			}
+	}
+}
+
+#ddr#
+country_event = {
+	id = ger.12
+	title = ger.12.t
+	desc = ger.12.d
+	picture = GFX_report_event_ddr
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.12.a
+                                add_popularity = {
+                                    ideology = communism
+                                    popularity = 0.15
+                                }
+                                add_popularity = {
+                                    ideology = democracy
+                                    popularity = 0.05
+                                }
+	}
+}
+
+#big building in neu berlin#
+country_event = {
+	id = ger.13
+	title = ger.13.t
+	desc = ger.13.d
+	picture = GFX_report_event_haus_in_neu_berlin
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.13.a
+		add_political_power = 20
+	}
+}
+
+#pssykkko#
+country_event = {
+	id = ger.14
+	title = ger.14.t
+	desc = ger.14.d
+	picture = GFX_report_event_psycho
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.14.a
+                                add_popularity = {
+                                    ideology = essoteric_liberalism
+                                    popularity = 0.2
+                                }
+	}
+}
+
+#hitler!!!!#
+country_event = {
+	id = ger.11
+	title = ger.11.t
+	desc = ger.11.d
+	picture = GFX_report_event_hitler
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.11.a
+                                add_popularity = {
+                                    ideology = democracy
+                                    popularity = 0.1
+                                }
+	}
+}
+
 #chancelor alone#
 country_event = {
 	id = ger.4
@@ -146,6 +266,7 @@ country_event = {
 		}
 
 		GER = {load_oob = "GER_civil_war"}
+		GER = {load_oob = "GER_cw_air_bba"}
 		GER = {load_naval_oob = "GER_naval_civ"}
 
 		GER = {
@@ -209,7 +330,7 @@ country_event = {
 		       	type = artillery_equipment
 		       	amount = 100
 		       }
-}
+		}
 
 		PSY = {
 		       add_equipment_to_stockpile = {
@@ -229,7 +350,7 @@ country_event = {
 		       	type = artillery_equipment
 		       	amount = 100
 		       }
-}
+		}
 
 		SSK = {
 		       add_equipment_to_stockpile = {
@@ -249,7 +370,7 @@ country_event = {
 		       	type = artillery_equipment
 		       	amount = 100
 		       }
-}
+		}
 
 
 			GER = {
@@ -292,34 +413,7 @@ country_event = {
 				add_state_core = 814
 		}
 		PSY = {load_oob = "PSY_1936"}
-		PSY = {
-				air_wings = {
-    				   1346 = {
-    					fighter_equipment_0 = {
-    					owner = "PSY"
-    					amount = 150
-    				        }
-    		                    }
-                                }
-
-				air_wings = {
-    				   1346 = {
-    					CAS_equipment_1 = {
-    					owner = "PSY"
-    					amount = 80
-    				        }
-    		                    }
-                                }
-
-				air_wings = {
-    				   1346 = {
-    					tac_bomber_equipment_1 = {
-    					owner = "PSY"
-    					amount = 50
-    				        }
-    		                    }
-                                }
-                }
+		PSY = {load_oob = "PSY_1936_air_bba"}
 
             PSY = {
 		    declare_war_on = {
@@ -369,34 +463,7 @@ country_event = {
 		}
 
 		GLU = {load_oob = "GLU_1936"}
-		GLU = {
-				air_wings = {
-    				   28 = {
-    					fighter_equipment_0 = {
-    					owner = "GLU"
-    					amount = 150
-    				        }
-    		                    }
-                                }
-
-				air_wings = {
-    				   28 = {
-    					CAS_equipment_1 = {
-    					owner = "GLU"
-    					amount = 80
-    				        }
-    		                    }
-                                }
-
-				air_wings = {
-    				   28 = {
-    					tac_bomber_equipment_1 = {
-    					owner = "GLU"
-    					amount = 50
-    				        }
-    		                    }
-                                }
-                }
+		GLU = {load_oob = "GLU_1936_air_bba"}
 
             GLU = {
 		    declare_war_on = {
@@ -450,35 +517,7 @@ country_event = {
 		}
 
 		SSK = {load_oob = "SSK_1936"}
-		SSK = {load_air_oob = "SSK_1936_air_bba"}
-		SSK = {
-				air_wings = {
-    				   28 = {
-    					fighter_equipment_0 = {
-    					owner = "SSK"
-    					amount = 150
-    				        }
-    		                    }
-                                }
-
-				air_wings = {
-    				   28 = {
-    					CAS_equipment_1 = {
-    					owner = "SSK"
-    					amount = 80
-    				        }
-    		                    }
-                                }
-
-				air_wings = {
-    				   28 = {
-    					tac_bomber_equipment_1 = {
-    					owner = "SSK"
-    					amount = 50
-    				        }
-    		                    }
-                                }
-                }
+		SSK = {load_oob = "SSK_1936_air_bba"}
 
             SSK = {
 		    declare_war_on = {
@@ -512,7 +551,7 @@ country_event = {
 	id = ger.8
 	title = ger.8.t
 	desc = ger.8.d
-	picture = GFX_report_event_SAF_mandela
+	picture = GFX_report_event_urban_fight
 	
 	is_triggered_only = yes
 	
@@ -541,7 +580,7 @@ country_event = {
 	id = ger.9
 	title = ger.9.t
 	desc = ger.9.d
-	picture = GFX_report_event_SAF_mandela
+	picture = GFX_report_event_urban_fight
 	
 	is_triggered_only = yes
 	
@@ -550,11 +589,9 @@ country_event = {
 		name = ger.9.a
                 SSK = { change_tag_from = GER }
             }		
-	}
 
 	option = {
 		name = ger.9.b	
                 PSY = { change_tag_from = GER }
             }
-}
 }

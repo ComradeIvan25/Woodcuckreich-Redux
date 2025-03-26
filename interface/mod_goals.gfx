@@ -619,8 +619,32 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_GER_spring.png"
 	}
 	SpriteType = {
+		name = "GFX_focus_GER_ost"
+		texturefile = "gfx/interface/goals/focus_GER_ost.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_gerhardnomics"
+		texturefile = "gfx/interface/goals/focus_GER_gerhardnomics.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_orthodoxy"
+		texturefile = "gfx/interface/goals/focus_GER_orthodoxy.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_ddr_legacy"
+		texturefile = "gfx/interface/goals/focus_GER_ddr_legacy.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_contact_in_ost_paris"
+		texturefile = "gfx/interface/goals/focus_GER_contact_in_ost_paris.png"
+	}
+	SpriteType = {
 		name = "GFX_focus_GER_incident"
 		texturefile = "gfx/interface/goals/focus_GER_Big_Fucking_Mistake.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_politik"
+		texturefile = "gfx/interface/goals/focus_GER_politik.png"
 	}
 
         ###CIVIL WAR###

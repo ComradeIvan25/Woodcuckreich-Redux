@@ -16,7 +16,7 @@ set_technology = {
 }
 
 recruit_character = OGA_ogas
-
+add_ideas = OGA_no
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"

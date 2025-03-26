@@ -14,9 +14,9 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_factor = 0.05
-				stability_factor = 0.05
-				war_support_factor = -0.05
+				political_power_factor = -0.05
+				stability_factor = 0.2
+				war_support_factor = -0.15
 			}
 		}
 
@@ -32,9 +32,29 @@ ideas = {
 			}
 
 			modifier = {
-			        production_speed_industrial_complex_factor = 0.05
-			        production_speed_arms_factory_factor = 0.05
+			        production_speed_industrial_complex_factor = 0.1
+			        production_speed_arms_factory_factor = 0.15
+			        consumer_goods_factor = -0.15
 		                research_speed_factor = 0.1
+			}
+		}
+
+		GER_euro1 = {
+			name = GER_euro_name
+
+			removal_cost = -1
+
+			picture = GER_euro_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+			        production_speed_industrial_complex_factor = 0.05
+			        production_speed_arms_factory_factor = 0.1
+			        consumer_goods_factor = -0.1
+		                research_speed_factor = 0.08
 			}
 		}
 
@@ -50,8 +70,30 @@ ideas = {
 			}
 
 			modifier = {
+				custom_modifier_tooltip = army_skript
 				political_power_gain = -0.03
 				stability_factor = -0.1
+				army_org_factor = -0.1
+				country_lock_all_division_template = yes
+			}
+		}
+
+		GER_power1 = {
+			name = GER_power_name
+
+			removal_cost = -1
+
+			picture = GER_powerstruggle_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				custom_modifier_tooltip = army_skript
+				political_power_gain = -0.05
+				stability_factor = -0.15
+				army_org_factor = -0.1
 				country_lock_all_division_template = yes
 			}
 		}

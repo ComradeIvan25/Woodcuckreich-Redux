@@ -90,6 +90,11 @@ add_ideas = ALT_fortune
 add_ideas = ALT_prigo
 add_ideas = ALT_just
 
+declare_war_on = {
+	target = MEL
+	type = annex_everything
+}
+
 set_politics = {
 	ruling_party = fascism
 	last_election = "1936.1.1"

@@ -118,7 +118,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_img_seseljism"
-		texturefile = "gfx/texticons/ideologies/šešeljism.png"
+		texturefile = "gfx/texticons/ideologies/seseljism.png"
 		legacy_lazy_load = no
 	}
 }

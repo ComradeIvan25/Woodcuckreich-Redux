@@ -502,8 +502,8 @@ PAK = {
 #    color_ui = rgb { 150 180 120 }
 #}
 KOR = {
-	color = rgb { 255  240  195 }
-	color_ui = rgb { 255 248 229 }	
+	color = rgb { 165 51 51 }
+	color_ui = rgb { 165 51 51 }	
 }
 ISR = {
 	color = rgb { 0 100 184 }

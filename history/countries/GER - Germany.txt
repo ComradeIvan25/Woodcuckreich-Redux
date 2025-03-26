@@ -19,7 +19,7 @@ add_equipment_to_stockpile = {
 	amount = 100
 }
 
-create_faction = "Unity Pact"
+create_faction = "Evropean Union"
 add_to_faction = POL
 add_to_faction = FRA
 add_to_faction = UKR
@@ -183,30 +183,11 @@ if = {
 
 set_research_slots = 4
 set_convoys = 200
-set_stability = 0.75 
+set_stability = 0.6 
 set_war_support = 0.3
 
 
 1939.1.1 = {
-	set_war_support = 0.7
-
-	add_political_power = 1197
-	add_command_power = 100
-	
-	#adding ministers
-	add_ideas = {
-		henschel
-		ig_faben
-		heinrich_himmler
-		rudolf_hess
-		ludwig_beck
-		gerd_von_rundstedt
-		GER_autarky_idea
-
-		#laws
-		war_economy
-		extensive_conscription
-	}
 	
 	
 

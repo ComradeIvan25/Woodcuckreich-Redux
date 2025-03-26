@@ -192,10 +192,22 @@
  SOV_purge5_desc:0 ""
 
 
- GER_spring:0 "Springtime for Schröder"
+ GER_spring:0 "Thousand Year Republik"
  GER_spring_desc:0 "You may now begin Schröderposting."
+ GER_shrodernomics:0 "Schrödernomics Report"
+ GER_shrodernomics_desc:0 "Despite our victory and utilization of the spoils of war, economy is inching closer to recession with each day. Chancellor Schröder has attempted to fix the situation with his plan of Schrödernomics, but it seems that they might not be Hitlerian enough."
+ GER_ost:0 "Drang Nach Osten"
+ GER_ost_desc:0 "Our noble crusade against the barbaric Judeo-Bolshevik radicals has brought freedom and prosperity... to our investors in the East. We shall utilize the vast riches of the East for our social welfare."
+ GER_reichpolitik:0 "The Question of Reichpolitik"
+ GER_reichpolitik_desc:0 "In the face of the stagnating party we are presented with several key choices in revitalizing the SPD's politics: embracing an eSSoteric liberal clique, returning to social democratic party orthodoxy, or aligning with revolutionary socialists. Each option presents unique challenges and potential consequences for the party's future."
+ GER_contact:0 "Contact to Ost-Paris"
+ GER_contact_desc:0 "As Hitlerite as we are, there exit even bigger Hitlerites to the west of us. Himmler and his liberals have been largely expelled, but there remains a faction of liberals, gathered around FDP and PsyKKKo. They may prove to have a solution of the growing ideological problems within Germany."
+ GER_ddr:0 "GDR's Legacy"
+ GER_ddr_desc:0 "Despite our best efforts of Hitlerising the population, the socialist legacy of the German Democratic Republic has remained strong among the population of the east. This has only been amplified by the emergence of radical socialist factions within the SPD itself. Perhaps they might have a point?"
+ GER_orthodoxy:0 "Embrace Party Orthodoxy"
+ GER_orthodoxy_desc:0 "The lesson of the day isn't "We have gone full Hitlerite!", rather "We haven't gone Hitlerite enough!""
  GER_bruh:0 "The Incident"
- GER_bruh_desc:0 "God I hope this won`t lead to a quirky German civil war, that only happens in all alt-history mods in which Germany wins WW2.  That would be so inconvinent."
+ GER_bruh_desc:0 "God I hope this won't lead to a quirky German civil war, that only happens in all alt-history mods in which Germany wins WW2.  That would be so inconvinent."
 
 
 

@@ -3,6 +3,22 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_idea_RHR_tsaritsa"
+		texturefile = "gfx/interface/ideas/RHR_tsaritsa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RHR_stained_legacy"
+		texturefile = "gfx/interface/ideas/RHR_stained_legacy.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RHR_worker_strikes"
+		texturefile = "gfx/interface/ideas/RHR_worker_strikes.png"
+	}
+	spriteType = {
+		name = "GFX_idea_OGA_ogas"
+		texturefile = "gfx/interface/ideas/OGA_ogas.png"
+	}
+	spriteType = {
 		name = "GFX_idea_FAL_weed_icon"
 		texturefile = "gfx/interface/ideas/FAL_weed.png"
 	}
