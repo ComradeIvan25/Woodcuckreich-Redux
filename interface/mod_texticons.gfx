@@ -141,4 +141,24 @@ spriteTypes = {
 		texturefile = "gfx/texticons/ideologies/islam.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_img_leftcom"
+		texturefile = "gfx/texticons/ideologies/leftcom.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_zhirk"
+		texturefile = "gfx/texticons/ideologies/zhirk.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_legionarism_sokkkdem"
+		texturefile = "gfx/texticons/ideologies/legionarism_sokkkdem.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_legionarism"
+		texturefile = "gfx/texticons/ideologies/legionarism.png"
+		legacy_lazy_load = no
+	}
 }

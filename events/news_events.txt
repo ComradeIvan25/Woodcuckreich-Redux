@@ -168,7 +168,7 @@ news_event = {
 	id = wnews.50
 	title = wnews.50.t
 	desc = wnews.50.d
-	picture = GFX_news_ostwall
+	picture = GFX_news_roa_w
 
 	major = yes
 
@@ -478,6 +478,21 @@ news_event = {
 
 	option ={
 		name = wnews.47.a
+	}
+}
+
+news_event = {
+	id = wnews.48
+	title = wnews.48.t
+	desc = wnews.48.d
+	picture = GFX_news_ostwall
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.48.a
 	}
 }
 

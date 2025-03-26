@@ -10,6 +10,8 @@ ideologies = {
 			}
 			socialism = {
 			}
+			legionarism_sokkkdem = {
+			}
 		}
 		
 		dynamic_faction_names = {
@@ -267,6 +269,15 @@ ideologies = {
 			}
 
 			baathism = {
+			}
+
+			leftcom = {
+			}
+
+			sjw_fascism = {
+			}
+
+			zhirk = {
 			}
 		}
 		

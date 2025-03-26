@@ -439,4 +439,8 @@ spriteTypes = {
 		name = "GFX_news_melenchon"
 		texturefile = "gfx/event_pictures/news_melenchon.dds"
 	}
+	spriteType = {
+		name = "GFX_news_roa_w"
+		texturefile = "gfx/event_pictures/news_roa_w.dds"
+	}
 }

@@ -38,7 +38,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = fascism_ideology
+			ideology = zhirk
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
@@ -46,14 +46,29 @@ characters = {
 	}
 
 	BSK_italian_expedition = {
-		name = "Syndrom's Legion"
+		name = "Syndrome's Legion"
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SOV/italian_expedition.png"
 			}
 		}
 		country_leader = {
-			ideology = fascism_ideology
+			ideology = legionarism_sokkkdem
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	TAT_wllchnk = {
+		name = "Wllchnk"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/TAT/wllchnk.png"
+			}
+		}
+		country_leader = {
+			ideology = sjw_fascism
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
@@ -84,6 +99,21 @@ characters = {
 		}
 		country_leader = {
 			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	VLG_nordhampster = {
+		name = "NordHampster"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/OVO/fvtvs.png"
+			}
+		}
+		country_leader = {
+			ideology = jdpon
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1

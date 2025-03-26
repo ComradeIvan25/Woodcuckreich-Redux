@@ -4,6 +4,10 @@ GER = {
 	color = rgb { 60 60 60 }
 	color_ui = rgb { 60 60 60 }
 }
+VLG = {
+	color = rgb { 145 43 64 }
+	color_ui = rgb { 145 43 64 }
+}
 WRS = {
 	color = rgb { 163 66 76 }
 	color_ui = rgb { 163 66 76 }

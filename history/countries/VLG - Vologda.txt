@@ -1,0 +1,23 @@
+﻿capital = 916
+
+OOB = ""
+
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1
+	tech_recon = 1
+}
+
+
+recruit_character = VLG_nordhampster
+
+
+set_politics = {
+	ruling_party = communism
+	last_election = "1934.3.26"
+	election_frequency = 60
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 100
+}

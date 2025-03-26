@@ -3,6 +3,14 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_idea_BSK_alone"
+		texturefile = "gfx/interface/ideas/BSK_alone.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BSK_to_death"
+		texturefile = "gfx/interface/ideas/BSK_to_death.png"
+	}
+	spriteType = {
 		name = "GFX_idea_RHR_tsaritsa"
 		texturefile = "gfx/interface/ideas/RHR_tsaritsa.png"
 	}

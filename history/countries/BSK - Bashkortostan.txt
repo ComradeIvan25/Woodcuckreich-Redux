@@ -83,16 +83,19 @@ if = {
 }
 
 recruit_character = BSK_italian_expedition
-
+add_ideas = BSK_alone
+add_ideas = BSK_to_death
 set_politics = {
-	ruling_party = fascism
+	ruling_party = democratic
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	fascism = 100
+	fascism = 18
+	democratic = 52
+	neutrality = 30
 }
 
 

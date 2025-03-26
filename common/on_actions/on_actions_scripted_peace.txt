@@ -191,6 +191,7 @@ on_actions = {
 
 						MOS = {
 							white_peace = RON
+							news_event = { id = wnews.48 days = 1 }
 						}
 						
 						MOS = {

@@ -42,6 +42,47 @@ ideas = {
 			}
 		}
 
+		BSK_to_death = {
+			name = BSK_to_death_name
+
+			removal_cost = -1
+
+			picture = BSK_to_death
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.25
+				army_attack_factor = 0.15
+				army_defence_factor = 0.2
+				experience_loss_factor = -0.1
+				army_morale_factor = 0.1
+				experience_gain_army = 0.1
+			}
+		}
+
+		BSK_alone = {
+			name = BSK_alone_name
+
+			removal_cost = -1
+
+			picture = BSK_alone_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				stability_support_factor = -0.15
+				army_org_factor = -0.1
+				conscription_factor = -0.15
+				factory_output_factor = -0.1
+			}
+		}
+
 		RHR_tsaritsa = {
 			name = RHR_tsaritsa_name
 
@@ -73,7 +114,7 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_factor = -0.3
+				political_power_factor = -0.05
 				war_support_factor = -0.1
 			}
 		}
@@ -91,7 +132,7 @@ ideas = {
 
 			modifier = {
 				stability_factor = -0.1
-				conscription_factor = -0.035
+				conscription_factor = -0.2
 				industrial_capacity_factory = -0.15
 			}
 		}

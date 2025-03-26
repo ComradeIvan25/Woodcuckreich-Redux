@@ -146,6 +146,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			has_country_leader_ideology = legionarism_sokkkdem
+		}
+		localization_key = legionarism_sokkkdem
+	}
+	text = {
+		trigger = {
 			has_country_leader_ideology = socialism
 		}
 		localization_key = socialism
@@ -331,6 +337,24 @@ defined_text = {
 			has_country_leader_ideology = baathism
 		}
 		localization_key = baathism
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = leftcom
+		}
+		localization_key = leftcom
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = sjw_fascism
+		}
+		localization_key = sjw_fascism
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = zhirk
+		}
+		localization_key = zhirk
 	}
 	
 }

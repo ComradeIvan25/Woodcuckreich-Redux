@@ -127,3 +127,20 @@ spriteTypes = {
 		name = "GFX_ideology_jiang"
 		texturefile = "gfx/interface/ideologies/jiang_thought.dds"	
 }
+	SpriteType = {
+		name = "GFX_ideology_sjw_fascism"
+		texturefile = "gfx/interface/ideologies/sjw_fascism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_leftcom"
+		texturefile = "gfx/interface/ideologies/bordigaism_anti_rev.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_zhirk"
+		texturefile = "gfx/interface/ideologies/zhirk.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_legionarism_sokkkdem"
+		texturefile = "gfx/interface/ideologies/legionarism_sokkkdem.dds"	
+}
+}
