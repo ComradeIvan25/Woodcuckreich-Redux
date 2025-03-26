@@ -1,0 +1,22 @@
+state={
+	id=915
+	name="STATE_915"
+	state_category = pastoral
+	history = {
+		victory_points = {
+			1295 1 
+		}
+		owner = WRS
+		buildings = {
+			infrastructure = 1
+
+		}
+		add_core_of = WRS
+	}
+	provinces={
+		1295 3155 4298 7330 7712 7898 9225 10579 11200 12558 
+	}
+	manpower= 68601
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

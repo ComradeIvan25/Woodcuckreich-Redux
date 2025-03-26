@@ -121,4 +121,24 @@ spriteTypes = {
 		texturefile = "gfx/texticons/ideologies/seseljism.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_img_hoholism"
+		texturefile = "gfx/texticons/ideologies/hoholism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_schwabism"
+		texturefile = "gfx/texticons/ideologies/schwabism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_liberalism"
+		texturefile = "gfx/texticons/ideologies/liberalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_islam"
+		texturefile = "gfx/texticons/ideologies/islam.png"
+		legacy_lazy_load = no
+	}
 }

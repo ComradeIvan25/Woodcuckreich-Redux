@@ -267,6 +267,7 @@ country_event = {
 
 		GER = {load_oob = "GER_civil_war"}
 		GER = {load_oob = "GER_cw_air_bba"}
+		GER = {delete_oob = "GER_1936_air_bba"}
 		GER = {load_naval_oob = "GER_naval_civ"}
 
 		GER = {
