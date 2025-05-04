@@ -35,5 +35,108 @@ characters = {
 			legacy_id=7
 		}
 	}
+	GER_adolf_heusinger = {
+		name = GER_adolf_heusinger
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Adolf_Heusinger.dds" }
+		}
+		corps_commander = {
+			traits = { career_officer organizer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = 96
+		}
+	}
+	GER_albert_schnez = {
+		name = GER_albert_schnez
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Albert_Schnez.dds" }
+		}
+		corps_commander = {
+			traits = { trait_reckless trickster guerilla_fighter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = 71
+		}
+	}
+	GER_alfred_zerbel = {
+		name = GER_alfred_zerbel
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Alfred_Zerbel.dds" }
+		}
+		corps_commander = {
+			traits = { infantry_officer panzer_leader winter_specialist }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = 117
+		}
+	}
+	GER_eduard_wagner = {
+		name = GER_eduard_wagner
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GER/Portrait_GER_Eduard_Wagner.dds" 
+				small = "GFX_idea_GER_Eduard_Wagner"
+			}
+			army = { 
+				large = "gfx/leaders/GER/Portrait_GER_Eduard_Wagner.dds" 
+				small = "GFX_idea_GER_Eduard_Wagner"
+			}
+		}
+		field_marshal = {
+			traits = { old_guard organizer logistics_wizard thorough_planner }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 5
+			legacy_id = 81
+		}
+	}
+	GER_friedrich_foertsch = {
+		name = GER_friedrich_foertsch
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Friedrich_Foertsch.dds" }
+		}
+		corps_commander = {
+			traits = { old_guard infantry_officer infantry_leader winter_specialist }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = 99
+		}
+	}
+	GER_fritz_bayerlein = {
+		name = GER_fritz_bayerlein
+		portraits = {
+			civilian = { 
+				small = "GFX_idea_GER_Fritz_Bayerlein" 
+			}
+			army = { 
+				large = "gfx/leaders/GER/Portrait_GER_Fritz_Bayerlein.dds"
+				small = "GFX_idea_GER_Fritz_Bayerlein" 
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader desert_fox trait_mountaineer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = 101
+		}
+	}
 
 }

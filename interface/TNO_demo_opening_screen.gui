@@ -6,11 +6,11 @@ guiTypes = {
 
 		buttonType = {
 			name = "topbar_demo_button"
-			position = { x = -450 y = -27 }
+			position = { x = -336 y = -28 }
 			quadTextureSprite ="GFX_demo_star_button"
 			Orientation = "UPPER_RIGHT"
 			
-			scale = 0.75
+			scale = 0.50
 		}
 	}
 

@@ -395,7 +395,7 @@ country_event = {
 	option = {
 		name = ita.10.a	
 		PAL = {
-		country_event = { id = pal.5 days = 3 }
+		country_event = { id = pal.5 }
 		}
 	}
 }

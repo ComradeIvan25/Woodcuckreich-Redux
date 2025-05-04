@@ -30,6 +30,21 @@ characters = {
 		}
 	}
 
+	SYR_erdogan = {
+		name = "Recep Tayyip Erdogan"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TUR/erdogan.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 ###GENERALS###
 
 	TUR_izzettin_chalishlar={

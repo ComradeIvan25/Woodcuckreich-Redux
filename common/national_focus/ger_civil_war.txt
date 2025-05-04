@@ -58,7 +58,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_manpower = 20000
+			add_manpower = 200000
 		}
 	}
 

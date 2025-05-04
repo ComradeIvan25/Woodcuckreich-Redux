@@ -146,6 +146,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			has_country_leader_ideology = ddr_sokkkdem
+		}
+		localization_key = ddr_sokkkdem
+	}
+	text = {
+		trigger = {
 			has_country_leader_ideology = legionarism_sokkkdem
 		}
 		localization_key = legionarism_sokkkdem

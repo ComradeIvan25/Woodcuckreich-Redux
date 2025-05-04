@@ -28,6 +28,29 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.57
+	title = wnews.57.t
+	desc = wnews.57.d
+	picture = GFX_news_event_gerhard_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = gerhard_w
+		play_song = "super_gerhard"
+		}
+	}
+
+	option ={
+		name = wnews.57.a
+	}
+}
+
+news_event = {
 	id = wnews.43
 	title = wnews.43.t
 	desc = wnews.43.d
@@ -77,6 +100,44 @@ news_event = {
 
 	option ={
 		name = wnews.54.a
+	}
+}
+
+news_event = {
+	id = wnews.55
+	title = wnews.55.t
+	desc = wnews.55.d
+	picture = GFX_news_american_collapse
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.55.a
+	}
+}
+
+news_event = {
+	id = wnews.56
+	title = wnews.56.t
+	desc = wnews.56.d
+	picture = GFX_news_burgundian_cw
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = Burgundian_CW
+		play_song = "super_burgundy_war"
+		}
+	}
+
+	option ={
+		name = wnews.56.a
 	}
 }
 

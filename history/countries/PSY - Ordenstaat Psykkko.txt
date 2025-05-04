@@ -158,9 +158,6 @@ set_war_support = 0.3
 
 
 1939.1.1 = {
-	set_war_support = 0.7
-
-	add_political_power = 1197
 	add_command_power = 100
 	
 	#adding ministers
@@ -307,7 +304,7 @@ add_ideas = GER_war
 add_ideas = AUS_fdp
 add_ideas = AUS_libs
 
-
+add_ideas = PSY_Herbert_Otto_Gille_adv
 
 recruit_character = AUS_pssykkko
 
@@ -317,6 +314,16 @@ recruit_character = GER_walter_kruger
 recruit_character = GER_paul_hausser
 recruit_character = GER_kurt_student
 recruit_character = GER_sepp_dietrich
+
+recruit_character = PSY_otto_kumm
+recruit_character = PSY_sylvester_stadler
+recruit_character = PSY_hugo_kraas
+recruit_character = PSY_hermann_priess 
+recruit_character = PSY_herbert_otto_gille
+recruit_character = PSY_heinz_harmel
+recruit_character = PSY_georg_bochmann
+recruit_character = PSY_erich_naumann
+recruit_character = PSY_ernst_barkmann
 
 if = {
 	limit = {

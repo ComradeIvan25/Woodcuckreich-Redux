@@ -3,6 +3,11 @@ PAL_mao_cosmetic = {
     color_ui = rgb { 173 48 48 }
 }
 
+OCC_char_cosmetic = {
+    color = rgb { 48 44 61 }
+    color_ui = rgb { 48 44 61 }
+}
+
 MAL_UK = {
     color = rgb { 201 56 93 }
     color_ui = rgb { 255 73 121 }

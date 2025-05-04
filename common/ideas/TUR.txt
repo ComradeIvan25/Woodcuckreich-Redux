@@ -109,5 +109,43 @@ ideas = {
 				consumer_goods_factor = 0.2
 			}
 		}
+
+		SYR_exile = {
+			name = SYR_exile_name
+
+			removal_cost = -1
+
+			picture = SYR_exile_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = 0.15
+				consumer_goods_factor = 0.15
+			        production_speed_industrial_complex_factor = -0.1
+			}
+		}
+
+		SYR_bashar = {
+			name = SYR_bashar_name
+
+			removal_cost = -1
+
+			picture = SYR_lion_bashar_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.1
+				conscription_factor = -0.15
+				army_core_defence_factor = -0.05
+				war_support_factor = -0.1
+			}
+		}
 	}
 }

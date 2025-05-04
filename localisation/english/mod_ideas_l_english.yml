@@ -35,6 +35,10 @@
  PAL_war_name_desc:0 ""
  ITA_propaganda_name:0 "Propaganda War"
  ITA_propaganda_name_desc:0 "Quickly! Spam #historical-content with Italian propaganda!"
+ SYR_bashar_name:0 "The Lion of Damascus"
+ SYR_bashar_name_desc:0 ""
+ SYR_exile_name:0 "Sultan's Exile"
+ SYR_exile_name_desc:0 ""
 
  BUL_founding_fathers_name:0 "The Founding Fathers"
  BUL_founding_fathers_name_desc:0 ""
@@ -216,39 +220,30 @@
 
  FRA_eagle_name:0 "The Eagle Triumphant"
  FRA_eagle_name_desc:0 "The Great Woodcuckkrieg was a catastrophy for all of the server, but for France, it was a murder.\n\nThe combination of overconfidence, political and military corruption as well as Macron's incompetence, lead to German troops parading around the Paris in their triumphant march. Soon enough, a new state was born, Ordenstaat Burgundy (TNO reference!!!!) which was supposed to bring peace and stability as well as submit the French to the German rule.\n\nNow, French morale and hope are at their all time low as the German Eagle proudly stands over Paris, §Rbut this state might bring about a darker reaction than the Germans have hoped for.§!"
-
  FRA_loyalty_name:0 "The Most Loyal Puppets?"
  FRA_loyalty_name_desc:0 "The occupation of France came at an expence of angry population which didn't approve of the new German rule. To combat this, and to lower partisan activity, SS Charlemagne was created. Made up entirely of French soldiers, commanded by German officers, this unit has proven itself in the supression of various uprisings as well as pest control. However, the suspiction of their loyality grows bigger every day as their behaviour moves away from German interests ever so slightly.\n\n§RIf not kept in check, their true goal might be revealed soon, and it won't end good for the Germans...§!"
-
  FRA_pacification_name:0 "Countryside Pacification"
  FRA_pacification_name_desc:0 "While the cities remain mostly peacefl under the German rule, the rest of the country is on fire, both metaphorically and literally.\n\nSkirmishes between garrisons and the partisans are very much common. This has lead the government in Ost Paris to increase the "pacification" process, which includes many peaceful acts such as burning villages."
-
  FRA_burgundian_system_name:0 "True Liberal System"
  FRA_burgundian_system_name_desc:0 ""
-
  FRA_shadow_state_name:0 "Shadow State"
  FRA_shadow_state_name_desc:0 "Within the Ordensstaat, if we do not have total control then we have nothing. All information leaving our territory is closely monitored and highly restricted, with all media sources within controlled by the state. Foreign visitors are non existent, with access only rarely granted to high ranking officials from the wider Reich. They will know us only from what we want them to know. We are the Schattenstaat, or Shadow State, in the heart of Europe."
-
  FRA_fdp_officers_name:0 "Integrated Bundeswehr"
  FRA_fdp_officers_name_desc:0 ""
-
  FRA_ss_insurgency_name:0 "SS Insurgency"
  FRA_ss_insurgency_name_desc:0 ""
-
  FRA_new_army_name:0 "New French Army"
  FRA_new_army_name_desc:0 ""
-
  FRA_leader_name:0 "Heil the Leader"
  FRA_leader_name_desc:0 ""
-
  FRA_gcw_name:0 "German War Spoils"
  FRA_gcw_name_desc:0 ""
-
  FRA_arms_name:0 "Lords of War"
  FRA_arms_name_desc:0 ""
-
  FRA_10_1_name:0 "10:1"
  FRA_10_1_name_desc:0 "Despite our best efforts at increasing our manpower, it seems that we still find ourselves in deficit. While our Ordenstaat was holding only one part of France, we were able to establish German superiority in numbers, with roughly 2 German colonists to 1 French civilian. Now, with out recent expansion, the situation is different. We find oursevles outnumbered and despite our best efforts at recruiting native collaborators, our soldiers find themselves outnumbered 10 to 1, and even if only half of those civilians turn out to be resitance fighters, we are in grave trouble..."
+ FRA_savior_of_west_name:0 "Saviors of the West"
+ FRA_savior_of_west_name_desc:0 ""
 
  POL_nationality_name:0 "A Nation Erased"
  POL_nationality_name_desc:0 "§RPoland doesn't deserve to exist.§!"
@@ -358,6 +353,13 @@
  BSK_alone_name_desc:0 "Hundreds of kilometers beyond the border of Moskowien, one can grow accustomed to destruction, death and various warlords fighting over remains of the former Union. One might think that he has seen it all... until he meets a legion of Italians in the south of Urals.\n\nStories of the Syndrome's infamous legion are many, with none in a positive manner. This unit of diehard Italian Leftcoms pillaged and burned her way through Russia in the crusade against Judeo-Bolshevism, remaining stationed in Moskowien as a part of Italian expedition and training program. Things would change for the worst once the West Russian War began and the relations between Germany and Italy broke down. Learning of German intentions to retreat and thus abandon the Legion, and Italian plans to erase it from its records for being too pro-German, Syndrome took his men deeper into Russia, amid the chaos of the war.\n\nNow the legion finds itself surrounded on all sides by hostile warlords who have, most probably, heard about its reputation and crimes. They now remain in their small part of the Russian hell, entrenching their position and looting, pillaging and burning everything they come across."
  BSK_to_death_name:0 "Vittoria o Morte"
  BSK_to_death_name_desc:0 "For the Legion there is nowhere left to run. Their homeland discarded them, their allies turned against them and they are left deep inside Russia to fend for themselves.\n\nDue to their former crimes against the Russian population, there can be no surrender or hope of captivity. They already know that they have been sentenced to death by every warlord surrounding them. This is a curse, but also a blessing - their only way out of this situation is victory at all cost. For the rest, defeat is an option, a chance to fight another day - for the Legion it is not.\n\n§REia Eia Alalà!§!"
+
+ MEL_chess_name:0 "Master of 6D Chess"
+ MEL_chess_name_desc:0 ""
+ MEL_russia_name:0 "Land of the Strong"
+ MEL_russia_name_desc:0 ""
+ MEL_alpha_omega_name:0 "Alpha and Omega of the Military"
+ MEL_alpha_omega_name_desc:0 ""
 
  ALT_prigo_name:0 "The Man Who Fooled the World"
  ALT_prigo_name_desc:0 ""

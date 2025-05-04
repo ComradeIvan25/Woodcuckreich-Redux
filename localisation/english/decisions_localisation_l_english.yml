@@ -22,7 +22,71 @@
  italy_powerstruggle_kill_bordiga_politician:0 "Assasinate a Pro-Bordiga Politician"
  bordiga_influence_loss_10:0 "Bordiga will lose 10 points of influence!"
 
+ burgundy_category:0 "Burgundian Destiny"
+ burgundy_category_desc:0 "As chaos has engulfed the Fatherland, we remain as the only standing VVestern DemoKKKracy, but this fact alone is not enough to fight against the Judeo-Bolsheviks.\n\nThe Reichsführer has embarked on several campaigns to prepare the Ordenstaat for the inevitable confrontation with all the enemies of the liberal free world."
+ burgundy_kult:0 "Intensify the Kulturkampf"
+ burgundy_ger:0 "Accept More Refugees from the Fatherland"
+ burgundy_locke:0 "Sacrifice 300 French Children to the Spirit of John Locke"
+ burgundy_ocult:0 "Dive Into the Occult"
+ burgundy_manouvers:0 "Waffen SS Exercises"
+ burgundy_work:0 "Import 3rd World Workers"
+
+ burgundy_attack:0 "This will increase the attack factor by 5."
+
+ burgundy_charlemagne_category:0 "Secrets of the Charlemagne"
+ burgundy_charlemagne_category_desc:0 "Instituted as a unit within Waffen SS, mainly to bolster the numbers of our men on the Eastern Front and to somewhat help with pacification of France, Chralemagne is comprised almost entirely of French volunteers. Despite their distinguished service, they have never been the most trustworthy element within the SS, mainly due to their French origin. While all previous commanders of these forces were more or less within the grasp of the SS, their new commanding officer, Zerohybrid, is a wildcard that rose through the ranks while never being officially a part of the SS or Reddit.\n\nMany in the leadership have suspected that these men will, sooner or later, try to establish a more autonomous organization with a goal of re-establishing French sovereignty. This poses a real threat to not only the Ordenstaat, but to the entirety of the New Order.\n\nAs documents about shady actions of the Charlemagne keep piling up, it is time to take action. Whatever happens, we must not let this impact the stability within the Ordenstaat - §Rotherwise, a grave future awaits us all.§!\n\n§RHimmler's Influence: [?himmler_influence_var|R0]/100.§!\n\n§BZerohybrid's Influence: [?zerohybrid_influence_var|B0]/100.§!\n\n§WStability in the Ordenstaat: [?ordenstaat_stability_var|W0]/100.§!"
+ burgundy_charlemagne_himmler:0 "Launch Investigation"
+ burgundy_charlemagne_french:0 "Expand Charlemagne's Operations"
+
+ burgundy_charlemagne_finish_mission:0 "Conclude the Investigation"
+
+ burgundy_charlemagne_himmler_influence_gain_mission:0 "Himmler is Gaining Influence!"
+ burgundy_charlemagne_himmler_gain_5:0 "§RHimmler will gain 5 points of influence!§!"
+ burgundy_charlemagne_himmler_gain_10:0 "§RHimmler will gain 10 points of influence!§!"
+ burgundy_charlemagne_himmler_loss_5:0 "§RHimmler will lose 5 points of influence!§!"
+ burgundy_charlemagne_himmler_loss_10:0 "§RHimmler will lose 10 points of influence!§!"
+ burgundy_charlemagne_himmler_loss_15:0 "§RHimmler will lose 15 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_influence_gain_mission:0 "§BZerohybrid is Gaining Influence!§!"
+ burgundy_charlemagne_zerohybrid_gain_5:0 "§BZerohybrid will gain 5 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_gain_10:0 "§BZerohybrid will gain 10 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_loss_5:0 "§BZerohybrid will lose 5 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_loss_10:0 "§BZerohybrid will lose 10 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_loss_15:0 "§BZerohybrid will lose 15 points of influence!§!"
+
+ burgundy_charlemagne_stability_gain_5:0 "§GIncreases Stability of the Ordenstaat by 5.§!"
+ burgundy_charlemagne_stability_gain_10:0 "§GIncreases Stability of the Ordenstaat by 10.§!"
+ burgundy_charlemagne_stability_loss_5:0 "§RDecreases Stability of the Ordenstaat by 5.§!"
+ burgundy_charlemagne_stability_loss_10:0 "§RDecreases Stability of the Ordenstaat by 5.§!"
+ burgundy_charlemagne_stability_loss_15:0 "§RDecreases Stability of the Ordenstaat by 15.§!"
+ burgundy_charlemagne_stability_loss_20:0 "§RDecreases Stability of the Ordenstaat by 20.§!"
+
+ burgundy_charlemagne_investigate_guns:0 "Investigate the Missing Equipment"
+ burgundy_charlemagne_move:0 "Move Charlemagne Units Out of Cities"
+ burgundy_charlemagne_investigate_officers:0 "Investigate Their Officers"
+ burgundy_charlemagne_replace:0 "Replace Their Officers with Germans"
+ burgundy_charlemagne_arrest_officers:0 "Arrest Their Officers"
+ burgundy_charlemagne_arrest_men:0 "Arrest Their Soldiers"
+ burgundy_charlemagne_reinforce_men:0 "Reinforce Garissons with German Soldiers"
+
+ burgundy_charlemagne_guns:0 "Smuggle Equipment out of Local Garrisons"
+ burgundy_charlemagne_move_french:0 "Move Charlemagne Units Into Cities"
+ burgundy_charlemagne_compromise_communication:0 "Compromise Their Communications"
+ burgundy_charlemagne_replace_french:0 "Replace German Administrators with French"
+ burgundy_charlemagne_assasinate_officers:0 "Assasinate Their Officers"
+ burgundy_charlemagne_assasinate_men:0 "Assasinate Their Soldiers"
+ burgundy_charlemagne_reinforce_men_french:0 "Reinforce Garrisons with Charlemagne Soldiers"
+
+ france_empire_category:0 "Jvpiter's Ambition"
+ france_empire_category_desc:0 "With Germany engulfed in the chaos of civil war, one must do whatever is necessary to survive... and win.\n\n§RI can't wait for Germany to fall into chaos so MY ideology will rise from the ashes!§!"
+
 
  america_category:0 "Unifying the States"
  america_category_desc:0 "Amerikkka lies in ruins. You need to unify it under the idiot you like."
- america_decision:0 "Unify the States"
+ america_unify:0 "Unify the States"
+
+ germany_category:0 "Der Nothingbürgerkrieg"
+ germany_category_desc:0 "With Germany engulfed in the chaos of civil war, one must do whatever is necessary to survive... and win.\n\n§YI can't wait for Germany to fall into chaos so MY ideology will rise from the ashes!§!"
+ germany_end_cw:0 "Proclaim Victory in the Nothingbürgerkrieg"
+
+ wrrf_red_army_category:0 "Rebuilding the Red Army"
+ wrrf_red_army_desc:0 "Workers' and Peasants' Red Army.\n\n§R"No power on earth will dare to encroach upon free Russia, if the bulwark of her liberty is an armed people which has destroyed the military caste, which has made all soldiers citizens and all citizens capable of bearing arms, soldiers."\n\n- Vladimir Lenin§!"

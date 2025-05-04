@@ -191,6 +191,45 @@ ideas = {
 			}
 		}
 
+		MEL_chess = {
+			name = MEL_chess_name
+
+			removal_cost = -1
+
+			picture = MEL_chess_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				war_support_factor = 0.3
+				army_morale_factor = 0.1
+			}
+		}
+
+		MEL_alpha_omega = {
+			name = MEL_alpha_omega_name
+
+			removal_cost = -1
+
+			picture = WRS_invincible_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_attack_factor = -0.1
+				army_defence_factor = 0.15
+				experience_loss_factor = -0.3
+				army_org_factor = -0.1
+				army_morale_factor = 0.1
+				experience_gain_army = 0.05
+			}
+		}
+
 		BUK_lost = {
 			name = BUK_lost_name
 

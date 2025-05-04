@@ -2,7 +2,7 @@ ideas = {
 	
 	country = {
 	
-		FRA_eagle = {
+		OCC_eagle = {
 			name = FRA_eagle_name
 
 			removal_cost = -1

@@ -12,6 +12,8 @@ ideologies = {
 			}
 			legionarism_sokkkdem = {
 			}
+			ddr_sokkkdem = {
+			}
 		}
 		
 		dynamic_faction_names = {

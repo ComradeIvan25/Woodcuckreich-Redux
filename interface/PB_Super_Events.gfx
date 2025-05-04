@@ -24,6 +24,18 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_SPEVNT_Schroder_Win"
+		texturefile = "gfx/super_events/SPEVNT_Schroder_Win.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Burgundian_CW"
+		texturefile = "gfx/super_events/SPEVNT_Burgundian_CW.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
 		name = "GFX_SPEVNT_American_Reunif_Florida"
 		texturefile = "gfx/super_events/SPEVNT_American_Reunif_Florida.dds"
 		legacy_lazy_load = no

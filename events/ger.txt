@@ -208,22 +208,27 @@ country_event = {
 		name = ger.1.a
 		custom_effect_tooltip = GER_begins
 		hidden_effect = {
+		set_global_flag = german_cw
 			AUS = {
-				country_event = { id = aus.1 days = 230 }
+				country_event = { id = aus.1 days = 30 }
 			}
 			MOS = {
-				country_event = { id = rk.3 days = 30 }
+				country_event = { id = rk.3 days = 15 }
 			}
 			BLR = {
-				country_event = { id = rk.1 days = 20 }
+				country_event = { id = rk.1 days = 12 }
 			}
 			UKR = {
-				country_event = { id = rk.2 days = 15 }
+				country_event = { id = rk.2 days = 7 }
 			}
 		GER = {country_lock_all_division_template = no}
 		PSY = {country_lock_all_division_template = no}
 		GLU = {country_lock_all_division_template = no}
 		SSK = {country_lock_all_division_template = no}
+
+		FRA = {
+			country_event = { id = fra.12 days = 2 }
+		}
 
 
 		GER = {
@@ -266,8 +271,6 @@ country_event = {
 		}
 
 		GER = {load_oob = "GER_civil_war"}
-		GER = {load_oob = "GER_cw_air_bba"}
-		GER = {delete_oob = "GER_1936_air_bba"}
 		GER = {load_naval_oob = "GER_naval_civ"}
 
 		GER = {
@@ -413,7 +416,15 @@ country_event = {
 				add_state_core = 85
 				add_state_core = 814
 		}
-		PSY = {load_oob = "PSY_1936"}
+		if = {
+			limit = {
+				has_country_flag = psykkko
+			}
+			PSY = {load_oob = "PSY_1937"}
+		}
+		else = {
+		    	PSY = {load_oob = "PSY_1936"}
+		}
 		PSY = {load_oob = "PSY_1936_air_bba"}
 
             PSY = {

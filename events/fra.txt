@@ -40,6 +40,147 @@ country_event = {
 	
 	option = {
 		name = fra.3.a
+                FRA = {set_country_flag = FRA_charlemagne_suspicion}
+                FRA = {set_country_flag = FRA_undecided}
+	}
+}
+
+#alles gut#
+country_event = {
+	id = fra.20
+	title = fra.20.t
+	desc = fra.20.d
+	picture = GFX_report_event_documents
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.20.a
+	}
+}
+
+#civil war zero#
+country_event = {
+	id = fra.21
+	title = fra.21.t
+	desc = fra.21.d
+	picture = GFX_report_event_documents
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.21.a
+		news_event = { id = wnews.56 days = 1 }
+		FRA = {
+		load_focus_tree = france_himmler_cw_focus
+		}
+		OCC = {
+				transfer_state = 17
+				transfer_state = 19
+				transfer_state = 14
+				transfer_state = 20
+				transfer_state = 22
+				transfer_state = 23
+				transfer_state = 15
+				transfer_state = 912
+				transfer_state = 30
+				transfer_state = 909
+				transfer_state = 26
+		}
+
+		OCC = {
+				add_state_core = 17
+				add_state_core = 19
+				add_state_core = 14
+				add_state_core = 20
+				add_state_core = 22
+				add_state_core = 23
+				add_state_core = 15
+				add_state_core = 912
+				add_state_core = 30
+				add_state_core = 909
+				add_state_core = 26
+		}
+		OCC = {load_oob = "OCC_cw"}
+		OCC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FRA
+		    }	
+		set_cosmetic_tag = OCC_char_cosmetic
+		remove_ideas = OCC_eagle
+		remove_ideas = OCC_macron	
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+		}
+		set_popularities = {
+			fascism = 100
+		}
+                OCC = { change_tag_from = FRA }
+		}
+	}
+}
+
+#civil war himmler#
+country_event = {
+	id = fra.22
+	title = fra.22.t
+	desc = fra.22.d
+	picture = GFX_report_event_documents
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.22.a
+		news_event = { id = wnews.56 days = 1 }
+		FRA = {
+		load_focus_tree = france_himmler_cw_focus
+		}
+		OCC = {
+				transfer_state = 17
+				transfer_state = 19
+				transfer_state = 14
+				transfer_state = 20
+				transfer_state = 22
+				transfer_state = 23
+				transfer_state = 15
+				transfer_state = 912
+				transfer_state = 30
+				transfer_state = 909
+				transfer_state = 26
+		}
+
+		OCC = {
+				add_state_core = 17
+				add_state_core = 19
+				add_state_core = 14
+				add_state_core = 20
+				add_state_core = 22
+				add_state_core = 23
+				add_state_core = 15
+				add_state_core = 912
+				add_state_core = 30
+				add_state_core = 909
+				add_state_core = 26
+		}
+		OCC = {load_oob = "OCC_cw"}
+		OCC = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FRA
+		    }	
+		set_cosmetic_tag = OCC_char_cosmetic
+		remove_ideas = OCC_eagle
+		remove_ideas = OCC_macron	
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+		}
+		set_popularities = {
+			fascism = 100
+		}
+		}
 	}
 }
 
@@ -57,6 +198,21 @@ country_event = {
 	}
 }
 
+#cw#
+country_event = {
+	id = fra.12
+	title = fra.12.t
+	desc = fra.12.d
+	picture = GFX_report_event_radio
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.12.a
+		load_focus_tree = france_himmler_focus
+	}
+}
+
 #germania#
 country_event = {
 	id = fra.5
@@ -68,24 +224,6 @@ country_event = {
 	
 	option = {
 		name = fra.5.a
-		FRA = {
-			country_event = { id = fra.12 days = 2 }
-		}
-	}
-}
-
-#cw#
-country_event = {
-	id = fra.12
-	title = fra.12.t
-	desc = fra.12.d
-	picture = GFX_report_event_germania
-	
-	is_triggered_only = yes
-	
-	option = {
-		name = fra.12.a
-		load_focus_tree = france_himmler_focus
 	}
 }
 
@@ -175,6 +313,8 @@ country_event = {
 	
 	option = {
 		name = fra.19.a
+		add_dynamic_modifier = { modifier = FRA_savior_of_west}
+                FRA = {set_country_flag = FRA_burgundy_alone}
 	}
 }
 
@@ -260,6 +400,7 @@ country_event = {
 	
 	option = {
 		name = fra.14.a
+                clr_country_flag = FRA_war_with_france
 		load_focus_tree = france_himmler_two_focus
 	}
 }

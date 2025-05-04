@@ -13,7 +13,7 @@ country_event = {
 	option = {
 		name = pal.1.a	
 		news_event = { id = wnews.20 days = 1 }
-            TUR = {
+            SYR = {
 		    declare_war_on = {
 		    type = annex_everything
 		    target = PAL
@@ -22,10 +22,6 @@ country_event = {
 
 		TUR = {
 		add_ideas = TUR_karaboga
-		}
-
-		PAL = {
-		country_event = { id = pal.6 days = 20 }
 		}
 
 		ITA = {
@@ -171,9 +167,6 @@ country_event = {
 		name = pal.4.a	
 		news_event = { id = wnews.21 days = 1 }
 		news_event = { id = wnews.32 days = 6 }
-		PAL = {
-		 white_peace = TUR
-		}
 		PAL = {
 		country_event = { id = pal.7 days = 30 }
 		}

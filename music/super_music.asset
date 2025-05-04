@@ -3,8 +3,16 @@ music = {
 	file = "fall_germany.ogg"
 }
 music = {
+	name = "super_gerhard"
+	file = "super_gerhard.ogg"
+}
+music = {
 	name = "super_jew_war"
 	file = "tno_se_nakam_war.ogg"
+}
+music = {
+	name = "super_burgundy_war"
+	file = "super_burgundy_war.ogg"
 }
 music = {
 	name = "super_italia"

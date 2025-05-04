@@ -98,6 +98,7 @@ country_event = {
 		USA = {
 		country_event = { id = america.4 days = 30 }
 		}
+            set_global_flag = american_cw
             VVS = {
 		    declare_war_on = {
 		    type = annex_everything
@@ -116,6 +117,18 @@ country_event = {
 		    target = FLO
 		    }	
             }
+            VVS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CSB
+		    }	
+            }
+            VVS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = WAS
+		    }	
+            }
             FLO = {
 		    declare_war_on = {
 		    type = annex_everything
@@ -125,121 +138,92 @@ country_event = {
             FLO = {
 		    declare_war_on = {
 		    type = annex_everything
+		    target = CSB
+		    }	
+            }
+            FLO = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = WAS
+		    }	
+            }
+            FLO = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = LUS
+		    }	
+            }
+            TEX = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CSB
+		    }	
+            }
+            TEX = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = WAS
+		    }	
+            }
+            LUS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = CSB
+		    }	
+            }
+            LUS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = WAS
+		    }	
+            }
+            USA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = VVS
+		    }	
+            }
+            USA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = FLO
+		    }	
+            }
+            USA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = TEX
+		    }	
+            }
+            USA = {
+		    declare_war_on = {
+		    type = annex_everything
 		    target = LUS
 		    }	
             }
 	}
 }
 
-#final war#
+#vaush collapse#
 country_event = {
-	id = america.4
-	title = america.4.t
-	desc = america.4.d
+	id = america.5
+	title = america.5.t
+	desc = america.5.d
 	picture = GFX_report_event_speech
 	
 	is_triggered_only = yes
 	
 	
 	option = {
-		name = america.4.a	
-
-
-          if = {
-	        limit = { 
-			 CSB = { exists = yes }
-	            	}
-            CSB = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = VVS
-		    }	
-            }
-            CSB = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = FLO
-		    }	
-            }
-            CSB = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = LUS
-		    }	
-            }
-            CSB = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = TEX
-		    }	
-            }
-        }
-
-
-          if = {
-	        limit = { 
-			 WAS = { exists = yes }
-	            	}
-            WAS = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = VVS
-		    }	
-            }
-            WAS = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = FLO
-		    }	
-            }
-            WAS = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = LUS
-		    }	
-            }
-            WAS = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = TEX
-		    }	
-            }
-        }
-
-          if = {
-	        limit = { 
-			 USA = { exists = yes }
-	            	}
-	   USA = {
-		   declare_war_on = {
-		   type = annex_everything
-		   target = VVS
-		}	
-	    }
-            USA = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = FLO
-		    }	
-            }
-            USA = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = LUS
-		    }	
-            }
-            USA = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = TEX
-		    }	
-            }
-        }
-
+		name = america.5.a	
+		OGA = {
+			annex_country = {
+			target = VVS
+			transfer_troops = no
+		}
+	news_event = { id = wnews.55 days = 1 }
 	}
 }
-
-
 
 
 

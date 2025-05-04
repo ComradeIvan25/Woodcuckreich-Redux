@@ -73,6 +73,48 @@ characters = {
 		}
 	}
 
+	OCC_zero = {
+		name = "Zerohybrid"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/zerohybrid.png"
+			}
+			army = {
+				large = "gfx/leaders/FRA/zerohybrid.png"
+			}
+		}
+		country_leader = {
+			ideology = falangism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+		advisor={
+			slot = theorist
+			idea_token = zerohybrid
+			ledger = army
+			allowed = {
+				original_tag = OCC
+			}
+			traits = {
+				blitzkrieg_theorist
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		field_marshal={
+			traits={ media_personality harsh_leader armor_officer }
+			skill=4
+			attack_skill=4
+			defense_skill=4
+			planning_skill=3
+			logistics_skill=2
+			legacy_id=101
+		}
+	}
+
 ####GENERALS####
 
 	FRA_jean_de_lattre_de_tassigny={

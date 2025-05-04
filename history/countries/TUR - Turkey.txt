@@ -39,6 +39,11 @@ set_autonomy = {
 	autonomous_state = autonomy_puppet
 }
 
+set_autonomy = {
+	target = SYR
+	autonomous_state = autonomy_puppet
+}
+
 ###################
 #### 3D MODELS ####
 ###################

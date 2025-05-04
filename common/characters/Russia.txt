@@ -15,6 +15,21 @@ characters = {
 		}
 	}
 
+	KOM_duma = {
+		name = "State Duma"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/duma.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	ALT_prigozhin = {
 		name = "Yevgeny Prigozhin"
 		portraits = {
@@ -109,7 +124,7 @@ characters = {
 		name = "NordHampster"
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/SOV/OVO/fvtvs.png"
+				large = "gfx/leaders/SOV/nordhamster.png"
 			}
 		}
 		country_leader = {

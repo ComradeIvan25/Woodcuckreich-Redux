@@ -243,7 +243,7 @@ units = {
 			name_order = 43
 		}
 		location = 11516
-		division_template = "Division Coloniale"	 	# Second line, reserve equipment
+		division_template = "Division d'Infanterie"	 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
 

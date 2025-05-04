@@ -1,0 +1,216 @@
+focus_tree = {
+	id = france_himmler_cw_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = FRA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = FRA_brudermort
+		icon = GFX_focus_FRA_burgerkrieg
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = FRA_call_men
+		icon = GFX_focus_FRA_call_upon_men
+		x = -2
+		y = 1
+
+		prerequisite = {focus = FRA_brudermort}
+		mutually_exclusive = { }
+		relative_position_id = FRA_brudermort
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_manpower = 100000
+		}
+	}
+	focus = {
+		id = FRA_emergency_guns
+		icon = GFX_focus_AUS_help
+		x = 0
+		y = 1
+
+		prerequisite = {focus = FRA_brudermort}
+		mutually_exclusive = { }
+		relative_position_id = FRA_brudermort
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 150
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_call_upon_butcher
+		icon = GFX_focus_FRA_call_upon_the_butcher
+		x = 2
+		y = 1
+
+		prerequisite = {focus = FRA_brudermort}
+		mutually_exclusive = { }
+		relative_position_id = FRA_brudermort
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = FRA_my_honor
+		icon = GFX_focus_FRA_my_honor
+		x = 0
+		y = 2
+
+		prerequisite = {focus = FRA_call_men}
+		prerequisite = {focus = FRA_emergency_guns}
+		prerequisite = {focus = FRA_call_upon_butcher}
+		mutually_exclusive = { }
+		relative_position_id = FRA_brudermort
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = FRA_my_loyalty
+		icon = GFX_focus_FRA_my_loyalty
+		x = 0
+		y = 3
+
+		prerequisite = {focus = FRA_my_honor}
+		mutually_exclusive = { }
+		relative_position_id = FRA_brudermort
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = FRA_free_market
+		icon = GFX_focus_FRA_to_the_free_market
+		x = 0
+		y = 4
+
+		prerequisite = {focus = FRA_my_loyalty}
+		mutually_exclusive = { }
+		relative_position_id = FRA_brudermort
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.5 }
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_triumph_of_the_will
+		icon = GFX_focus_FRA_triumph_of_the_will
+		x = 0
+		y = 5
+
+		prerequisite = {focus = FRA_free_market}
+		mutually_exclusive = { }
+		relative_position_id = FRA_brudermort
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.5 }
+			}
+		}
+	}
+}

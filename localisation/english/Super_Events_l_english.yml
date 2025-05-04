@@ -15,8 +15,10 @@
   GFX_SPEVNT_Legalist_TEXT:0 "The German craves the whip, as the Negro craves the Watermelon.\n §Y-Lord Commissar-§!"
   GFX_SPEVNT_Freikorp:0 "GERMAN REUNIFICATION"
   GFX_SPEVNT_Freikorp_TEXT:0 "Marktwirtschaft macht frei!\n §Y-Average Republic Enjoyer-§!"
+  GFX_SPEVNT_Gerhard:0 "GERMAN REUNIFICATION"
+  GFX_SPEVNT_Gerhard_TEXT:0 "Gerhard Schröder: The Man Who Saved Germany.\n §Y-Deleted User-§!"
   GFX_SPEVNT_Trashi:0 "BALKAN REUNIFICATION"
-  GFX_SPEVNT_Trashi_TEXT:0 "Majmune\n §Y-Stojan Telefonske Zajebancije-§!"
+  GFX_SPEVNT_Trashi_TEXT:0 "Majmune.\n §Y-Stojan Telefonske Zajebancije-§!"
   GFX_SPEVNT_Race_War:0 "PACO-MOROCCAN HYPERWAR"
   GFX_SPEVNT_Race_War_TEXT:0 "I am here for the national socialism.\n §Y-Random Moroccan-§!"
   GFX_SPEVNT_CW:0 "GREAT CHINESE WAR"
@@ -33,6 +35,8 @@
   GFX_SPEVNT_SCW_TEXT:0 "It is better to be the widow of a hero than the wife of a coward.\n §Y-Dolores Ibárruri-§!"
   GFX_SPEVNT_ITALOTURK:0 "ITALO-TURKISH WAR"
   GFX_SPEVNT_ITALOTURK_TEXT:0 "Sovereignty is not given, it is taken.\n §Y-Mustafa Kemal Atatürk-§!"
+  GFX_SPEVNT_BURG:0 "BURGUNDIAN CIVIL WAR"
+  GFX_SPEVNT_BURG_TEXT:0 "Mutinies are crushed in accordance with eternal and unchanging iron laws.\n §Y-Adolf Hitler-§!"
 
 
   GFX_SPEVNT_America:0 "AMERIKKKAN WAR"

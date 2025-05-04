@@ -21,6 +21,18 @@ scripted_gui = {
 		}
 
 		triggers = {
+			Super_Event_Image_Schroder_Win_visible = {
+				has_global_flag  = gerhard_w
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Burgundian_CW_visible = {
+				has_global_flag  = Burgundian_CW
+			}
+		}
+
+		triggers = {
 			Super_Event_Image_SCW_visible = {
 				has_global_flag  = Spanish_CW
 			}
@@ -302,6 +314,20 @@ scripted_gui = {
 						has_global_flag = Fehlinger
 					}
 					clr_global_flag  = Fehlinger
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = Burgundian_CW
+					}
+					clr_global_flag  = Burgundian_CW
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = gerhard_w
+					}
+					clr_global_flag  = gerhard_w
 				}
 			}
 		}

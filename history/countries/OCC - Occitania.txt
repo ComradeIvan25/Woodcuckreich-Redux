@@ -3,7 +3,7 @@
 oob = "OCC_1936"
 
 add_ideas = {
-		FRA_eagle
+		OCC_eagle
 		OCC_macron
 }
 
@@ -113,6 +113,7 @@ if = {
 }
 
 recruit_character = OCC_rasisme
+recruit_character = OCC_zero
 
 recruit_character = FRA_maurice_thorez
 recruit_character = FRA_pierre_laval

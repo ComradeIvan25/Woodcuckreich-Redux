@@ -27,6 +27,18 @@ guiTypes = {
 		}
 
 		iconType = {
+			name ="Super_Event_Image_Schroder_Win"
+			spriteType = "GFX_SPEVNT_Schroder_Win"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
+			name ="Super_Event_Image_Burgundian_CW"
+			spriteType = "GFX_SPEVNT_Burgundian_CW"
+			position = { x = 35 y = 0 }
+		}
+
+		iconType = {
 			name ="Super_Event_Image_German_Civil_War"
 			spriteType = "GFX_SPEVNT_German_Civil_War"
 			position = { x = 35 y = 0 }

@@ -3,6 +3,38 @@ spriteTypes = {
 	## MOD FOCUS ##
 
 	SpriteType = {
+		name = "GFX_focus_FRA_call_upon_men"
+		texturefile = "gfx/interface/goals/focus_FRA_call_upon_men.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_call_upon_the_butcher"
+		texturefile = "gfx/interface/goals/focus_FRA_call_upon_the_butcher.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_triumph_of_the_will"
+		texturefile = "gfx/interface/goals/focus_FRA_triumph_of_the_will.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_to_the_free_market"
+		texturefile = "gfx/interface/goals/focus_FRA_to_the_free_market.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_full_alert"
+		texturefile = "gfx/interface/goals/focus_FRA_full_alert.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_burgerkrieg"
+		texturefile = "gfx/interface/goals/focus_FRA_burgerkrieg.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_my_loyalty"
+		texturefile = "gfx/interface/goals/focus_FRA_my_loyalty.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_my_honor"
+		texturefile = "gfx/interface/goals/focus_FRA_my_honor.png"
+	}
+	SpriteType = {
 		name = "GFX_focus_ITA_rome"
 		texturefile = "gfx/interface/goals/focus_ITA_rome.png"
 	}

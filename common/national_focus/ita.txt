@@ -471,6 +471,8 @@
 			ITA = {
 				country_event = { id = ita.10 }
 			}
+			ITA = {end_puppet = PAL}
+			PAL = {leave_faction = yes}
 		}
 
 		}

@@ -1,0 +1,85 @@
+germany_category = {		
+	
+	germany_end_cw = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = GER
+			original_tag = SSK
+			original_tag = PSY
+			original_tag = GLU
+			original_tag = AUS
+			}
+		}
+		visible = {
+			has_global_flag = german_cw
+		}
+
+		available = {
+			has_war = no
+			64 = {
+				is_owned_by = FROM
+			}
+			55 = {
+				is_owned_by = FROM
+			}
+			63 = {
+				is_owned_by = FROM
+			}
+			28 = {
+				is_owned_by = FROM
+			}
+			4 = {
+				is_owned_by = FROM
+			}
+		}
+		priority = 50
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			set_country_flag = german_cw_ended
+			clr_global_flag = german_cw
+			set_capital = {
+				state = 64
+				remember_old_capital = no
+			}
+			every_owned_state = {
+				add_core_of = FROM
+			}
+			if = { #schroder
+				limit = {
+					original_tag = GER
+				}
+				news_event = {id = wnews.57}
+			}
+			if = { #schroder
+				limit = {
+					original_tag = SSK
+				}
+				news_event = {id =  wnews.7}
+			}
+			if = { #schroder
+				limit = {
+					original_tag = PSY
+				}
+				news_event = {id = wnews.5}
+			}
+			if = { #schroder
+				limit = {
+					original_tag = GLU
+				}
+				news_event = {id = wnews.6}
+			}
+		}
+	}
+
+}

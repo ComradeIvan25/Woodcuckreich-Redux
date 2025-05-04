@@ -284,6 +284,10 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/news_gerhard.dds"
 	}
 	spriteType = {
+		name = "GFX_news_event_gerhard_w"
+		texturefile = "gfx/event_pictures/news_gerhard_w.dds"
+	}
+	spriteType = {
 		name = "GFX_news_event_icw"
 		texturefile = "gfx/event_pictures/news_icw.dds"
 	}
@@ -442,5 +446,13 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_roa_w"
 		texturefile = "gfx/event_pictures/news_roa_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_american_collapse"
+		texturefile = "gfx/event_pictures/news_american_collapse.dds"
+	}
+	spriteType = {
+		name = "GFX_news_burgundian_cw"
+		texturefile = "gfx/event_pictures/news_burgundian_cw.dds"
 	}
 }

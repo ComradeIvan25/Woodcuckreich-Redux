@@ -271,9 +271,33 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			FRA = {
-				country_event = { id = fra.6 }
+		custom_effect_tooltip = FRA_outcome
+		hidden_effect = {
+			IF = {
+				limit = { has_country_flag = FRA_himmler_w }
+			        FRA = {
+				country_event = { id = fra.20 }
+			        }	
 			}
+			IF = {
+				limit = { has_country_flag = FRA_zerohybrid_w }
+			        FRA = {
+				country_event = { id = fra.6 }
+			        }	
+			}
+			IF = {
+				limit = { has_country_flag = FRA_himmler_w_cw }
+			        FRA = {
+				country_event = { id = fra.22 }
+			        }	
+			}
+			IF = {
+				limit = { has_country_flag = FRA_zerohybrid_w_cw }
+			        FRA = {
+				country_event = { id = fra.21 }
+			        }	
+			}
+		}
 		}
 	}
 }

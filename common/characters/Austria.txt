@@ -30,6 +30,160 @@ characters = {
 		}
 	}
 
+###PSSOYKKKO GENERALS###
+
+	PSY_ernst_barkmann = {
+		name = "Ernst Barkmann"
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Enst_Bakmann.dds" }
+		}
+		corps_commander = {
+			traits = { brilliant_strategist armor_officer panzer_leader }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 92
+		}
+	}
+	PSY_erich_naumann = {
+		name = "Erich Naumann"
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Erich_Naumann.dds" }
+		}
+		corps_commander = {
+			traits = { organizer trickster }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 93
+		}
+	}
+	PSY_georg_bochmann = {
+		name = "Georg Bochmann"
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Georg_Bochmann.dds" }
+		}
+		corps_commander = {
+			traits = { panzer_leader winter_specialist combined_arms_expert }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = 94
+		}
+	}
+	PSY_heinz_harmel = {
+		name = "Heinz Harmel"
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Heinz_Harmel.dds" }
+		}
+		corps_commander = {
+			traits = { inflexible_strategist ranger urban_assault_specialist }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 86
+		}
+	}
+	PSY_herbert_otto_gille = {
+		name = "Otto Gille"
+		portraits = {
+			civilian = { small = "GFX_idea_GER_Herbert_Otto_Gille" }
+			army = { 
+				large = "gfx/leaders/GER/Portrait_GER_Herbert_Otto_Gille.dds"
+				small = "gfx/leaders/GER/GER_minister_Herbert_Otto_Gille.dds" 
+			}
+		}
+		field_marshal = {
+			traits = { war_hero panzer_leader winter_specialist aggressive_assaulter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 4
+			legacy_id = 121
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PSY_Herbert_Otto_Gille_adv
+			allowed = { original_tag = PSY }
+			traits = {
+				prince_of_terror
+			}
+			ledger = civilian
+			cost = -1
+			removal_cost = -1
+			ai_will_do = { factor = 0 }
+		}
+	}
+	PSY_hermann_priess = {
+		name = "Hermann Priess"
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Hermann_Priess.dds" }
+		}
+		corps_commander = {
+			traits = { career_officer trickster panzer_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = 95
+		}
+	}
+	PSY_hugo_kraas = {
+		name = "Hugo Kraas"
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Hugo_Kraas.dds" }
+		}
+		corps_commander = {
+			traits = { commando hill_fighter }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = 87
+		}
+	}
+	PSY_sylvester_stadler = {
+		name = "Sylvester Stadler"
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Sylvester_Stadler.dds" }
+		}
+		corps_commander = {
+			traits = { infantry_leader winter_specialist ranger }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = 105
+		}
+	}
+	PSY_otto_kumm = {
+		name = "Otto Kumm"
+		portraits = {
+			army = { large = "gfx/leaders/GER/Portrait_GER_Otto_Kumm.dds" }
+		}
+		corps_commander = {
+			traits = { trait_reckless infantry_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 90
+		}
+	}
+
 ###GENERALS###
 
 	AUS_karl_eglseer={

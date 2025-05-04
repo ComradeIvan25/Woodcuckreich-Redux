@@ -12,7 +12,7 @@ italy_powerstruggle_category = {
 	}
 }
 
-america_category = {
+amerikkkan_category = {
 	icon = GFX_category_icon
 	picture = GFX_category_image_america	
 	priority = 1		
@@ -29,6 +29,56 @@ america_category = {
 		original_tag = TEX
 		original_tag = VVS
 		original_tag = FLO 
+	}
+}
+
+burgundy_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_burgundy	
+	priority = 2		
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		original_tag = FRA
+		FRA = {has_country_flag = FRA_burgundy_alone}
+	}
+}
+
+burgundy_charlemagne_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_ss	
+	priority = 1		
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		original_tag = FRA
+		has_country_flag = FRA_charlemagne_suspicion
+	}
+}
+
+germany_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_gcw	
+	priority = 1		
+	
+	allowed = {
+	}
+	visible = {
+	}
+}
+
+america_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_america	
+	priority = 1		
+	
+	allowed = {
+	}
+	visible = {
 	}
 }
 

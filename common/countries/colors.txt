@@ -386,13 +386,13 @@ JOR = {
 }
 
 SYR = {
-	color = rgb { 124 154 112 }
-	color_ui = rgb { 124 154 112 }
+	color = rgb { 161 69 69 }
+	color_ui = rgb { 161 69 69 }
 }
 
 SER = {
-	color = rgb { 20 30 110 }
-	color_ui = rgb { 20 30 110 }
+	color = rgb { 161 69 69 }
+	color_ui = rgb { 161 69 69 }
 }
 
 ICE = {

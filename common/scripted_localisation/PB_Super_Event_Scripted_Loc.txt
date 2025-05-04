@@ -10,6 +10,20 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = Burgundian_CW
+        }
+        localization_key = "GFX_SPEVNT_BURG"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = gerhard_w
+        }
+        localization_key = "GFX_SPEVNT_Gerhard"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = Spanish_CW
         }
         localization_key = "GFX_SPEVNT_SCW"
@@ -315,5 +329,19 @@ defined_text = {
             has_global_flag = italoturk
         }
         localization_key = "GFX_SPEVNT_ITALOTURK_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = Burgundian_CW
+        }
+        localization_key = "GFX_SPEVNT_BURG_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = gerhard_w
+        }
+        localization_key = "GFX_SPEVNT_Gerhard_TEXT"
     }
 }
