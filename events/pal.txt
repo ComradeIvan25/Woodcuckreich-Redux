@@ -94,6 +94,32 @@ country_event = {
 	}
 }
 
+#bashar#
+country_event = {
+	id = pal.77
+	title = pal.77.t
+	desc = pal.77.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.77.a	
+		TUR = {end_puppet = SYR}
+		news_event = { id = wnews.59 days = 1 }
+		remove_ideas = SYR_erdogan
+		remove_ideas = SYR_bashar 
+			set_politics = {
+				ruling_party = fascism
+			}
+			set_popularities = {
+				fascism = 75
+				communism = 25
+			}
+	}
+}
+
 #mao#
 country_event = {
 	id = pal.7

@@ -17,6 +17,21 @@ country_event = {
 	}
 }
 
+#cultrev finale#
+country_event = {
+	id = ita.25
+	title = ita.25.t
+	desc = ita.25.d
+	picture = GFX_report_event_bordiga
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.25.a
+	}
+}
+
 #silvios help#
 country_event = {
 	id = ita.42

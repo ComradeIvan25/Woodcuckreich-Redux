@@ -12,6 +12,20 @@ italy_powerstruggle_category = {
 	}
 }
 
+italy_cultural_rev_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_cultural_revolution	
+	priority = 1		
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		original_tag = ITA
+		ITA = {has_country_flag = cultural_rev}
+	}
+}
+
 amerikkkan_category = {
 	icon = GFX_category_icon
 	picture = GFX_category_image_america	

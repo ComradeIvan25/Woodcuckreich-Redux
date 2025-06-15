@@ -16,6 +16,7 @@ if = {
 set_convoys = 5
 
 recruit_character = SYR_erdogan
+recruit_character = SYR_bashar 
 add_ideas = SYR_exile
 add_ideas = SYR_bashar
 1939.1.1 = {

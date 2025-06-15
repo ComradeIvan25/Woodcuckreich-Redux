@@ -5,6 +5,7 @@
  italy_powerstruggle_meloni_influence_gain_mission:0 "Meloni is gaining influence!"
  meloni_influence_gain_10:0 "Meloni will gain 10 points of influence!"
  meloni_influence_gain_15:0 "Meloni will gain 15 points of influence!"
+ meloni_influence_gain_20:0 "Meloni will gain 20 points of influence!"
  italy_powerstruggle_bordiga_influence_gain_mission:0 "Bordiga is gaining influence!"
  bordiga_influence_gain_10:0 "Bordiga will gain 10 points of influence!"
  bordiga_influence_gain_15:0 "Bordiga will gain 15 points of influence!"
@@ -21,6 +22,28 @@
  meloni_influence_loss_10:0 "Meloni will lose 10 points of influence!"
  italy_powerstruggle_kill_bordiga_politician:0 "Assasinate a Pro-Bordiga Politician"
  bordiga_influence_loss_10:0 "Bordiga will lose 10 points of influence!"
+
+ italy_cultural_rev_category:0 "§RGrande Rivoluzione Culturale Proletaria§!"
+ italy_cultural_rev_category_desc:0 "While the national revolution of the Italian people has been accomplished long ago, the habits and culture of the old, corrupt, Judeo-Bolshevik, woke order have remained. This has grown to become a parasite like problem which rots the Italian society and threatens to undermine the revolution.\n\n§RUnrest Level:§! [?unrest_var|R0]/100.\n\nGoals of the §RGrande Rivoluzione Culturale Proletaria§! are [?revolution_var|R0]/100. complete."
+
+ italy_cultural_rev_unrest_mission:0 "§RUnrest is spreading!§!"
+ italy_cultural_rev_kill:0 "§RKill Landlords§!"
+
+ unrest_gain_10:0 "§RUnrest will increase by 10%§!"
+ unrest_gain_15:0 "§RUnrest will increase by 15%§!"
+ unrest_gain_20:0 "§RUnrest will increase by 20%§!"
+
+ goals_gain_10:0 "§GCompletion of the Cultural Revolution's goals will increase by 10%§!"
+ goals_gain_15:0 "§GCompletion of the Cultural Revolution's goals will increase by 15%§!"
+ goals_gain_20:0 "§GCompletion of the Cultural Revolution's goals will increase by 20%§!"
+
+ unrest_loss_10:0 "§GUnrest will decrease by 10%§!"
+ unrest_loss_15:0 "§GUnrest will decrease by 15%§!"
+ unrest_loss_20:0 "§GUnrest will decrease by 20%§!"
+
+ goals_loss_10:0 "§GCompletion of the Cultural Revolution's goals will decrease by 10%§!"
+ goals_loss_15:0 "§GCompletion of the Cultural Revolution's goals will decrease by 15%§!"
+ goals_loss_20:0 "§GCompletion of the Cultural Revolution's goals will decrease by 20%§!"
 
  burgundy_category:0 "Burgundian Destiny"
  burgundy_category_desc:0 "As chaos has engulfed the Fatherland, we remain as the only standing VVestern DemoKKKracy, but this fact alone is not enough to fight against the Judeo-Bolsheviks.\n\nThe Reichsführer has embarked on several campaigns to prepare the Ordenstaat for the inevitable confrontation with all the enemies of the liberal free world."

@@ -74,6 +74,21 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.58
+	title = wnews.58.t
+	desc = wnews.58.d
+	picture = GFX_news_italian_cult_rev
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.58.a
+	}
+}
+
+news_event = {
 	id = wnews.53
 	title = wnews.53.t
 	desc = wnews.53.d
@@ -85,6 +100,21 @@ news_event = {
 
 	option ={
 		name = wnews.53.a
+	}
+}
+
+news_event = {
+	id = wnews.59
+	title = wnews.59.t
+	desc = wnews.59.d
+	picture = GFX_news_syria
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.59.a
 	}
 }
 

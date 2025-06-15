@@ -455,4 +455,12 @@ spriteTypes = {
 		name = "GFX_news_burgundian_cw"
 		texturefile = "gfx/event_pictures/news_burgundian_cw.dds"
 	}
+	spriteType = {
+		name = "GFX_news_italian_cult_rev"
+		texturefile = "gfx/event_pictures/news_italian_cult_rev.dds"
+	}
+	spriteType = {
+		name = "GFX_news_syria"
+		texturefile = "gfx/event_pictures/news_syria.dds"
+	}
 }

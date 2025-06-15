@@ -494,7 +494,11 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			set_country_flag = cultural_rev
+			add_ideas = ITA_cult
 			add_political_power = 20
+			add_to_variable = { var = meloni_influence_var value = 15 }
+			custom_effect_tooltip = meloni_influence_gain_15
 		}
 	}
 
@@ -517,6 +521,10 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			add_to_variable = { var = unrest_var value = 10 }
+			custom_effect_tooltip = unrest_gain_10
+			add_to_variable = { var = revolution_var value = 10 }
+			custom_effect_tooltip = goals_gain_10
 			ITA = {
 				country_event = { id = ita.19 }
 			}
@@ -542,7 +550,13 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_political_power = 25
+			add_to_variable = { var = unrest_var value = -15 }
+			custom_effect_tooltip = unrest_loss_15
+			add_to_variable = { var = revolution_var value = 15 }
+			custom_effect_tooltip = goals_gain_15
+			add_to_variable = { var = meloni_influence_var value = 10 }
+			custom_effect_tooltip = meloni_influence_gain_10
 		}
 	}
 
@@ -565,7 +579,12 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_to_variable = { var = unrest_var value = 20 }
+			custom_effect_tooltip = unrest_gain_20
+			add_to_variable = { var = revolution_var value = 10 }
+			custom_effect_tooltip = goals_gain_10
+			add_to_variable = { var = meloni_influence_var value = 10 }
+			custom_effect_tooltip = meloni_influence_gain_10
 		}
 	}
 
@@ -589,6 +608,8 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+			add_to_variable = { var = unrest_var value = -10 }
+			custom_effect_tooltip = unrest_loss_10
 		}
 	}
 
@@ -612,6 +633,10 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+			add_to_variable = { var = unrest_var value = -15 }
+			custom_effect_tooltip = unrest_loss_15
+			add_to_variable = { var = revolution_var value = -15 }
+			custom_effect_tooltip = goals_loss_15
 		}
 	}
 
@@ -635,7 +660,40 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_to_variable = { var = meloni_influence_var value = 20 }
+			custom_effect_tooltip = meloni_influence_gain_20
+			add_to_variable = { var = revolution_var value = 20 }
+			custom_effect_tooltip = goals_gain_20
+			news_event = { id = wnews.58 days = 1 }
+
+			IF = {
+				limit = {
+				check_variable = {unrest_var < revolution_var}
+				check_variable = {revolution_var > 80}
+				}
+				set_country_flag = ITA_cultrev_massive_w
+			}
+			IF = {
+				limit = {
+				check_variable = {unrest_var < revolution_var}
+				check_variable = {80 > revolution_var > 50}
+				}
+				set_country_flag = ITA_cultrev_w
+			}
+			IF = {
+				limit = {
+				check_variable = {unrest_var < revolution_var}
+				check_variable = {50 > revolution_var > 30}
+				}
+				set_country_flag = ITA_cultrev_l
+			}
+			IF = {
+				limit = {
+				check_variable = {unrest_var < revolution_var}
+				check_variable = {revolution_var < 30}
+				}
+				set_country_flag = ITA_cultrev_massive_l
+			}
 		}
 	}
 

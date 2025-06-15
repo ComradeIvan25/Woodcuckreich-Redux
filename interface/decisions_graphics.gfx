@@ -16,6 +16,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/decisions/category_image_vtaly.dds"
 	}
 	spriteType = {
+		name = "GFX_category_image_cultural_revolution"
+		texturefile = "gfx/interface/decisions/category_image_cultural_revolution.dds"
+	}
+	spriteType = {
 		name = "GFX_category_image_america"
 		texturefile = "gfx/interface/decisions/category_image_america.dds"
 	}

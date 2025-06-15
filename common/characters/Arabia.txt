@@ -15,6 +15,21 @@ characters = {
 		}
 	}
 
+	SYR_bashar = {
+		name = "Bashar Al Assad"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TUR/lion.png"
+			}
+		}
+		country_leader = {
+			ideology = baathism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	PAL_maoists = {
 		name = "Democratic Front for the Liberation of Palestine"
 		portraits = {
