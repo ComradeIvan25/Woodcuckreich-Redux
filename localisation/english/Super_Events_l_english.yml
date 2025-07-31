@@ -37,6 +37,8 @@
   GFX_SPEVNT_ITALOTURK_TEXT:0 "Sovereignty is not given, it is taken.\n §Y-Mustafa Kemal Atatürk-§!"
   GFX_SPEVNT_BURG:0 "BURGUNDIAN CIVIL WAR"
   GFX_SPEVNT_BURG_TEXT:0 "Mutinies are crushed in accordance with eternal and unchanging iron laws.\n §Y-Adolf Hitler-§!"
+  GFX_SPEVNT_LEAD:0 "DAYS OF LEAD"
+  GFX_SPEVNT_LEAD_TEXT:0 "The first method for estimating the intelligence of a ruler is to look at the men he has around him.\n §Y-Niccolò Machiavelli-§!"
 
 
   GFX_SPEVNT_America:0 "AMERIKKKAN WAR"
@@ -51,7 +53,7 @@
   GFX_SPEVNT_America_Reunif_Bvden_TEXT:0 "America can be defined in a single word: Asssfhhhtlllmmnfff.\n §Y-Joe Biden-§!"
   GFX_SPEVNT_America_Reunif_Long:0 "AMERIKKKAN REUNIFICATION"
   GFX_SPEVNT_America_Reunif_Long_TEXT:0 "I used to get things done by saying please. Now I dynamite 'em out of my path.\n §Y-Huey Long-§!"
-  GFX_SPEVNT_America_Reunif_Shisponk:0 "AMERIKKKAN REUNIFICATION"
+  GFX_SPEVNT_America_Reunif_Shisponk:0 "AMERIKKKAN DESTRUCTION"
   GFX_SPEVNT_America_Reunif_Shisponk_TEXT:0 "I don't see much future for the Americans... it's a decayed country... my feelings against Americanism are feelings of hatred and deep repugnance.\n §Y-Adolf Hitler-§!"
   GFX_SPEVNT_America_Reunif_Conf:0 "AMERIKKKAN REUNIFICATION"
   GFX_SPEVNT_America_Reunif_Conf_TEXT:0 "Did you know that Stalin was from the sweet sweet land of Georgia? That's right liberal, Stalin was a proud confederate!\n §Y-Turning Point CSA-§!"

@@ -74,6 +74,29 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.65
+	title = wnews.65.t
+	desc = wnews.65.d
+	picture = GFX_news_p2_coup
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = years_of_lead
+		play_song = "super_espana"
+		}
+	}
+
+	option ={
+		name = wnews.65.a
+	}
+}
+
+news_event = {
 	id = wnews.58
 	title = wnews.58.t
 	desc = wnews.58.d
@@ -85,6 +108,111 @@ news_event = {
 
 	option ={
 		name = wnews.58.a
+	}
+}
+
+news_event = {
+	id = wnews.63
+	title = wnews.63.t
+	desc = wnews.63.d
+	picture = GFX_news_france_zero
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.63.a
+	}
+}
+
+news_event = {
+	id = wnews.66
+	title = wnews.66.t
+	desc = wnews.66.d
+	picture = GFX_news_italoturkish_talks
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.66.a
+	}
+}
+
+news_event = {
+	id = wnews.67
+	title = wnews.67.t
+	desc = wnews.67.d
+	picture = GFX_news_italoturkish_talks
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.67.a
+	}
+}
+
+news_event = {
+	id = wnews.64
+	title = wnews.64.t
+	desc = wnews.64.d
+	picture = GFX_news_burgundian_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.64.a
+	}
+}
+
+news_event = {
+	id = wnews.60
+	title = wnews.60.t
+	desc = wnews.60.d
+	picture = GFX_news_nordikkk_civil_war
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.60.a
+	}
+}
+
+news_event = {
+	id = wnews.61
+	title = wnews.61.t
+	desc = wnews.61.d
+	picture = GFX_news_sweden_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.61.a
+	}
+}
+
+news_event = {
+	id = wnews.62
+	title = wnews.62.t
+	desc = wnews.62.d
+	picture = GFX_news_norway_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.62.a
 	}
 }
 

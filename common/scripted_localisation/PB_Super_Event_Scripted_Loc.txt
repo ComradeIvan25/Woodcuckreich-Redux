@@ -17,6 +17,13 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = years_of_lead
+        }
+        localization_key = "GFX_SPEVNT_LEAD"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = gerhard_w
         }
         localization_key = "GFX_SPEVNT_Gerhard"
@@ -343,5 +350,12 @@ defined_text = {
             has_global_flag = gerhard_w
         }
         localization_key = "GFX_SPEVNT_Gerhard_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = years_of_lead
+        }
+        localization_key = "GFX_SPEVNT_LEAD_TEXT"
     }
 }

@@ -62,7 +62,294 @@ italy_cultural_rev_category = {
 			custom_effect_tooltip = goals_gain_15
 			add_to_variable = { var = unrest_var value = 10 }
 			custom_effect_tooltip = unrest_gain_10
+			add_stability = -0.05
 		}
-	}		
+	}	
+
+	italy_cultural_rev_student = {
+
+		icon = eng_propaganda_campaigns
+		allowed = {
+			OR = {
+				original_tag = ITA
+				has_country_flag = cultural_rev
+			}
+		}		
+		visible = {
+				original_tag = ITA
+		}
+		available = {
+				original_tag = ITA
+				has_country_flag = cultural_rev	
+		}
+		
+		cost = 15
+		days_remove = 7
+		fire_only_once = no
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+		}
+
+		complete_effect = {
+			add_to_variable = { var = revolution_var value = 10 }
+			custom_effect_tooltip = goals_gain_10
+			add_to_variable = { var = unrest_var value = 5 }
+			custom_effect_tooltip = unrest_gain_5
+		}
+	}	
+
+	italy_cultural_rev_struggle = {
+
+		icon = eng_propaganda_campaigns
+		allowed = {
+			OR = {
+				original_tag = ITA
+				has_country_flag = cultural_rev
+			}
+		}		
+		visible = {
+				original_tag = ITA
+		}
+		available = {
+				original_tag = ITA
+				has_country_flag = cultural_rev	
+		}
+		
+		cost = 15
+		days_remove = 14
+		fire_only_once = no
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+		}
+
+		complete_effect = {
+			add_to_variable = { var = revolution_var value = 10 }
+			custom_effect_tooltip = goals_gain_10
+			add_to_variable = { var = unrest_var value = 15 }
+			custom_effect_tooltip = unrest_gain_15
+			add_stability = -0.025
+		}
+	}
+
+	italy_cultural_rev_mussolini = {
+
+		icon = eng_propaganda_campaigns
+		allowed = {
+			OR = {
+				original_tag = ITA
+				has_country_flag = cultural_rev
+			}
+		}		
+		visible = {
+				original_tag = ITA
+		}
+		available = {
+				original_tag = ITA
+				has_country_flag = cultural_rev	
+		}
+		
+		cost = 10
+		days_remove = 5
+		fire_only_once = no
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+		}
+
+		complete_effect = {
+			add_to_variable = { var = revolution_var value = 5 }
+			custom_effect_tooltip = goals_gain_5
+			add_to_variable = { var = unrest_var value = -5 }
+			custom_effect_tooltip = unrest_loss_5
+		}
+	}
+
+	italy_cultural_rev_military = {
+
+		icon = eng_propaganda_campaigns
+		allowed = {
+			OR = {
+				original_tag = ITA
+				has_country_flag = cultural_rev
+			}
+		}		
+		visible = {
+				original_tag = ITA
+		}
+		available = {
+				original_tag = ITA
+				has_country_flag = cultural_rev	
+		}
+		
+		cost = 15
+		days_remove = 14
+		fire_only_once = no
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+		}
+
+		complete_effect = {
+			add_to_variable = { var = revolution_var value = 10 }
+			custom_effect_tooltip = goals_gain_10
+			add_to_variable = { var = unrest_var value = 15 }
+			custom_effect_tooltip = unrest_gain_15
+			add_stability = -0.05
+			add_war_support = -0.05
+		}
+	}
+
+	italy_cultural_rev_purge_local = {
+
+		icon = eng_propaganda_campaigns
+		allowed = {
+			OR = {
+				original_tag = ITA
+				has_country_flag = cultural_rev
+			}
+		}		
+		visible = {
+				original_tag = ITA
+		}
+		available = {
+				original_tag = ITA
+				has_country_flag = cultural_rev	
+		}
+		
+		cost = 20
+		days_remove = 21
+		fire_only_once = no
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+		}
+
+		complete_effect = {
+			add_to_variable = { var = revolution_var value = 15 }
+			custom_effect_tooltip = goals_gain_15
+			add_to_variable = { var = unrest_var value = 20 }
+			custom_effect_tooltip = unrest_gain_20
+			add_stability = -0.1
+		}
+	}
+
+	italy_cultural_rev_arrest = {
+
+		icon = eng_propaganda_campaigns
+		allowed = {
+			OR = {
+				original_tag = ITA
+				has_country_flag = cultural_rev
+			}
+		}		
+		visible = {
+				original_tag = ITA
+		}
+		available = {
+				original_tag = ITA
+				has_country_flag = cultural_rev	
+		}
+		
+		cost = 10
+		days_remove = 7
+		fire_only_once = no
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+		}
+
+		complete_effect = {
+			add_to_variable = { var = revolution_var value = -10 }
+			custom_effect_tooltip = goals_loss_10
+			add_to_variable = { var = unrest_var value = -10 }
+			custom_effect_tooltip = unrest_loss_10
+		}
+	}	
+
+	italy_cultural_rev_pardon = {
+
+		icon = eng_propaganda_campaigns
+		allowed = {
+			OR = {
+				original_tag = ITA
+				has_country_flag = cultural_rev
+			}
+		}		
+		visible = {
+				original_tag = ITA
+		}
+		available = {
+				original_tag = ITA
+				has_country_flag = cultural_rev	
+		}
+		
+		cost = 15
+		days_remove = 14
+		fire_only_once = no
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+		}
+
+		complete_effect = {
+			add_to_variable = { var = revolution_var value = -10 }
+			custom_effect_tooltip = goals_loss_10
+			add_to_variable = { var = unrest_var value = -15 }
+			custom_effect_tooltip = unrest_loss_15
+			add_stability = 0.05
+		}
+	}
+
+	italy_cultural_rev_deploy = {
+
+		icon = eng_propaganda_campaigns
+		allowed = {
+			OR = {
+				original_tag = ITA
+				has_country_flag = cultural_rev
+			}
+		}		
+		visible = {
+				original_tag = ITA
+		}
+		available = {
+				original_tag = ITA
+				has_country_flag = cultural_rev	
+		}
+		
+		cost = 25
+		days_remove = 21
+		fire_only_once = no
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+		}
+
+		complete_effect = {
+			add_to_variable = { var = revolution_var value = -15 }
+			custom_effect_tooltip = goals_loss_15
+			add_to_variable = { var = unrest_var value = -20 }
+			custom_effect_tooltip = unrest_loss_20
+			add_war_support = -0.1
+		}
+	}	
 	
 }

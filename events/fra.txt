@@ -71,6 +71,7 @@ country_event = {
 	option = {
 		name = fra.21.a
 		news_event = { id = wnews.56 days = 1 }
+		set_global_flag = burgundian_civil_war
 		FRA = {
 		load_focus_tree = france_himmler_cw_focus
 		}
@@ -134,6 +135,7 @@ country_event = {
 	option = {
 		name = fra.22.a
 		news_event = { id = wnews.56 days = 1 }
+		set_global_flag = burgundian_civil_war
 		FRA = {
 		load_focus_tree = france_himmler_cw_focus
 		}

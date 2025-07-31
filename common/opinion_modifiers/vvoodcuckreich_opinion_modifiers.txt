@@ -9,5 +9,8 @@ opinion_modifiers = {
 	FRA_niggers_opinion = {
 		value = -30
 	}
+	ITA_relations_break_opinion = {
+		value = -100
+	}
 	
 }

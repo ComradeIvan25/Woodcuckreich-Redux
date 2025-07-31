@@ -9,6 +9,70 @@ on_actions = {
 		effect = {	
 
 
+					### SWE VS NOR ###
+					### SWE WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SWE
+							}
+							ROOT = {
+								original_tag = NOR
+							}
+						}
+
+						SWE = {
+							white_peace = NOR
+							news_event = { id = wnews.61 days = 1 }
+						}
+						
+						SWE = {
+							annex_country = {
+							target = NOR
+							transfer_troops = no
+							}
+
+						}
+						NOR = {
+							every_core_state = {
+								add_core_of = SWE
+							}
+						}
+						
+					}
+
+					### SWE VS NOR ###
+					### NOR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = NOR
+							}
+							ROOT = {
+								original_tag = SWE
+							}
+						}
+
+						NOR = {
+							news_event = { id = wnews.62 days = 1 }
+							white_peace = SWE
+						}
+						
+						NOR = {
+							annex_country = {
+							target = SWE
+							transfer_troops = no
+							}
+						}
+						SWE = {
+							every_core_state = {
+								add_core_of = NOR
+							}
+						}
+						
+					}
+
+
 					### FRA VS OCC ###
 					### FRA WIN ###
 					if = {   
@@ -35,6 +99,14 @@ on_actions = {
                                                              has_country_flag = FRA_war_with_france
 				                             }
 							country_event = { id = fra.14 days = 1 }
+							news_event = { id = wnews.42 days = 1 }
+				                        }
+							if = { 
+							     limit = {
+                                                             has_global_flag = burgundian_civil_war
+				                             }
+							news_event = { id = wnews.64 days = 1 }
+                                                        clr_global_flag = burgundian_civil_war
 				                        }
 
 						}
@@ -62,6 +134,13 @@ on_actions = {
 							target = FRA
 							transfer_troops = no
 							}
+							if = { 
+							     limit = {
+                                                             has_global_flag = burgundian_civil_war
+				                             }
+							news_event = { id = wnews.63 days = 1 }
+                                                        clr_global_flag = burgundian_civil_war
+				                        }
 						}
 						
 					}

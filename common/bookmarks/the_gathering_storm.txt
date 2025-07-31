@@ -12,8 +12,14 @@ bookmarks = {
 			history = "ITA_GATHERING_STORM_DESC"
 			ideology = fascism
 			ideas = {
+                                ITA_rule
+                                ITA_bordiga
+                                ITA_shellshocked
 			}	
 			focuses = {
+                                ITA_imperium_cracks
+                                ITA_roman
+                                ITA_cabinet
 			}		
 		}
 		"GER"={

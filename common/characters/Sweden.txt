@@ -1,6 +1,6 @@
 characters = {
 
-	ICE_gobels = {
+	NOR_gobels = {
 		name = "Joseph Goebbels"
 		portraits = {
 			civilian = {
@@ -27,6 +27,915 @@ characters = {
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
+		}
+	}
+
+###SWE GENERALS###
+
+	SWE_folke_hogberg={
+		name=SWE_folke_hogberg
+		portraits={
+			army={
+				large=GFX_portrait_SWE_folke_hogberg
+				small=GFX_portrait_SWE_folke_hogberg_small
+			}
+		}
+		corps_commander={
+			traits={ commando }
+			skill=3
+			attack_skill=1
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=3
+			legacy_id=0
+		}
+	}
+	SWE_erik_af_edholm={
+		name=SWE_erik_af_edholm
+		portraits={
+			army={
+				large=GFX_portrait_SWE_erik_af_edholm
+				small=GFX_portrait_SWE_erik_af_edholm_small
+			}
+		}
+		corps_commander={
+			traits={ hill_fighter }
+			skill=4
+			attack_skill=4
+			defense_skill=1
+			planning_skill=4
+			logistics_skill=4
+			legacy_id=0
+		}
+	}
+	SWE_claes_lindstrom={
+		name=SWE_claes_lindstrom
+		portraits={
+			army={
+				large=GFX_portrait_SWE_claes_lindstrom
+				small=GFX_portrait_SWE_claes_lindstrom_small
+			}
+		}
+		navy_leader={
+			traits={ battleship_adherent blockade_runner }
+			skill=4
+			attack_skill=3
+			defense_skill=4
+			maneuvering_skill=3
+			coordination_skill=3
+			legacy_id=0
+		}
+	}
+	SWE_per_sylvan={
+		advisor={
+			slot = army_chief
+			idea_token = SWE_per_sylvan
+			allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					army_chief_defensive_1
+				}
+				cost =  50
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_per_sylvan
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_6"
+			}
+		}
+	}
+	SWE_gosta_ehrensvard={
+		advisor={
+			slot = navy_chief
+			idea_token = SWE_gosta_ehrensvard
+			allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					navy_chief_commerce_raiding_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_gosta_ehrensvard
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_2"
+			}
+		}
+	}
+	SWE_torsten_friis={
+		advisor={
+			slot = air_chief
+			idea_token = SWE_torsten_friis
+			allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					air_chief_all_weather_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_torsten_friis
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_3"
+			}
+		}
+	}
+	SWE_erik_palmstierna={
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = SWE_erik_palmstierna
+			ledger = navy
+				allowed = {
+					original_tag = SWE
+				}
+				traits = { naval_theorist }
+		}
+		name=SWE_erik_palmstierna
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+	}
+	SWE_helge_stromback={
+		advisor={
+			slot = high_command
+			idea_token = SWE_helge_stromback
+			ledger = navy
+				allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					navy_fleet_logistics_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_helge_stromback
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_2"
+			}
+		}
+	}
+	SWE_helge_jung={
+		advisor={
+			cost = 100
+			
+			slot = theorist
+			idea_token = SWE_helge_jung
+			ledger = army
+				allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					military_theorist
+				}
+		}
+		name=SWE_helge_jung
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_2"
+			}
+		}
+	}
+	SWE_olof_thornell={
+		advisor={
+			slot = army_chief
+			idea_token = SWE_olof_thornell
+			allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					army_chief_old_guard
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_olof_thornell
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_5"
+			}
+		}
+	}
+	SWE_bengt_nordenskiold={
+		advisor={
+			slot = air_chief
+			idea_token = SWE_bengt_nordenskiold
+			allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					air_chief_ground_support_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_bengt_nordenskiold
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_3"
+			}
+		}
+	}
+	SWE_ivar_holmquist={
+		advisor={
+			slot = army_chief
+			idea_token = SWE_ivar_holmquist
+			allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					army_chief_organizational_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_ivar_holmquist
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_1"
+			}
+		}
+	}
+	SWE_fabian_tamm={
+		advisor={
+			slot = navy_chief
+			idea_token = SWE_fabian_tamm
+			allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					navy_chief_reform_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_fabian_tamm
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_1"
+			}
+		}
+	}
+	SWE_charles_de_champs={
+		advisor={
+			slot = navy_chief
+			idea_token = SWE_charles_de_champs
+			allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					navy_chief_decisive_battle_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_charles_de_champs
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_2"
+			}
+		}
+	}
+	SWE_axel_rappe={
+		advisor={
+			slot = high_command
+			idea_token = SWE_axel_rappe
+			ledger = army
+				allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					army_artillery_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_axel_rappe
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_1"
+			}
+		}
+	}
+	SWE_oscar_nygren={
+		advisor={
+			slot = army_chief
+			idea_token = SWE_oscar_nygren
+			allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					army_chief_drill_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_oscar_nygren
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_3"
+			}
+		}
+	}
+	SWE_axel_ljungdahl={
+		advisor={
+			slot = high_command
+			idea_token = SWE_axel_ljungdahl
+			ledger = air
+				allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					air_bomber_interception_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_axel_ljungdahl
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_2"
+			}
+		}
+	}
+	SWE_archibald_douglas={
+		advisor={
+			slot = high_command
+			idea_token = SWE_archibald_douglas
+			ledger = army
+				allowed = {
+					original_tag = SWE
+				}
+				traits = {
+					army_infantry_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name=SWE_archibald_douglas
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_2"
+			}
+		}
+	}
+	SWE_ernst_wigforss={
+		advisor={
+			slot = political_advisor
+			idea_token = SWE_ernst_wigforss
+			allowed  = {
+					original_tag  = SWE
+				}
+				traits  = {
+					captain_of_industry 
+				}
+		}
+		name=SWE_ernst_wigforss
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_3"
+			}
+		}
+	}
+	SWE_thorwald_bergquist={
+		advisor={
+			slot = political_advisor
+			idea_token = SWE_thorwald_bergquist
+			allowed  = {
+					original_tag  = SWE
+				}
+				traits  = {
+					compassionate_gentleman 
+				}
+		}
+		name=SWE_thorwald_bergquist
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_5"
+			}
+		}
+	}
+	SWE_osten_unden={
+		advisor={
+			slot = political_advisor
+			idea_token = SWE_osten_unden
+			allowed  = {
+					original_tag  = SWE
+				}
+				traits  = {
+					silent_workhorse 
+				}
+		}
+		name=SWE_osten_unden
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+	}
+
+
+###NOR GENERALS###
+
+	NOR_carl_gustav_fleischer={
+		name="Carl Gustav Fleischer"
+		portraits={
+			army={
+				large=GFX_portrait_Carl_Gustav_Fleischer
+				small=GFX_portrait_Carl_Gustav_Fleischer_small
+			}
+		}
+		corps_commander={
+			traits={ trickster winter_specialist }
+			skill=4
+			attack_skill=3
+			defense_skill=4
+			planning_skill=2
+			logistics_skill=4
+			legacy_id=-1
+		}
+	}
+	NOR_elias_corneliussen={
+		name="Elias Corneliussen"
+		portraits={
+			army={
+				large=GFX_portrait_Elias_Corneliussen
+				small=GFX_portrait_Elias_Corneliussen_small
+			}
+		}
+		navy_leader={
+			traits={ navy_career_officer spotter inshore_fighter }
+			skill=3
+			attack_skill=2
+			defense_skill=4
+			maneuvering_skill=3
+			coordination_skill=1
+			legacy_id=-1
+		}
+	}
+	NOR_skule_storheil={
+		advisor={
+			cost = 100
+			
+			slot = theorist
+			idea_token = NOR_skule_storheil
+			ledger = navy
+				allowed = {
+					original_tag = NOR
+				}
+				
+				traits = {
+					naval_theorist
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Skule Storheil"
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_3"
+			}
+		}
+	}
+	NOR_ole_reistad={
+		advisor={
+			
+			
+			slot = air_chief
+			idea_token = NOR_ole_reistad
+			allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					air_chief_reform_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Ole Reistad"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_3"
+			}
+		}
+	}
+	NOR_tryggve_gran={
+		advisor={
+			cost = 100
+			
+			slot = theorist
+			idea_token = NOR_tryggve_gran
+			ledger = air
+				allowed = {
+					original_tag = NOR
+				}
+				
+				traits = {
+					air_warfare_theorist
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Tryggve Gran"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_1"
+			}
+		}
+	}
+	NOR_birger_ljungberg={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = NOR_birger_ljungberg
+			ledger = army
+				allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					army_commando_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Birger Ljungberg"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_1"
+			}
+		}
+	}
+	NOR_henry_diesen={
+		advisor={
+			
+			
+			slot = navy_chief
+			idea_token = NOR_henry_diesen
+			allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					navy_chief_decisive_battle_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Henry Diesen"
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_2"
+			}
+		}
+	}
+	NOR_wilhelm_von_tangen-hansteen={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = NOR_wilhelm_von_tangen-hansteen
+			ledger = army
+				allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					army_infantry_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Wilhelm von Tangen-Hansteen"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_3"
+			}
+		}
+	}
+	NOR_alfred_roscher-lund={
+		advisor={
+			
+			
+			slot = high_command
+			idea_token = NOR_alfred_roscher-lund
+			ledger = army
+				allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					army_concealment_3
+				}
+				cost = 200
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Alfred Roscher-Lund"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_2"
+			}
+		}
+	}
+	NOR_konrad_sundlo={
+		advisor={
+			cost = 100
+			
+			slot = theorist
+			idea_token = NOR_konrad_sundlo
+			ledger = army
+				allowed = {
+					original_tag = NOR
+				}
+				
+				traits = {
+					military_theorist
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Konrad Sundlo"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_2"
+			}
+		}
+	}
+	NOR_otto_ruge={
+		advisor={
+			
+			
+			slot = army_chief
+			idea_token = NOR_otto_ruge
+			allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					army_chief_offensive_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Otto Ruge"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_4"
+			}
+		}
+	}
+	NOR_jacob_von_der_lippe={
+		advisor={
+			
+			
+			slot = navy_chief
+			idea_token = NOR_jacob_von_der_lippe
+			ledger = navy
+				allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					navy_chief_naval_aviation_3
+				}
+				cost = 200
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Jacob von der Lippe"
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_2"
+			}
+		}
+	}
+	NOR_kristian_laake={
+		advisor={
+			
+			
+			slot = army_chief
+			idea_token = NOR_kristian_laake
+			allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					army_chief_defensive_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Kristian Laake"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_1"
+			}
+		}
+	}
+	NOR_hjalmar_riiser_larsen={
+		advisor={
+			
+			
+			slot = air_chief
+			idea_token = NOR_hjalmar_riiser_larsen
+			allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					air_chief_all_weather_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Hjalmar Riiser-Larsen"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_3"
+			}
+		}
+	}
+	NOR_willhelm_von_tangen_hansteen={
+		advisor={
+			
+			
+			slot = army_chief
+			idea_token = NOR_willhelm_von_tangen_hansteen
+			allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					army_chief_organizational_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Willhelm von Tangen Hansteen"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_5"
+			}
+		}
+	}
+	NOR_bjarne_oen={
+		advisor={
+			
+			
+			slot = air_chief
+			idea_token = NOR_bjarne_oen
+			allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					air_chief_safety_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Bjarne Øen"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_1"
+			}
+		}
+	}
+	NOR_edgar_otto={
+		advisor={
+			
+			
+			slot = navy_chief
+			idea_token = NOR_edgar_otto
+			allowed = {
+					original_tag = NOR
+				}
+				traits = {
+					navy_chief_naval_aviation_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Edgar Otto"
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_1"
+			}
+		}
+	}
+	NOR_adolf_indrebo={
+		advisor={
+			slot = political_advisor
+			idea_token = NOR_adolf_indrebo
+			allowed  = {
+					original_tag  = NOR
+				}
+				traits  = {
+					captain_of_industry 
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Adolf Indrebø"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+	}
+	NOR_halvdan_koht={
+		advisor={
+			slot = political_advisor
+			idea_token = NOR_halvdan_koht
+			allowed  = {
+					original_tag  = NOR
+				}
+				traits  = {
+					smooth_talking_charmer 
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Halvdan Koht"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+	}
+	NOR_trygve_halvdan_lie={
+		advisor={
+			slot = political_advisor
+			idea_token = NOR_trygve_halvdan_lie
+			allowed  = {
+					original_tag  = NOR
+				}
+				traits  = {
+					popular_figurehead 
+				}
+		}
+# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
+		name="Trygve Halvdan Lie"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_3"
+			}
 		}
 	}
 }

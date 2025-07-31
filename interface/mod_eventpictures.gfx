@@ -3,8 +3,28 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_report_event_struggle_sesh"
+		texturefile = "gfx/event_pictures/report_event_struggle_sesh.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_murder"
+		texturefile = "gfx/event_pictures/report_event_murder.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_cigarete"
+		texturefile = "gfx/event_pictures/report_event_cigarete.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_bombing_italy"
+		texturefile = "gfx/event_pictures/report_event_bombing_italy.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_spd"
 		texturefile = "gfx/event_pictures/report_event_spd.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_nordikkk"
+		texturefile = "gfx/event_pictures/report_event_nordikkk.dds"
 	}
 	spriteType = {
 		name = "GFX_report_event_german_economy"
@@ -462,5 +482,33 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_syria"
 		texturefile = "gfx/event_pictures/news_syria.dds"
+	}
+	spriteType = {
+		name = "GFX_news_sweden_w"
+		texturefile = "gfx/event_pictures/news_sweden_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_norway_w"
+		texturefile = "gfx/event_pictures/news_norway_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_nordikkk_civil_war"
+		texturefile = "gfx/event_pictures/news_nordikkk_civil_war.dds"
+	}
+	spriteType = {
+		name = "GFX_news_burgundian_w"
+		texturefile = "gfx/event_pictures/news_burgundian_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_france_zero"
+		texturefile = "gfx/event_pictures/news_france_zero.dds"
+	}
+	spriteType = {
+		name = "GFX_news_p2_coup"
+		texturefile = "gfx/event_pictures/news_p2_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_news_italoturkish_talks"
+		texturefile = "gfx/event_pictures/news_italoturkish_talks.dds"
 	}
 }

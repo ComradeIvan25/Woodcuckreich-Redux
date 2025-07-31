@@ -14,6 +14,11 @@
  OCC_char_cosmetic:0 "Frankish Empire"
  OCC_char_cosmetic_DEF:0 "the Frankish Empire"
 
+ ITA_p2_cosmetic:0 "Italian Social Repvblic"
+ ITA_p2_cosmetic_DEF:0 "the Italian Social Repvblic"
+ ITA_meloni_cosmetic:0 "Italian Social Repvblic"
+ ITA_meloni_cosmetic_DEF:0 "the Italian Social Repvblic"
+
  SPR_junta_cosmetic:0 "People's Armed Forces Junta"
  SPR_junta_cosmetic_DEF:0 "the People's Armed Forces Junta"
  SPR_juche_cosmetic:0 "Democratic People's Republic of Iberia"

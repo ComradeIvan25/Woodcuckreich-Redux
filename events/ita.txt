@@ -12,12 +12,247 @@ country_event = {
 	
 	option = {
 		name = ita.2.a	
-		add_political_power = -50
+		add_political_power = -25
 		add_stability = -0.05
 	}
 }
 
-#cultrev finale#
+#murder#
+country_event = {
+	id = ita.51
+	title = ita.51.t
+	desc = ita.51.d
+	picture = GFX_report_event_murder
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.51.a	
+		add_political_power = -10
+	}
+}
+
+#murder 1#
+country_event = {
+	id = ita.53
+	title = ita.53.t
+	desc = ita.53.d
+	picture = GFX_report_event_cigarete
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.53.a	
+		country_event = { id = ita.55 }
+	}
+}
+
+#murder 2#
+country_event = {
+	id = ita.55
+	title = ita.55.t
+	desc = ita.55.d
+	picture = GFX_report_event_cigarete
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.55.a	
+	}
+}
+
+#struggle session#
+country_event = {
+	id = ita.54
+	title = ita.54.t
+	desc = ita.54.d
+	picture = GFX_report_event_struggle_sesh
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.54.a	
+		IF = {
+			limit = {
+			check_variable = {unrest_var < revolution_var}
+			}
+			swap_ideas = {
+				remove_idea = ITA_cult
+				add_idea = ITA_cult_1
+			}
+		}
+		IF = {
+			limit = {
+			check_variable = {unrest_var = revolution_var}
+			}
+			swap_ideas = {
+				remove_idea = ITA_cult
+				add_idea = ITA_cult_2
+			}
+		}
+		IF = {
+			limit = {
+			check_variable = {unrest_var > revolution_var}
+			}
+			swap_ideas = {
+				remove_idea = ITA_cult
+				add_idea = ITA_cult_2
+			}
+		}
+	}
+}
+
+#draghis duty#
+country_event = {
+	id = ita.50
+	title = ita.50.t
+	desc = ita.50.d
+	picture = GFX_report_event_bombing_italy
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.50.a	
+	}
+}
+
+#p2 defeated#
+country_event = {
+	id = ita.45
+	title = ita.45.t
+	desc = ita.45.d
+	picture = GFX_report_event_documents
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.45.a	
+		###WOODCHUD W###
+		IF = {
+			limit = {
+			check_variable = {woodcuck_influence_var > meloni_influence_var}
+			check_variable = {woodcuck_influence_var > bordiga_influence_var}
+			}
+		country_event = { id = ita.46 }
+		}
+		###MELONI W###
+		IF = {
+			limit = {
+			check_variable = {woodcuck_influence_var < meloni_influence_var}
+			check_variable = {meloni_influence_var > bordiga_influence_var}
+			}
+		country_event = { id = ita.47 }
+		}
+		###BORDIGA W###
+		IF = {
+			limit = {
+			check_variable = {woodcuck_influence_var < bordiga_influence_var}
+			check_variable = {meloni_influence_var < bordiga_influence_var}
+			}
+		country_event = { id = ita.48 }
+		}
+	}
+}
+
+#woodchud w#
+country_event = {
+	id = ita.46
+	title = ita.46.t
+	desc = ita.46.d
+	picture = GFX_report_event_nordikkk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.46.a
+		custom_effect_tooltip = ITA_woodchud_w
+		hidden_effect = {
+		retire_country_leader = yes
+		promote_character = ITA_wawa_kill_better
+	        }
+	}
+}
+
+#meloni w#
+country_event = {
+	id = ita.47
+	title = ita.47.t
+	desc = ita.47.d
+	picture = GFX_report_event_nordikkk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.47.a	
+		retire_country_leader = yes
+		promote_character = ITA_meloni
+		set_cosmetic_tag = ITA_meloni_cosmetic
+	}
+}
+
+#bordiga w#
+country_event = {
+	id = ita.48
+	title = ita.48.t
+	desc = ita.48.d
+	picture = GFX_report_event_nordikkk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.48.a	
+		retire_country_leader = yes
+		promote_character = ITA_bordiga
+	}
+}
+
+#p2 wins#
+country_event = {
+	id = ita.49
+	title = ita.49.t
+	desc = ita.49.d
+	picture = GFX_report_event_nordikkk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.49.a	
+		news_event = { id = wnews.65 days = 1 }
+		retire_country_leader = yes
+		promote_character = ITA_licio_gelli
+		set_cosmetic_tag = ITA_p2_cosmetic
+	}
+}
+
+#nordikkk#
+country_event = {
+	id = ita.44
+	title = ita.44.t
+	desc = ita.44.d
+	picture = GFX_report_event_nordikkk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.44.a	
+		complete_national_focus = ITA_nordikkk
+		set_country_flag = ITA_nordikkk
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+#cultrev finale cw#
 country_event = {
 	id = ita.25
 	title = ita.25.t
@@ -29,6 +264,61 @@ country_event = {
 	
 	option = {
 		name = ita.25.a
+		retire_country_leader = yes
+		promote_character = ITA_collappsed_gov
+	}
+}
+
+#cultrev w#
+country_event = {
+	id = ita.57
+	title = ita.57.t
+	desc = ita.57.d
+	picture = GFX_report_event_bordiga
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.57.a
+		swap_ideas = {
+			remove_idea = ITA_cult
+			add_idea = ITA_cult_1
+		}
+	}
+}
+
+#cultrev l#
+country_event = {
+	id = ita.58
+	title = ita.58.t
+	desc = ita.58.d
+	picture = GFX_report_event_bordiga
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.58.a
+		swap_ideas = {
+			remove_idea = ITA_cult
+			add_idea = ITA_cult_2
+		}
+	}
+}
+
+#court#
+country_event = {
+	id = ita.59
+	title = ita.59.t
+	desc = ita.59.d
+	picture = GFX_report_event_desk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.59.a
 	}
 }
 
@@ -160,6 +450,40 @@ country_event = {
 	
 	option = {
 		name = ita.35.a	
+		custom_effect_tooltip = ITA_negotiations
+		hidden_effect = {
+				country_event = { id = ita.56 days = 3}
+				news_event = { id = wnews.67 }
+		}
+	}
+}
+
+#conference 1#
+country_event = {
+	id = ita.56
+	title = ita.56.t
+	desc = ita.56.d
+	picture = GFX_report_event_conference
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.56.a	
+		custom_effect_tooltip = ITA_breakdown
+		hidden_effect = {
+			news_event = { id = wnews.66 days = 1 }
+			add_opinion_modifier = {
+			target = TUR
+			modifier = ITA_relations_break_opinion 
+			}
+			TUR = {
+                               add_opinion_modifier = {
+                               target = ITA
+                               modifier = ITA_relations_break_opinion 
+                               }
+			}
+		}
 	}
 }
 
@@ -202,7 +526,7 @@ country_event = {
 	id = ita.19
 	title = ita.19.t
 	desc = ita.19.d
-	picture = GFX_report_event_documents
+	picture = GFX_report_event_desk
 	
 	is_triggered_only = yes
 	
@@ -214,8 +538,25 @@ country_event = {
 		set_country_flag = powerstruggle
 		set_country_flag = powerstruggle_begins
 			ITA = {
-				country_event = { id = ita.18 days = 3 }
+				country_event = { id = ita.18 days = 2 }
 			}
+	}
+}
+
+#house of cards#
+country_event = {
+	id = ita.52
+	title = ita.52.t
+	desc = ita.52.d
+	picture = GFX_report_event_desk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.52.a	
+			add_political_power = 25
+			add_stability = -0.05
 	}
 }
 
@@ -392,8 +733,9 @@ country_event = {
 		name = ita.18.c	
 		add_political_power = 25
 		add_stability = -0.15
-		add_to_variable = { var = woodcuck_influence_var value = 5 }
-		custom_effect_tooltip = woodcuck_influence_gain_5
+		set_country_flag = italy_powerstruggle_countryflag_woodchud
+		add_to_variable = { var = woodcuck_influence_var value = 10 }
+		custom_effect_tooltip = woodcuck_influence_gain_10
 	}
 }
 

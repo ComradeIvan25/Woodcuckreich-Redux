@@ -9,7 +9,7 @@
 			tag = ITA
 		}
 	}
-	
+
 	default = no
 	focus = {
 		id = ITA_happening
@@ -30,8 +30,11 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			ITA = {
+				country_event = { id = ita.50 }
+			}
 			add_political_power = -10
-			add_stability = -0.05
+			add_stability = -0.1
 
 		}
 	}
@@ -56,6 +59,9 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_stability = -0.05
+			ITA = {
+				country_event = { id = ita.51 }
+			}
 		   swap_ideas = {
 				remove_idea = ITA_conspiracy
 				add_idea = ITA_conspiracy_1
@@ -85,7 +91,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			ITA = {
+				country_event = { id = ita.52 }
+			}
 		}
 	}
 
@@ -109,7 +117,7 @@
 		continue_if_invalid = no
 		completion_reward = {
 			ITA = {
-				country_event = { id = ita.19 }
+				country_event = { id = ita.53 }
 			}
 		}
 	}
@@ -123,7 +131,7 @@
 		prerequisite = {focus = ITA_house_of_cards}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -133,6 +141,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			ITA = {
+				country_event = { id = ita.19 }
+			}
 		set_country_flag = woodcuck_1
 		mark_focus_tree_layout_dirty = yes
 		}
@@ -146,6 +157,7 @@
 
 		prerequisite = {focus = ITA_falling_apart}
 		mutually_exclusive = {focus = ITA_cultural focus = ITA_pol_front}
+		availible = {has_country_flag = italy_powerstruggle_countryflag_woodchud}
 		allow_branch = {has_country_flag = woodcuck_1}
 		
 		cost = 2
@@ -159,12 +171,14 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+			add_to_variable = { var = woodcuck_influence_var value = 10 }
+			custom_effect_tooltip = woodcuck_influence_gain_10
 		}
 	}
 
 	focus = {
-		id = ITA_p2
-		icon = GFX_focus_ITA_p2_case
+		id = ITA_ministries
+		icon = GFX_focus_ITA_reshuffle
 		x = 18
 		y = 6
 
@@ -181,6 +195,11 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			add_political_power = 20
+			add_to_variable = { var = woodcuck_influence_var value = 10 }
+			custom_effect_tooltip = woodcuck_influence_gain_10
+			add_to_variable = { var = p2_influence_var value = -10 }
+			custom_effect_tooltip = p2_influence_loss_10
 			ITA = {
 				country_event = { id = ita.19 }
 			}
@@ -188,12 +207,12 @@
 	}
 
 	focus = {
-		id = ITA_agents
-		icon = GFX_focus_ITA_agents_on_every_corner
+		id = ITA_chess
+		icon = GFX_focus_ITA_chess
 		x = 17
 		y = 7
 
-		prerequisite = {focus = ITA_p2}
+		prerequisite = {focus = ITA_ministries}
 		mutually_exclusive = { }
 		
 		cost = 2
@@ -207,16 +226,18 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+			add_to_variable = { var = p2_influence_var value = -10 }
+			custom_effect_tooltip = p2_influence_loss_10
 		}
 	}
 
 	focus = {
-		id = ITA_hard
+		id = ITA_my_scale
 		icon = GFX_focus_ITA_hard_knock_approach
 		x = 17
 		y = 8
 
-		prerequisite = {focus = ITA_agents}
+		prerequisite = {focus = ITA_chess}
 		mutually_exclusive = { }
 		
 		cost = 2
@@ -230,6 +251,10 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+			add_to_variable = { var = woodcuck_influence_var value = 10 }
+			custom_effect_tooltip = woodcuck_influence_gain_10
+			add_to_variable = { var = p2_influence_var value = -15 }
+			custom_effect_tooltip = p2_influence_loss_15
 		}
 	}
 
@@ -239,7 +264,7 @@
 		x = 19
 		y = 7
 
-		prerequisite = {focus = ITA_p2}
+		prerequisite = {focus = ITA_ministries}
 		mutually_exclusive = { }
 		
 		cost = 2
@@ -252,12 +277,14 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_political_power = 25
+			add_to_variable = { var = woodcuck_influence_var value = 10 }
+			custom_effect_tooltip = woodcuck_influence_gain_10
 		}
 	}
 
 	focus = {
-		id = ITA_mole 
+		id = ITA_friends
 		icon = GFX_focus_ITA_cut_comms
 		x = 19
 		y = 8
@@ -275,18 +302,23 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_to_variable = { var = woodcuck_influence_var value = 15 }
+			custom_effect_tooltip = woodcuck_influence_gain_15
+			add_to_variable = { var = bordiga_influence_var value = -10 }
+			custom_effect_tooltip = bordiga_influence_loss_10
+			add_to_variable = { var = meloni_influence_var value = -10 }
+			custom_effect_tooltip = meloni_influence_loss_10
 		}
 	}
 
 	focus = {
-		id = ITA_increase_sec
-		icon = GFX_focus_ITA_increase_funding
+		id = ITA_voice
+		icon = GFX_focus_ITA_voice
 		x = 18
 		y = 9
 
-		prerequisite = {focus = ITA_hard}
-		prerequisite = {focus = ITA_mole}
+		prerequisite = {focus = ITA_my_scale}
+		prerequisite = {focus = ITA_friends}
 		mutually_exclusive = { }
 		
 		cost = 2
@@ -299,7 +331,222 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			add_stability = 0.1
+		}
+	}
+
+###P2#####
+
+	focus = {
+		id = ITA_game
+		icon = GFX_focus_ITA_scorzas_plan
+		x = 28
+		y = 5
+
+		prerequisite = {focus = ITA_falling_apart}
+		mutually_exclusive = {}
+		allow_branch = {has_country_flag = woodcuck_1}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
 			add_political_power = 20
+			add_to_variable = { var = woodcuck_influence_var value = 5 }
+			custom_effect_tooltip = woodcuck_influence_gain_5
+		}
+	}
+
+	focus = {
+		id = ITA_p2
+		icon = GFX_focus_ITA_p2_case
+		x = 28
+		y = 6
+
+		prerequisite = {focus = ITA_game}
+		mutually_exclusive = {}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_agents
+		icon = GFX_focus_ITA_agents_on_every_corner
+		x = 27
+		y = 7
+
+		prerequisite = {focus = ITA_p2}
+		mutually_exclusive = {focus = ITA_hard}
+		allow_branch = {has_country_flag = woodcuck_1}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+			add_to_variable = { var = p2_influence_var value = -10 }
+			custom_effect_tooltip = p2_influence_loss_10
+			add_to_variable = { var = woodcuck_influence_var value = 5 }
+			custom_effect_tooltip = woodcuck_influence_gain_5
+		}
+	}
+
+	focus = {
+		id = ITA_cannals
+		icon = GFX_focus_ITA_map_1
+		x = 27
+		y = 8
+
+		prerequisite = {focus = ITA_agents}
+		mutually_exclusive = {}
+		allow_branch = {has_country_flag = woodcuck_1}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+			add_to_variable = { var = p2_influence_var value = -10 }
+			custom_effect_tooltip = p2_influence_loss_10
+		}
+	}
+
+	focus = {
+		id = ITA_dark
+		icon = GFX_focus_ITA_shot_in_dark
+		x = 27
+		y = 9
+
+		prerequisite = {focus = ITA_cannals}
+		mutually_exclusive = {}
+		allow_branch = {has_country_flag = woodcuck_1}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+			add_to_variable = { var = p2_influence_var value = -15 }
+			custom_effect_tooltip = p2_influence_loss_15
+			add_to_variable = { var = woodcuck_influence_var value = 5 }
+			custom_effect_tooltip = woodcuck_influence_gain_5
+		}
+	}
+
+	focus = {
+		id = ITA_hard
+		icon = GFX_focus_ITA_hard_knock_approach
+		x = 29
+		y = 7
+
+		prerequisite = {focus = ITA_p2}
+		mutually_exclusive = {focus = ITA_agents}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 25
+			add_stability = -0.1
+			add_to_variable = { var = p2_influence_var value = -15 }
+			custom_effect_tooltip = p2_influence_loss_15
+			add_to_variable = { var = woodcuck_influence_var value = 10 }
+			custom_effect_tooltip = woodcuck_influence_gain_10
+		}
+	}
+
+	focus = {
+		id = ITA_mobilization
+		icon = GFX_focus_ITA_legions
+		x = 29
+		y = 8
+
+		prerequisite = {focus = ITA_hard}
+		mutually_exclusive = {}
+		allow_branch = {has_country_flag = woodcuck_1}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 20
+			add_war_support = 0.1
+			add_manpower = 30000
+			add_to_variable = { var = woodcuck_influence_var value = 15 }
+			custom_effect_tooltip = woodcuck_influence_gain_15
+		}
+	}
+
+	focus = {
+		id = ITA_caligula
+		icon = GFX_focus_ITA_caligula
+		x = 29
+		y = 9
+
+		prerequisite = {focus = ITA_mobilization}
+		mutually_exclusive = {}
+		allow_branch = {has_country_flag = woodcuck_1}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = -0.15
+			add_to_variable = { var = p2_influence_var value = -20 }
+			custom_effect_tooltip = p2_influence_loss_20
 		}
 	}
 
@@ -315,6 +562,7 @@
 		prerequisite = {focus = ITA_falling_apart}
 		mutually_exclusive = { focus = ITA_cultural focus = ITA_scorza}
 		allow_branch = {has_country_flag = woodcuck_1}
+		availible = {has_country_flag = italy_powerstruggle_countryflag_bordiga_bonus}
 		
 		cost = 2
 		ai_will_do = {
@@ -327,6 +575,9 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+			set_country_flag = ideology_begins
+			add_to_variable = { var = bordiga_influence_var value = 10 }
+			custom_effect_tooltip = bordiga_influence_gain_10
 		}
 	}
 
@@ -349,6 +600,10 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			add_to_variable = { var = bordiga_influence_var value = 10 }
+			custom_effect_tooltip = bordiga_influence_gain_10
+			add_to_variable = { var = bordigaist_revisionism_var value = 10 }
+			custom_effect_tooltip = bordigaist_revisionism_gain_10
 			ITA = {
 				country_event = { id = ita.19 }
 			}
@@ -356,13 +611,13 @@
 	}
 
 	focus = {
-		id = ITA_jewrevs
-		icon = GFX_focus_ITA_condemn_jews
+		id = ITA_lenin
+		icon = GFX_focus_ITA_lessons_of_leninism
 		x = 21
 		y = 7
 
 		prerequisite = {focus = ITA_initiative}
-		mutually_exclusive = { }
+		mutually_exclusive = {focus = ITA_jewrevs}
 		
 		cost = 2
 		ai_will_do = {
@@ -374,17 +629,52 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_political_power = -15
+			add_to_variable = { var = bordiga_influence_var value = -10 }
+			custom_effect_tooltip = bordiga_influence_loss_10
+			add_to_variable = { var = bordigaist_revisionism_var value = -15 }
+			custom_effect_tooltip = bordigaist_revisionism_loss_15
+			add_to_variable = { var = ideology_var value = -15 }
+			custom_effect_tooltip = ideology_loss_15
+		}
+	}
+
+	focus = {
+		id = ITA_jewrevs
+		icon = GFX_focus_ITA_condemn_jews
+		x = 23
+		y = 7
+
+		prerequisite = {focus = ITA_initiative}
+		mutually_exclusive = {focus = ITA_lenin}
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 15
+			add_to_variable = { var = bordiga_influence_var value = 15 }
+			custom_effect_tooltip = bordiga_influence_gain_15
+			add_to_variable = { var = bordigaist_revisionism_var value = 15 }
+			custom_effect_tooltip = bordigaist_revisionism_gain_15
+			add_to_variable = { var = ideology_var value = 20 }
+			custom_effect_tooltip = ideology_gain_20
 		}
 	}
 
 	focus = {
 		id = ITA_leftcom_line
 		icon = GFX_focus_ITA_uphold_leftcom
-		x = 21
+		x = 22
 		y = 8
 
-		prerequisite = {focus = ITA_jewrevs}
+		prerequisite = {focus = ITA_jewrevs focus = ITA_lenin}
 		mutually_exclusive = { }
 		
 		cost = 2
@@ -398,13 +688,17 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+			add_to_variable = { var = bordigaist_revisionism_var value = 10 }
+			custom_effect_tooltip = bordigaist_revisionism_gain_10
+			add_to_variable = { var = ideology_var value = 15 }
+			custom_effect_tooltip = ideology_gain_15
 		}
 	}
 
 	focus = {
 		id = ITA_theory
 		icon = GFX_focus_ITA_theory
-		x = 23
+		x = 25
 		y = 7
 
 		prerequisite = {focus = ITA_initiative}
@@ -420,20 +714,23 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_to_variable = { var = bordiga_influence_var value = 10 }
+			custom_effect_tooltip = bordiga_influence_gain_10
+			add_to_variable = { var = bordigaist_revisionism_var value = 10 }
+			custom_effect_tooltip = bordigaist_revisionism_gain_10
 		}
 	}
 
 	focus = {
 		id = ITA_praxis
 		icon = GFX_focus_ITA_praxis
-		x = 23
+		x = 25
 		y = 8
 
 		prerequisite = {focus = ITA_theory}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -444,6 +741,12 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+			add_to_variable = { var = bordiga_influence_var value = -10 }
+			custom_effect_tooltip = bordiga_influence_loss_10
+			add_to_variable = { var = bordigaist_revisionism_var value = -10 }
+			custom_effect_tooltip = bordigaist_revisionism_loss_10
+			add_to_variable = { var = ideology_var value = 10 }
+			custom_effect_tooltip = ideology_gain_10
 		}
 	}
 
@@ -468,6 +771,10 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+			add_to_variable = { var = bordiga_influence_var value = 15 }
+			custom_effect_tooltip = bordiga_influence_gain_15
+			add_to_variable = { var = bordigaist_revisionism_var value = 20 }
+			custom_effect_tooltip = bordigaist_revisionism_gain_20
 		}
 	}
 
@@ -483,6 +790,7 @@
 		prerequisite = {focus = ITA_falling_apart}
 		mutually_exclusive = {focus = ITA_pol_front focus = ITA_scorza}
 		allow_branch = {has_country_flag = woodcuck_1}
+		availible = {has_country_flag = italy_powerstruggle_countryflag_meloni_bonus}
 		
 		cost = 2
 		ai_will_do = {
@@ -579,6 +887,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			ITA = {
+				country_event = { id = ita.54 }
+			}
 			add_to_variable = { var = unrest_var value = 20 }
 			custom_effect_tooltip = unrest_gain_20
 			add_to_variable = { var = revolution_var value = 10 }
@@ -610,6 +921,21 @@
 			add_political_power = 20
 			add_to_variable = { var = unrest_var value = -10 }
 			custom_effect_tooltip = unrest_loss_10
+                hidden_effect = {
+			IF = {
+				limit = {
+				check_variable = {unrest_var < revolution_var}
+				}
+				country_event = { id = ita.57 }
+			}
+			IF = {
+				limit = {
+				check_variable = {unrest_var > revolution_var}
+				}
+				country_event = { id = ita.58 }
+			}
+		}
+
 		}
 	}
 
@@ -664,7 +990,6 @@
 			custom_effect_tooltip = meloni_influence_gain_20
 			add_to_variable = { var = revolution_var value = 20 }
 			custom_effect_tooltip = goals_gain_20
-			news_event = { id = wnews.58 days = 1 }
 
 			IF = {
 				limit = {
@@ -672,6 +997,7 @@
 				check_variable = {revolution_var > 80}
 				}
 				set_country_flag = ITA_cultrev_massive_w
+			news_event = { id = wnews.58 days = 1 }
 			}
 			IF = {
 				limit = {
@@ -679,6 +1005,7 @@
 				check_variable = {80 > revolution_var > 50}
 				}
 				set_country_flag = ITA_cultrev_w
+			news_event = { id = wnews.58 days = 1 }
 			}
 			IF = {
 				limit = {
@@ -693,6 +1020,7 @@
 				check_variable = {revolution_var < 30}
 				}
 				set_country_flag = ITA_cultrev_massive_l
+				country_event = { id = ita.25 }
 			}
 		}
 	}
@@ -703,7 +1031,8 @@
 		x = 18
 		y = 10
 
-		prerequisite = {focus = ITA_cult_rev focus = ITA_specter focus = ITA_increase_sec}
+		prerequisite = {focus = ITA_cult_rev focus = ITA_specter focus = ITA_voice}
+		prerequisite = {focus = ITA_caligula focus = ITA_dark}
 		mutually_exclusive = { }
 		
 		cost = 2
@@ -716,7 +1045,163 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+		custom_effect_tooltip = ITA_chosing_w
+		hidden_effect = {
+			IF = {
+				limit = {
+				check_variable = {woodcuck_influence_var > p2_influence_var}
+				}
+				country_event = { id = ita.45 }
+			}
+			IF = {
+				limit = {
+				check_variable = {woodcuck_influence_var < p2_influence_var}
+				}
+				country_event = { id = ita.49 }
+			}
+		}
+
+		}
+	}
+
+
+###NORDIKKK###
+
+	focus = {
+		id = ITA_nordikkk
+		icon = GFX_focus_ITA_hitlerite_war
+		x = 25
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		allow_branch = {has_country_flag = ITA_nordikkk}
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
 			add_political_power = 20
+		}
+	}
+
+	focus = {
+		id = ITA_sweden
+		icon = GFX_focus_ITA_back_sweden
+		x = 26
+		y = 1
+
+		prerequisite = {focus = ITA_nordikkk}
+		mutually_exclusive = {focus = ITA_norway}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		    SWE = {
+		    add_ideas = ITA_advisor
+		    add_offsite_building = { type = arms_factory level = 1 }
+		    add_offsite_building = { type = industrial_complex level = 1 }
+		    }
+		}
+	}
+
+	focus = {
+		id = ITA_ikea
+		icon = GFX_focus_ITA_ikea
+		x = 26
+		y = 2
+
+		prerequisite = {focus = ITA_sweden}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		    SWE = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 1500
+			}
+		    }
+		}
+	}
+
+	focus = {
+		id = ITA_norway
+		icon = GFX_focus_ITA_norway
+		x = 24
+		y = 1
+
+		prerequisite = {focus = ITA_nordikkk}
+		mutually_exclusive = {focus = ITA_sweden}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		    NOR = {
+		    add_ideas = ITA_advisor
+		    add_offsite_building = { type = arms_factory level = 1 }
+		    add_offsite_building = { type = industrial_complex level = 1 }
+		    }
+		}
+	}
+
+	focus = {
+		id = ITA_tank
+		icon = GFX_focus_ITA_tanks_for-norway
+		x = 24
+		y = 2
+
+		prerequisite = {focus = ITA_norway}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		    NOR = {
+			add_equipment_to_stockpile = {
+				type = basic_light_tank
+				amount = 250
+			}
+		    }
 		}
 	}
 

@@ -15,6 +15,36 @@ characters = {
 		}
 	}
 
+	ITA_licio_gelli = {
+		name = "Licio Gelli"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/Licio_Gelli.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	ITA_wawa_kill_better = {
+		name = "The Woodstock"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/WAWA.dds"
+			}
+		}
+		country_leader = {
+			ideology = woodchudism
+			traits = {woodcuck}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	ITA_berlusconi = {
 		name = "Silvio Berlusconi" 
 		portraits = {
@@ -47,6 +77,21 @@ characters = {
 		}
 		country_leader = {
 			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	ITA_meloni = {
+		name = "Georgia Meloni"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/girlboss_fascist.png"
+			}
+		}
+		country_leader = {
+			ideology = leftcom
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1

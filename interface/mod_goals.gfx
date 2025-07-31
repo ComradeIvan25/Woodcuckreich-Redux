@@ -3,6 +3,50 @@ spriteTypes = {
 	## MOD FOCUS ##
 
 	SpriteType = {
+		name = "GFX_focus_ITA_caligula"
+		texturefile = "gfx/interface/goals/focus_ITA_caligula.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_legions"
+		texturefile = "gfx/interface/goals/focus_ITA_legions.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_hitlerite_war"
+		texturefile = "gfx/interface/goals/focus_ITA_hitlerite_war.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_reshuffle"
+		texturefile = "gfx/interface/goals/focus_ITA_reshuffle.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_voice"
+		texturefile = "gfx/interface/goals/focus_ITA_voice.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_chess"
+		texturefile = "gfx/interface/goals/focus_ITA_chess.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_lessons_of_leninism"
+		texturefile = "gfx/interface/goals/focus_ITA_lessons_of_leninism.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_back_sweden"
+		texturefile = "gfx/interface/goals/focus_ITA_back_sweden.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_ikea"
+		texturefile = "gfx/interface/goals/focus_ITA_ikea.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_norway"
+		texturefile = "gfx/interface/goals/focus_ITA_norway.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_tanks_for-norway"
+		texturefile = "gfx/interface/goals/focus_ITA_tanks_for-norway.png"
+	}
+	SpriteType = {
 		name = "GFX_focus_FRA_call_upon_men"
 		texturefile = "gfx/interface/goals/focus_FRA_call_upon_men.png"
 	}
@@ -97,6 +141,14 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_ITA_map"
 		texturefile = "gfx/interface/goals/focus_ITA_map.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_shot_in_dark"
+		texturefile = "gfx/interface/goals/focus_ITA_shot_in_dark.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_map_1"
+		texturefile = "gfx/interface/goals/focus_ITA_map_1.png"
 	}
 	SpriteType = {
 		name = "GFX_focus_ITA_amadeos_initiative"

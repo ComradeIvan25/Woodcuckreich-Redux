@@ -106,9 +106,12 @@ country_event = {
 	
 	option = {
 		name = pal.77.a	
+		SYR = {
+		set_cosmetic_tag = SYR_bashar_cosmetic
+	        }
 		TUR = {end_puppet = SYR}
 		news_event = { id = wnews.59 days = 1 }
-		remove_ideas = SYR_erdogan
+		remove_ideas = SYR_exile
 		remove_ideas = SYR_bashar 
 			set_politics = {
 				ruling_party = fascism

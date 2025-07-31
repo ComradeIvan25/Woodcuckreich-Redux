@@ -3,6 +3,26 @@ PAL_mao_cosmetic = {
     color_ui = rgb { 173 48 48 }
 }
 
+ITA_p2_cosmetic = {
+    color = rgb { 19 63 0 }
+    color_ui = rgb { 19 63 0 }
+}
+
+ITA_meloni_cosmetic = {
+    color = rgb { 124 32 32 }
+    color_ui = rgb { 124 32 32 }
+}
+
+PAL_mao_cosmetic = {
+    color = rgb { 173 48 48 }
+    color_ui = rgb { 173 48 48 }
+}
+
+SYR_bashar_cosmetic = {
+	color = rgb { 150 50 25 }
+	color_ui = rgb { 100 50 50 }
+}
+
 OCC_char_cosmetic = {
     color = rgb { 48 44 61 }
     color_ui = rgb { 48 44 61 }

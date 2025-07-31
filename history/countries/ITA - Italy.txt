@@ -418,7 +418,6 @@ add_equipment_to_stockpile = {
 
 set_convoys = 200
 
-add_ideas = ITA_wawa
 add_ideas = ITA_rule
 add_ideas = ITA_shellshocked
 add_ideas = ITA_conspiracy
@@ -444,7 +443,10 @@ set_autonomy = {
 }
 
 recruit_character = ITA_wawa_kill
+recruit_character = ITA_wawa_kill_better
+recruit_character = ITA_licio_gelli
 recruit_character = ITA_berlusconi
+recruit_character = ITA_meloni
 recruit_character = ITA_hey_nigger
 recruit_character = ITA_collappsed_gov
 recruit_character = ITA_punished_woodstock

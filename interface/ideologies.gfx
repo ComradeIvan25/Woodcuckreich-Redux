@@ -8,6 +8,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideologies/anti_revisionism.dds"	
 }
 	SpriteType = {
+		name = "GFX_ideology_woodchudism"
+		texturefile = "gfx/interface/ideologies/woodcuckism.dds"	
+}
+	SpriteType = {
 		name = "GFX_ideology_ddr_sokkkdem"
 		texturefile = "gfx/interface/ideologies/ddr_sokkkdem.dds"	
 }

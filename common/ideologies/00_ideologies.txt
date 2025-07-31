@@ -281,6 +281,9 @@ ideologies = {
 
 			zhirk = {
 			}
+
+			woodchudism = {
+			}
 		}
 		
 		dynamic_faction_names = {

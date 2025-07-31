@@ -1,0 +1,31 @@
+add_namespace = swe
+
+#war#
+country_event = {
+	id = swe.1
+	title = swe.1.t
+	desc = swe.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = swe.1.a	
+		news_event = { id = wnews.60 days = 1 }
+		ITA = {
+			country_event = { id = ita.44 days = 2 }
+		}
+            SWE = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = NOR
+		    }
+	}
+}
+
+
+
+
+
+
