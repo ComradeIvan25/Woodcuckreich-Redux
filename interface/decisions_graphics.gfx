@@ -36,6 +36,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/decisions/category_image_ss.dds"
 	}
 	spriteType = {
+		name = "GFX_category_image_italy_cw"
+		texturefile = "gfx/interface/decisions/category_image_italy_cw.dds"
+	}
+	spriteType = {
 		name = "GFX_decision_icon_charlemagne"
 		texturefile = "gfx/interface/decisions/decision_icon_charlemagne.dds"
 	}

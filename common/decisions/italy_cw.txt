@@ -1,0 +1,132 @@
+italy_cw_category = {		
+	
+	italy_cw_end = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = ITA
+			original_tag = IRB
+			original_tag = ITS
+			original_tag = RER
+			}
+		}
+		visible = {
+			has_global_flag = italian_cw
+		}
+
+		available = {
+			has_war = no
+			117 = {
+				is_owned_by = FROM
+			}
+			161 = {
+				is_owned_by = FROM
+			}
+			2 = {
+				is_owned_by = FROM
+			}
+			158 = {
+				is_owned_by = FROM
+			}
+		}
+		priority = 50
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			set_country_flag = italian_cw_ended
+			set_capital = {
+				state = 2
+				remember_old_capital = no
+			}
+			every_owned_state = {
+				add_core_of = FROM
+			}
+			if = { #draghi
+				limit = {
+					original_tag = ITA
+				}
+				news_event = {id = wnews.69}
+			}
+			if = { #bordiga
+				limit = {
+					original_tag = IRB
+				}
+				news_event = {id =  wnews.72}
+			}
+			if = { #meloni
+				limit = {
+					original_tag = RER
+				}
+				news_event = {id = wnews.70}
+			}
+			if = { #p2
+				limit = {
+					original_tag = ITS
+				}
+				news_event = {id = wnews.71}
+			}
+		}
+	}
+
+	italy_dalmatia = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = ITA
+			original_tag = IRB
+			original_tag = ITS
+			original_tag = RER
+			}
+		}
+		visible = {
+			has_global_flag = italian_cw
+		}
+
+		available = {
+			has_war = no
+			has_country_flag = italian_cw_ended
+		}
+		priority = 51
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			clr_global_flag = italian_cw
+			clr_country_flag = italian_cw_ended
+			FROM = {
+				annex_country = {
+				target = HRZ
+				transfer_troops = yes
+				}
+			}
+			HRZ = {
+				every_core_state = {
+				add_core_of = FROM
+				}
+			}
+			HRZ = {
+		    	transfer_navy = {
+		    		target = FROM
+		    		}
+                	} 
+		}
+	}
+
+}

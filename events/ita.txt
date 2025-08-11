@@ -375,10 +375,17 @@ country_event = {
 	option = {
 		name = ita.25.a
 		news_event = { id = wnews.4 days = 1 }
+		set_global_flag = italian_cw
            	end_puppet = PAL
            	end_puppet = ETH
 		dismantle_faction = yes
 		ITA = {
+		transfer_navy = {
+		    target = HRZ
+		    }
+                } 
+		ITA = {
+			set_country_flag = italian_civil_war
 			remove_ideas = ITA_conspiracy_1
 		}
 		RER = {load_oob = "RER_1936_cw"}

@@ -364,7 +364,7 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			PAL = {add_manpower = 2500}
+			PAL = {add_manpower = 30000}
 			PAL = {add_ideas = PAL_reinforcements}
 		}
 	}

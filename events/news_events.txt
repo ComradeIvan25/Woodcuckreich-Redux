@@ -97,6 +97,66 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.69
+	title = wnews.69.t
+	desc = wnews.69.d
+	picture = GFX_news_draghi
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.69.a
+	}
+}
+
+news_event = {
+	id = wnews.70
+	title = wnews.70.t
+	desc = wnews.70.d
+	picture = GFX_news_italian_cult_rev
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.70.a
+	}
+}
+
+news_event = {
+	id = wnews.71
+	title = wnews.71.t
+	desc = wnews.71.d
+	picture = GFX_news_p2_coup
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.71.a
+	}
+}
+
+news_event = {
+	id = wnews.72
+	title = wnews.72.t
+	desc = wnews.72.d
+	picture = GFX_news_bordiga_coup
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.72.a
+	}
+}
+
+news_event = {
 	id = wnews.58
 	title = wnews.58.t
 	desc = wnews.58.d

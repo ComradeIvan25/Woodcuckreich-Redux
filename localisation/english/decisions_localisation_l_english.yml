@@ -144,6 +144,11 @@
  america_category_desc:0 "Amerikkka lies in ruins. You need to unify it under the idiot you like."
  america_unify:0 "Unify the States"
 
+ italy_cw_category:0 "Italian Civil War"
+ italy_cw_category_desc:0 "With Italy engulfed in the chaos of civil war, one must do whatever is necessary to survive... and win.\n\n§YI can't wait for Italy to fall into chaos so MY ideology will rise from the ashes!§!"
+ italy_cw_end:0 "Proclaim Victory in the Civil War"
+ italy_dalmatia:0 "Annex Dalmatia"
+
  germany_category:0 "Der Nothingbürgerkrieg"
  germany_category_desc:0 "With Germany engulfed in the chaos of civil war, one must do whatever is necessary to survive... and win.\n\n§YI can't wait for Germany to fall into chaos so MY ideology will rise from the ashes!§!"
  germany_end_cw:0 "Proclaim Victory in the Nothingbürgerkrieg"

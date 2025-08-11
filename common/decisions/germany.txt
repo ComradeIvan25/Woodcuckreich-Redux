@@ -47,6 +47,7 @@ germany_category = {
 		
 		remove_effect = {
 			set_country_flag = german_cw_ended
+			set_global_flag = german_cw_ended
 			clr_global_flag = german_cw
 			set_capital = {
 				state = 64

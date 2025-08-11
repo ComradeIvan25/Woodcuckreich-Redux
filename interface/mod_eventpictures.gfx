@@ -531,4 +531,14 @@ spriteTypes = {
 		name = "GFX_news_rome_curfew"
 		texturefile = "gfx/event_pictures/news_rome_curfew.dds"
 	}
+
+	spriteType = {
+		name = "GFX_news_bordiga_coup"
+		texturefile = "gfx/event_pictures/news_bordiga_coup.dds"
+	}
+
+	spriteType = {
+		name = "GFX_news_draghi"
+		texturefile = "gfx/event_pictures/news_draghi.dds"
+	}
 }

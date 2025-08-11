@@ -179,7 +179,7 @@ focus_tree = {
 			}
                                 add_popularity = {
                                     ideology = fascism
-                                    popularity = 0.1
+                                    popularity = 0.15
                                 }
                   add_ideas = FRA_new_army
 		}
@@ -207,7 +207,7 @@ focus_tree = {
 		completion_reward = {
                                 add_popularity = {
                                     ideology = fascism
-                                    popularity = 0.2
+                                    popularity = 0.25
                                 }
 		}
 	}
@@ -233,6 +233,7 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			add_stability = 0.15
+			add_manpower = 200000
 		}
 	}
 
@@ -256,7 +257,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_manpower = -1500
+			add_manpower = -15000
 			add_stability = 0.1
 			add_war_support = 0.1
 		}
@@ -395,180 +396,7 @@ focus_tree = {
 		completion_reward = {
                               add_ideas = FRA_leader
                               set_country_flag = FRA_expansion
-                              set_country_flag = FRA_gcw
 		}
-	}
-
-
-
-	focus = {
-		id = FRA_gcw
-		icon = GFX_focus_FRA_GCW
-		x = 16
-		y = 0
-
-		prerequisite = {}
-		mutually_exclusive = { }
-
-		available = {
-			has_country_flag = FRA_gcw
-		}
-		
-		cost = 1
-		ai_will_do = {
-			factor = 1
-		}
-
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-                                add_political_power = 25
-
-		}
-	}
-	
-	focus = {
-		id = FRA_direct
-		icon = GFX_focus_FRA_interfere
-		x = 15
-		y = 1
-
-		prerequisite = {focus = FRA_gcw}
-		mutually_exclusive = {focus = FRA_pawns}
-		
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-		set_country_flag = FRA_intervention		
-            FRA = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = GER
-		    }	
-            }
-            FRA = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = PSY
-		    }	
-            }
-            FRA = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = SSK
-		    }	
-            }
-		}
-	}
-
-	focus = {
-		id = FRA_pawns
-		icon = GFX_focus_FRA_move_pawns1
-		x = 17
-		y = 1
-
-		prerequisite = {focus = FRA_gcw}
-		mutually_exclusive = {focus = FRA_direct}
-		
-		cost = 3
-		ai_will_do = {
-			factor = 1
-		}
-		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-		    give_military_access = PSY
-		PSY = {
-			add_equipment_to_stockpile = {
-				type = infantry_equipment
-				amount = 500
-			}
-			add_equipment_to_stockpile = {
-				type = support_equipment
-				amount = 170
-			}
-		    }
-		}
-	}
-
-	focus = {
-		id = FRA_aint_war_fun
-		icon = GFX_focus_FRA_fun
-		x = 17
-		y = 2
-
-		prerequisite = {focus = FRA_pawns}
-		mutually_exclusive = {}
-		
-		cost = 3
-		ai_will_do = {
-			factor = 1
-		}
-		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-			add_timed_idea = {
- 			    idea = FRA_gcw_spoils
-			    days = 250
-			}
-		}
-	}
-
-	focus = {
-		id = FRA_fuel_fire
-		icon = GFX_focus_FRA_fuel_to_fire
-		x = 17
-		y = 3
-
-		prerequisite = {focus = FRA_aint_war_fun}
-		mutually_exclusive = {}
-		
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-		SSK = {
-			add_equipment_to_stockpile = {
-				type = infantry_equipment
-				amount = 500
-			}
-			add_equipment_to_stockpile = {
-				type = support_equipment
-				amount = 170
-			}
-		    }
-		GLU = {
-			add_equipment_to_stockpile = {
-				type = infantry_equipment
-				amount = 500
-			}
-			add_equipment_to_stockpile = {
-				type = support_equipment
-				amount = 170
-			}
-		 }
-	    }
 	}
 
 
@@ -595,7 +423,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-                                add_political_power = 50
+                                add_political_power = 25
 
 		}
 	}
@@ -962,6 +790,7 @@ focus_tree = {
         y = 4
 
         prerequisite = {focus = FRA_tno}
+	available = {has_global_flag = german_cw_ended}
         mutually_exclusive = {}
 
         cost = 5
@@ -970,7 +799,6 @@ focus_tree = {
         }
 
         bypass = {
-        has_country_flag = FRA_intervention
         }
         cancel_if_invalid = yes
         continue_if_invalid = no

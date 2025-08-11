@@ -12,6 +12,20 @@ italy_powerstruggle_category = {
 	}
 }
 
+italy_cw_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_italy_cw	
+	priority = 1		
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		original_tag = ITA
+		ITA = {has_country_flag = italian_civil_war}
+	}
+}
+
 italy_ideology_category = {
 	icon = GFX_category_icon
 	picture = GFX_category_image_ideological_purity	

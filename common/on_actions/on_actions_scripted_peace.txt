@@ -73,6 +73,373 @@ on_actions = {
 					}
 
 
+					### ITA VS IRB ###
+					### ITA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ITA
+							}
+							ROOT = {
+								original_tag = IRB
+							}
+						}
+
+						ITA = {
+							white_peace = IRB
+						}
+						
+						ITA = {
+							annex_country = {
+							target = IRB
+							transfer_troops = no
+							}
+
+						}
+						IRB = {
+							every_core_state = {
+								add_core_of = ITA
+							}
+						}
+						
+					}
+
+					### ITA VS IRB ###
+					### IRB WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = IRB
+							}
+							ROOT = {
+								original_tag = ITA
+							}
+						}
+
+						IRB = {
+							white_peace = ITA
+						}
+						
+						IRB = {
+							annex_country = {
+							target = ITA
+							transfer_troops = no
+							}
+						}
+						ITA = {
+							every_core_state = {
+								add_core_of = IRB
+							}
+						}
+						
+					}
+
+					### ITA VS RER ###
+					### ITA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ITA
+							}
+							ROOT = {
+								original_tag = RER
+							}
+						}
+
+						ITA = {
+							white_peace = RER
+						}
+						
+						ITA = {
+							annex_country = {
+							target = RER
+							transfer_troops = no
+							}
+
+						}
+						RER = {
+							every_core_state = {
+								add_core_of = ITA
+							}
+						}
+						
+					}
+
+					### ITA VS RER ###
+					### RER WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = RER
+							}
+							ROOT = {
+								original_tag = ITA
+							}
+						}
+
+						RER = {
+							white_peace = ITA
+						}
+						
+						RER = {
+							annex_country = {
+							target = ITA
+							transfer_troops = no
+							}
+						}
+						ITA = {
+							every_core_state = {
+								add_core_of = RER
+							}
+						}
+						
+					}
+
+					### ITA VS ITS ###
+					### ITA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ITA
+							}
+							ROOT = {
+								original_tag = ITS
+							}
+						}
+
+						ITA = {
+							white_peace = ITS
+						}
+						
+						ITA = {
+							annex_country = {
+							target = ITS
+							transfer_troops = no
+							}
+
+						}
+						ITS = {
+							every_core_state = {
+								add_core_of = ITA
+							}
+						}
+						
+					}
+
+					### ITA VS ITS ###
+					### ITS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ITS
+							}
+							ROOT = {
+								original_tag = ITA
+							}
+						}
+
+						ITS = {
+							white_peace = ITA
+						}
+						
+						ITS = {
+							annex_country = {
+							target = ITA
+							transfer_troops = no
+							}
+						}
+						ITA = {
+							every_core_state = {
+								add_core_of = ITS
+							}
+						}
+						
+					}
+
+					### RER VS ITS ###
+					### RER WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = RER
+							}
+							ROOT = {
+								original_tag = ITS
+							}
+						}
+
+						RER = {
+							white_peace = ITS
+						}
+						
+						RER = {
+							annex_country = {
+							target = ITS
+							transfer_troops = no
+							}
+
+						}
+						ITS = {
+							every_core_state = {
+								add_core_of = RER
+							}
+						}
+						
+					}
+
+					### RER VS ITS ###
+					### RER WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ITS
+							}
+							ROOT = {
+								original_tag = RER
+							}
+						}
+
+						ITS = {
+							white_peace = RER
+						}
+						
+						ITS = {
+							annex_country = {
+							target = RER
+							transfer_troops = no
+							}
+						}
+						RER = {
+							every_core_state = {
+								add_core_of = ITS
+							}
+						}
+						
+					}
+
+					### RER VS IRB ###
+					### RER WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = RER
+							}
+							ROOT = {
+								original_tag = IRB
+							}
+						}
+
+						RER = {
+							white_peace = IRB
+						}
+						
+						RER = {
+							annex_country = {
+							target = IRB
+							transfer_troops = no
+							}
+
+						}
+						IRB = {
+							every_core_state = {
+								add_core_of = RER
+							}
+						}
+						
+					}
+
+					### RER VS IRB ###
+					### RER WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = IRB
+							}
+							ROOT = {
+								original_tag = RER
+							}
+						}
+
+						IRB = {
+							white_peace = RER
+						}
+						
+						IRB = {
+							annex_country = {
+							target = RER
+							transfer_troops = no
+							}
+						}
+						RER = {
+							every_core_state = {
+								add_core_of = IRB
+							}
+						}
+						
+					}
+
+					### ITS VS IRB ###
+					### ITS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ITS
+							}
+							ROOT = {
+								original_tag = IRB
+							}
+						}
+
+						ITS = {
+							white_peace = IRB
+						}
+						
+						ITS = {
+							annex_country = {
+							target = IRB
+							transfer_troops = no
+							}
+
+						}
+						IRB = {
+							every_core_state = {
+								add_core_of = ITS
+							}
+						}
+						
+					}
+
+					### ITS VS IRB ###
+					### ITS WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = IRB
+							}
+							ROOT = {
+								original_tag = ITS
+							}
+						}
+
+						IRB = {
+							white_peace = ITS
+						}
+						
+						IRB = {
+							annex_country = {
+							target = ITS
+							transfer_troops = no
+							}
+						}
+						ITS = {
+							every_core_state = {
+								add_core_of = IRB
+							}
+						}
+						
+					}
+
+
 					### FRA VS OCC ###
 					### FRA WIN ###
 					if = {   

@@ -63,6 +63,7 @@ ideas = {
 				industrial_capacity_dockyard = -1.00
                                 conscription_factor = -1.00
                                 production_speed_buildings_factor = -1.00
+                                consumer_goods_factor = 1.00
 			}
 		}
 
