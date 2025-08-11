@@ -114,10 +114,10 @@ country_event = {
 	
 	option = {
 		name = ger.14.a
-                                add_popularity = {
-                                    ideology = essoteric_liberalism
-                                    popularity = 0.2
-                                }
+                add_popularity = {
+                ideology = essoteric_liberalism
+                popularity = 0.2
+                }
 	}
 }
 

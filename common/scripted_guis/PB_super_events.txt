@@ -15,6 +15,12 @@ scripted_gui = {
 		}
 
 		triggers = {
+			Super_Event_Image_Italian_Civil_War1_visible = {
+				has_global_flag  = Italian_Civil_War
+			}
+		}
+
+		triggers = {
 			Super_Event_Image_German_Civil_War_visible = {
 				has_global_flag  = GER_Civil_War
 			}
@@ -268,7 +274,14 @@ scripted_gui = {
 
 				if = {
 					limit = {	
-						has_global_flag = ITA_Civil_War
+						has_global_flag = Italian_Civil_War
+					}
+					clr_global_flag  = Italian_Civil_War
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = italoturk
 					}
 					clr_global_flag  = italoturk
 				}

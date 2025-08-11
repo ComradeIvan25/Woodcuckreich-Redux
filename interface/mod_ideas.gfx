@@ -7,6 +7,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/FRA_savior_of_west.png"
 	}
 	spriteType = {
+		name = "GFX_idea_ENG_wounded_lion"
+		texturefile = "gfx/interface/ideas/ENG_wounded_lion.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_draghi_icon"
+		texturefile = "gfx/interface/ideas/ITA_draghi.png"
+	}
+	spriteType = {
 		name = "GFX_idea_ITA_cultural_revolution_icon"
 		texturefile = "gfx/interface/ideas/ITA_cultural_revolution.png"
 	}

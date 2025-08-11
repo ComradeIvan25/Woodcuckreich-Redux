@@ -157,7 +157,7 @@
 
 		prerequisite = {focus = ITA_falling_apart}
 		mutually_exclusive = {focus = ITA_cultural focus = ITA_pol_front}
-		availible = {has_country_flag = italy_powerstruggle_countryflag_woodchud}
+		available ={has_country_flag = italy_powerstruggle_countryflag_woodchud}
 		allow_branch = {has_country_flag = woodcuck_1}
 		
 		cost = 2
@@ -233,7 +233,7 @@
 
 	focus = {
 		id = ITA_my_scale
-		icon = GFX_focus_ITA_hard_knock_approach
+		icon = GFX_focus_ITA_orders
 		x = 17
 		y = 8
 
@@ -304,10 +304,10 @@
 		completion_reward = {
 			add_to_variable = { var = woodcuck_influence_var value = 15 }
 			custom_effect_tooltip = woodcuck_influence_gain_15
-			add_to_variable = { var = bordiga_influence_var value = -10 }
-			custom_effect_tooltip = bordiga_influence_loss_10
-			add_to_variable = { var = meloni_influence_var value = -10 }
-			custom_effect_tooltip = meloni_influence_loss_10
+			add_to_variable = { var = bordiga_influence_var value = 10 }
+			custom_effect_tooltip = bordiga_influence_gain_10
+			add_to_variable = { var = meloni_influence_var value = 10 }
+			custom_effect_tooltip = meloni_influence_gain_10
 		}
 	}
 
@@ -332,6 +332,8 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_stability = 0.1
+			add_to_variable = { var = woodcuck_influence_var value = 15 }
+			custom_effect_tooltip = woodcuck_influence_gain_15
 		}
 	}
 
@@ -339,7 +341,7 @@
 
 	focus = {
 		id = ITA_game
-		icon = GFX_focus_ITA_scorzas_plan
+		icon = GFX_focus_ITA_clash_of_shadows
 		x = 28
 		y = 5
 
@@ -544,9 +546,21 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_stability = -0.15
-			add_to_variable = { var = p2_influence_var value = -20 }
-			custom_effect_tooltip = p2_influence_loss_20
+		custom_effect_tooltip = ITA_caligula_script
+		hidden_effect = {
+			IF = {
+				limit = {
+				check_variable = {woodcuck_influence_var > p2_influence_var}
+				}
+				country_event = { id = ita.60 }
+			}
+			IF = {
+				limit = {
+				check_variable = {woodcuck_influence_var < p2_influence_var}
+				}
+				country_event = { id = ita.61 }
+			}
+		}
 		}
 	}
 
@@ -562,7 +576,7 @@
 		prerequisite = {focus = ITA_falling_apart}
 		mutually_exclusive = { focus = ITA_cultural focus = ITA_scorza}
 		allow_branch = {has_country_flag = woodcuck_1}
-		availible = {has_country_flag = italy_powerstruggle_countryflag_bordiga_bonus}
+		available = {has_country_flag = italy_powerstruggle_countryflag_bordiga_bonus}
 		
 		cost = 2
 		ai_will_do = {
@@ -775,6 +789,23 @@
 			custom_effect_tooltip = bordiga_influence_gain_15
 			add_to_variable = { var = bordigaist_revisionism_var value = 20 }
 			custom_effect_tooltip = bordigaist_revisionism_gain_20
+			IF = {
+				limit = {
+				check_variable = {bordigaist_revisionism_var > 50}
+				}
+			set_country_flag = bordiga_won_ideology
+				ELSE = {
+					set_country_flag = woodcuck_won_ideology
+				}
+			}
+			IF = {
+				limit = {
+				check_variable = {ideology_var > 70}
+				}
+			set_country_flag = woodchud_ideology
+			}
+			remove_country_flag = ideology_begins
+
 		}
 	}
 
@@ -790,7 +821,7 @@
 		prerequisite = {focus = ITA_falling_apart}
 		mutually_exclusive = {focus = ITA_pol_front focus = ITA_scorza}
 		allow_branch = {has_country_flag = woodcuck_1}
-		availible = {has_country_flag = italy_powerstruggle_countryflag_meloni_bonus}
+		available = {has_country_flag = italy_powerstruggle_countryflag_meloni_bonus}
 		
 		cost = 2
 		ai_will_do = {
@@ -990,14 +1021,12 @@
 			custom_effect_tooltip = meloni_influence_gain_20
 			add_to_variable = { var = revolution_var value = 20 }
 			custom_effect_tooltip = goals_gain_20
-
 			IF = {
 				limit = {
 				check_variable = {unrest_var < revolution_var}
 				check_variable = {revolution_var > 80}
 				}
 				set_country_flag = ITA_cultrev_massive_w
-			news_event = { id = wnews.58 days = 1 }
 			}
 			IF = {
 				limit = {
@@ -1005,7 +1034,7 @@
 				check_variable = {80 > revolution_var > 50}
 				}
 				set_country_flag = ITA_cultrev_w
-			news_event = { id = wnews.58 days = 1 }
+				country_event = { id = ita.57 }
 			}
 			IF = {
 				limit = {
@@ -1013,14 +1042,14 @@
 				check_variable = {50 > revolution_var > 30}
 				}
 				set_country_flag = ITA_cultrev_l
+				country_event = { id = ita.58 }
 			}
 			IF = {
 				limit = {
-				check_variable = {unrest_var < revolution_var}
-				check_variable = {revolution_var < 30}
+				check_variable = {unrest_var > revolution_var}
 				}
 				set_country_flag = ITA_cultrev_massive_l
-				country_event = { id = ita.25 }
+				country_event = { id = ita.62 }
 			}
 		}
 	}
@@ -1059,6 +1088,7 @@
 				}
 				country_event = { id = ita.49 }
 			}
+			remove_country_flag = woodcuck_1
 		}
 
 		}

@@ -10,8 +10,7 @@
  ITA_regia_marina_name:0 "Ruler of Mediterranean"
  ITA_regia_marina_name_desc:0 ""
  ITA_conspiracy_name:0 "A Split Party"
- ITA_conspiracy_name_desc:0 "§R SEGRETISSIMO §!"
- ITA_conspiracy_1_name:0 "Conspiracy from Within?"
+ ITA_conspiracy_name_desc:0 "Unlike its early days, WaWa Party of today is the only political force in Italy, holding both the state and peoples' power. Unfortunate result of this domination of the Italian political life is that the party is heavily factionalized and split among its members, with many people in the government leading said factions.\n\nDvce holds the ultimate power over the state and the party, but if the said party doesn't want to obey his orders, of what use is he?"
  ITA_game_name:0 "The Great Game"
  ITA_game_name_desc:0 "Treason and deceit is all around me. Every friend turned into a foe and every foe into an unknown threat. Now the final showdown for Italy begins, for its biggest threat is not an outside force,§R but itself.§!"
  ITA_shellshocked1_name:0 "A Recovering Army"
@@ -31,6 +30,9 @@
 
  ITA_advisor_name:0 "Italian Advisors"
  ITA_advisor_name_desc:0 ""
+
+ ITA_kingdom_name:0 "Right Man in the Wrong Place"
+ ITA_kingdom_name_desc:0 "Draghi was never supposed to be a leader.\n\nFrom the moment he entered the political life of Italy, way back when he was just a clerk in the youth wing of the WaWa Party, he knew he was destined to be just a man on the sidelines. When he became Dvce's trusted advisor, his dreams were complete, he was away from the busy and dangerous life of the public figures of the Party, yet he often times was more valuable than any other member of the government. But destiny had other plans for him...\n\nWith Dvce dead and traitors running loose around the country, there was no one who could fill in the shoes of a leader, and frankly, Draghi wasn't the best choice either. Being a man who dedicated his whole life to fulfilling orders from the top, he is inexperienced at being the man in charge... And yet, when there is no one else to take the helm of a collapsing  state, §Ra right man in the wrong place can make all the difference.§!"
 
 
  TUR_bombing_name:0 "Italian Bombing Runs"
@@ -92,7 +94,7 @@
  MAN_emperor_soviets_name:0 "Emperor And All His Soviets"
  MAN_emperor_soviets_name_desc:0 "To some - an emperor, to others - a devoted communist.\n\nPuyi has had a strange life, one starting as an emperor of China and ending as a communist warlord of Manchuria. Some deem him an opportunist who uses Jewish help to remain in power, while the others praise him as a new savior of socialist China.\n\nHe is a contradiction, §Rbut maybe just that is nessecary for China to be united.§!"
  MAN_puppet_name:0 "Puppet in All But Name"
- MAN_puppet_name_desc:0 "While Puyi remains the ruler of Manchuria, he is, at least to his closest allies, nothing more than a puppet.\n\nAll his orders, directives, decisions are already pre-made in New Jerusalem, he just has to read them out loud. While many believe him to be a new savior of China, in truth he is but a small pawn in Soviet hands - and if he wants to do something, he must cut the strings."
+ MAN_puppet_name_desc:0 "While Puyi remains the ruler of Manchuria, he is, at least to his closest allies, nothing more than a puppet.\n\nAll his orders, directives, decisions are already pre-made in Tokyo, he just has to read them out loud. While many believe him to be a new savior of China, in truth he is but a small pawn in Japanese hands - and if he wants to do something, he must cut the strings."
 
  CHI_dark_kmt_name:0 "Dream of Woodcuckia"
  CHI_dark_kmt_name_desc:0 ""
@@ -364,7 +366,7 @@
 
  MEL_chess_name:0 "Master of 6D Chess"
  MEL_chess_name_desc:0 ""
- MEL_russia_name:0 "Land of the Strong"
+ MEL_russia_name:0 "Russia in My Image"
  MEL_russia_name_desc:0 ""
  MEL_alpha_omega_name:0 "Alpha and Omega of the Military"
  MEL_alpha_omega_name_desc:0 ""
@@ -375,5 +377,8 @@
  ALT_fortune_name_desc:0 ""
  ALT_just_name:0 "A Just War"
  ALT_just_name_desc:0 "For Prigozhin, war is a business, a way to earn wealth for his soldiers and himself... but there exists only one war which for him is just. This war isn't about earning money, fame or territories; this war is the war for the very soul of Russia and everything that it stands for.\n\nTo the west of Wagner controlled territories lies a nation of traitors who betrayed Russia in its hour of need. Former generals Shoigu and Gerasimov, who now serve the self-proclaimed tsar Putin, cowered in the face of German hordes. While men like Prigozhin held the frontline, Shoigu and Gerasimov failed to even provide ammunition to the troops, their corruption and personal safety taking priority.\n\nUntil this war is over, until traitors are defeated, Prigozhin will not rest. After that, it is business as usual."
+
+ ENG_lion_name:0 "The Wounded Lion"
+ ENG_lion_name_desc:0 ""
 
 "§R§!"

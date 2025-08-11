@@ -151,4 +151,8 @@ spriteTypes = {
 		name = "GFX_ideology_legionarism_sokkkdem"
 		texturefile = "gfx/interface/ideologies/legionarism_sokkkdem.dds"	
 }
+	SpriteType = {
+		name = "GFX_ideology_nazi_maoism"
+		texturefile = "gfx/interface/ideologies/nazi_maoism.dds"	
+}
 }

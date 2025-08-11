@@ -7,6 +7,22 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_struggle_sesh.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_dvce_dead"
+		texturefile = "gfx/event_pictures/report_event_dvce_dead.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_cultrev"
+		texturefile = "gfx/event_pictures/report_event_cultrev.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_cw"
+		texturefile = "gfx/event_pictures/report_event_cw.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_struggle_sesh"
+		texturefile = "gfx/event_pictures/report_event_struggle_sesh.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_murder"
 		texturefile = "gfx/event_pictures/report_event_murder.dds"
 	}
@@ -510,5 +526,9 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_italoturkish_talks"
 		texturefile = "gfx/event_pictures/news_italoturkish_talks.dds"
+	}
+	spriteType = {
+		name = "GFX_news_rome_curfew"
+		texturefile = "gfx/event_pictures/news_rome_curfew.dds"
 	}
 }

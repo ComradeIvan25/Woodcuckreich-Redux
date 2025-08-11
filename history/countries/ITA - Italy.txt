@@ -443,6 +443,8 @@ set_autonomy = {
 }
 
 recruit_character = ITA_wawa_kill
+recruit_character = ITA_wawa_kill_maoism
+recruit_character = ITA_draghi
 recruit_character = ITA_wawa_kill_better
 recruit_character = ITA_licio_gelli
 recruit_character = ITA_berlusconi

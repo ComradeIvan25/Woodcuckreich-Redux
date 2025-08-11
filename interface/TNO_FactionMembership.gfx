@@ -1,0 +1,68 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_faction_unity_pakt"
+		texturefile = "gfx/interface/factions/unity_pakt_faction.dds"
+	}
+	spriteType = {
+		name = "GFX_Pakt_Leader"
+		textureFile = "gfx/interface/factions/status/GFX_Pakt_Leader.dds"
+	}
+	spriteType = {
+		name = "GFX_Pakt_Military_Authority"
+		textureFile = "gfx/interface/factions/status/GFX_Pakt_Military_Authority.dds"
+	}
+	spriteType = {
+		name = "GFX_Pakt_Protektorat"
+		textureFile = "gfx/interface/factions/status/GFX_Pakt_Protektorat.dds"
+	}
+	spriteType = {
+		name = "GFX_Pakt_Integrated_Reichskommissariat"
+		textureFile = "gfx/interface/factions/status/GFX_Pakt_Integrated_Reichskommissariat.dds"
+	}
+	spriteType = {
+		name = "GFX_Pakt_Autonomous_Reichskommissariat"
+		textureFile = "gfx/interface/factions/status/GFX_Pakt_Autonomous_Reichskommissariat.dds"
+	}
+	spriteType = {
+		name = "GFX_Pakt_Marionettenstaat"
+		textureFile = "gfx/interface/factions/status/GFX_Pakt_Marionettenstaat.dds"
+	}
+	spriteType = {
+		name = "GFX_Pakt_Mitstreiter"
+		textureFile = "gfx/interface/factions/status/GFX_Pakt_Mitstreiter.dds"
+	}
+	spriteType = {
+		name = "GFX_Pakt_Bundnispartner"
+		textureFile = "gfx/interface/factions/status/GFX_Pakt_Bundnispartner.dds"
+	}
+	spriteType = {
+		name = "GFX_Pakt_Ordensstaat"
+		textureFile = "gfx/interface/factions/status/GFX_Pakt_Ordensstaat.dds"
+	}
+
+	spriteType = {
+		name = "GFX_Sphere_Leader"
+		textureFile = "gfx/interface/factions/status/GFX_Sphere_Leader.dds"
+	}
+	spriteType = {
+		name = "GFX_Sphere_Special_Econ_Zone"
+		textureFile = "gfx/interface/factions/status/GFX_Sphere_Special_Economic_zone.dds"
+	}
+	spriteType = {
+		name = "GFX_Sphere_Imp_Protectorate"
+		textureFile = "gfx/interface/factions/status/GFX_Sphere_Imperial_Protectorate.dds"
+	}
+	spriteType = {
+		name = "GFX_Sphere_Fully_Dependent"
+		textureFile = "gfx/interface/factions/status/GFX_Sphere_Fully_Dependent.dds"
+	}
+	spriteType = {
+		name = "GFX_Sphere_Economic_Dependent"
+		textureFile = "gfx/interface/factions/status/GFX_Sphere_Economically_Dependent.dds"
+	}
+	spriteType = {
+		name = "GFX_Sphere_Coequal"
+		textureFile = "gfx/interface/factions/status/GFX_Sphere_CoEqual_Partner.dds"
+	}
+}

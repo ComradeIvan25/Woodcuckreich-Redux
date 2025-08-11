@@ -275,4 +275,7 @@ WRS = "countries/West Russian Revolutionary Front.txt"
 RON = "countries/Russian Liberation Committee.txt"
 MLV = "countries/Ordenstaat Moldavia.txt"
 VLG = "countries/Vologda.txt"
+IRB = "countries/Italian Red Brigades.txt"
+RER = "countries/Realm of the Eternal Revolution.txt"
+ITS = "countries/Italian State.txt"
 #NOTE: Useful to add a basic default loc entry for each tag in 00_countries.txt so that hovering over a tag will show the tag's name in loc (ie. PAP: "Papal States")

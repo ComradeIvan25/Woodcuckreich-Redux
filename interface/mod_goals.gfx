@@ -7,6 +7,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_ITA_caligula.png"
 	}
 	SpriteType = {
+		name = "GFX_focus_ITA_clash_of_shadows"
+		texturefile = "gfx/interface/goals/focus_ITA_clash_of_shadows.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_orders"
+		texturefile = "gfx/interface/goals/focus_ITA_orders_from_top.png"
+	}
+	SpriteType = {
 		name = "GFX_focus_ITA_legions"
 		texturefile = "gfx/interface/goals/focus_ITA_legions.png"
 	}

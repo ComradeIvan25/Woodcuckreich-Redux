@@ -108,7 +108,7 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
-            has_global_flag = ITA_Civil_War
+            has_global_flag = Italian_Civil_War
         }
         localization_key = "GFX_SPEVNT_Italian_Civil_War"
     }
@@ -270,7 +270,7 @@ defined_text = {
 
     text = { 
         trigger = {
-            has_global_flag = ITA_Civil_War
+            has_global_flag = Italian_Civil_War
         }
         localization_key = "GFX_SPEVNT_Italian_Civil_War_TEXT"
     }

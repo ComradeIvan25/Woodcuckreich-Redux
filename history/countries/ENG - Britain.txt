@@ -153,9 +153,6 @@ if = {
 		basic_fire_control_system = 1
 		basic_dp_light_battery = 1
 	}
-	add_ideas = MTG_naval_treaty_adherent
-	set_global_flag = MTG_second_london_conference
-	set_global_flag = { flag = MTG_naval_treaty_signatories value = 5 }
 }
 
 if = {
@@ -165,14 +162,6 @@ if = {
 	set_technology = {
 		armored_car1 = 1
 	}
-}
-
-set_variable = { var = eng_gateway_to_europe_influence value = 0 }
-
-add_ideas = {
-	stiff_upper_lip
-	ENG_the_war_to_end_all_wars
-	george_v
 }
 	
 
@@ -185,10 +174,9 @@ if = {
 	add_to_tech_sharing_group = commonwealth_research
 }
 
-1939.1.1 = {
+add_ideas = ENG_lion
 
-	add_political_power = 1198
-	add_command_power = 100
+1939.1.1 = {
 	
 	#adding ministers
 	add_ideas = {
@@ -202,25 +190,11 @@ if = {
 		#laws
 		partial_economic_mobilisation
 		limited_conscription
-
-		ENG_george_vi
 	}
 
 	recruit_character = ENG_fascist
 	promote_character = ENG_fascist
 	retire_character = ENG_stanley_baldwin
-	remove_ideas = george_v #Dead
-
-	complete_national_focus = limited_rearmament_focus
-	complete_national_focus = air_defense_focus
-	complete_national_focus = radar_focus
-	complete_national_focus = shadow_scheme_focus
-	complete_national_focus = uk_empire_focus
-	complete_national_focus = uk_service_focus
-	complete_national_focus = uk_colonial_focus
-	complete_national_focus = uk_mediterranean_focus
-	complete_national_focus = uk_asia_focus
-	complete_national_focus = uk_commonwealth_focus
 
 	if = {
 		limit = {
@@ -381,10 +355,6 @@ if = {
 			advanced_dp_light_battery = 1
 			improved_sonar = 1
 		}
-		remove_ideas = MTG_naval_treaty_adherent
-		add_ideas = MTG_naval_treaty_adherent_reduced
-		clr_global_flag = MTG_second_london_conference
-		modify_global_flag = { flag = MTG_naval_treaty_signatories value = -2 }
 	}
 
 	set_convoys = 200

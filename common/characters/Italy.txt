@@ -15,7 +15,52 @@ characters = {
 		}
 	}
 
+	ITA_wawa_kill_maoism = {
+		name = "The Woodstock"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/WAWA.dds"
+			}
+		}
+		country_leader = {
+			ideology = nazi_maoism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	ITA_draghi = {
+		name = "Mario Draghi"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/dragi.png"
+			}
+		}
+		country_leader = {
+			ideology = woodchudism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	ITA_licio_gelli = {
+		name = "Licio Gelli"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/Licio_Gelli.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	ITS_licio_gelli = {
 		name = "Licio Gelli"
 		portraits = {
 			civilian = {
@@ -40,6 +85,30 @@ characters = {
 		country_leader = {
 			ideology = woodchudism
 			traits = {woodcuck}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	HRZ_silvio = {
+		name = "Silvio Berlusconi"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAL/berlusconi.png"
+			}
+		}
+		field_marshal={
+			traits={ trait_cautious politically_connected defensive_doctrine }
+			skill=3
+			attack_skill=2
+			defense_skill=4
+			planning_skill=3
+			logistics_skill=4
+			legacy_id=-1
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
 		}
@@ -83,6 +152,21 @@ characters = {
 		}
 	}
 
+	IRB_bordiga = {
+		name = "Amadeo Bordiga"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/bordiga.png"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	ITA_meloni = {
 		name = "Georgia Meloni"
 		portraits = {
@@ -92,6 +176,21 @@ characters = {
 		}
 		country_leader = {
 			ideology = leftcom
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	RER_meloni = {
+		name = "Georgia Meloni"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/girlboss_fascist.png"
+			}
+		}
+		country_leader = {
+			ideology = ultras
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
@@ -117,7 +216,7 @@ characters = {
 		name = "Power Vacuum"
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/ITA/power_vaccuum.png"
+				large = "gfx/leaders/ITA/chair.png"
 			}
 		}
 		country_leader = {

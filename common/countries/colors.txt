@@ -4,6 +4,22 @@ GER = {
 	color = rgb { 60 60 60 }
 	color_ui = rgb { 60 60 60 }
 }
+HRZ = {
+	color = rgb { 91 124 77 }
+	color_ui = rgb { 91 124 77 }
+}
+IRB = {
+	color = rgb { 173 29 29 }
+	color_ui = rgb { 173 29 29 }
+}
+RER = {
+	color = rgb { 124 32 32 }
+	color_ui = rgb { 124 32 32 }
+}
+ITS = {
+	color = rgb { 19 63 0 }
+	color_ui = rgb { 19 63 0 }
+}
 VLG = {
 	color = rgb { 145 43 64 }
 	color_ui = rgb { 145 43 64 }

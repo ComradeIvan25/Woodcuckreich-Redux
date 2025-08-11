@@ -87,7 +87,7 @@ news_event = {
 		hidden_effect = {
         	set_global_flag = Super_Event_Visible
         	set_global_flag = years_of_lead
-		play_song = "super_espana"
+		play_song = "super_italy_coup"
 		}
 	}
 
@@ -108,6 +108,21 @@ news_event = {
 
 	option ={
 		name = wnews.58.a
+	}
+}
+
+news_event = {
+	id = wnews.68
+	title = wnews.68.t
+	desc = wnews.68.d
+	picture = GFX_news_rome_curfew
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.68.a
 	}
 }
 
@@ -772,9 +787,9 @@ news_event = {
 
 	immediate = {
 		hidden_effect = {
-        set_global_flag = Super_Event_Visible
-        set_global_flag = ITA_Civil_War
-	play_song = "super_italia"
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = Italian_Civil_War
+		play_song = "super_italia"
 		}
 	}
 

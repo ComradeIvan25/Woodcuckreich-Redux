@@ -34,6 +34,25 @@ ideas = {
 			}
 		}
 
+		ITA_kingdom = {
+			name = ITA_kingdom_name
+
+			removal_cost = -1
+
+			picture = ITA_draghi_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.035
+				stability_factor = -0.15
+				war_support_factor = 0.1
+				army_org_factor = 0.1
+			}
+		}
+
 		ITA_cult_1 = {
 			name = ITA_cult_name
 

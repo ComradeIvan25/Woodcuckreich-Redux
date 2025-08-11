@@ -298,6 +298,12 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			has_country_leader_ideology = nazi_maoism
+		}
+		localization_key = nazi_maoism
+	}
+	text = {
+		trigger = {
 			has_country_leader_ideology = gen_nazism
 		}
 		localization_key = gen_nazism

@@ -8,12 +8,12 @@
  wnews.3.t:0 "Death of Gerhard Schröder?"
  wnews.3.d:0 "Entire Germany has been shocked today when the news came in from the Volkshale.\n\nThe Chancellor of Germany and its leader Gerhard Schröder has been reported dead! The cause of the death is still unknown as Germania has not let any other information out. What is known however is that the situation in Germany is at the tipping point with Schröder being as the only thing keeping it together.\n\nWith him possiblly gone, the powerfull cliques in Germany have been left with free hands to dictate the policies of the Republic. It is now their choice how they will procced."
  wnews.3.a:0 "So is he dead or not?"
- wnews.4.t:0 "Italian Civil War"
- wnews.4.d:0 "As the unexpected death of Woodstock wasn't enough of a shock to the entire world, now Italy and its empire have been thrown into a civil war!\n\nDespite the belief that the unexpected return of "Punished Woodstock" would ease the tensions that have been rising in the server for more than 5 minutes, the Woodstock's rival Amadeo Bordiga has announced his intentions to sit down in a chair and commit some praxis.\n\nThis has, of course angered the already vaushite enough Woodstock who declared Bordiga's methods to be too tankie and authoterian and undemocratic thus sparking the civil war.\n\nWhat will remain of Italy is still unknown at best..."
- wnews.4.a:0 "What the fuck?"
- wnews.9.t:0 "Assassination of Woodstock????"
- wnews.9.d:0 "Today an explosion has shook the people of Rome to the core. An assassination attempt on the Italian leader Woodstock seems to have been the cause of this.\n\nThe unknown attackers threw the bomb from the crowd that was listening to Duce Woodstock's speech onto the podium. After a few seconds of panic, the bomb exploded and destroyed the area leaving dozens dead and hundreds wounded. \n\nThe identity of the attackers is unknown but it is believed that they are linked to the Woodstock's second in command, Amadeo Bordiga. Besides the identity of the attackers, the status of Duce Woodstock is also still unknown with many speculating his possible death."
- wnews.9.a:0 "RIP Bozo?????????????????"
+ wnews.4.t:0 "Italy Falls Into Chaos"
+ wnews.4.d:0 "As the consequences of the catastrophe that was the Italian Cultural Revolution kept descending onto the once mighty empire, the civil war seemed unavoidable. Now, with the Italian Dvce dead, the complete collapse of the Mediterranean hegemon has become a reality.\n\nDespite the belief that the naming of Mario Draghi as the new Dvce would ease the tensions within the country, several key members of the former government, as well as conspiratorial groups within it, have begun an open rebellion throughout Italy.\n\nA flood of reports from the countryside state that the central government has lost control over various provinces outside Rome, with northern Italy falling to Giorgia Meloni and the "shadow government", while Amadeo Bordiga has claimed the south. What will remain of Italy is still unknown at best..."
+ wnews.4.a:0 "Eia Eia Alala..."
+ wnews.9.t:0 "Assassination of Woodstock"
+ wnews.9.d:0 "The news coming out of Rome have not only shocked the Italian nation, but the entire world as well. Italian Dvce Woodstock, who lead the country through the political turbulence of the Republic period and main architect of its victory in the Great Woodcuckkreig, was assassinated.\n\nAs Italian state media reports, he was killed while giving a speech during a rally of Rome's Blackshirts. The assassin, a member of the Blackshirts who was killed by the crowd shortly after he fired at Woodstock, was believed to have been a deranged revisionist corrupted by the powers opposing the Dvce.\n\nAs the entire Italian state tries to recover from this dramatic development, it has showed that despite the best efforts of the Cultural Revolution, many forces within Italy still remain opposed to the current regime."
+ wnews.9.a:0 "A day which will live in infamy."
  wnews.10.t:0 "Comrade Doggo Chosen as the Leader of UJSR"
  wnews.10.d:0 "With the death of Yagoda it was expected that the Jewish Socialist Republics would need a new leadership. But nobody expected it to be done this quickly.\n\nYesterday the Presidium of the Judeo-Bolsheviks has announced that the new leader of Union of Judeo-Bolsheviks is Comrade Doggo also known as the founder and chairman of Red Fascism. The policies of the new leader are still unknown to the world but it is believed that they will be very 1984ish and fascist.\n\nOne foreign observer named TIK has even exclaimed that this new leader is in fact socialist, while the official narrative says otherwise. Whatever it may be, the new leader will surly lead the Judeo-Bolshevik world into a new age."
  wnews.11.t:0 "Real Soviet Patriot Chosen as the Leader of UJSR"
@@ -181,11 +181,16 @@
  wnews.65.a:0 "Memento mori."
 
  wnews.66.t:0 "Italo-Turkish Talks Break Down"
- wnews.66.d:0 ""
- wnews.66.a:0 "More instability to the region."
+ wnews.66.d:0 "While the opening day of the Crete conference gave hopes for peace and stability in the Mediterranean and Levant, the closing day shattered any optimistic predictions for it.\n\nDays following the opening ceremony were filled with clashes between Turkish and Italian delegations as both sides weren't keen on making any compromises during the negotiations. Main clash, which ultimatley ended the conference, happened on the topic of Levant territories. While the Turkish side demanded that the borders of the Mandate be re-drawn, giving Turkey more access to the vital roads and ports in the border areas, the Italian side pressed down on the maintaining of the status quo.\n\nFollowing more than 6 hours of negotiations, which more resembled a shouting match, the Turkish delegation walked out of the conference. Both sides have begun to break diplomatic contacts with one another as the thin peace of the region hangs in the balance."
+ wnews.66.a:0 "Peace becomes ever more unreachable."
  wnews.67.t:0 "Crete Conference Begins"
- wnews.67.d:0 ""
+ wnews.67.d:0 "Following the end of the Great Woodcuckkrieg, the alliance between Italy and Turkey, forget to counter the British colonial interests in the region, fell apart in a series of border disputes.\n\nThe hostile relations between two Mediterranean powers may however finally be on the road to peace, as the delegations of both countries meet on Crete to deescalate the tensions and possibly reach a treaty over the disputed areas. The statements of both delegations point to Levant territories being the most important issue, being that Turkish side sees to gain more territories which are currently under Italian control.\n\nInternational observers remain skeptical of the possible success of the conference but at the same time optimism remains that it will, at the very least, be a good starting point for the peaceful development of the region."
  wnews.67.a:0 "Hopefully peace will triumph."
+
+ wnews.68.t:0 "Rome Under Martial Law"
+ wnews.68.d:0 ""
+ wnews.68.a:0 "Troubling."
+
 
 
 ###BALKANS###

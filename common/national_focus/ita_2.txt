@@ -314,7 +314,7 @@
 		prerequisite = {focus = ITA_l}
 		mutually_exclusive = {}
 		
-		cost = 5
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -360,7 +360,20 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+			10007 ={	
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+				}
+			}
+			7003 ={	
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -445,7 +458,42 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = -25
+			add_political_power = 15
+			1065 ={	
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+				}
+			}
+			7170 ={	
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+				}
+			}
+			7001 ={	
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+				}
+			}
+			1544 ={	
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+				}
+			}
+			4440 ={	
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -458,7 +506,7 @@
 		prerequisite = {focus = ITA_border}
 		mutually_exclusive = {}
 		
-		cost = 5
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -520,7 +568,7 @@
 		continue_if_invalid = no
 		completion_reward = {
 			ITA = {
-				country_event = { id = ita.17 days = 2 }
+				country_event = { id = ita.17 days = 1 }
 			}
 		}
 	}

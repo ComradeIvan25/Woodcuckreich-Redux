@@ -33,6 +33,46 @@ country_event = {
 	}
 }
 
+#caligula#
+country_event = {
+	id = ita.60
+	title = ita.60.t
+	desc = ita.60.d
+	picture = GFX_report_event_cigarete
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.60.a	
+		add_political_power = 25
+		add_stability = 0.1
+		add_to_variable = { var = p2_influence_var value = -20 }
+		custom_effect_tooltip = p2_influence_loss_20
+		news_event = { id = wnews.68 days = 1 }
+	}
+}
+
+#caligula 1#
+country_event = {
+	id = ita.61
+	title = ita.61.t
+	desc = ita.61.d
+	picture = GFX_report_event_cigarete
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.61.a	
+		add_political_power = -15
+		add_stability = -0.15
+		add_to_variable = { var = p2_influence_var value = -10 }
+		custom_effect_tooltip = p2_influence_loss_10
+		news_event = { id = wnews.68 days = 1 }
+	}
+}
+
 #murder 1#
 country_event = {
 	id = ita.53
@@ -172,10 +212,24 @@ country_event = {
 	
 	option = {
 		name = ita.46.a
-		custom_effect_tooltip = ITA_woodchud_w
 		hidden_effect = {
+		custom_effect_tooltip = ITA_woodchud_w
+		IF = {
+			limit = {
+			has_country_flag = woodcuck_won_ideology
+			has_country_flag = woodchud_ideology
+			}
 		retire_country_leader = yes
 		promote_character = ITA_wawa_kill_better
+		}
+		IF = {
+			limit = {
+			has_country_flag = ITA_cultrev_massive_w
+			}
+		retire_country_leader = yes
+		promote_character = ITA_wawa_kill_maoism
+		}
+
 	        }
 	}
 }
@@ -185,7 +239,7 @@ country_event = {
 	id = ita.47
 	title = ita.47.t
 	desc = ita.47.d
-	picture = GFX_report_event_nordikkk
+	picture = GFX_report_event_desk
 	
 	is_triggered_only = yes
 	
@@ -203,7 +257,7 @@ country_event = {
 	id = ita.48
 	title = ita.48.t
 	desc = ita.48.d
-	picture = GFX_report_event_nordikkk
+	picture = GFX_report_event_bordiga
 	
 	is_triggered_only = yes
 	
@@ -220,7 +274,7 @@ country_event = {
 	id = ita.49
 	title = ita.49.t
 	desc = ita.49.d
-	picture = GFX_report_event_nordikkk
+	picture = GFX_report_event_desk
 	
 	is_triggered_only = yes
 	
@@ -252,20 +306,246 @@ country_event = {
 	}
 }
 
+#draghi#
+country_event = {
+	id = ita.63
+	title = ita.63.t
+	desc = ita.63.d
+	picture = GFX_report_event_desk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.63.a	
+		add_ideas = ITA_kingdom
+		retire_country_leader = yes
+		promote_character = ITA_draghi
+		161 = {set_demilitarized_zone = yes }
+		159 = {set_demilitarized_zone = yes }
+		160 = {set_demilitarized_zone = yes }
+		850 = {set_demilitarized_zone = yes }
+		39 = {set_demilitarized_zone = yes }
+		158 = {set_demilitarized_zone = yes }
+		735 = {set_demilitarized_zone = yes }
+		851 = {set_demilitarized_zone = yes }
+		21 = {set_demilitarized_zone = yes }
+		32 = {set_demilitarized_zone = yes }
+		115 = {set_demilitarized_zone = yes }
+		117 = {set_demilitarized_zone = yes }
+		116 = {set_demilitarized_zone = yes }
+		849 = {set_demilitarized_zone = yes }
+		156 = {set_demilitarized_zone = yes }
+	}
+}
+
+#woodchud dead#
+country_event = {
+	id = ita.62
+	title = ita.62.t
+	desc = ita.62.d
+	picture = GFX_report_event_dvce_dead
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.62.a	
+		news_event = { id = wnews.9 days = 1 }
+		remove_country_flag = cultural_rev
+		retire_country_leader = yes
+		promote_character = ITA_collappsed_gov
+		country_event = { id = ita.63 days = 3 }
+		ITA = {
+		      load_focus_tree = generic_focus
+		}
+	}
+}
+
 #cultrev finale cw#
 country_event = {
 	id = ita.25
 	title = ita.25.t
 	desc = ita.25.d
-	picture = GFX_report_event_bordiga
+	picture = GFX_report_event_cw
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = ita.25.a
-		retire_country_leader = yes
-		promote_character = ITA_collappsed_gov
+		news_event = { id = wnews.4 days = 1 }
+           	end_puppet = PAL
+           	end_puppet = ETH
+		dismantle_faction = yes
+		ITA = {
+			remove_ideas = ITA_conspiracy_1
+		}
+		RER = {load_oob = "RER_1936_cw"}
+		ITS = {load_oob = "ITS_1936_cw"}
+		IRB = {load_oob = "IRB_1936_cw"}
+		RER = {
+				transfer_state = 161
+				transfer_state = 159
+				transfer_state = 160
+				transfer_state = 850
+				transfer_state = 39
+		}
+
+		RER = {
+				add_state_core = 161
+				add_state_core = 159
+				add_state_core = 160
+				add_state_core = 850
+				add_state_core = 39
+		}
+		ITS = {
+				transfer_state = 158
+				transfer_state = 735
+				transfer_state = 851
+				transfer_state = 21
+				transfer_state = 32
+		}
+
+		ITS = {
+				add_state_core = 158
+				add_state_core = 735
+				add_state_core = 851
+				add_state_core = 21
+				add_state_core = 32
+		}
+		IRB = {
+				transfer_state = 115
+				transfer_state = 117
+				transfer_state = 116
+				transfer_state = 849
+				transfer_state = 156
+		}
+
+		IRB = {
+				add_state_core = 115
+				add_state_core = 117
+				add_state_core = 116
+				add_state_core = 849
+				add_state_core = 156
+		}
+
+		HRZ = {
+				transfer_state = 804
+				transfer_state = 103
+				transfer_state = 182
+				transfer_state = 852
+				transfer_state = 163
+				transfer_state = 736
+		}
+
+		HRZ = {
+				add_state_core = 804
+				add_state_core = 103
+				add_state_core = 182
+				add_state_core = 852
+				add_state_core = 163
+				add_state_core = 736
+
+		}
+
+		ETH = {
+		set_cosmetic_tag = ETH_afrika_cosmetic
+	        }
+
+		ETH = {
+				transfer_state = 551
+				transfer_state = 886
+				transfer_state = 883
+				transfer_state = 457
+				transfer_state = 456
+				transfer_state = 907
+				transfer_state = 453
+				transfer_state = 446
+				transfer_state = 447
+				transfer_state = 767
+				transfer_state = 552
+				transfer_state = 452
+				transfer_state = 273
+				transfer_state = 775
+				transfer_state = 663
+				transfer_state = 451
+				transfer_state = 450
+				transfer_state = 662
+				transfer_state = 449
+				transfer_state = 661
+				transfer_state = 448
+				transfer_state = 665
+				transfer_state = 458
+		}
+
+		ETH = {
+				add_state_core = 551
+				add_state_core = 886
+				add_state_core = 883
+				add_state_core = 457
+				add_state_core = 456
+				add_state_core = 907
+				add_state_core = 453
+				add_state_core = 446
+				add_state_core = 447
+				add_state_core = 767
+				add_state_core = 552
+				add_state_core = 452
+				add_state_core = 273
+				add_state_core = 775
+				add_state_core = 663
+				add_state_core = 451
+				add_state_core = 450
+				add_state_core = 662
+				add_state_core = 449
+				add_state_core = 661
+				add_state_core = 448
+				add_state_core = 665
+				add_state_core = 458
+		}
+
+            ITA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = RER
+		    }	
+            }
+
+            ITA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = IRB
+		    }	
+            }
+
+            ITA = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = ITS
+		    }	
+            }
+
+            ITS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = RER
+		    }	
+            }
+
+            ITS = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = IRB
+		    }	
+            }
+
+            IRB = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = RER
+		    }	
+            }
 	}
 }
 
@@ -274,13 +554,15 @@ country_event = {
 	id = ita.57
 	title = ita.57.t
 	desc = ita.57.d
-	picture = GFX_report_event_bordiga
+	picture = GFX_report_event_cultrev
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = ita.57.a
+		remove_country_flag = cultural_rev
+		news_event = { id = wnews.58 days = 1 }
 		swap_ideas = {
 			remove_idea = ITA_cult
 			add_idea = ITA_cult_1
@@ -293,13 +575,14 @@ country_event = {
 	id = ita.58
 	title = ita.58.t
 	desc = ita.58.d
-	picture = GFX_report_event_bordiga
+	picture = GFX_report_event_cultrev
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = ita.58.a
+		remove_country_flag = cultural_rev
 		swap_ideas = {
 			remove_idea = ITA_cult
 			add_idea = ITA_cult_2
@@ -721,13 +1004,13 @@ country_event = {
 		name = ita.18.a	#meloni
 		add_political_power = -20
 		add_stability = 0.05
-		set_country_flag = italy_powerstruggle_countryflag_meloni_bonus
+		set_country_flag = italy_powerstruggle_countryflag_bordiga_bonus
 	}
 	option = {
 		name = ita.18.b	
 		add_political_power = -40
 		add_stability = 0.1
-		set_country_flag = italy_powerstruggle_countryflag_bordiga_bonus
+		set_country_flag = italy_powerstruggle_countryflag_meloni_bonus
 	}
 	option = {
 		name = ita.18.c	
