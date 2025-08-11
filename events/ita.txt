@@ -391,6 +391,15 @@ country_event = {
 		RER = {load_oob = "RER_1936_cw"}
 		ITS = {load_oob = "ITS_1936_cw"}
 		IRB = {load_oob = "IRB_1936_cw"}
+		ITS = {
+		set_country_flag = italian_civil_war
+		}
+		RER = {
+		set_country_flag = italian_civil_war
+		}
+		IRB = {
+		set_country_flag = italian_civil_war
+		}
 		RER = {
 				transfer_state = 161
 				transfer_state = 159
