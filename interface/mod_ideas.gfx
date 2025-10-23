@@ -3,8 +3,24 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_idea_FRA_pure_ss_icon"
+		texturefile = "gfx/interface/ideas/FRA_pure_ss.png"
+	}
+	spriteType = {
 		name = "GFX_idea_FRA_savior_of_west"
 		texturefile = "gfx/interface/ideas/FRA_savior_of_west.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_belgian_volunteers_icon"
+		texturefile = "gfx/interface/ideas/FRA_belgian_volunteers.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_revolution_icon"
+		texturefile = "gfx/interface/ideas/FRA_revolution.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_for_himmler_icon"
+		texturefile = "gfx/interface/ideas/FRA_for_himmler.png"
 	}
 	spriteType = {
 		name = "GFX_idea_ENG_wounded_lion"

@@ -265,7 +265,7 @@ burgundy_charlemagne_category = {
 			hidden_trigger = { always = no }
 		}
 
-		days_mission_timeout = 356
+		days_mission_timeout = 500
 
 		fire_only_once = yes
 

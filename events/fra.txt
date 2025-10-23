@@ -15,6 +15,48 @@ country_event = {
 	}
 }
 
+#liberty#
+country_event = {
+	id = fra.27
+	title = fra.27.t
+	desc = fra.27.d
+	picture = GFX_report_event_investigation
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.27.a
+	}
+}
+
+#bunker#
+country_event = {
+	id = fra.37
+	title = fra.37.t
+	desc = fra.37.d
+	picture = GFX_report_event_bunker
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.37.a
+	}
+}
+
+#belgians#
+country_event = {
+	id = fra.28
+	title = fra.28.t
+	desc = fra.28.d
+	picture = GFX_report_event_ss_gathering
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.28.a
+	}
+}
+
 #docs#
 country_event = {
 	id = fra.2
@@ -50,12 +92,176 @@ country_event = {
 	id = fra.20
 	title = fra.20.t
 	desc = fra.20.d
-	picture = GFX_report_event_documents
+	picture = GFX_report_event_trial
 	
 	is_triggered_only = yes
 	
 	option = {
 		name = fra.20.a
+		add_manpower = -7
+		add_stability = 0.1
+		retire_character = FRA_zero
+	}
+}
+
+#win charl#
+country_event = {
+	id = fra.31
+	title = fra.31.t
+	desc = fra.31.d
+	picture = GFX_report_event_fall_of_black_sun
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.31.a
+		add_stability = 0.1
+		load_focus_tree = france_post_coup_focus
+                                add_popularity = {
+                                    ideology = fascism
+                                    popularity = 0.3
+                                }
+                add_ideas = FRA_ss_insurgency
+	}
+}
+
+#win#
+country_event = {
+	id = fra.30
+	title = fra.30.t
+	desc = fra.30.d
+	picture = GFX_report_event_himmler_reading
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.30.a
+		add_stability = 0.1
+		load_focus_tree = france_himmler_ascension_focus
+	}
+}
+
+#ascension speech#
+country_event = {
+	id = fra.32
+	title = fra.32.t
+	desc = fra.32.d
+	picture = GFX_report_event_himmler_reading
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.32.a
+		FRA = {
+			country_event = { id = fra.33 }
+		}
+	}
+}
+
+#thule#
+country_event = {
+	id = fra.39
+	title = fra.39.t
+	desc = fra.39.d
+	picture = GFX_report_event_himmler_reading
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.39.a
+	}
+}
+
+#finale himmler#
+country_event = {
+	id = fra.33
+	title = fra.33.t
+	desc = fra.33.d
+	picture = GFX_report_event_fall_of_black_sun
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.33.a	
+		custom_effect_tooltip = generic_end
+		hidden_effect = {
+		news_event = { id = wnews.73 days = 1 }					
+		OGA = {
+			annex_country = {
+			target = FRA
+			transfer_troops = no
+			}
+		}
+		}
+	}
+}
+
+#domocles#
+country_event = {
+	id = fra.36
+	title = fra.36.t
+	desc = fra.36.d
+	picture = GFX_report_event_missile
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.36.a
+	}
+}
+
+#seventh realm#
+country_event = {
+	id = fra.35
+	title = fra.35.t
+	desc = fra.35.d
+	picture = GFX_report_event_ss
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.35.a
+	}
+}
+
+#principles#
+country_event = {
+	id = fra.34
+	title = fra.34.t
+	desc = fra.34.d
+	picture = GFX_report_event_himmler_reading
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.34.a
+	}
+}
+
+#alles gut#
+country_event = {
+	id = fra.26
+	title = fra.26.t
+	desc = fra.26.d
+	picture = GFX_report_event_documents
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.26.a
+			add_to_variable = { var = ordenstaat_stability_var value = -5 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_loss_5
+			add_to_variable = { var = himmler_influence_var value = 5 }
+			custom_effect_tooltip = burgundy_charlemagne_himmler_gain_5
+	}
+	option = {
+		name = fra.26.b
+			add_to_variable = { var = ordenstaat_stability_var value = -10 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_loss_10
+			add_to_variable = { var = zerohybrid_influence_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_zerohybrid_gain_10
+			add_to_variable = { var = himmler_influence_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_himmler_gain_10
 	}
 }
 
@@ -64,7 +270,7 @@ country_event = {
 	id = fra.21
 	title = fra.21.t
 	desc = fra.21.d
-	picture = GFX_report_event_documents
+	picture = GFX_report_event_urban_fight
 	
 	is_triggered_only = yes
 	
@@ -73,6 +279,10 @@ country_event = {
 		news_event = { id = wnews.56 days = 1 }
 		set_global_flag = burgundian_civil_war
 		FRA = {
+		remove_ideas = FRA_loyalty_1
+		remove_ideas = FRA_pacification_1
+		complete_national_focus = FRA_brudermort
+		retire_character = FRA_zero
 		load_focus_tree = france_himmler_cw_focus
 		}
 		OCC = {
@@ -108,9 +318,12 @@ country_event = {
 		    type = annex_everything
 		    target = FRA
 		    }	
+		load_focus_tree = france_zero_cw_focus
+		complete_national_focus = OCC_brudermort
 		set_cosmetic_tag = OCC_char_cosmetic
 		remove_ideas = OCC_eagle
-		remove_ideas = OCC_macron	
+		remove_ideas = OCC_macron
+		add_ideas = FRA_revolution 	
 		set_politics = {
 			ruling_party = fascism
 			elections_allowed = no
@@ -128,7 +341,7 @@ country_event = {
 	id = fra.22
 	title = fra.22.t
 	desc = fra.22.d
-	picture = GFX_report_event_documents
+	picture = GFX_report_event_urban_fight
 	
 	is_triggered_only = yes
 	
@@ -137,6 +350,11 @@ country_event = {
 		news_event = { id = wnews.56 days = 1 }
 		set_global_flag = burgundian_civil_war
 		FRA = {
+		complete_national_focus = FRA_brudermort
+		add_ideas = FRA_death
+		remove_ideas = FRA_loyalty_1
+		remove_ideas = FRA_pacification_1
+		retire_character = FRA_zero
 		load_focus_tree = france_himmler_cw_focus
 		}
 		OCC = {
@@ -172,9 +390,12 @@ country_event = {
 		    type = annex_everything
 		    target = FRA
 		    }	
+		load_focus_tree = france_zero_cw_focus
+		complete_national_focus = OCC_brudermort
 		set_cosmetic_tag = OCC_char_cosmetic
 		remove_ideas = OCC_eagle
-		remove_ideas = OCC_macron	
+		remove_ideas = OCC_macron
+		add_ideas = FRA_revolution 		
 		set_politics = {
 			ruling_party = fascism
 			elections_allowed = no
@@ -197,6 +418,24 @@ country_event = {
 	
 	option = {
 		name = fra.4.a
+	}
+}
+
+#work#
+country_event = {
+	id = fra.29
+	title = fra.29.t
+	desc = fra.29.d
+	picture = GFX_report_event_bugundy_factory
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.29.a
+		   swap_ideas = {
+				remove_idea = FRA_burgundian_system
+				add_idea = FRA_burgundian_system1
+		   }
 	}
 }
 
@@ -363,12 +602,26 @@ country_event = {
 	}
 }
 
-#radio silence#
+#killing, murder even#
+country_event = {
+	id = fra.38
+	title = fra.38.t
+	desc = fra.38.d
+	picture = GFX_report_event_ss1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.38.a
+	}
+}
+
+#destiny#
 country_event = {
 	id = fra.13
 	title = fra.13.t
 	desc = fra.13.d
-	picture = GFX_report_event_radio
+	picture = GFX_report_event_himmler_reading
 	
 	is_triggered_only = yes
 	
@@ -432,5 +685,19 @@ country_event = {
 	
 	option = {
 		name = fra.16.a
+	}
+}
+
+#eternal oath#
+country_event = {
+	id = fra.25
+	title = fra.25.t
+	desc = fra.25.d
+	picture = GFX_report_event_ss
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.25.a
 	}
 }

@@ -74,7 +74,7 @@ characters = {
 	}
 
 	OCC_zero = {
-		name = "Zerohybrid"
+		name = "Dutchman"
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/FRA/zerohybrid.png"

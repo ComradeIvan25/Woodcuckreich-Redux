@@ -18,6 +18,12 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_SPEVNT_Burgundian_Ascension"
+		texturefile = "gfx/super_events/SPEVNT_Burgundian_Ascension.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
 		name = "GFX_SPEVNT_spanish_dissaster"
 		texturefile = "gfx/super_events/SPEVNT_spanish_dissaster.dds"
 		legacy_lazy_load = no

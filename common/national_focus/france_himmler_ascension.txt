@@ -1,0 +1,266 @@
+focus_tree = {
+	id = france_himmler_ascension_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = FRA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = FRA_thule
+		icon = GFX_focus_FRA_operation_thule
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.39 }
+			}
+		}
+	}
+	
+	focus = {
+		id = FRA_pure_ss
+		icon = GFX_focus_FRA_discipline
+		x = -2
+		y = 1
+
+		prerequisite = {focus = FRA_thule}
+		mutually_exclusive = { }
+		relative_position_id = FRA_thule
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_ideas = FRA_pure_ss
+		}
+	}
+	focus = {
+		id = FRA_vermin
+		icon = GFX_focus_FRA_burn_france
+		x = 0
+		y = 1
+
+		prerequisite = {focus = FRA_thule}
+		mutually_exclusive = { }
+		relative_position_id = FRA_thule
+		
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.38 }
+			}
+		          16 = {
+                                add_manpower = -100000}
+		          14 = {
+                                add_manpower = -50000}
+		          30 = {
+                                add_manpower = -100000}
+		          19 = {
+                                add_manpower = -50000}
+		          20 = {
+                                add_manpower = -50000}
+		          24 = {
+                                add_manpower = -50000}
+
+		}
+	}
+
+	focus = {
+		id = FRA_free_market
+		icon = GFX_focus_FRA_to_the_free_market
+		x = 2
+		y = 1
+
+		prerequisite = {focus = FRA_thule}
+		mutually_exclusive = { }
+		relative_position_id = FRA_thule
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		   swap_ideas = {
+				remove_idea = FRA_burgundian_system1
+				add_idea = FRA_burgundian_system2
+		   }
+		}
+	}
+
+	focus = {
+		id = FRA_principles
+		icon = GFX_focus_FRA_himmler_protocols
+		x = 0
+		y = 2
+
+		prerequisite = {focus = FRA_pure_ss}
+		prerequisite = {focus = FRA_vermin}
+		prerequisite = {focus = FRA_free_market}
+		mutually_exclusive = { }
+		relative_position_id = FRA_thule
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.34 }
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_seventh_circle
+		icon = GFX_focus_FRA_seventh_circle
+		x = 0
+		y = 3
+
+		prerequisite = {focus = FRA_principles}
+		mutually_exclusive = { }
+		relative_position_id = FRA_thule
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.35 }
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_bunkers
+		icon = GFX_focus_FRA_fill_the_bunkers
+		x = 1
+		y = 4
+
+		available = {}
+		prerequisite = {focus = FRA_seventh_circle}
+		mutually_exclusive = { }
+		relative_position_id = FRA_thule
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.37 }
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_sword
+		icon = GFX_focus_FRA_sword
+		x = -1
+		y = 4
+
+		available = {}
+		prerequisite = {focus = FRA_seventh_circle}
+		mutually_exclusive = { }
+		relative_position_id = FRA_thule
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.36 }
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_ascension
+		icon = GFX_focus_FRA_ascention
+		x = 0
+		y = 5
+
+		available = {}
+		prerequisite = {focus = FRA_sword}
+		prerequisite = {focus = FRA_bunkers}
+		mutually_exclusive = { }
+		relative_position_id = FRA_thule
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		custom_effect_tooltip = FRA_ascend
+		hidden_effect = {
+			FRA = {
+				country_event = { id = fra.32 }
+			}
+		}
+		}
+	}
+}

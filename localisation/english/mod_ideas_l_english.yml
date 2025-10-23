@@ -11,6 +11,8 @@
  ITA_regia_marina_name_desc:0 ""
  ITA_conspiracy_name:0 "A Split Party"
  ITA_conspiracy_name_desc:0 "Unlike its early days, WaWa Party of today is the only political force in Italy, holding both the state and peoples' power. Unfortunate result of this domination of the Italian political life is that the party is heavily factionalized and split among its members, with many people in the government leading said factions.\n\nDvce holds the ultimate power over the state and the party, but if the said party doesn't want to obey his orders, of what use is he?"
+ ITA_conspiracy_4_name:0 "A United Party"
+ ITA_conspiracy_4_name_desc:0 ""
  ITA_game_name:0 "The Great Game"
  ITA_game_name_desc:0 "Treason and deceit is all around me. Every friend turned into a foe and every foe into an unknown threat. Now the final showdown for Italy begins, for its biggest threat is not an outside force,§R but itself.§!"
  ITA_shellshocked1_name:0 "A Recovering Army"
@@ -103,6 +105,8 @@
 
  FRA_new_army_name:0 "New French Army"
  FRA_new_army_name_desc:0 ""
+ FRA_belgians_name:0 "Belgian Volunteers"
+ FRA_belgians_name_desc:0 ""
 
  OCC_macron_name:0 "Macron's Legacy"
  OCC_macron_name_desc:0 ""
@@ -254,6 +258,12 @@
  FRA_10_1_name_desc:0 "Despite our best efforts at increasing our manpower, it seems that we still find ourselves in deficit. While our Ordenstaat was holding only one part of France, we were able to establish German superiority in numbers, with roughly 2 German colonists to 1 French civilian. Now, with out recent expansion, the situation is different. We find oursevles outnumbered and despite our best efforts at recruiting native collaborators, our soldiers find themselves outnumbered 10 to 1, and even if only half of those civilians turn out to be resitance fighters, we are in grave trouble..."
  FRA_savior_of_west_name:0 "Saviors of the West"
  FRA_savior_of_west_name_desc:0 ""
+ FRA_death_name:0 "Endsieg"
+ FRA_death_name_desc:0 ""
+ FRA_revolution_name:0 "National Revolution"
+ FRA_revolution_name_desc:0 ""
+ FRA_pure_ss_name:0 "Pure SS"
+ FRA_pure_ss_name_desc:0 ""
 
  POL_nationality_name:0 "A Nation Erased"
  POL_nationality_name_desc:0 "§RPoland doesn't deserve to exist.§!"

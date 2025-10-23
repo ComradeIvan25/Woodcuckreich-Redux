@@ -103,8 +103,8 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_gain = -0.2
-				stability_factor = -0.25
+				political_power_gain = -0.15
+				stability_factor = -0.2
 			}
 		}
 
@@ -120,8 +120,59 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_gain = -0.3
-				stability_factor = -0.35
+				political_power_gain = -0.25
+				stability_factor = -0.3
+			}
+		}
+
+		ITA_conspiracy_2 = {
+			name = ITA_conspiracy_name
+
+			removal_cost = -1
+
+			picture = ITA_conspiracy_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.2
+				stability_factor = -0.15
+			}
+		}
+
+		ITA_conspiracy_3 = {
+			name = ITA_conspiracy_name
+
+			removal_cost = -1
+
+			picture = ITA_conspiracy_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.15
+				stability_factor = -0.05
+			}
+		}
+
+		ITA_conspiracy_4 = {
+			name = ITA_conspiracy_4_name
+
+			removal_cost = -1
+
+			picture = ITA_conspiracy_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = 0.1
 			}
 		}
 
@@ -139,6 +190,73 @@ ideas = {
 			modifier = {
 				political_power_gain = 0.1
 				stability_factor = -0.2
+			}
+		}
+
+		ITA_game_1 = {
+			name = ITA_game_name
+
+			removal_cost = -1
+
+			picture = ITA_game_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = -0.1
+			}
+		}
+
+		ITA_game_2 = {
+			name = ITA_game_name
+
+			removal_cost = -1
+
+			picture = ITA_game_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+			}
+		}
+
+		ITA_game_3 = {
+			name = ITA_game_name
+
+			removal_cost = -1
+
+			picture = ITA_game_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = -0.3
+			}
+		}
+
+		ITA_game_4 = {
+			name = ITA_game_name
+
+			removal_cost = -1
+
+			picture = ITA_game_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = 0.25
+				stability_factor = -0.4
 			}
 		}
 

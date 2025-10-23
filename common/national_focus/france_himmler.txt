@@ -173,7 +173,6 @@ focus_tree = {
 			add_political_power = 25
 			add_manpower = 20000
 			add_war_support = 0.1
-			add_stability = 0.1
 		}
 	}
 
@@ -185,7 +184,7 @@ focus_tree = {
 
 		prerequisite = {focus = FRA_ready_units}
 		prerequisite = {focus = FRA_clock}
-		prerequisite = {focus = FRA_fdp}
+		prerequisite = {focus = FRA_fdp focus = FRA_trust_in_charlemagne}
 		mutually_exclusive = { }
 		relative_position_id = FRA_eagle
 		
@@ -216,7 +215,7 @@ focus_tree = {
 	focus = {
 		id = FRA_buisness
 		icon = GFX_focus_FRA_inner_buisness
-		x = -2
+		x = -3
 		y = 2
 
 		prerequisite = {focus = FRA_eyes}
@@ -235,8 +234,8 @@ focus_tree = {
 		completion_reward = {
  			add_political_power = 20
  			add_stability = 0.05
-			add_to_variable = { var = ordenstaat_stability_var value = 5 }
-			custom_effect_tooltip = burgundy_charlemagne_stability_gain_5
+			add_to_variable = { var = ordenstaat_stability_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_gain_10
 			FRA = {
 				country_event = { id = fra.16 }
 			}
@@ -246,7 +245,7 @@ focus_tree = {
 	focus = {
 		id = FRA_iron_heart
 		icon = GFX_focus_FRAA_burgundische_industrie
-		x = -4
+		x = -6
 		y = 3
 
 		prerequisite = {focus = FRA_buisness}
@@ -266,6 +265,8 @@ focus_tree = {
 			FRA = {
 				country_event = { id = fra.15 }
 			}
+			add_to_variable = { var = ordenstaat_stability_var value = 5 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_gain_5
 			add_offsite_building = { type = arms_factory level = 1 }
 			add_offsite_building = { type = industrial_complex level = 2 }
 		}
@@ -274,7 +275,7 @@ focus_tree = {
 	focus = {
 		id = FRA_clock
 		icon = GFX_focus_FRA_on_clock
-		x = -4
+		x = -6
 		y = 4
 
 		prerequisite = {focus = FRA_iron_heart}
@@ -291,17 +292,16 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-		   swap_ideas = {
-				remove_idea = FRA_burgundian_system
-				add_idea = FRA_burgundian_system1
-		   }
+			FRA = {
+				country_event = { id = fra.29 }
+			}
 		}
 	}
 
 	focus = {
 		id = FRA_bundeswehr
 		icon = GFX_focus_FRA_incorporate
-		x = -2
+		x = -3
 		y = 3
 
 		prerequisite = {focus = FRA_buisness}
@@ -327,14 +327,14 @@ focus_tree = {
 	focus = {
 		id = FRA_fdp
 		icon = GFX_focus_FRA_fdp_officers
-		x = -2
+		x = -4
 		y = 4
 
 		prerequisite = {focus = FRA_bundeswehr}
-		mutually_exclusive = { }
+		mutually_exclusive = {focus = FRA_trust_in_charlemagne}
 		relative_position_id = FRA_eagle
 		
-		cost = 2
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -344,11 +344,46 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			add_to_variable = { var = himmler_influence_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_himmler_gain_10
+			add_to_variable = { var = ordenstaat_stability_var value = 5 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_gain_5
  			add_political_power = 25
 			add_war_support = 0.1
 			army_experience = 25
 			air_experience = 20
 			navy_experience = 15
+		}
+	}
+
+	focus = {
+		id = FRA_trust_in_charlemagne
+		icon = GFX_focus_FRA_choose_french
+		x = -2
+		y = 4
+
+		prerequisite = {focus = FRA_bundeswehr}
+		mutually_exclusive = {focus = FRA_bundeswehr}
+		relative_position_id = FRA_eagle
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_to_variable = { var = zerohybrid_influence_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_zerohybrid_gain_10
+			add_to_variable = { var = ordenstaat_stability_var value = -5 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_loss_5
+ 			add_political_power = 10
+			army_experience = 30
+			air_experience = 25
+			navy_experience = 20
 		}
 	}
 

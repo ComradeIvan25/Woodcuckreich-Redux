@@ -7,6 +7,34 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_struggle_sesh.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_bunker"
+		texturefile = "gfx/event_pictures/report_event_bunker.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_missile"
+		texturefile = "gfx/event_pictures/report_event_missile.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_fall_of_black_sun"
+		texturefile = "gfx/event_pictures/report_event_fall_of_black_sun.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_himmler_reading"
+		texturefile = "gfx/event_pictures/report_event_himmler_reading.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_ss_gathering"
+		texturefile = "gfx/event_pictures/report_event_ss_gathering.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_trial"
+		texturefile = "gfx/event_pictures/report_event_trial.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_italty"
+		texturefile = "gfx/event_pictures/report_event_italty.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_dvce_dead"
 		texturefile = "gfx/event_pictures/report_event_dvce_dead.dds"
 	}
@@ -536,7 +564,10 @@ spriteTypes = {
 		name = "GFX_news_bordiga_coup"
 		texturefile = "gfx/event_pictures/news_bordiga_coup.dds"
 	}
-
+	spriteType = {
+		name = "GFX_news_end_of_burgundy"
+		texturefile = "gfx/event_pictures/news_end_of_burgundy.dds"
+	}
 	spriteType = {
 		name = "GFX_news_draghi"
 		texturefile = "gfx/event_pictures/news_draghi.dds"

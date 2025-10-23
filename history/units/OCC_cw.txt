@@ -154,7 +154,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 1
 		}
-		location = 9523
+		location = 9642 
 		division_template = "Division d'Infanterie Motorisée" 	# All motorized are frontline, best equipment
 		start_experience_factor = 0.3
 	}
@@ -273,6 +273,13 @@ units = {
 		start_experience_factor = 0.2
 		force_equipment_variants = { light_tank_equipment_1 = { owner = "OCC" } }
 	}
+	division= {	
+		name = "5ème Brigade de Chars de Combat"
+		location = 9523
+		division_template = "Brigade de Chars de Combat" 		# R-35s
+		start_experience_factor = 0.2
+		force_equipment_variants = { light_tank_equipment_1 = { owner = "OCC" } }
+	}
 	division= {	# "18ème Division d'Infanterie"
 		division_name = {
 			is_name_ordered = yes
@@ -282,7 +289,66 @@ units = {
 		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
-
+	}
+	division= {	# "85ème Division d'Infanterie"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 85
+		}
+		location = 9737
+		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division= {	# "100ème Division d'Infanterie"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 100
+		}
+		location = 9723
+		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division= {	# "98ème Division d'Infanterie"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 98
+		}
+		location = 3646
+		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division= {	# "120ème Division d'Infanterie"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 100
+		}
+		location = 752
+		division_template = "Brigade Coloniale" 	# Second line, reserve equipment
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division= {	# "26ème Division d'Infanterie"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 100
+		}
+		location = 9642
+		division_template = "Division d'Infanterie" 	# Second line, reserve equipment
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+	}
+	division= {	# "44ème Division d'Infanterie"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 100
+		}
+		location = 9737
+		division_template = "Brigade Coloniale" 	# Second line, reserve equipment
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
 	}
 }
 

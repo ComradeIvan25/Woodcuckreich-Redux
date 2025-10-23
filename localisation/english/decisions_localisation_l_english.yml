@@ -18,6 +18,7 @@
  woodcuck_influence_gain_10:0 "§GWoodcuck will gain 10 Points of Influence!§!"
  woodcuck_influence_gain_15:0 "§GWoodcuck will gain 15 Points of Influence!§!"
  italy_powerstruggle_investigate_p2:0 "Launch an Investigation Into P2"
+ p2_influence_loss_5:0 "§RP2 will lose 5 Points of Influence!§!"
  p2_influence_loss_10:0 "§RP2 will lose 10 Points of Influence!§!"
  p2_influence_loss_15:0 "§RP2 will lose 15 Points of Influence!§!"
  p2_influence_loss_20:0 "§RP2 will lose 20 Points of Influence!§!"
@@ -26,6 +27,11 @@
  italy_powerstruggle_kill_bordiga_politician:0 "Assasinate a Pro-Bordiga Politician"
  bordiga_influence_loss_10:0 "§OBordiga will lose 10 Points of Influence!§!"
  bordiga_influence_loss_15:0 "§OBordiga will lose 15W Points of Influence!§!"
+
+ italy_powerstruggle_investigate_local_politicians:0 "Investigate Local Politicians"
+ italy_powerstruggle_remove_local_politicians:0 "Investigate Local Politicians"
+ italy_powerstruggle_expand:0 "Expand OVRA Operations"
+ italy_powerstruggle_infiltrate_more_agents:0 "Infiltrate Agents Into P2"
 
  italy_cultural_rev_category:0 "§RGrande Rivoluzione Culturale Proletaria§!"
  italy_cultural_rev_category_desc:0 "While the national revolution of the Italian people has been accomplished long ago, the habits and culture of the old, corrupt, Judeo-Bolshevik, woke order have remained. This has grown to become a parasite like problem which rots the Italian society, the Party itself and threatens to undermine the revolution.\n\nTo let this reactionary rot remain and slowly eat away the revolutionary will of the masses within our Party is to doom our revolution to failure. For this reason, we cannot let the Party grow alien from the masses and thus need to revitalize its revolutionary strength through unrestricted will of the working masses. We will expose the rot, we will bury the rot and the Party will become not just the leading vanguard of the masses, but inseparable core of the working people!\n\n§RBombardare il quartier generale!§!\n\n§RUnrest Level: [?unrest_var|R0]/100§!\n\nGoals of the §RGrande Rivoluzione Culturale Proletaria are [?revolution_var|R0]/100§!complete."
@@ -94,7 +100,7 @@
  burgundy_attack:0 "This will increase the attack factor by 5."
 
  burgundy_charlemagne_category:0 "Secrets of the Charlemagne"
- burgundy_charlemagne_category_desc:0 "Instituted as a unit within Waffen SS, mainly to bolster the numbers of our men on the Eastern Front and to somewhat help with pacification of France, Chralemagne is comprised almost entirely of French volunteers. Despite their distinguished service, they have never been the most trustworthy element within the SS, mainly due to their French origin. While all previous commanders of these forces were more or less within the grasp of the SS, their new commanding officer, Zerohybrid, is a wildcard that rose through the ranks while never being officially a part of the SS or Reddit.\n\nMany in the leadership have suspected that these men will, sooner or later, try to establish a more autonomous organization with a goal of re-establishing French sovereignty. This poses a real threat to not only the Ordenstaat, but to the entirety of the New Order.\n\nAs documents about shady actions of the Charlemagne keep piling up, it is time to take action. Whatever happens, we must not let this impact the stability within the Ordenstaat - §Rotherwise, a grave future awaits us all.§!\n\n§RHimmler's Influence: [?himmler_influence_var|R0]/100.§!\n\n§BZerohybrid's Influence: [?zerohybrid_influence_var|B0]/100.§!\n\n§WStability in the Ordenstaat: [?ordenstaat_stability_var|W0]/100.§!"
+ burgundy_charlemagne_category_desc:0 "Instituted as a unit within Waffen SS, mainly to bolster the numbers of our men on the Eastern Front and to somewhat help with pacification of France, Chralemagne is comprised almost entirely of French volunteers. Despite their distinguished service, they have never been the most trustworthy element within the SS, mainly due to their French origin. While all previous commanders of these forces were more or less within the grasp of the SS, their new commanding officer, Dutchman, is a wildcard that rose through the ranks while never being officially a part of the SS or Reddit.\n\nMany in the leadership have suspected that these men will, sooner or later, try to establish a more autonomous organization with a goal of re-establishing French sovereignty. This poses a real threat to not only the Ordenstaat, but to the entirety of the New Order.\n\nAs documents about shady actions of the Charlemagne keep piling up, it is time to take action. Whatever happens, we must not let this impact the stability within the Ordenstaat - §Rotherwise, a grave future awaits us all.§!\n\n§RHimmler's Influence: [?himmler_influence_var|R0]/100.§!\n\n§BDutchman's Influence: [?zerohybrid_influence_var|B0]/100.§!\n\n§WStability in the Ordenstaat: [?ordenstaat_stability_var|W50]/100.§!"
  burgundy_charlemagne_himmler:0 "Launch Investigation"
  burgundy_charlemagne_french:0 "Expand Charlemagne's Operations"
 
@@ -107,16 +113,16 @@
  burgundy_charlemagne_himmler_loss_10:0 "§RHimmler will lose 10 points of influence!§!"
  burgundy_charlemagne_himmler_loss_15:0 "§RHimmler will lose 15 points of influence!§!"
  burgundy_charlemagne_zerohybrid_influence_gain_mission:0 "§BZerohybrid is Gaining Influence!§!"
- burgundy_charlemagne_zerohybrid_gain_5:0 "§BZerohybrid will gain 5 points of influence!§!"
- burgundy_charlemagne_zerohybrid_gain_10:0 "§BZerohybrid will gain 10 points of influence!§!"
- burgundy_charlemagne_zerohybrid_loss_5:0 "§BZerohybrid will lose 5 points of influence!§!"
- burgundy_charlemagne_zerohybrid_loss_10:0 "§BZerohybrid will lose 10 points of influence!§!"
- burgundy_charlemagne_zerohybrid_loss_15:0 "§BZerohybrid will lose 15 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_gain_5:0 "§BDutchman will gain 5 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_gain_10:0 "§BDutchman will gain 10 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_loss_5:0 "§BDutchman will lose 5 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_loss_10:0 "§BDutchman will lose 10 points of influence!§!"
+ burgundy_charlemagne_zerohybrid_loss_15:0 "§BDutchman will lose 15 points of influence!§!"
 
  burgundy_charlemagne_stability_gain_5:0 "§GIncreases Stability of the Ordenstaat by 5.§!"
  burgundy_charlemagne_stability_gain_10:0 "§GIncreases Stability of the Ordenstaat by 10.§!"
  burgundy_charlemagne_stability_loss_5:0 "§RDecreases Stability of the Ordenstaat by 5.§!"
- burgundy_charlemagne_stability_loss_10:0 "§RDecreases Stability of the Ordenstaat by 5.§!"
+ burgundy_charlemagne_stability_loss_10:0 "§RDecreases Stability of the Ordenstaat by 10.§!"
  burgundy_charlemagne_stability_loss_15:0 "§RDecreases Stability of the Ordenstaat by 15.§!"
  burgundy_charlemagne_stability_loss_20:0 "§RDecreases Stability of the Ordenstaat by 20.§!"
 

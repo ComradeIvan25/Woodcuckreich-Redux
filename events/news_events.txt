@@ -51,6 +51,29 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.73
+	title = wnews.73.t
+	desc = wnews.73.d
+	picture = GFX_news_end_of_burgundy
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = Burg_Ascension
+		play_song = "super_gerhard"
+		}
+	}
+
+	option ={
+		name = wnews.73.a
+	}
+}
+
+news_event = {
 	id = wnews.43
 	title = wnews.43.t
 	desc = wnews.43.d

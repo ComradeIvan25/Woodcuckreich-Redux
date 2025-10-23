@@ -57,6 +57,9 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = -25
+			ITA = {
+				country_event = { id = ita.65 }
+			}
 		}
 	}
 	
@@ -269,6 +272,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			ITA = {
+				country_event = { id = ita.66 }
+			}
 		}
 	}
 

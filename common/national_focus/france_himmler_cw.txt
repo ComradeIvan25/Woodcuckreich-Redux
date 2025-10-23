@@ -53,7 +53,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_manpower = 100000
+			add_manpower = 50000
 		}
 	}
 	focus = {
@@ -66,7 +66,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_brudermort
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -101,7 +101,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_brudermort
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -126,7 +126,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_brudermort
 		
-		cost = 1
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -136,6 +136,10 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+		   swap_ideas = {
+				remove_idea = FRA_death
+				add_idea = FRA_death_1
+		   }
 		}
 	}
 
@@ -149,7 +153,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_brudermort
 		
-		cost = 1
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -159,15 +163,19 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			FRA = {
+				country_event = { id = fra.25 }
+			}
 		}
 	}
 
 	focus = {
-		id = FRA_free_market
-		icon = GFX_focus_FRA_to_the_free_market
+		id = FRA_triumph_of_the_will
+		icon = GFX_focus_FRA_triumph_of_the_will
 		x = 0
 		y = 4
 
+		available = {has_war = no}
 		prerequisite = {focus = FRA_my_loyalty}
 		mutually_exclusive = { }
 		relative_position_id = FRA_brudermort
@@ -183,33 +191,7 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			FRA = {
-				country_event = { id = fra.5 }
-			}
-		}
-	}
-
-	focus = {
-		id = FRA_triumph_of_the_will
-		icon = GFX_focus_FRA_triumph_of_the_will
-		x = 0
-		y = 5
-
-		prerequisite = {focus = FRA_free_market}
-		mutually_exclusive = { }
-		relative_position_id = FRA_brudermort
-		
-		cost = 1
-		ai_will_do = {
-			factor = 1
-		}
-		
-		bypass = {
-		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		completion_reward = {
-			FRA = {
-				country_event = { id = fra.5 }
+				country_event = { id = fra.30 }
 			}
 		}
 	}

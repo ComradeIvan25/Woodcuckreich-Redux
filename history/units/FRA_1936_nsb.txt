@@ -1,6 +1,6 @@
 ﻿##### Division Templates #####
 division_template = {
-	name = "Division d'Infanterie"		
+	name = "Waffen SS"		
 	division_names_group = FRA_INF_01
 	# Represents: Division d'Infanterie (Series A and B), Div. d'Inf. de Forteresse
 	# Difference is their equipment
@@ -21,7 +21,7 @@ division_template = {
 	}
 }
 division_template = {
-	name = "Division Coloniale"		
+	name = "Leibstandarte SS"		
 	division_names_group = FRA_COL_01
 	# Represents: Div. d'Inf. Coloniale, Div. d'Inf. Nord-Africaine
 	# Difference from DI is their equipment
@@ -41,7 +41,7 @@ division_template = {
 	}
 }
 division_template = {
-	name = "Division d'Infanterie Motorisée"	# Division d'Infanterie Motorisée
+	name = "Waffen SS Motorized"	# Division d'Infanterie Motorisée
 	division_names_group = FRA_MOT_01
 
 	regiments = {
@@ -62,7 +62,7 @@ division_template = {
 	}
 }
 division_template = {
-	name = "Division d'Infanterie Alpine"	# Division d'Infanterie Alpine
+	name = "Waffen SS Mountain Division"	# Division d'Infanterie Alpine
 	division_names_group = FRA_MNT_01
 	# Note: trimmed to 3x Rgts w/ arty bn added, 1939
 
@@ -82,7 +82,7 @@ division_template = {
 	}
 }
 division_template = {
-	name = "Division de Cavalerie" 	# Division de Cavalerie
+	name = "Waffen SS Cavalerie" 	# Division de Cavalerie
 	division_names_group = FRA_CAV_01
 	# Note: Transformed to DLC, DLM divisions, 1936-39 
 	regiments = {

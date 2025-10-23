@@ -1,5 +1,5 @@
 ﻿capital = 117
-oob = "IRB_1936_cw"
+oob = "IRB_1936"
 recruit_character = IRB_bordiga
 
 set_research_slots = 3

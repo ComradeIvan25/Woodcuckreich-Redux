@@ -3,8 +3,65 @@ spriteTypes = {
 	## MOD FOCUS ##
 
 	SpriteType = {
+		name = "GFX_focus_FRA_operation_thule"
+		texturefile = "gfx/interface/goals/focus_FRA_operation_thule.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_ascention"
+		texturefile = "gfx/interface/goals/focus_FRA_ascention.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_seventh_circle"
+		texturefile = "gfx/interface/goals/focus_FRA_seventh_circle_1.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_discipline"
+		texturefile = "gfx/interface/goals/focus_FRA_discipline.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_fill_the_bunkers"
+		texturefile = "gfx/interface/goals/focus_FRA_fill_the_bunkers.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_himmler_protocols"
+		texturefile = "gfx/interface/goals/focus_FRA_himmler_protocols.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_burn_france"
+		texturefile = "gfx/interface/goals/focus_FRA_burn_france.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_sword"
+		texturefile = "gfx/interface/goals/focus_FRA_sword.png"
+	}
+
+	SpriteType = {
 		name = "GFX_focus_ITA_caligula"
 		texturefile = "gfx/interface/goals/focus_ITA_caligula.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_choose_french"
+		texturefile = "gfx/interface/goals/focus_FRA_choose_french.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_call_upon_degrel"
+		texturefile = "gfx/interface/goals/focus_FRA_call_upon_degrel.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_OCC_our_guns"
+		texturefile = "gfx/interface/goals/focus_OCC_our_guns.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_OCC_black_sun_sets"
+		texturefile = "gfx/interface/goals/focus_OCC_black_sun_sets.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_call_upon_the_patriots"
+		texturefile = "gfx/interface/goals/focus_FRA_call_upon_the_patriots.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_OCC_our_leaders"
+		texturefile = "gfx/interface/goals/focus_OCC_our_leaders.png"
 	}
 	SpriteType = {
 		name = "GFX_focus_ITA_clash_of_shadows"

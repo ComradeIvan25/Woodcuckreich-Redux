@@ -12,7 +12,7 @@ bookmarks = {
 			history = "ITA_GATHERING_STORM_DESC"
 			ideology = fascism
 			ideas = {
-                                ITA_rule
+                                ITA_conspiracy
                                 ITA_bordiga
                                 ITA_shellshocked
 			}	

@@ -39,6 +39,8 @@
   GFX_SPEVNT_BURG_TEXT:0 "Mutinies are crushed in accordance with eternal and unchanging iron laws.\n §Y-Adolf Hitler-§!"
   GFX_SPEVNT_LEAD:0 "DAYS OF LEAD"
   GFX_SPEVNT_LEAD_TEXT:0 "The first method for estimating the intelligence of a ruler is to look at the men he has around him.\n §Y-Niccolò Machiavelli-§!"
+  GFX_SPEVNT_BURG_ASC:0 "BURGUNDIAN ASCENSION"
+  GFX_SPEVNT_BURG_ASC_TEXT:0 "My name is Ozymandias, King of Kings:\nLook on my works, ye Mighty, and despair!\n §Y-Ozymandias-§!"
 
 
   GFX_SPEVNT_America:0 "AMERIKKKAN WAR"

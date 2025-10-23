@@ -17,6 +17,22 @@ country_event = {
 	}
 }
 
+#jews and bolsheviks#
+country_event = {
+	id = ita.67
+	title = ita.67.t
+	desc = ita.67.d
+	picture = GFX_report_event_bordiga
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.67.a	
+		add_political_power = 15
+	}
+}
+
 #murder#
 country_event = {
 	id = ita.51
@@ -30,6 +46,57 @@ country_event = {
 	option = {
 		name = ita.51.a	
 		add_political_power = -10
+	}
+}
+
+#hollow empire#
+country_event = {
+	id = ita.65
+	title = ita.65.t
+	desc = ita.65.d
+	picture = GFX_report_event_italty
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.65.a	
+	}
+}
+
+#bible#
+country_event = {
+	id = ita.64
+	title = ita.64.t
+	desc = ita.64.d
+	picture = GFX_report_event_bordiga
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.64.a	
+		add_to_variable = { var = bordiga_influence_var value = 10 }
+		custom_effect_tooltip = bordiga_influence_gain_10
+		add_to_variable = { var = woodcuck_influence_var value = 10 }
+		custom_effect_tooltip = woodcuck_influence_gain_10
+		add_to_variable = { var = bordigaist_revisionism_var value = 15 }
+		custom_effect_tooltip = bordigaist_revisionism_gain_15
+	}
+}
+
+#cracked empire#
+country_event = {
+	id = ita.66
+	title = ita.66.t
+	desc = ita.66.d
+	picture = GFX_report_event_roma
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.66.a	
 	}
 }
 
@@ -212,8 +279,13 @@ country_event = {
 	
 	option = {
 		name = ita.46.a
+		custom_effect_tooltip = generic_end
 		hidden_effect = {
 		custom_effect_tooltip = ITA_woodchud_w
+		   swap_ideas = {
+				remove_idea = ITA_conspiracy_3
+				add_idea = ITA_conspiracy_4
+		   }
 		IF = {
 			limit = {
 			has_country_flag = woodcuck_won_ideology
@@ -246,9 +318,12 @@ country_event = {
 	
 	option = {
 		name = ita.47.a	
+		custom_effect_tooltip = generic_end
+		hidden_effect = {
 		retire_country_leader = yes
 		promote_character = ITA_meloni
 		set_cosmetic_tag = ITA_meloni_cosmetic
+	        }
 	}
 }
 
@@ -264,8 +339,11 @@ country_event = {
 	
 	option = {
 		name = ita.48.a	
+		custom_effect_tooltip = generic_end
+		hidden_effect = {
 		retire_country_leader = yes
 		promote_character = ITA_bordiga
+	        }
 	}
 }
 
@@ -281,10 +359,13 @@ country_event = {
 	
 	option = {
 		name = ita.49.a	
+		custom_effect_tooltip = generic_end
+		hidden_effect = {
 		news_event = { id = wnews.65 days = 1 }
 		retire_country_leader = yes
 		promote_character = ITA_licio_gelli
 		set_cosmetic_tag = ITA_p2_cosmetic
+	        }
 	}
 }
 
@@ -390,7 +471,7 @@ country_event = {
 		}
 		RER = {load_oob = "RER_1936_cw"}
 		ITS = {load_oob = "ITS_1936_cw"}
-		IRB = {load_oob = "IRB_1936_cw"}
+		IRB = {load_oob = "IRB_1936"}
 		ITS = {
 		set_country_flag = italian_civil_war
 		}
@@ -836,6 +917,8 @@ country_event = {
 			add_ideas = ITA_game
 		set_country_flag = powerstruggle
 		set_country_flag = powerstruggle_begins
+			add_to_variable = { var = p2_influence_var value = 10 }
+			custom_effect_tooltip = p2_influence_gain_10
 			ITA = {
 				country_event = { id = ita.18 days = 2 }
 			}

@@ -203,6 +203,10 @@
 			ITA = {
 				country_event = { id = ita.19 }
 			}
+		   swap_ideas = {
+				remove_idea = ITA_conspiracy_1
+				add_idea = ITA_conspiracy_2
+		   }
 		}
 	}
 
@@ -308,6 +312,10 @@
 			custom_effect_tooltip = bordiga_influence_gain_10
 			add_to_variable = { var = meloni_influence_var value = 10 }
 			custom_effect_tooltip = meloni_influence_gain_10
+		   swap_ideas = {
+				remove_idea = ITA_conspiracy_2
+				add_idea = ITA_conspiracy_3
+		   }
 		}
 	}
 
@@ -384,7 +392,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_political_power = 35
+			add_to_variable = { var = p2_influence_var value = 10 }
+			custom_effect_tooltip = p2_influence_gain_10
 		}
 	}
 
@@ -408,7 +418,13 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			set_country_flag = sikrit_action_plan
+			custom_effect_tooltip = ITA_expand
 			add_political_power = 20
+		   swap_ideas = {
+				remove_idea = ITA_game
+				add_idea = ITA_game_1
+		   }
 			add_to_variable = { var = p2_influence_var value = -10 }
 			custom_effect_tooltip = p2_influence_loss_10
 			add_to_variable = { var = woodcuck_influence_var value = 5 }
@@ -436,7 +452,7 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_political_power = 15
 			add_to_variable = { var = p2_influence_var value = -10 }
 			custom_effect_tooltip = p2_influence_loss_10
 		}
@@ -463,6 +479,10 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 20
+		   swap_ideas = {
+				remove_idea = ITA_game_1
+				add_idea = ITA_game_2
+		   }
 			add_to_variable = { var = p2_influence_var value = -15 }
 			custom_effect_tooltip = p2_influence_loss_15
 			add_to_variable = { var = woodcuck_influence_var value = 5 }
@@ -490,7 +510,10 @@
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 25
-			add_stability = -0.1
+		   swap_ideas = {
+				remove_idea = ITA_game
+				add_idea = ITA_game_3
+		   }
 			add_to_variable = { var = p2_influence_var value = -15 }
 			custom_effect_tooltip = p2_influence_loss_15
 			add_to_variable = { var = woodcuck_influence_var value = 10 }
@@ -521,6 +544,10 @@
 			add_political_power = 20
 			add_war_support = 0.1
 			add_manpower = 30000
+		   swap_ideas = {
+				remove_idea = ITA_game_3
+				add_idea = ITA_game_4
+		   }
 			add_to_variable = { var = woodcuck_influence_var value = 15 }
 			custom_effect_tooltip = woodcuck_influence_gain_15
 		}
@@ -672,7 +699,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 15
+			ITA = {
+				country_event = { id = ita.67 }
+			}
 			add_to_variable = { var = bordiga_influence_var value = 15 }
 			custom_effect_tooltip = bordiga_influence_gain_15
 			add_to_variable = { var = bordigaist_revisionism_var value = 15 }
@@ -718,7 +747,7 @@
 		prerequisite = {focus = ITA_initiative}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -728,10 +757,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_to_variable = { var = bordiga_influence_var value = 10 }
-			custom_effect_tooltip = bordiga_influence_gain_10
-			add_to_variable = { var = bordigaist_revisionism_var value = 10 }
-			custom_effect_tooltip = bordigaist_revisionism_gain_10
+			ITA = {
+				country_event = { id = ita.64 }
+			}
 		}
 	}
 
@@ -774,7 +802,7 @@
 		prerequisite = {focus = ITA_praxis}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -879,7 +907,7 @@
 		prerequisite = {focus = ITA_girlboss}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -908,7 +936,7 @@
 		prerequisite = {focus = ITA_red_bok}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -939,7 +967,7 @@
 		prerequisite = {focus = ITA_girlboss}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -979,7 +1007,7 @@
 		prerequisite = {focus = ITA_hand}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -1007,7 +1035,7 @@
 		prerequisite = {focus = ITA_iron_fist}
 		mutually_exclusive = { }
 		
-		cost = 2
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}

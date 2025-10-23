@@ -81,6 +81,46 @@ ideas = {
 			}
 		}
 
+		FRA_burgundian_system2 = {
+			name = FRA_burgundian_system_name
+
+			removal_cost = -1
+
+			picture = FRA_lib_system_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.15
+				stability_factor = 0.1
+			        consumer_goods_factor = -0.15
+			        production_speed_industrial_complex_factor = -0.1
+			        production_speed_arms_factory_factor = 0.2
+			}
+		}
+
+		FRA_pure_ss = {
+			name = FRA_pure_ss_name
+
+			removal_cost = -1
+
+			picture = FRA_pure_ss_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.1
+				army_defence_factor = 0.15
+				army_org_factor = 0.2
+				army_morale_factor = 0.15
+				conscription_factor = -0.35
+			}
+		}
+
 		FRA_shadow_state = {
 			name = FRA_shadow_state_name
 
@@ -98,6 +138,127 @@ ideas = {
 				intelligence_agency_defense = 0.4
 				drift_defence_factor = 0.25
 				ecryption_factor = 0.25
+			}
+		}
+
+		FRA_death = {
+			name = FRA_death_name
+
+			removal_cost = -1
+
+			picture = FRA_for_himmler_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.1
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = -0.1
+				army_morale_factor = 0.1
+			}
+		}
+
+		FRA_death_1 = {
+			name = FRA_death_name
+
+			removal_cost = -1
+
+			picture = FRA_for_himmler_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.2
+				army_attack_factor = 0.1
+				army_defence_factor = 0.15
+				army_org_factor = -0.05
+				army_morale_factor = 0.2
+			}
+		}
+
+		FRA_revolution = {
+			name = FRA_revolution_name
+
+			removal_cost = -1
+
+			picture = FRA_revolution_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.25
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = -0.15
+				army_morale_factor = 0.2
+				conscription_factor = 0.1
+			}
+		}
+
+		FRA_belgians = {
+			name = FRA_belgians_name
+
+			removal_cost = -1
+
+			picture = FRA_belgian_volunteers_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.1
+				army_attack_factor = 0.1
+				army_org_factor = -0.05
+			}
+		}
+
+		FRA_revolution_1 = {
+			name = FRA_revolution_name
+
+			removal_cost = -1
+
+			picture = FRA_revolution_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.3
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = -0.2
+				army_morale_factor = 0.25
+				conscription_factor = 0.2
+			}
+		}
+
+		FRA_revolution_2 = {
+			name = FRA_revolution_name
+
+			removal_cost = -1
+
+			picture = FRA_revolution_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.3
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				army_org_factor = -0.2
+				army_morale_factor = 0.25
+				conscription_factor = 0.2
 			}
 		}
 

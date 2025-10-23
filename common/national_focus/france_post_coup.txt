@@ -32,7 +32,7 @@ focus_tree = {
 		completion_reward = {
                                 add_popularity = {
                                     ideology = essoteric_liberalism
-                                    popularity = -0.1
+                                    popularity = -0.3
                                 }
 		}
 	}
@@ -58,8 +58,11 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			add_manpower = 20000
-			FRA = {
-				country_event = { id = fra.10 }
+			FR = {
+				country_event = { id = fra.10  }
+			}
+			OCC = {
+				country_event = { id = fra.10  }
 			}
 		}
 	}
@@ -108,9 +111,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			FRA = {
 				country_event = { id = fra.11 }
-			}
                                 add_popularity = {
                                     ideology = essoteric_liberalism
                                     popularity = -0.1
@@ -148,9 +149,7 @@ focus_tree = {
                                     ideology = essoteric_liberalism
                                     popularity = -0.2
                                 }
-			FRA = {
 				country_event = { id = fra.9 }
-			}
 		}
 	}
 
@@ -174,9 +173,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			FRA = {
 				country_event = { id = fra.8 }
-			}
                                 add_popularity = {
                                     ideology = fascism
                                     popularity = 0.15
@@ -257,6 +254,10 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+                                add_popularity = {
+                                    ideology = essoteric_liberalism
+                                    popularity = -0.2
+                                }
 			add_manpower = -15000
 			add_stability = 0.1
 			add_war_support = 0.1
@@ -644,9 +645,12 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
-				FRA = {
-					create_faction = "Le Nouvel Ordre"
-				}
+		FRA = {
+		create_faction = "Le Nouvel Ordre"
+		}
+		OCC = {
+		create_faction = "Le Nouvel Ordre"
+		}
         }
     }
 
@@ -717,6 +721,9 @@ focus_tree = {
 		FRA = { 
 		add_to_faction = MOL
 		}
+		OCC = { 
+		add_to_faction = MOL
+		}
         }
     }
 
@@ -781,6 +788,12 @@ focus_tree = {
             target = SPR
             }
         }
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = SPR
+            }
+        }
       }
    }
     focus = {
@@ -827,6 +840,31 @@ focus_tree = {
             target = POL
                       }
             }
+
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = GER
+                      }
+            }
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = PSY
+                      }
+            }
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = SSK
+                      }
+            }
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = POL
+                      }
+            }
         }
     }
 
@@ -851,6 +889,12 @@ focus_tree = {
         continue_if_invalid = no
         completion_reward = {
             FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = ITA
+                      }
+            }
+            OCC = {
             declare_war_on = {
             type = annex_everything
             target = ITA
@@ -882,7 +926,62 @@ focus_tree = {
             FRA = {
             declare_war_on = {
             type = annex_everything
-            target = SOV
+            target = MOS
+                      }
+            }
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = RON
+                      }
+            }
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = UKR
+                      }
+            }
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = DNR
+                      }
+            }
+            FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = BLR
+                      }
+            }
+
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = MOS
+                      }
+            }
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = RON
+                      }
+            }
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = UKR
+                      }
+            }
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = DNR
+                      }
+            }
+            OCC = {
+            declare_war_on = {
+            type = annex_everything
+            target = BLR
                       }
             }
         }
@@ -909,6 +1008,12 @@ focus_tree = {
         continue_if_invalid = no
         completion_reward = {
             FRA = {
+            declare_war_on = {
+            type = annex_everything
+            target = AUS
+                      }
+            }
+            OCC = {
             declare_war_on = {
             type = annex_everything
             target = AUS

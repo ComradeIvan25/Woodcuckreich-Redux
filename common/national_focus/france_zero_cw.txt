@@ -1,0 +1,209 @@
+focus_tree = {
+	id = france_zero_cw_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = FRA
+		}
+	}
+	
+	default = no
+	focus = {
+		id = OCC_brudermort
+		icon = GFX_focus_FRA_burgerkrieg
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		}
+	}
+	
+	focus = {
+		id = OCC_call_men
+		icon = GFX_focus_FRA_call_upon_the_patriots
+		x = -2
+		y = 1
+
+		prerequisite = {focus = OCC_brudermort}
+		mutually_exclusive = { }
+		relative_position_id = OCC_brudermort
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_manpower = 100000
+		   swap_ideas = {
+				remove_idea = FRA_revolution
+				add_idea = FRA_revolution_1
+		   }
+		}
+	}
+	focus = {
+		id = OCC_emergency_guns
+		icon = GFX_focus_OCC_our_guns
+		x = 0
+		y = 1
+
+		prerequisite = {focus = OCC_brudermort}
+		mutually_exclusive = { }
+		relative_position_id = OCC_brudermort
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 1000
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 350
+			}
+		}
+	}
+
+	focus = {
+		id = OCC_call_upon_belgians
+		icon = GFX_focus_FRA_call_upon_degrel
+		x = 2
+		y = 1
+
+		prerequisite = {focus = OCC_brudermort}
+		mutually_exclusive = { }
+		relative_position_id = OCC_brudermort
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			OCC = {
+				country_event = { id = fra.28 }
+			}
+			add_manpower = 50000
+			add_ideas = FRA_belgians
+		}
+	}
+
+	focus = {
+		id = OCC_my_honor
+		icon = GFX_focus_FRA_my_honor
+		x = 0
+		y = 2
+
+		prerequisite = {focus = OCC_call_men}
+		prerequisite = {focus = OCC_emergency_guns}
+		prerequisite = {focus = OCC_call_upon_belgians}
+		mutually_exclusive = { }
+		relative_position_id = OCC_brudermort
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			OCC = {
+				country_event = { id = fra.27 }
+			}
+		   swap_ideas = {
+				remove_idea = FRA_revolution_1
+				add_idea = FRA_revolution_2
+		   }
+		}
+	}
+
+	focus = {
+		id = OCC_my_loyalty
+		icon = GFX_focus_OCC_our_leaders
+		x = 0
+		y = 3
+
+		prerequisite = {focus = OCC_my_honor}
+		mutually_exclusive = { }
+		relative_position_id = OCC_brudermort
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.25 }
+			}
+		}
+	}
+
+	focus = {
+		id = OCC_triumph_of_the_will
+		icon = GFX_focus_OCC_black_sun_sets
+		x = 0
+		y = 4
+		available = {has_war = no}
+		prerequisite = {focus = OCC_my_loyalty}
+		mutually_exclusive = { }
+		relative_position_id = OCC_brudermort
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			OCC = {
+				country_event = { id = fra.31 }
+			}
+		}
+	}
+}

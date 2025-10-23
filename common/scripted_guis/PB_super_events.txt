@@ -21,6 +21,12 @@ scripted_gui = {
 		}
 
 		triggers = {
+			Super_Event_Image_Burgundian_Ascension_visible = {
+				has_global_flag  = Burg_Ascension
+			}
+		}
+
+		triggers = {
 			Super_Event_Image_German_Civil_War_visible = {
 				has_global_flag  = GER_Civil_War
 			}
@@ -354,6 +360,13 @@ scripted_gui = {
 						has_global_flag = years_of_lead
 					}
 					clr_global_flag  = years_of_lead
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = Burg_Ascension
+					}
+					clr_global_flag  = Burg_Ascension
 				}
 			}
 		}
