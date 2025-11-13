@@ -86,9 +86,9 @@ if = {
 		basic_torpedo = 1
 	}
 }
-
 recruit_character = RHR_alpha
 add_ideas = {
+        RUS_bomb
 	RHR_tsaritsa
 	RHR_stain
 	RHR_opposition

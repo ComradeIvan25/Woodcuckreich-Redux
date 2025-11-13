@@ -64,7 +64,7 @@ news_event = {
 		hidden_effect = {
         	set_global_flag = Super_Event_Visible
         	set_global_flag = Burg_Ascension
-		play_song = "super_gerhard"
+		play_song = "super_burgundy_ascension"
 		}
 	}
 
@@ -146,6 +146,156 @@ news_event = {
 
 	option ={
 		name = wnews.70.a
+	}
+}
+
+news_event = {
+	id = wnews.74
+	title = wnews.74.t
+	desc = wnews.74.d
+	picture = GFX_news_wrrf_unif_west
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.74.a
+	}
+}
+
+news_event = {
+	id = wnews.75
+	title = wnews.75.t
+	desc = wnews.75.d
+	picture = GFX_news_italian_cult_rev
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.75.a
+	}
+}
+
+news_event = {
+	id = wnews.76
+	title = wnews.76.t
+	desc = wnews.76.d
+	picture = GFX_news_libs_unif_west
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.76.a
+	}
+}
+
+news_event = {
+	id = wnews.77
+	title = wnews.77.t
+	desc = wnews.77.d
+	picture = GFX_news_syndrome_unif_west
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.77.a
+	}
+}
+
+news_event = {
+	id = wnews.78
+	title = wnews.78.t
+	desc = wnews.78.d
+	picture = GFX_news_rhr_unif_west
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.78.a
+	}
+}
+
+news_event = {
+	id = wnews.79
+	title = wnews.79.t
+	desc = wnews.79.d
+	picture = GFX_news_lahl_unif_west
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.79.a
+	}
+}
+
+news_event = {
+	id = wnews.80
+	title = wnews.80.t
+	desc = wnews.80.d
+	picture = GFX_news_brezh_kazakhstan_unification
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.80.a
+	}
+}
+
+news_event = {
+	id = wnews.81
+	title = wnews.81.t
+	desc = wnews.81.d
+	picture = GFX_news_poles_kazakhstan_unification
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.81.a
+	}
+}
+
+news_event = {
+	id = wnews.82
+	title = wnews.82.t
+	desc = wnews.82.d
+	picture = GFX_news_wagner_kazakhstan_unification
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.82.a
+	}
+}
+
+news_event = {
+	id = wnews.83
+	title = wnews.83.t
+	desc = wnews.83.d
+	picture = GFX_news_pvtin_kazakhstan_unification
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.83.a
 	}
 }
 

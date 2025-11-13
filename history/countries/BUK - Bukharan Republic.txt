@@ -1,4 +1,4 @@
-﻿capital = 830 #Bukhara
+﻿capital = 407
 
 #oob = "BUK_1936"
 
@@ -83,6 +83,7 @@ if = {
 		basic_torpedo = 1
 	}
 }
+add_ideas = RUS_bomb
 add_ideas = BUK_lost
 add_ideas = BUK_first
 add_ideas = BUK_gambit

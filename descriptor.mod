@@ -4,6 +4,7 @@ tags={
 }
 name="Woodcuckreich Redux"
 replace_path="common/characters"
+replace_path="common/bookmarks"
 replace_path="common/national_focus"
 replace_path="common/ideas"
 replace_path="common/decisions"

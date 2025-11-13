@@ -83,6 +83,7 @@ if = {
 }
 
 recruit_character = BSK_italian_expedition
+add_ideas = RUS_bomb
 add_ideas = BSK_alone
 add_ideas = BSK_to_death
 set_politics = {

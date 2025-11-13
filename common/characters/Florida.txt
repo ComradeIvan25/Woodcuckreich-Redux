@@ -1,7 +1,7 @@
 characters = {
 
 	FLO_jimmy = {
-		name = "Fidel Castro"
+		name = "Ted Cruz"
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/America/jimmy.png"

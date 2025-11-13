@@ -30,7 +30,7 @@
  ITA_bordiga:0 "A Meal With Amadeo"
  ITA_bordiga_desc:0 "Result: famine."
  ITA_cabinet:0 "Dvce's Disloyal Cabinet"
- ITA_cabinet_desc:0 ""
+ ITA_cabinet_desc:0 "Perhaps, the biggest sign of Italy's ever worsening situation is the quiet chaos that engulfs the WaWa party from within. Far from the spotlights of media, diplomatic circles and public events, the Italian ruling party is embroiled in factionalism and division."
  ITA_jews:0 "Everyone I Don't Like is a Judeo-Bolshevik"
  ITA_jews_desc:0 "I am surrounded by useless, cowardly, unproductive idiots! It seems as if everyone in my own cabinet is against me, even people like Bordiga! This can only mean one thing - they have all become puppets of the Judeo-Bolshevik conspiracy!"
  ITA_dominos:0 "The Dominoes Fall..."
@@ -41,7 +41,7 @@
 
 
  ITA_emergency:0 "State of Emergency"
- ITA_emergency_desc:0 "Oh God, oh fvck!"
+ ITA_emergency_desc:0 "With Turkish tanks rolling into the Levant and our military command being caught off guard, we must proclaim state of emergency in the region."
  ITA_reserves:0 "Send Reserves to Levant"
  ITA_reserves_desc:0 "Immidietly gather what reserves we have and send them to Levant! If we are quick, there might still be some time left for us to consolidate our defences."
  ITA_propaganda:0 "Increase the Propaganda War"
@@ -52,7 +52,7 @@
  ITA_navy_desc:0 ""
  ITA_w:0 "An Unexpected Victory"
  ITA_w_desc:0 ""
- ITA_l:0 "Another Failure"
+ ITA_l:0 "Yet Another Failure"
  ITA_l_desc:0 ""
 
  ITA_border:0 "Reinforcing the Border"
@@ -71,7 +71,7 @@
  ITA_scapegoat_desc:0 ""
  ITA_suez:0 "Reinforcing Suez"
  ITA_suez_desc:0 ""
- ITA_crete:0 "Protecting Crete"
+ ITA_crete:0 "Fortress Crete"
  ITA_crete_desc:0 ""
 
  ITA_eagle:0 "Eagle Flies Again"
@@ -215,9 +215,9 @@
  SOV_dead_desc:0 "So long, space cowboy..."
 
 
-###ME###
+###MOSKOWIEN###
 
- SOV_me:0 "The Chosen Messiah "
+ MOS_idks:0 "The Chosen Messiah "
  SOV_me_desc:0 ""
  SOV_purge1:0 "Begin the Purges"
  SOV_purge1_desc:0 ""
@@ -246,7 +246,7 @@
  GER_orthodoxy:0 "Embrace Party Orthodoxy"
  GER_orthodoxy_desc:0 "The lesson of the day isn't "We have gone full Hitlerite!", rather "We haven't gone Hitlerite enough!""
  GER_bruh:0 "The Incident"
- GER_bruh_desc:0 "God I hope this won't lead to a quirky German civil war, that only happens in all alt-history mods in which Germany wins WW2.  That would be so inconvinent."
+ GER_bruh_desc:0 "God I hope this won't lead to a quirky German civil war, that only happens in all alt-history mods in which Germany wins WW2. That would be so inconvinent."
 
 
 
@@ -331,21 +331,21 @@
  FRA_investigate_desc:0 "Waffen SS Charlmagne, lead by Zerohybrid, have proven their usefulness by suppresing their fellow countrymen who oppose our rule. However, their loyalty has been brought into question as their recent actions have not gone that well with our directive."
  FRA_pacify:0 "Pacification Continues..."
  FRA_pacify_desc:0 "Despite our victory, some French "people" are not willing to accept the reality and have taken upon themselves to committ terrorist acts.\nFine by us, we can play by the same rules."
- FRA_sonne:0 "Iron Clad Discipline"
- FRA_sonne_desc:0 ""
+ FRA_sonne:0 "Unter Der Schwarze Sonne"
+ FRA_sonne_desc:0 "All is well under the Black Sun, the factories are working, the French are being exploited and the markets are flourishing... Or is it?"
  FRA_germania:0 "A Call to Germania"
  FRA_germania_desc:0 "With the orders from Germania becoming scarcer and scarcer, and an increase of rumors about inner rot that is destroying the Fatherland, maybe we should check up on the Fatherland."
 
  FRA_eagle:0 "The Eagle Falls"
  FRA_eagle_desc:0 "The fatherland has fallen to the degeneracy of the Judeo-Bolshevism and no amount of Sokkkdem policies will ever be enough to stop it. We remain as the only trve Germanic Aryan liberal state. It is therefor our duty to bring forth the rebirth of the Western world, otherwise the vvest has truly fallen..."
- FRA_eyes:0 "All Eyes on the Reichsfuhrer"
- FRA_eyes_desc:0 ""
+ FRA_eyes:0 "All Eyes on the Reichsführer"
+ FRA_eyes_desc:0 "With the Fatherland meeting its end as we predicted, now only hope of the VVest's salvation lies in our Reichsführer."
  FRA_seine:0 "The Watch Am Seine"
- FRA_seine_desc:0 ""
+ FRA_seine_desc:0 "While our part of France is flourishing under the Reichsführer's directives, across the Seine, having been left to their own methods, the French state has managed to do nothing but to prove that they are a savage and subhuman nation."
  FRA_present:0 "The Black Sun's Arsenal"
  FRA_present_desc:0 ""
  FRA_ready_units:0 "Ready the Units"
- FRA_ready_units_desc:0 ""
+ FRA_ready_units_desc:0 "With the preparations coming to an end, we can begin the final check up of our units before the glorious march to westwards."
  FRA_finish_job:0 "Tying up Loose Ends"
  FRA_finish_job_desc:0 "While world around us falls to degeneracy and Bolshevism, we must make a firm counterattack. Our first target shall be the French Republic. This disgusting remnant of the old world refuses to die, and all thanks to the weaklings in Germania who allowed its existence. Today, we shall burn the old impure world in the fires of the free-market Burgundian order."
  FRA_our_pawns:0 "Move Our Pawns"
@@ -423,7 +423,7 @@
  FRA_sword:0 "Ready the Sword"
  FRA_sword_desc:0 ""
  FRA_ascension:0 "Ascension"
- FRA_ascension_desc:0 ""
+ FRA_ascension_desc:0 "The hour of our ultimate triumph is at hand! For years we have been constrained by the flawed vessel of the material world. Now, when we can finally see the light, we shall leap forward into eternity."
 
  OCC_brudermort:0 "Brudermord"
  OCC_brudermort_desc:0 ""

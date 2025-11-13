@@ -80,6 +80,7 @@ if = {
 		basic_torpedo = 1
 	}
 }
+add_ideas = RUS_bomb
 set_politics = {
 	ruling_party = fascism
 	last_election = "1936.1.1"

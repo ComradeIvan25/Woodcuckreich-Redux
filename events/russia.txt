@@ -21,14 +21,84 @@ country_event = {
             	        long_name = BUK_communism_party_long
             	        name = BUK_communism_party
             	       }
+                                add_popularity = {
+                                    ideology = communism
+                                    popularity = 0.35
+                                }
 	        }
 	}
 	option = {
+		name = russia.1.b
+	}
+}
+
+#unification wars#
+country_event = {
+	id = russia.2
+	title = russia.2.t
+	desc = russia.2.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
 		name = russia.2.a
+		if = {
+			limit = {
+				original_tag = WRS
+			}
+		country_event = { id = russia.3 days = 32 }
+		}
+		if = {
+			limit = {
+				original_tag = WRS
+				original_tag = KOM
+				original_tag = BSK
+				original_tag = TAT
+				original_tag = UDM
+			}
+		set_country_flag = russian_unification_wars
+		}
+		if = {
+			limit = {
+				original_tag = KAZ
+				original_tag = ALT
+				original_tag = MEL
+				original_tag = BUK
+			}
+		set_country_flag = russian_unification_wars_kazakhstan
+		}
+		if = {
+			limit = {
+				original_tag = OVO
+				original_tag = SOV
+				original_tag = CHU
+				original_tag = YAM
+			}
+		set_country_flag = russian_unification_wars_siberia
+		}
+		remove_ideas = RUS_bomb
 	}
 }
 
 
+#wrrf me#
+country_event = {
+	id = russia.3
+	title = russia.3.t
+	desc = russia.3.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = russia.3.a
+		retire_country_leader = yes
+		promote_character = WRS_me
+	}
+}
 
 
 

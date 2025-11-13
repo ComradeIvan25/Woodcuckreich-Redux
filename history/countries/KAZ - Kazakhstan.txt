@@ -83,6 +83,7 @@ if = {
 		basic_torpedo = 1
 	}
 }
+add_ideas = KAZ_savior
 recruit_character = KAZ_brezhnev
 set_politics = {
 	ruling_party = communism

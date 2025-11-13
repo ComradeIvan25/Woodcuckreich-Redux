@@ -12,6 +12,22 @@ italy_powerstruggle_category = {
 	}
 }
 
+expedition__niflheim_category = {
+	icon = decision_category_icon_expedition__niflheim
+	picture = decision_category_picture_expedition__niflheim	
+	priority = 1		
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		original_tag = FRA
+		original_tag = OCC
+		FRA = {has_country_flag = Start_Niflheim}
+		OCC = {has_country_flag = Start_Niflheim}
+	}
+}
+
 italy_cw_category = {
 	icon = GFX_category_icon
 	picture = GFX_category_image_italy_cw	
@@ -113,8 +129,19 @@ germany_category = {
 	}
 }
 
+russia_category = {
+	icon = GFX_category_russia_icon
+	picture = GFX_category_image_rvssia	
+	priority = 1		
+	
+	allowed = {
+	}
+	visible = {
+	}
+}
+
 america_category = {
-	icon = GFX_category_icon
+	icon = GFX_category_america_icon
 	picture = GFX_category_image_america	
 	priority = 1		
 	

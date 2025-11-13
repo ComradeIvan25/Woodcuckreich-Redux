@@ -7,6 +7,10 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_struggle_sesh.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_red_book"
+		texturefile = "gfx/event_pictures/report_event_red_book.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_bunker"
 		texturefile = "gfx/event_pictures/report_event_bunker.dds"
 	}
@@ -571,5 +575,41 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_draghi"
 		texturefile = "gfx/event_pictures/news_draghi.dds"
+	}
+	spriteType = {
+		name = "GFX_news_wrrf_unif_west"
+		texturefile = "gfx/event_pictures/news_wrrf_unif_west.dds"
+	}
+	spriteType = {
+		name = "GFX_news_rhr_unif_west"
+		texturefile = "gfx/event_pictures/news_rhr_unif_west.dds"
+	}
+	spriteType = {
+		name = "GFX_news_libs_unif_west"
+		texturefile = "gfx/event_pictures/news_libs_unif_west.dds"
+	}
+	spriteType = {
+		name = "GFX_news_syndrome_unif_west"
+		texturefile = "gfx/event_pictures/news_syndrome_unif_west.dds"
+	}
+	spriteType = {
+		name = "GFX_news_lahl_unif_west"
+		texturefile = "gfx/event_pictures/news_lahl_unif_west.dds"
+	}
+	spriteType = {
+		name = "GFX_news_poles_kazakhstan_unification"
+		texturefile = "gfx/event_pictures/news_poles_kazakhstan_unification.dds"
+	}
+	spriteType = {
+		name = "GFX_news_pvtin_kazakhstan_unification"
+		texturefile = "gfx/event_pictures/news_pvtin_kazakhstan_unification.dds"
+	}
+	spriteType = {
+		name = "GFX_news_wagner_kazakhstan_unification"
+		texturefile = "gfx/event_pictures/news_wagner_kazakhstan_unification.dds"
+	}
+	spriteType = {
+		name = "GFX_news_brezh_kazakhstan_unification"
+		texturefile = "gfx/event_pictures/news_brezh_kazakhstan_unification.dds"
 	}
 }

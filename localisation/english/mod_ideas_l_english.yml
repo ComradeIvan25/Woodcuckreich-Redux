@@ -111,6 +111,9 @@
  OCC_macron_name:0 "Macron's Legacy"
  OCC_macron_name_desc:0 ""
 
+ VLG_frontline_name:0 "Frontline City"
+ VLG_frontline_name_desc:0 "Vepsograd has been at war since the fall of the Soviet Union, and has no intention to cease its status as a front city, and key military organ in the eternal war against Germany. The city is a fortress, the Red Army highly trained with the support of the WRRF, and the economy entirely devoted to outputting as much war materiel as possible. Raids against Moskowien are a common occurrence - and the Control Commission has no intention of ending combat operations."
+
  PAL_finest_name:0 "Italia's Finest"
  PAL_finest_name_desc:0 ""
  PAL_jews_name:0 "Zionist Influence"
@@ -388,7 +391,13 @@
  ALT_just_name:0 "A Just War"
  ALT_just_name_desc:0 "For Prigozhin, war is a business, a way to earn wealth for his soldiers and himself... but there exists only one war which for him is just. This war isn't about earning money, fame or territories; this war is the war for the very soul of Russia and everything that it stands for.\n\nTo the west of Wagner controlled territories lies a nation of traitors who betrayed Russia in its hour of need. Former generals Shoigu and Gerasimov, who now serve the self-proclaimed tsar Putin, cowered in the face of German hordes. While men like Prigozhin held the frontline, Shoigu and Gerasimov failed to even provide ammunition to the troops, their corruption and personal safety taking priority.\n\nUntil this war is over, until traitors are defeated, Prigozhin will not rest. After that, it is business as usual."
 
+ KAZ_savior_name:0 "The Savior of the Kazakhs"
+ KAZ_savior_name_desc:0 ""
+
  ENG_lion_name:0 "The Wounded Lion"
  ENG_lion_name_desc:0 ""
+
+ RUS_bomb_name:0 "Luftwaffe Terror Bombings"
+ RUS_bomb_name_desc:0 "From many airfields across Moskowien, thousands of Luftwaffe bombers take off to bomb the last remaining industrial and military centers in the territories of the former West Russian Revolutionary Front as a demented form of "pilot training". Entire generation has been born and raised under the bombings. §RWe just wait the day the iron storm will stop...§!"
 
 "§R§!"

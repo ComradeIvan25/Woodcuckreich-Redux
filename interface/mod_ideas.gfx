@@ -7,6 +7,22 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/FRA_pure_ss.png"
 	}
 	spriteType = {
+		name = "GFX_idea_KAZ_union_in_my_image_icon"
+		texturefile = "gfx/interface/ideas/KAZ_union_in_my_image.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MEL_six_d_chess_icon"
+		texturefile = "gfx/interface/ideas/MEL_six_d_chess.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MEL_alpha_and_omega_icon"
+		texturefile = "gfx/interface/ideas/MEL_alpha_and_omega.png"
+	}
+	spriteType = {
+		name = "GFX_idea_VLG_shield_of_the_front_icon"
+		texturefile = "gfx/interface/ideas/VLG_shield_of_the_front.png"
+	}
+	spriteType = {
 		name = "GFX_idea_FRA_savior_of_west"
 		texturefile = "gfx/interface/ideas/FRA_savior_of_west.png"
 	}

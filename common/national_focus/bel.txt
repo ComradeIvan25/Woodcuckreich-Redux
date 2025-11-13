@@ -48,7 +48,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = BEL_leader
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -58,7 +58,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_manpower = 20000
+			add_manpower = 200000
 		}
 	}
 
@@ -84,15 +84,15 @@ focus_tree = {
 		completion_reward = {
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = 1000
+				amount = 4000
 			}
 			add_equipment_to_stockpile = {
 				type = support_equipment
-				amount = 300
+				amount = 1000
 			}
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 150
+				amount = 200
 			}
 			add_equipment_to_stockpile = {
 				type = early_fighter
@@ -128,7 +128,7 @@ focus_tree = {
 			add_offsite_building = { type = civilian_factory level = 2 }
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = 500
+				amount = 2500
 			}
 		}
 	}

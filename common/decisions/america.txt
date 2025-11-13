@@ -81,6 +81,7 @@ america_category = {
 				limit = {
 					original_tag = FLO
 				}
+				set_cosmetic_tag = FLO_america_cosmetic
 				news_event = {id = wnews.44}
 			}	
 			if = { #Vaush

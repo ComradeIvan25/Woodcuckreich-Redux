@@ -11,8 +11,17 @@
  LUS_const_cosmetic_DEF:0 "the Constitutional States of Amerikkka"
  WAS_prc_cosmetic:0 "People's Republikkk of Amerikkka"
  WAS_prc_cosmetic_DEF:0 "the People's Republikkk of Amerikkka"
+ FLO_america_cosmetic:0 "LatinX People's Republic of America"
+ FLO_america_cosmetic_DEF:0 "the LatinX People's Republic of America"
  OCC_char_cosmetic:0 "Frankish Empire"
  OCC_char_cosmetic_DEF:0 "the Frankish Empire"
+
+ WRS_wrrf_cosmetic:0 "West Russian Revolutionary Front"
+ WRS_wrrf_cosmetic_DEF:0 "the West Russian Revolutionary Front"
+ ALT_wagner_cosmetic:0 "Russian Steppe Administration"
+ ALT_wagner_cosmetic_DEF:0 "the Russian Steppe Administration"
+ BUK_poland_cosmetic:0 "Union of Autonomous Polish Republics"
+ BUK_poland_cosmetic_DEF:0 "the Union of Autonomous Polish Republics"
 
  ETH_afrika_cosmetic:0 "Italian African Empire"
  ETH_afrika_cosmetic_DEF:0 "the Italian African Empire"

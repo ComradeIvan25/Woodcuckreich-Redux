@@ -15,7 +15,7 @@ characters = {
 		}
 	}
 
-	SOV_me = {
+	WRS_me = {
 		name = "Comrade Doggo"
 		portraits = {
 			civilian = {

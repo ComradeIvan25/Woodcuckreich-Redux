@@ -4,6 +4,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/decisions/category_image_template.dds"
 	}
 	spriteType = {
+		name = "GFX_category_russia_icon"
+		texturefile = "gfx/interface/decisions/decision_category_icon_russia.dds"
+	}
+	spriteType = {
+		name = "GFX_category_america_icon"
+		texturefile = "gfx/interface/decisions/decision_category_icon_america.dds"
+	}
+	spriteType = {
 		name = "GFX_category_icon"
 		texturefile = "gfx/interface/decisions/category_icon_template.dds"
 	}
@@ -14,6 +22,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_category_image_vtaly"
 		texturefile = "gfx/interface/decisions/category_image_vtaly.dds"
+	}
+	spriteType = {
+		name = "GFX_category_image_rvssia"
+		texturefile = "gfx/interface/decisions/category_image_rvssia.dds"
 	}
 	spriteType = {
 		name = "GFX_category_image_cultural_revolution"

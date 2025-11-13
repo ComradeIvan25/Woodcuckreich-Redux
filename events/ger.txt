@@ -226,7 +226,28 @@ country_event = {
 		GLU = {country_lock_all_division_template = no}
 		SSK = {country_lock_all_division_template = no}
 
-		FRA = {
+		WRS = {
+			country_event = { id = russia.2 days = 3 }
+		}
+		RHR = {
+			country_event = { id = russia.2 days = 3 }
+		}
+		VLG = {
+			country_event = { id = russia.2 days = 3 }
+		}
+		TAT = {
+			country_event = { id = russia.2 days = 3 }
+		}
+		BSK = {
+			country_event = { id = russia.2 days = 3 }
+		}
+		BUK = {
+			country_event = { id = fra.12 days = 2 }
+		}
+		UDM = {
+			country_event = { id = fra.12 days = 2 }
+		}
+		KOM = {
 			country_event = { id = fra.12 days = 2 }
 		}
 

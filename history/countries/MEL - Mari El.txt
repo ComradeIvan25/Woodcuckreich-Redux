@@ -1,4 +1,4 @@
-﻿capital = 833 #Yoshkar-Ola
+﻿capital = 582
 
 #oob = "MEL_1936"
 
@@ -81,6 +81,10 @@ if = {
 		basic_torpedo = 1
 	}
 }
+add_ideas = MEL_chess
+add_ideas = MEL_alpha_omega
+add_ideas = extensive_conscription
+
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"

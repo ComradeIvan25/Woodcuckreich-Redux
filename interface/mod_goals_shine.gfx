@@ -33,78 +33,41 @@ spriteTypes = {
 		}
 		legacy_lazy_load = no
 	}
-##NEW##
-	SpriteType {
-	    name = "focus_FRA_call_upon_degrel_shine"
-	    texturefile = "gfx/interface/goals/focus_FRA_call_upon_degrel.png"
-	    effectFile = "gfx/FX/buttonstate.lua"
-	    animation = {
-	        animationmaskfile = "gfx/interface/goals/focus_FRA_call_upon_degrel.png"
-	        animationrotation = -90.0
-	        animationlooping = no
-	        animationtime = 0.75
-	        animationdelay = 0
-	        animationblendmode = "add"
-	        animationtype = "scrolling"
-	        animationrotationoffset = {
-	            x = 0.0
-	            y = 0.0
-		        }
-	        animationtexturescale = {
-	            x = 2.0
-	            y = 1.0
-	        }
+
+	SpriteType = {
+		name = "GFX_focus_ITA_rome_shine"
+		texturefile = "gfx/interface/goals/focus_ITA_rome.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/focus_ITA_rome.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 2.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/focus_ITA_rome.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
 		legacy_lazy_load = no
-	    }
-}
+	}
 
 SpriteType {
-    name = "focus_FRA_himmler_protocols_shine"
-    texturefile = "gfx/interface/goals/focus_FRA_himmler_protocols.png"
-    effectFile = "gfx/FX/buttonstate.lua"
-    animation = {
-        animationmaskfile = "gfx/interface/goals/focus_FRA_himmler_protocols.png"
-        animationrotation = -90.0
-        animationlooping = no
-        animationtime = 0.75
-        animationdelay = 0
-        animationblendmode = "add"
-        animationtype = "scrolling"
-        animationrotationoffset = {
-            x = 0.0
-            y = 0.0
-        }
-        animationtexturescale = {
-            x = 2.0
-            y = 1.0
-        }
-    }
-}
-SpriteType {
-    name = "focus_FRA_discipline_shine"
-    texturefile = "gfx/interface/goals/focus_FRA_discipline.png"
-    effectFile = "gfx/FX/buttonstate.lua"
-    animation = {
-        animationmaskfile = "gfx/interface/goals/focus_FRA_discipline.png"
-        animationrotation = -90.0
-        animationlooping = no
-        animationtime = 0.75
-        animationdelay = 0
-        animationblendmode = "add"
-        animationtype = "scrolling"
-        animationrotationoffset = {
-            x = 0.0
-            y = 0.0
-        }
-        animationtexturescale = {
-            x = 2.0
-            y = 1.0
-        }
-    }
-}
-
-SpriteType {
-    name = "focus_FRA_operation_thule_shine"
+    name = "GFX_focus_FRA_operation_thule_shine"
     texturefile = "gfx/interface/goals/focus_FRA_operation_thule.png"
     effectFile = "gfx/FX/buttonstate.lua"
     animation = {
@@ -126,7 +89,6 @@ SpriteType {
     }
 }
 
-##USUAL##
 
 	SpriteType = {
 		name = "GFX_focus_ITA_clash_of_shadows_shine"

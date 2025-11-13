@@ -1,5 +1,5 @@
 ﻿capital = 158
-oob = "ITS_1936_cw"
+oob = "ITS_cw"
 recruit_character = ITS_licio_gelli
 
 set_research_slots = 3
@@ -98,13 +98,13 @@ if = {
 set_convoys = 161
 
 set_politics = {
-	ruling_party = fascism
+	ruling_party = essoteric_liberalism
 	last_election = "1934.3.26"
 	election_frequency = 60
 	elections_allowed = no
 }
 set_popularities = {
-	fascism = 100
+	essoteric_liberalism = 100
 }
 
 

@@ -33,6 +33,38 @@ country_event = {
 	}
 }
 
+#jews and bolsheviks#
+country_event = {
+	id = ita.68
+	title = ita.68.t
+	desc = ita.68.d
+	picture = GFX_report_event_bordiga
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.68.a	
+		add_political_power = 10
+	}
+}
+
+#red book#
+country_event = {
+	id = ita.70
+	title = ita.70.t
+	desc = ita.70.d
+	picture = GFX_report_event_bordiga
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.70.a	
+		add_political_power = 25
+	}
+}
+
 #murder#
 country_event = {
 	id = ita.51
@@ -281,6 +313,7 @@ country_event = {
 		name = ita.46.a
 		custom_effect_tooltip = generic_end
 		hidden_effect = {
+		remove_country_flag = powerstruggle_begins
 		custom_effect_tooltip = ITA_woodchud_w
 		   swap_ideas = {
 				remove_idea = ITA_conspiracy_3
@@ -320,6 +353,7 @@ country_event = {
 		name = ita.47.a	
 		custom_effect_tooltip = generic_end
 		hidden_effect = {
+		remove_country_flag = powerstruggle_begins
 		retire_country_leader = yes
 		promote_character = ITA_meloni
 		set_cosmetic_tag = ITA_meloni_cosmetic
@@ -341,6 +375,7 @@ country_event = {
 		name = ita.48.a	
 		custom_effect_tooltip = generic_end
 		hidden_effect = {
+		remove_country_flag = powerstruggle_begins
 		retire_country_leader = yes
 		promote_character = ITA_bordiga
 	        }
@@ -361,9 +396,15 @@ country_event = {
 		name = ita.49.a	
 		custom_effect_tooltip = generic_end
 		hidden_effect = {
+		remove_country_flag = powerstruggle_begins
 		news_event = { id = wnews.65 days = 1 }
-		retire_country_leader = yes
-		promote_character = ITA_licio_gelli
+			set_politics = {
+				ruling_party = essoteric_liberalism
+			}
+			set_popularities = {
+				fascism = 46
+				essoteric_liberalism = 54
+			}
 		set_cosmetic_tag = ITA_p2_cosmetic
 	        }
 	}
@@ -434,6 +475,7 @@ country_event = {
 		name = ita.62.a	
 		news_event = { id = wnews.9 days = 1 }
 		remove_country_flag = cultural_rev
+		remove_country_flag = powerstruggle_begins
 		retire_country_leader = yes
 		promote_character = ITA_collappsed_gov
 		country_event = { id = ita.63 days = 3 }
@@ -470,7 +512,7 @@ country_event = {
 			remove_ideas = ITA_conspiracy_1
 		}
 		RER = {load_oob = "RER_1936_cw"}
-		ITS = {load_oob = "ITS_1936_cw"}
+		ITS = {load_oob = "ITS_cw"}
 		IRB = {load_oob = "IRB_1936"}
 		ITS = {
 		set_country_flag = italian_civil_war
@@ -915,6 +957,11 @@ country_event = {
 		name = ita.19.a	
 			add_political_power = -10
 			add_ideas = ITA_game
+				set_party_name = {
+				    ideology = essoteric_liberalism
+				    long_name =  ITA_essoteric_liberalism_1_long
+				    name =  ITA_essoteric_liberalism_1
+				}
 		set_country_flag = powerstruggle
 		set_country_flag = powerstruggle_begins
 			add_to_variable = { var = p2_influence_var value = 10 }
@@ -939,6 +986,40 @@ country_event = {
 		name = ita.52.a	
 			add_political_power = 25
 			add_stability = -0.05
+	}
+}
+
+#little red book#
+country_event = {
+	id = ita.70
+	title = ita.70.t
+	desc = ita.70.d
+	picture = GFX_report_event_red_book
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.70.a	
+			add_political_power = 25
+			add_stability = 0.05
+	}
+}
+
+#bordigga#
+country_event = {
+	id = ita.71
+	title = ita.71.t
+	desc = ita.71.d
+	picture = GFX_report_event_bordiga
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.71.a	
+		add_political_power = 20
+		set_country_flag = ideology_begins
 	}
 }
 

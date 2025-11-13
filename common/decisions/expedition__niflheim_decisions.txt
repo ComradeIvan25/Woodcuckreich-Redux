@@ -1,4 +1,4 @@
-expedition__niflheim = {
+expedition__niflheim_category = {
 	hide_our_activities = {
 		icon = decision_icon_hide_our_activities
 		cost = 60
@@ -58,14 +58,10 @@ set_country_flag = {
 		fire_only_once = yes
 		available = {
 			has_manpower > 100
-has_fuel > 200
-
-
+			has_fuel > 200
 		}
 		complete_effect = {
 			add_fuel = -200
-
-
 		}
 	}
 }

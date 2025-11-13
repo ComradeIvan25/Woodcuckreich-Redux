@@ -1,0 +1,635 @@
+russia_category = {		
+	
+	russia_unify = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = WRS
+			original_tag = RHR
+			original_tag = BSK
+			original_tag = UDM
+			original_tag = KOM
+			original_tag = TAT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars
+		}
+
+		available = {
+			has_war = no
+			214 = {
+				is_owned_by = FROM
+			}
+			397 = {
+				is_owned_by = FROM
+			}
+			252 = {
+				is_owned_by = FROM
+			}
+			651 = {
+				is_owned_by = FROM
+			}
+			398 = {
+				is_owned_by = FROM
+			}
+			916 = {
+				is_owned_by = FROM
+			}
+			251 = {
+				is_owned_by = FROM
+			}
+		}
+		priority = 50
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			clr_country_flag = russian_unification_wars
+			every_owned_state = {
+				add_core_of = FROM
+			}
+
+			if = { #wrrf
+				limit = {
+					original_tag = WRS
+				}
+				set_cosmetic_tag = WRS_wrrf_cosmetic
+				news_event = {id = wnews.74}
+			}
+			if = { #alpha
+				limit = {
+					original_tag = RHR
+				}
+				news_event = {id = wnews.78}
+			}
+			if = { #komi
+				limit = {
+					original_tag = KOM
+				}
+				news_event = {id =  wnews.75}
+			}
+			if = { #syndrome
+				limit = {
+					original_tag = BSK
+				}
+				news_event = {id = wnews.77}
+			}
+			if = { #libs
+				limit = {
+					original_tag = UDM
+				}
+				news_event = {id = wnews.76}
+			}
+			if = { #lahl
+				limit = {
+					original_tag = TAT
+				}
+				news_event = {id = wnews.79}
+			}
+		}
+	}
+
+	russia_attack_WRS = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = RHR
+			original_tag = BSK
+			original_tag = UDM
+			original_tag = KOM
+			original_tag = TAT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = WRS
+		}
+		priority = 51
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = WRS
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_KOM = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = WRS
+			original_tag = BSK
+			original_tag = UDM
+			original_tag = RHR
+			original_tag = TAT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = KOM
+		}
+		priority = 52
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = KOM
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_RHR = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = WRS
+			original_tag = BSK
+			original_tag = UDM
+			original_tag = KOM
+			original_tag = TAT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = RHR
+		}
+		priority = 53
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = RHR
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_BSK = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = WRS
+			original_tag = KOM
+			original_tag = UDM
+			original_tag = RHR
+			original_tag = TAT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = BSK
+		}
+		priority = 54
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = BSK
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_UDM = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = WRS
+			original_tag = BSK
+			original_tag = KOM
+			original_tag = RHR
+			original_tag = TAT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = UDM
+		}
+		priority = 55
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = UDM
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_TAT = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = WRS
+			original_tag = BSK
+			original_tag = UDM
+			original_tag = RHR
+			original_tag = KOM
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = TAT
+		}
+		priority = 56
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = TAT
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_VLG = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = TAT
+			original_tag = BSK
+			original_tag = UDM
+			original_tag = RHR
+			original_tag = KOM
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = VLG
+		}
+		priority = 57
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = VLG
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_return_of_vepsograd = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = WRS
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = VLG
+		}
+		priority = 58
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			annex_country = {
+			target = VLG
+			transfer_troops = yes
+			}
+		}
+	}
+
+###KAZAKHSTAN###
+
+	kazakh_unify = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = KAZ
+			original_tag = BUK
+			original_tag = MEL
+			original_tag = ALT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars_kazakhstan
+		}
+
+		available = {
+			has_war = no 
+			407 = {
+				is_owned_by = FROM
+			}
+			582 = {
+				is_owned_by = FROM
+			}
+			402 = {
+				is_owned_by = FROM
+			}
+			882 = {
+				is_owned_by = FROM
+			}
+		}
+		priority = 50
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			clr_country_flag = russian_unification_wars_kazakhstan
+			every_owned_state = {
+				add_core_of = FROM
+			}
+
+			if = { #wrrf
+				limit = {
+					original_tag = BUK
+				}
+				set_cosmetic_tag = BUK_poland_cosmetic
+				news_event = {id = wnews.81}
+			}
+			if = { #alpha
+				limit = {
+					original_tag = KAZ
+				}
+				news_event = {id = wnews.80}
+			}
+			if = { #komi
+				limit = {
+					original_tag = ALT
+				}
+				news_event = {id =  wnews.83}
+			}
+			if = { #syndrome
+				limit = {
+					original_tag = MEL
+				}
+				set_cosmetic_tag = ALT_wagner_cosmetic
+				news_event = {id = wnews.82}
+			}
+		}
+	}
+
+	russia_attack_KAZ = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = BUK
+			original_tag = MEL
+			original_tag = ALT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars_kazakhstan
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = KAZ
+		}
+		priority = 51
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = KAZ
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_BUK = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = KAZ
+			original_tag = MEL
+			original_tag = ALT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars_kazakhstan
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = BUK
+		}
+		priority = 52
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = BUK
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_MEL = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = KAZ
+			original_tag = BUK
+			original_tag = ALT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars_kazakhstan
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = MEL
+		}
+		priority = 53
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = MEL
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_ALT = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = BUK
+			original_tag = KAZ
+			original_tag = ALT
+			}
+		}
+		visible = {
+			has_country_flag = russian_unification_wars_kazakhstan
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = ALT
+		}
+		priority = 54
+		cost = 10
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = ALT
+				type = annex_everything
+			}
+		}
+	}
+
+}

@@ -87,12 +87,15 @@ if = {
 	}
 }
 
-
+add_ideas = RUS_bomb
 add_ideas = WRS_invincible
 add_ideas = WRS_agriculture
+add_ideas = extensive_conscription
+add_ideas = war_economy 
 
 recruit_character = WRS_voroshilov
-
+recruit_character = SOV_mikhail_tukhachevsky
+recruit_character = WRS_me
 set_politics = {
 	ruling_party = communism
 	last_election = "1933.3.5"
@@ -100,8 +103,12 @@ set_politics = {
 	elections_allowed = no
 }
 set_popularities = {
-	communism = 90
-	ultra_maoism = 10
+	communism = 100
 }
 
-
+give_guarantee = VLG
+diplomatic_relation = {
+    country = VLG
+    relation = non_aggression_pact
+    active = yes
+}
