@@ -15,6 +15,66 @@ characters = {
 		}
 	}
 
+	UKR_eternal_lenin = {
+		name = "Eternal Spirit of Volodymir Leniyn"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/lenyin.png"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	KAU_beria = {
+		name = "Lavrenty Beria"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/beria.png"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	MOS_chernenko = {
+		name = "Konstantin Chernenko"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/chernenko1.png"
+			}
+		}
+		country_leader = {
+			ideology = anti_revisionism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	RON_chernenko = {
+		name = "Konstantin Chernenko"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UKR/chernenko1.png"
+			}
+		}
+		country_leader = {
+			ideology = anti_revisionism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	KAU_olaf_scholz = {
 		name = "Olaf Scholz"
 		portraits = {

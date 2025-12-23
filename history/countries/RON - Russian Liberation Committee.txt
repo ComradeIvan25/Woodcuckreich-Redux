@@ -86,6 +86,7 @@ if = {
 }
 
 recruit_character = RON_san4ezzio
+recruit_character = MOS_chernenko
 add_ideas = MOS_war
 set_politics = {
 	ruling_party = fascism

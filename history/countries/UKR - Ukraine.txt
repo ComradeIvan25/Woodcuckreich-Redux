@@ -85,6 +85,7 @@ add_ideas = UKR_comedian
 add_ideas = UKR_tragedy_comedy
 add_ideas = UKR_donetsk
 recruit_character = UKR_zelenskler
+recruit_character = UKR_eternal_lenin
 set_politics = {
 	ruling_party = essoteric_liberalism
 	last_election = "1933.3.5"

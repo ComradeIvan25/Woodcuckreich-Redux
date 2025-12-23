@@ -64,15 +64,24 @@ germany_category = {
 			}
 			if = { #schroder
 				limit = {
+					original_tag = AUS
+				}
+				news_event = {id = wnews.84}
+			set_cosmetic_tag = GER_republik_cosmetic
+			}
+			if = { #schroder
+				limit = {
 					original_tag = SSK
 				}
 				news_event = {id =  wnews.7}
+			set_cosmetic_tag = GER_republik_red_cosmetic
 			}
 			if = { #schroder
 				limit = {
 					original_tag = PSY
 				}
 				news_event = {id = wnews.5}
+			set_cosmetic_tag = GER_republik_cosmetic
 			}
 			if = { #schroder
 				limit = {
@@ -80,6 +89,275 @@ germany_category = {
 				}
 				news_event = {id = wnews.6}
 			}
+		}
+	}
+
+}
+
+germany_reconquista_category = {		
+	
+	germany_poland = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = GER
+			original_tag = SSK
+			original_tag = PSY
+			original_tag = GLU
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			puppet = POL
+			set_country_flag = poland_l
+		}
+	}
+
+	germany_ukraina = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = GER
+			original_tag = SSK
+			original_tag = PSY
+			original_tag = GLU
+			original_tag = AUS
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+			has_country_flag = poland_l
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = UKR
+		    }	
+		}
+	}
+
+	germany_belarus = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = GER
+			original_tag = PSY
+			original_tag = AUS
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+			has_country_flag = poland_l
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = BLR
+		    }	
+		}
+	}
+
+	germany_belarus_1 = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = SSK
+			original_tag = GLU
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+			has_country_flag = poland_l
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			puppet = BLR
+			set_country_flag = belarus_l	
+		}
+	}
+
+	germany_moscow = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = GER
+			original_tag = SSK
+			original_tag = PSY
+			original_tag = GLU
+			original_tag = AUS
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+			has_country_flag = ukraina_l
+			has_country_flag = belarus_l
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			IF = {
+			     limit = {MOS = exists}
+			   declare_war_on = {
+			   type = annex_everything
+			   target = MOS
+			   }
+		        }
+			IF = {
+			     limit = {RON = exists}
+			   declare_war_on = {
+			   type = annex_everything
+			   target = RON
+			   }
+		        }	
+		}
+	}
+
+	germany_kaukasien = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = GER
+			original_tag = PSY
+			original_tag = AUS
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+			has_country_flag = moscow_l
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			puppet = KAU	
+		}
+	}
+
+	germany_kaukasien_1 = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = SSK
+			original_tag = GLU
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+			has_country_flag = moscow_l
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = KAU
+		    }
 		}
 	}
 

@@ -8,6 +8,377 @@ on_actions = {
 	on_capitulation = {
 		effect = {	
 
+					### GER VS MOS ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GER
+							}
+							ROOT = {
+								original_tag = MOS
+							}
+						}
+
+						GER = {
+							white_peace = MOS
+							news_event = { id = wnews.85 days = 1 }
+						}
+						
+						GER = {
+							puppet = MOS
+							remove_country_flag = ukraina_l
+							remove_country_flag  = belarus_l
+							set_country_flag = moscow_l
+						}	
+					}
+
+					### SSK VS MOS ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SSK
+							}
+							ROOT = {
+								original_tag = MOS
+							}
+						}
+
+						SSK = {
+							white_peace = MOS
+							news_event = { id = wnews.85 days = 1 }
+						}
+						
+						SSK = {
+							puppet = MOS
+							remove_country_flag = ukraina_l
+							remove_country_flag  = belarus_l
+							set_country_flag = moscow_l
+						}	
+					}
+
+					### PSY VS MOS ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSY
+							}
+							ROOT = {
+								original_tag = MOS
+							}
+						}
+
+						PSY = {
+							white_peace = MOS
+							news_event = { id = wnews.85 days = 1 }
+						}
+						
+						PSY = {
+							puppet = MOS
+							remove_country_flag = ukraina_l
+							remove_country_flag  = belarus_l
+							set_country_flag = moscow_l
+						}	
+					}
+
+					### GLU VS MOS ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLU
+							}
+							ROOT = {
+								original_tag = MOS
+							}
+						}
+
+						GLU = {
+							white_peace = MOS
+							news_event = { id = wnews.85 days = 1 }
+						}
+						
+						GLU = {
+							puppet = MOS
+							remove_country_flag = ukraina_l
+							remove_country_flag  = belarus_l
+							set_country_flag = moscow_l
+						}	
+					}
+
+					### GER VS UKR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GER
+							}
+							ROOT = {
+								original_tag = UKR
+							}
+						}
+
+						GER = {
+							white_peace = UKR
+						}
+						
+						GER = {
+							puppet = UKR
+							set_country_flag = ukraina_l
+						}	
+					}
+
+					### SSK VS UKR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SSK
+							}
+							ROOT = {
+								original_tag = UKR
+							}
+						}
+
+						SSK = {
+							white_peace = UKR
+						}
+						
+						SSK = {
+							puppet = UKR
+							set_country_flag = ukraina_l
+						}	
+					}
+
+					### GLU VS UKR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLU
+							}
+							ROOT = {
+								original_tag = UKR
+							}
+						}
+
+						GLU = {
+							white_peace = UKR
+						}
+						
+						GLU = {
+							puppet = UKR
+							set_country_flag = ukraina_l
+						}	
+					}
+
+					### PSY VS UKR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSY
+							}
+							ROOT = {
+								original_tag = UKR
+							}
+						}
+
+						PSY = {
+							white_peace = UKR
+						}
+						
+						PSY = {
+							puppet = UKR
+							set_country_flag = ukraina_l
+						}	
+					}
+
+					### GER VS BLR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GER
+							}
+							ROOT = {
+								original_tag = BLR
+							}
+						}
+
+						GER = {
+							white_peace = BLR
+						}
+						
+						GER = {
+							puppet = BLR
+							set_country_flag = belarus_l
+						}	
+					}
+
+					### PSY VS BLR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSY
+							}
+							ROOT = {
+								original_tag = BLR
+							}
+						}
+
+						PSY = {
+							white_peace = BLR
+						}
+						
+						PSY = {
+							puppet = BLR
+							set_country_flag = belarus_l
+						}	
+					}
+
+					### SSK VS BLR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSY
+							}
+							ROOT = {
+								original_tag = BLR
+							}
+						}
+
+						PSY = {
+							white_peace = BLR
+						}
+						
+						PSY = {
+							puppet = BLR
+							set_country_flag = belarus_l
+						}	
+					}
+
+
+					### GER VS RON ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GER
+							}
+							ROOT = {
+								original_tag = RON
+							}
+						}
+
+						GER = {
+							white_peace = RON
+							news_event = { id = wnews.85 days = 1 }
+						}
+
+						MOS = {
+							annex_country = {
+							target = RON
+							transfer_troops = no
+							}
+
+						}
+						
+						GER = {
+							puppet = MOS
+							remove_country_flag = ukraina_l
+							remove_country_flag  = belarus_l
+							set_country_flag = moscow_l
+						}
+					}
+
+					### GLU VS RON ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = GLU
+							}
+							ROOT = {
+								original_tag = RON
+							}
+						}
+
+						GLU = {
+							white_peace = RON
+							news_event = { id = wnews.85 days = 1 }
+						}
+
+						MOS = {
+							annex_country = {
+							target = RON
+							transfer_troops = no
+							}
+
+						}
+						
+						GLU = {
+							puppet = MOS
+							remove_country_flag = ukraina_l
+							remove_country_flag  = belarus_l
+							set_country_flag = moscow_l
+						}
+					}
+
+					### SSK VS RON ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SSK
+							}
+							ROOT = {
+								original_tag = RON
+							}
+						}
+
+						SSK = {
+							white_peace = RON
+							news_event = { id = wnews.85 days = 1 }
+						}
+
+						MOS = {
+							annex_country = {
+							target = RON
+							transfer_troops = no
+							}
+
+						}
+						
+						SSK = {
+							puppet = MOS
+							remove_country_flag = ukraina_l
+							remove_country_flag  = belarus_l
+							set_country_flag = moscow_l
+						}
+					}
+
+					### PSY VS RON ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PSY
+							}
+							ROOT = {
+								original_tag = RON
+							}
+						}
+
+						PSY = {
+							white_peace = RON
+							news_event = { id = wnews.85 days = 1 }
+						}
+
+						MOS = {
+							annex_country = {
+							target = RON
+							transfer_troops = no
+							}
+
+						}
+						
+						PSY = {
+							puppet = MOS
+							remove_country_flag = ukraina_l
+							remove_country_flag  = belarus_l
+							set_country_flag = moscow_l
+						}
+					}
 
 					### SWE VS NOR ###
 					### SWE WIN ###

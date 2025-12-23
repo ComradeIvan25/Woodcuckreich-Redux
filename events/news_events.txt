@@ -135,6 +135,21 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.85
+	title = wnews.85.t
+	desc = wnews.85.d
+	picture = GFX_news_german_east
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.85.a
+	}
+}
+
+news_event = {
 	id = wnews.70
 	title = wnews.70.t
 	desc = wnews.70.d
@@ -1454,6 +1469,21 @@ news_event = {
 
 	is_triggered_only = yes
 
+	option ={
+		name = wnews.40.a
+	}
+}
+
+news_event = {
+	id = wnews.84
+	title = wnews.84.t
+	desc = wnews.84.d
+	picture = GFX_news_austrian_intervention
+
+	major = yes
+
+	is_triggered_only = yes
+
 	immediate = {
 		hidden_effect = {
         	set_global_flag = Super_Event_Visible
@@ -1463,6 +1493,6 @@ news_event = {
 	}
 
 	option ={
-		name = wnews.40.a
+		name = wnews.84.a
 	}
 }

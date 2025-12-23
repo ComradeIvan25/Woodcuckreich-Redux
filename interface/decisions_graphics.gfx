@@ -63,4 +63,8 @@ spriteTypes = {
 		name = "GFX_category_image_gcw"
 		texturefile = "gfx/interface/decisions/category_image_gcw.dds"
 	}
+	spriteType = {
+		name = "GFX_category_image_reconquer_ost"
+		texturefile = "gfx/interface/decisions/category_image_reconquer_ost.dds"
+	}
 }

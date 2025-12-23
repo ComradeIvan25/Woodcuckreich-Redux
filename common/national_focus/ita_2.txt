@@ -85,7 +85,7 @@
 		continue_if_invalid = no
 		completion_reward = {
 		   PAL = {
-			add_mapower = 15000
+			add_mapower = 25000
 		   }
 		   swap_ideas = {
 				remove_idea = ITA_war

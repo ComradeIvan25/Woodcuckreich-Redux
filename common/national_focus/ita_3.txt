@@ -1174,6 +1174,11 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+		    diplomatic_relation = {
+		        country = SWE
+		        relation = attache
+		        active = no
+		    }
 		    SWE = {
 		    add_ideas = ITA_advisor
 		    add_offsite_building = { type = arms_factory level = 1 }
@@ -1233,6 +1238,11 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+		    diplomatic_relation = {
+		        country = NOR
+		        relation = attache
+		        active = no
+		    }
 		    NOR = {
 		    add_ideas = ITA_advisor
 		    add_offsite_building = { type = arms_factory level = 1 }

@@ -86,6 +86,7 @@ if = {
 }
 
 recruit_character = MOS_navalny
+recruit_character = MOS_chernenko
 add_ideas = MOS_ost
 add_ideas = MOS_autonomy
 add_ideas = MOS_border

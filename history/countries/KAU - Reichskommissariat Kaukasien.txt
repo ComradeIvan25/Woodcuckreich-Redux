@@ -1,6 +1,7 @@
 ﻿capital = 234
 
 recruit_character = KAU_olaf_scholz
+recruit_character = KAU_beria 
 add_ideas = KAU_coal
 add_ideas = KAU_stratified
 

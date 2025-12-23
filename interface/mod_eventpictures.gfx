@@ -612,4 +612,8 @@ spriteTypes = {
 		name = "GFX_news_brezh_kazakhstan_unification"
 		texturefile = "gfx/event_pictures/news_brezh_kazakhstan_unification.dds"
 	}
+	spriteType = {
+		name = "GFX_news_german_east"
+		texturefile = "gfx/event_pictures/news_german_east.dds"
+	}
 }
