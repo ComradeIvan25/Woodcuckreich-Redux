@@ -17,6 +17,38 @@ country_event = {
 	}
 }
 
+#berlusconi arrest#
+country_event = {
+	id = ita.80
+	title = ita.80.t
+	desc = ita.80.d
+	picture = GFX_report_event_berlusconi
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.80.a	
+		add_political_power = 15
+		manpower = -1
+	}
+}
+
+#defeat#
+country_event = {
+	id = ita.81
+	title = ita.81.t
+	desc = ita.81.d
+	picture = GFX_report_event_desk
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.81.a	
+	}
+}
+
 #jews and bolsheviks#
 country_event = {
 	id = ita.67

@@ -128,6 +128,18 @@ germany_reconquista_category = {
 		remove_effect = {
 			puppet = POL
 			set_country_flag = poland_l
+			if = {
+				limit = {
+					original_tag = SSK
+				}
+				POL = {set_cosmetic_tag = POL_republik_red_cosmetic}
+			}
+			if = {
+				limit = {
+					original_tag = GLU
+				}
+				POL = {set_cosmetic_tag = POL_republik_red_cosmetic}
+			}
 		}
 	}
 
@@ -163,10 +175,20 @@ germany_reconquista_category = {
 		}
 		
 		remove_effect = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = UKR
-		    }	
+			IF = {
+			     limit = {UKR = exists}
+			     declare_war_on = {
+			     type = annex_everything
+			     target = UKR
+			     }
+		        }
+			IF = {
+			     limit = {DNR = exists}
+			     declare_war_on = {
+			     type = annex_everything
+			     target = DNR
+			     }
+		        }
 		}
 	}
 
@@ -237,7 +259,10 @@ germany_reconquista_category = {
 		
 		remove_effect = {
 			puppet = BLR
-			set_country_flag = belarus_l	
+			set_country_flag = belarus_l
+			BLR = {	
+			set_cosmetic_tag = BLR_republik_red_cosmetic
+			}		
 		}
 	}
 
@@ -321,7 +346,7 @@ germany_reconquista_category = {
 		}
 		
 		remove_effect = {
-			puppet = KAU	
+			puppet = KAU
 		}
 	}
 

@@ -268,13 +268,13 @@ if = {
 set_convoys = 10
 
 set_politics = {
-	ruling_party = 	essoteric_liberalism
+	ruling_party = democratic
 	last_election = "1935.9.8"
 	election_frequency = 36
 	elections_allowed = no
 }
 set_popularities = {
-	essoteric_liberalism = 100
+	democratic = 100
 }
 
 recruit_character = POL_cyborg

@@ -13,6 +13,27 @@ GER_republik_red_cosmetic = {
 	color_ui = rgb { 181 25 25 }
 }
 
+KAU_red_cosmetic = {
+	color = rgb { 181 25 25 }
+	color_ui = rgb { 181 25 25 }
+}
+MOS_red_cosmetic = {
+	color = rgb { 181 25 25 }
+	color_ui = rgb { 181 25 25 }
+}
+POL_red_cosmetic = {
+	color = rgb { 181 25 25 }
+	color_ui = rgb { 181 25 25 }
+}
+UKR_red_cosmetic = {
+	color = rgb { 181 25 25 }
+	color_ui = rgb { 181 25 25 }
+}
+BLR_red_cosmetic = {
+	color = rgb { 181 25 25 }
+	color_ui = rgb { 181 25 25 }
+}
+
 ITA_p2_cosmetic = {
     color = rgb { 19 63 0 }
     color_ui = rgb { 19 63 0 }
