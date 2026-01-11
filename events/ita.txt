@@ -17,6 +17,36 @@ country_event = {
 	}
 }
 
+#mussolini#
+country_event = {
+	id = ita.73
+	title = ita.73.t
+	desc = ita.73.d
+	picture = GFX_report_event_mussolini
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.73.a	
+	}
+}
+
+#radio#
+country_event = {
+	id = ita.72
+	title = ita.72.t
+	desc = ita.72.d
+	picture = GFX_report_event_radio
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.72.a	
+	}
+}
+
 #berlusconi arrest#
 country_event = {
 	id = ita.80

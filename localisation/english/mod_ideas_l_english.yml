@@ -368,7 +368,7 @@
  RHR_tsaritsa_name:0 "God Save the Tsaritsa"
  RHR_tsaritsa_name_desc:0 ""
  RHR_stain_name:0 "Stained Legacy"
- RHR_stain_name_desc:0 ""
+ RHR_stain_name_desc:0 "The Germans gave Tsaritsa her throne, a fact the snows of Nizhny Novgorod never let her forget. She arrived in pre-revolutionary silks, borne into Russia on the bayonets of a weary Buneswehr contingent. They had shattered the Soviets; she was their manageable symbol.\n\nNow, she rules from Nizhny Novgorod, her proclamations echoing over a sullen city. The banners of the House of Romanov fly, but so do whispers of "German puppet." Her guard is foreign, her accent archaic, her authority a brittle veneer over a deep, frozen well of resentment. Her crown, gifted by conquerors, rests uneasily on a head forever listening for the sound of ice cracking beneath her."
  RHR_opposition_name:0 "Underground Worker's Opposition"
  RHR_opposition_name_desc:0 ""
 
@@ -379,10 +379,8 @@
 
  MEL_chess_name:0 "Master of 6D Chess"
  MEL_chess_name_desc:0 ""
- MEL_russia_name:0 "Russia in My Image"
- MEL_russia_name_desc:0 ""
- MEL_alpha_omega_name:0 "Alpha and Omega of the Military"
- MEL_alpha_omega_name_desc:0 ""
+ MEL_alpha_omega_name:0 "Army's Alpha and Omega"
+ MEL_alpha_omega_name_desc:0 "The modern Russian Army was forged in the crucible of hybrid warfare and bureaucratic consolidation. Under Putin's strategic vision, Defense Minister Sergei Shoigu and Chief of the General Staff Valery Gerasimov executed a decade-long transformation. They dissolved Soviet-legacy administrative directorates, centralized command through the National Defense Management Center, and pioneered the "Gerasimov Doctrine," blending conventional might with cyber, information, and proxy tactics. This new structure prioritized rapid deployment and political utility over mass mobilization.\n\nToday, this deeply institutionalized system is their legacy. With Putin's broad mandate focused elsewhere, Shoigu and Gerasimov effectively dictate the army's doctrinal development, force structure, and strategic future, operating with immense autonomy as the principal architects of Russia's military destiny."
 
  ALT_prigo_name:0 "The Man Who Fooled the World"
  ALT_prigo_name_desc:0 ""
@@ -391,7 +389,7 @@
  ALT_just_name:0 "A Just War"
  ALT_just_name_desc:0 "For Prigozhin, war is a business, a way to earn wealth for his soldiers and himself... but there exists only one war which for him is just. This war isn't about earning money, fame or territories; this war is the war for the very soul of Russia and everything that it stands for.\n\nTo the west of Wagner controlled territories lies a nation of traitors who betrayed Russia in its hour of need. Former generals Shoigu and Gerasimov, who now serve the self-proclaimed tsar Putin, cowered in the face of German hordes. While men like Prigozhin held the frontline, Shoigu and Gerasimov failed to even provide ammunition to the troops, their corruption and personal safety taking priority.\n\nUntil this war is over, until traitors are defeated, Prigozhin will not rest. After that, it is business as usual."
 
- KAZ_savior_name:0 "The Savior of the Kazakhs"
+ KAZ_savior_name:0 "Songun"
  KAZ_savior_name_desc:0 ""
 
  ENG_lion_name:0 "The Wounded Lion"

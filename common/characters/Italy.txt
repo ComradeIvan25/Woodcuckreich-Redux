@@ -43,6 +43,20 @@ characters = {
 			expire = "2050.3.1.1"
 			id = -1
 		}
+		advisor={
+			cost = 100
+			slot = political_advisor
+			idea_token = ITA_dragi_minister
+			allowed = {
+				original_tag = ITA
+			}
+			available = {
+				has_country_flag = woodcuck_chosen
+			}
+			traits = {
+				right_hand
+			}
+		}
 	}
 
 	ITA_licio_gelli = {
@@ -193,6 +207,20 @@ characters = {
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
+		}
+		advisor={
+			cost = 100
+			slot = political_advisor
+			idea_token = ITA_meloni_minister
+			allowed = {
+				original_tag = ITA
+			}
+			available = {
+				has_country_flag = ITA_meloni_chosen
+			}
+			traits = {
+				ideological_crusader
+			}
 		}
 	}
 

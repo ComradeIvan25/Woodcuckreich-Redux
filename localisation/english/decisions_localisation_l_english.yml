@@ -23,8 +23,10 @@
  p2_influence_loss_15:0 "§RP2 will lose 15 Points of Influence!§!"
  p2_influence_loss_20:0 "§RP2 will lose 20 Points of Influence!§!"
  italy_powerstruggle_kill_meloni_politician:0 "Assasinate a Pro-Meloni Politician"
+ meloni_influence_loss_5:0 "§YMeloni will lose 5 Points of Influence!§!"
  meloni_influence_loss_10:0 "§YMeloni will lose 10 Points of Influence!§!"
  italy_powerstruggle_kill_bordiga_politician:0 "Assasinate a Pro-Bordiga Politician"
+ bordiga_influence_loss_5:0 "§OBordiga will lose 5 Points of Influence!§!"
  bordiga_influence_loss_10:0 "§OBordiga will lose 10 Points of Influence!§!"
  bordiga_influence_loss_15:0 "§OBordiga will lose 15W Points of Influence!§!"
 

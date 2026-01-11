@@ -170,7 +170,7 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 20
+			add_political_power = 25
 			add_to_variable = { var = woodcuck_influence_var value = 10 }
 			custom_effect_tooltip = woodcuck_influence_gain_10
 		}
@@ -195,13 +195,19 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+		set_country_flag = woodcuck_chosen
 			add_political_power = 20
+			add_ideas = ITA_dragi_minister
 			add_to_variable = { var = woodcuck_influence_var value = 10 }
 			custom_effect_tooltip = woodcuck_influence_gain_10
+			add_to_variable = { var = bordiga_influence_var value = -5 }
+			custom_effect_tooltip = bordiga_influence_loss_5
+			add_to_variable = { var = meloni_influence_var value = -5 }
+			custom_effect_tooltip = meloni_influence_loss_5
 			add_to_variable = { var = p2_influence_var value = -10 }
 			custom_effect_tooltip = p2_influence_loss_10
 			ITA = {
-				country_event = { id = ita.19 }
+				country_event = { id = ita.72 }
 			}
 		   swap_ideas = {
 				remove_idea = ITA_conspiracy_1
@@ -284,6 +290,9 @@
 			add_political_power = 25
 			add_to_variable = { var = woodcuck_influence_var value = 10 }
 			custom_effect_tooltip = woodcuck_influence_gain_10
+			ITA = {
+				country_event = { id = ita.73 }
+			}
 		}
 	}
 
@@ -339,6 +348,9 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			ITA = {
+				country_event = { id = ita.72 }
+			}
 			add_stability = 0.1
 			add_to_variable = { var = woodcuck_influence_var value = 15 }
 			custom_effect_tooltip = woodcuck_influence_gain_15
@@ -866,6 +878,8 @@
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			add_ideas = ITA_meloni_minister
+			set_country_flag = ITA_meloni_chosen
 			set_country_flag = cultural_rev
 			add_ideas = ITA_cult
 			add_political_power = 20
