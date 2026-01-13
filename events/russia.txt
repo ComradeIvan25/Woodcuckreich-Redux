@@ -48,7 +48,7 @@ country_event = {
 			limit = {
 				original_tag = WRS
 			}
-		country_event = { id = russia.3 days = 32 }
+		country_event = { id = russia.3 days = 2 }
 		}
 		if = {
 			limit = {

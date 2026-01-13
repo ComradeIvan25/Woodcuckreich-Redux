@@ -242,13 +242,13 @@ country_event = {
 			country_event = { id = russia.2 days = 3 }
 		}
 		BUK = {
-			country_event = { id = fra.12 days = 2 }
+			country_event = { id = russia.2 days = 2 }
 		}
 		UDM = {
-			country_event = { id = fra.12 days = 2 }
+			country_event = { id = russia.2 days = 2 }
 		}
 		KOM = {
-			country_event = { id = fra.12 days = 2 }
+			country_event = { id = russia.2 days = 2 }
 		}
 
 
@@ -301,6 +301,9 @@ country_event = {
                 } 
 			FRA = {
 				country_event = { id = fra.7 }
+			}
+			FRA = {
+				country_event = { id = fra.12 }
 			}
 			GER = {
 				country_event = { id = ger.8 }
