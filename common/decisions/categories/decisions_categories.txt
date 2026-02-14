@@ -148,6 +148,16 @@ russia_category = {
 	allowed = {
 	}
 	visible = {
+		original_tag = WRS
+		original_tag = RHR
+		original_tag = BSK
+		original_tag = UDM
+		original_tag = KOM
+		original_tag = TAT
+		original_tag = KAZ
+		original_tag = BUK
+		original_tag = MEL
+		original_tag = ALT
 	}
 }
 

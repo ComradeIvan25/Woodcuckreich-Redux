@@ -249,15 +249,15 @@ characters = {
 		}
 	}
 
-	KAZ_brezhnev = {
-		name = "Leonid Brzehnev"
+	KAZ_tsoi = {
+		name = "Viktor Tsoi"
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/SOV/brezhnev.png"
+				large = "gfx/leaders/SOV/tsoi_ziv.png"
 			}
 		}
 		country_leader = {
-			ideology = leninism
+			ideology = juche
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1

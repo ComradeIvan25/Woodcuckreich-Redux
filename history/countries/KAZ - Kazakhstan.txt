@@ -84,7 +84,7 @@ if = {
 	}
 }
 add_ideas = KAZ_savior
-recruit_character = KAZ_brezhnev
+recruit_character = KAZ_tsoi
 set_politics = {
 	ruling_party = communism
 	last_election = "1936.1.1"

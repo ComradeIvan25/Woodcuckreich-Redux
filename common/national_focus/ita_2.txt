@@ -80,6 +80,13 @@
 		}
 		
 		bypass = {
+		  	has_country_flag = ITA_war_with_turks
+			ELSE = {
+			has_country_flag = woodcuckian_l
+			}
+			ELSE = {
+			has_country_flag = woodcuckian_w
+			}
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -109,7 +116,13 @@
 		}
 		
 		bypass = {
-		    has_country_flag = ITA_war_with_turks
+		  	has_country_flag = ITA_war_with_turks
+			ELSE = {
+			has_country_flag = woodcuckian_l
+			}
+			ELSE = {
+			has_country_flag = woodcuckian_w
+			}
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -141,7 +154,13 @@
 		}
 		
 		bypass = {
-		    has_country_flag = ITA_war_with_turks
+		  	has_country_flag = ITA_war_with_turks
+			ELSE = {
+			has_country_flag = woodcuckian_l
+			}
+			ELSE = {
+			has_country_flag = woodcuckian_w
+			}
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -171,6 +190,13 @@
 		}
 		
 		bypass = {
+		  	has_country_flag = ITA_war_with_turks
+			ELSE = {
+			has_country_flag = woodcuckian_l
+			}
+			ELSE = {
+			has_country_flag = woodcuckian_w
+			}
 		}
 		cancel_if_invalid = yes
 		continue_if_invalid = no
