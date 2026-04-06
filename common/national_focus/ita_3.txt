@@ -631,7 +631,7 @@
 				country_event = { id = ita.71 }
 			}
 			set_country_tag = ITA_bordiga_chosen
-			add_ideas = ITA_bordiga_minister
+			add_ideas = ITA_amadeo_bordiga_minister
 			add_to_variable = { var = bordiga_influence_var value = 10 }
 			custom_effect_tooltip = bordiga_influence_gain_10
 		}

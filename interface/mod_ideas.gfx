@@ -11,6 +11,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/KAZ_union_in_my_image.png"
 	}
 	spriteType = {
+		name = "GFX_idea_KAZ_songun_icon"
+		texturefile = "gfx/interface/ideas/KAZ_songun.png"
+	}
+	spriteType = {
 		name = "GFX_idea_MEL_six_d_chess_icon"
 		texturefile = "gfx/interface/ideas/MEL_six_d_chess.png"
 	}

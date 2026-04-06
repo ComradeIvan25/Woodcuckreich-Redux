@@ -176,8 +176,25 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_factor = 0.05
-				stability_support_factor = 0.15
+				political_power_factor = -0.05
+				stability_factor = 0.1
+			}
+		}
+
+		KAZ_songun = {
+			name = KAZ_songun_name
+
+			removal_cost = -1
+
+			picture = KAZ_songun_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.15
+				army_attack_factor = 0.15
 				army_defence_factor = 0.2
 				army_morale_factor = 0.1
 			}

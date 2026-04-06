@@ -17,6 +17,22 @@ country_event = {
 	}
 }
 
+#meloni chosen#
+country_event = {
+	id = ita.69
+	title = ita.69.t
+	desc = ita.69.d
+	picture = GFX_report_event_meloni
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.69.a	
+		add_political_power = 15
+	}
+}
+
 #mussolini#
 country_event = {
 	id = ita.73

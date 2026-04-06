@@ -167,7 +167,7 @@ characters = {
 		advisor={
 			cost = 100
 			slot = political_advisor
-			idea_token = ITA_bordiga_minister
+			idea_token = ITA_amadeo_bordiga_minister
 			allowed = {
 				original_tag = ITA
 			}

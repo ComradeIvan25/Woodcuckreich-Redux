@@ -9,7 +9,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		icon = generic_ignite_civil_war
 
 		available = {
-			hidden_trigger = { always = no }
+			has_country_flag = powerstruggle_begins
 		}
 
 		days_mission_timeout = 14
@@ -50,7 +50,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		icon = generic_ignite_civil_war
 
 		available = {
-			hidden_trigger = { always = no }
+			has_country_flag = powerstruggle_begins
 		}
 
 		days_mission_timeout = 14
@@ -91,7 +91,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		icon = generic_ignite_civil_war
 
 		available = {
-			hidden_trigger = { always = no }
+			has_country_flag = powerstruggle_begins
 		}
 
 		days_mission_timeout = 30

@@ -84,6 +84,7 @@ if = {
 	}
 }
 add_ideas = KAZ_savior
+add_ideas = KAZ_songun
 recruit_character = KAZ_tsoi
 set_politics = {
 	ruling_party = communism
