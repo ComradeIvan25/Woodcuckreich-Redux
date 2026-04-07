@@ -830,8 +830,8 @@ NEN = {
 	color_ui = rgb { 102 255 102 }
 }
 KOM = {
-	color = rgb { 94 131 162 }
-	color_ui = rgb { 94 131 162 }
+	color = rgb { 43 50 43 }
+	color_ui = rgb { 43 50 43 }
 }
 ABK = {
 	color = rgb { 51 204 51 }

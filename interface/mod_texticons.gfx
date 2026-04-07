@@ -166,4 +166,9 @@ spriteTypes = {
 		texturefile = "gfx/texticons/ideologies/legionarism.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_img_homofascism"
+		texturefile = "gfx/texticons/ideologies/homofascism.png"
+		legacy_lazy_load = no
+	}
 }

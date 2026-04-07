@@ -382,7 +382,7 @@ country_event = {
 	id = ita.46
 	title = ita.46.t
 	desc = ita.46.d
-	picture = GFX_report_event_nordikkk
+	picture = GFX_report_event_desk
 	
 	is_triggered_only = yes
 	
@@ -444,7 +444,7 @@ country_event = {
 	id = ita.48
 	title = ita.48.t
 	desc = ita.48.d
-	picture = GFX_report_event_bordiga
+	picture = GFX_report_event_desk
 	
 	is_triggered_only = yes
 	

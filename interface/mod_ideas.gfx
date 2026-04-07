@@ -3,6 +3,14 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_idea_KOM_hate_icon"
+		texturefile = "gfx/interface/ideas/KOM_hate.png"
+	}
+	spriteType = {
+		name = "GFX_idea_KOM_z_icon"
+		texturefile = "gfx/interface/ideas/KOM_z.png"
+	}
+	spriteType = {
 		name = "GFX_idea_FRA_pure_ss_icon"
 		texturefile = "gfx/interface/ideas/FRA_pure_ss.png"
 	}

@@ -183,7 +183,7 @@ news_event = {
 	id = wnews.75
 	title = wnews.75.t
 	desc = wnews.75.d
-	picture = GFX_news_italian_cult_rev
+	picture = GFX_news_medvedev
 
 	major = yes
 

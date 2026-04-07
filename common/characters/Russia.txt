@@ -30,6 +30,21 @@ characters = {
 		}
 	}
 
+	KOM_medvedev = {
+		name = "Dmitry Medvedev"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Dmitry_Medvedev2.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	ALT_prigozhin = {
 		name = "Yevgeny Prigozhin"
 		portraits = {

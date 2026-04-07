@@ -83,6 +83,8 @@ if = {
 	}
 }
 add_ideas = RUS_bomb
+add_ideas = KOM_hate
+add_ideas = KOM_z
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"
@@ -94,7 +96,7 @@ set_popularities = {
 	neutrality = 100
 }
 
-
+recruit_character = KOM_medvedev
 recruit_character = KOM_duma
 
 

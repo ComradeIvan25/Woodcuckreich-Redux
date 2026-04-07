@@ -397,6 +397,11 @@
  ENG_lion_name:0 "The Wounded Lion"
  ENG_lion_name_desc:0 ""
 
+ KOM_hate_name:0 "Fueled by Hate"
+ KOM_hate_name_desc:0 "During the Last Trial, each of us saw and faced Hell on Earth. The Nazis razed our cities, slaughtered our families, and shattered the Union we worked so hard to build. And as the world unraveled around us, we resolved to never again allow the Teuton to despoil our homes. Never again would we tremble in fear as the jackboot trampled on our soil.\n\nWhatever the cost, whatever the sacrifice, the day of the §RGreat Trial§! will come.\n\nOn that day, they will feel our terrible vengeance."
+ KOM_z_name:0 "Z"
+ KOM_z_name_desc:0 "I Z, therefor I POBEDA."
+
  RUS_bomb_name:0 "Luftwaffe Terror Bombings"
  RUS_bomb_name_desc:0 "From many airfields across Moskowien, thousands of Luftwaffe bombers take off to bomb the last remaining industrial and military centers in the territories of the former West Russian Revolutionary Front as a demented form of "pilot training". Entire generation has been born and raised under the bombings. §RWe just wait the day the iron storm will stop...§!"
 
