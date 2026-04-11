@@ -288,7 +288,7 @@
 
 
 
- BEL_leader:0 "Follow the Soccdem"
+ BEL_leader:0 "Follow the SoKKKdem"
  BEL_leader_desc:0 "Germany has collapssed. For many, there is no hope, but for a few, Republic Enjoyer is the only saviour of Germany. He will lead the Freikorp-Sokkkdem revolution to victory.\n\nLong live Social-Democracy!"
  BEL_morbilise:0 "Emergency Conscription"
  BEL_morbilise_desc:0 "To ensure a swift victory, we must mobilize every possible man, woman or child to gain more men in the field. After all, in civil wars we will need quantity over quality."
@@ -300,9 +300,9 @@
  BEL_grandpas_desc:0 "The shortage in manpower has limited our operations to an extent. This is exactly why we must extend the conscription age and recruit some more willing people into our Freikorps, no matter the age."
  BEL_hitlerjugend:0 "Deploy the JUSOS"
  BEL_hitlerjugend_desc:0 "Time to deploy some more of our young Social Democrats! They will finally prove their worth in the field!"
- BEL_volk:0 "Deploy the Freikorps"
+ BEL_volk:0 "Deploy the Kampfgruppe der Arbeitsklasse"
  BEL_volk_desc:0 "All socialist utopias need to be bathed in blood, and so will ours. Despite our best efforts, the ultroid Judeo-Bolsheviks are trying to implement their stupid ideas such as 'the dictatorship of the proletariat'. For this, we must deploy Kautsky's most loyal soldiers, the Freikorps!"
- BEL_for:0 "FREIKORPS VORAN!"
+ BEL_for:0 "Revolution Forward"
  BEL_for_desc:0 "FORWARD MY FREIKOPRS! FOR SOCIAL DEMOCRACY!"
 
 
