@@ -98,7 +98,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = GER_spring
 		
-		cost = 2
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -129,7 +129,7 @@ focus_tree = {
 		mutually_exclusive = {focus = GER_orthodoxy}
 		relative_position_id = GER_spring
 		
-		cost = 3
+		cost = 4
 		ai_will_do = {
 			factor = 1
 		}
@@ -156,7 +156,7 @@ focus_tree = {
 		mutually_exclusive = {focus = GER_contact}
 		relative_position_id = GER_spring
 		
-		cost = 3
+		cost = 4
 		ai_will_do = {
 			factor = 1
 		}
@@ -183,7 +183,7 @@ focus_tree = {
 		mutually_exclusive = {focus = GER_contact}
 		relative_position_id = GER_spring
 		
-		cost = 3
+		cost = 4
 		ai_will_do = {
 			factor = 1
 		}

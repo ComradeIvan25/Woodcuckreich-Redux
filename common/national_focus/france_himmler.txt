@@ -113,7 +113,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_eagle
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -160,7 +160,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_eagle
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -188,7 +188,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_eagle
 		
-		cost = 2
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
@@ -252,7 +252,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_eagle
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -334,7 +334,7 @@ focus_tree = {
 		mutually_exclusive = {focus = FRA_trust_in_charlemagne}
 		relative_position_id = FRA_eagle
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -366,7 +366,7 @@ focus_tree = {
 		mutually_exclusive = {focus = FRA_bundeswehr}
 		relative_position_id = FRA_eagle
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -428,7 +428,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_eagle
 		
-		cost = 3
+		cost = 1
 		ai_will_do = {
 			factor = 1
 		}
@@ -476,7 +476,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = FRA_eagle
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
