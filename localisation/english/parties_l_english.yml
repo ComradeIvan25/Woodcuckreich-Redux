@@ -126,6 +126,10 @@
  RON_fascism_party_long:0 "Komitet osvobozhdeniya narodov Rossii"
  DNR_ultra_maoism_party:0 "Donbass Liberation Committee"
  DNR_ultra_maoism_party_long:0 "Donbass Liberation Committee"
+ UKR_ultra_maoism_party:0 "§ROUTLAWED§!"
+ UKR_ultra_maoism_party_long:0 "§ROUTLAWED§!"
+ UKR_niggerism_party:0 "AOdSPD"
+ UKR_niggerism_party_long:0 "Arbeitsbereich Osten der Sozialdemokratische Partei Deutschlands"
  CSB_communism_party:0 "JDPON"
  WRS_communism_party:0 "ZRF"
  WAS_ultra_maoism_party:0 "Nixbol Gang"
@@ -169,6 +173,7 @@
  ENG_neutrality_party_queens_party_long:0 "The Queen's Party"
  ITA_communism_party:0 "§ROUTLAWED§!"
  ITA_democratic_party:0 "§ROUTLAWED§!"
+ ITA_serbianism_party:0 "§ROUTLAWED§!"
  ITA_fascism_party:0 "WaWa"
  ITA_essoteric_liberalism:0 "§ROUTLAWED§!"
  ITA_essoteric_liberalism_1:0 "P2"
@@ -667,9 +672,9 @@
  MNT_communism_party:0 "Communist Party of Montenegro" #or KPCG
  MNT_neutrality_party:0 "Federalist Party" # Montenegrin ultra nationalists, start democtratic right wing but went full fascist collaboration in 41'
  UKR_fascism_party:0 "OUN"
- UKR_democratic_party:0 "Ukrainian National Democratic Alliance" # or UNDO
- UKR_communism_party:0 "Communist Party of Ukraine"
- UKR_neutrality_party:0 "Ukrainian Progress Party"
+ UKR_democratic_party:0 "§ROUTLAWED§!" # or UNDO
+ UKR_communism_party:0 "§ROUTLAWED§!"
+ UKR_neutrality_party:0 "§ROUTLAWED§!"
  GEO_fascism_party:0 "Tbilisi Council"
  GEO_democratic_party:0 "Social Democratic Party of Georgia"
  GEO_communism_party:0 "Communist Party of Georgia"

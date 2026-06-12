@@ -3,6 +3,80 @@ spriteTypes = {
 	## MOD FOCUS ##
 
 	SpriteType = {
+		name = "GFX_focus_UKR_steel_heart_of_donbass"
+		texturefile = "gfx/interface/goals/focus_UKR_steel_heart_of_donbass.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_one_command"
+		texturefile = "gfx/interface/goals/focus_UKR_one_command.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_DON_no_mercy"
+		texturefile = "gfx/interface/goals/focus_DON_no_mercy.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_DON_long_road_to_victory"
+		texturefile = "gfx/interface/goals/focus_DON_long_road_to_victory.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_never_again"
+		texturefile = "gfx/interface/goals/focus_UKR_never_again.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_reinforce"
+		texturefile = "gfx/interface/goals/focus_UKR_reinforce.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_too_little"
+		texturefile = "gfx/interface/goals/focus_UKR_too_little.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_festung"
+		texturefile = "gfx/interface/goals/focus_UKR_festung.png"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_UKR_arise"
+		texturefile = "gfx/interface/goals/focus_UKR_arise.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_mobik"
+		texturefile = "gfx/interface/goals/focus_SOV_mobik.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_DON_tap_in"
+		texturefile = "gfx/interface/goals/focus_DON_tap_in.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_our_allies"
+		texturefile = "gfx/interface/goals/focus_UKR_our_allies.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_beating_heart_of_ukraine"
+		texturefile = "gfx/interface/goals/focus_UKR_beating_heart_of_ukraine.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_slava"
+		texturefile = "gfx/interface/goals/ffocus_UKR_slava.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_germania"
+		texturefile = "gfx/interface/goals/focus_UKR_germania.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_president_duty"
+		texturefile = "gfx/interface/goals/focus_UKR_president_duty.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_OUN_slava_ukraini"
+		texturefile = "gfx/interface/goals/focus_OUN_slava_ukraini.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_UKR_east"
+		texturefile = "gfx/interface/goals/focus_UKR_east.png"
+	}
+
+	SpriteType = {
 		name = "GFX_focus_FRA_operation_thule"
 		texturefile = "gfx/interface/goals/focus_FRA_operation_thule.png"
 	}

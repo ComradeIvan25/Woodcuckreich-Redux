@@ -1,0 +1,408 @@
+focus_tree = {
+	id = ukraina_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = UKR
+		}
+	}
+	
+	default = no
+	focus = {
+		id = UKR_morning
+		icon = GFX_focus_UKR_slava
+		x = 9
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = ukr.1 }
+			}
+		}
+	}
+	
+	focus = {
+		id = UKR_president
+		icon = GFX_focus_UKR_president_duty
+		x = 8
+		y = 1
+
+		prerequisite = {focus = UKR_morning}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = ukr.2 }
+			}
+		}
+	}
+	focus = {
+		id = UKR_germania
+		icon = GFX_focus_UKR_germania
+		x = 10
+		y = 1
+
+		prerequisite = {focus = UKR_morning}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = ukr.3 }
+			}
+		}
+	}
+
+	focus = {
+		id = UKR_slavyansk
+		icon = GFX_focus_UKR_east
+		x = 9
+		y = 2
+		prerequisite = {focus = UKR_president}
+		prerequisite = {focus = UKR_germania}
+		mutually_exclusive = { }
+
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+				add_stability = -0.1
+			UKR = {
+				country_event = { id = ukr.4 }
+			}
+		}
+	}
+
+	focus = {
+		id = UKR_trident
+		icon = GFX_focus_OUN_slava_ukraini
+		x = 8
+		y = 3
+
+		prerequisite = {focus = UKR_slavyansk}
+		mutually_exclusive = {focus = UKR_freedom}
+
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = ukr.5 }
+			}
+			set_country_flag = azov
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+
+	focus = {
+		id = UKR_freedom
+		icon = GFX_focus_UKR_arise
+		x = 10
+		y = 3
+
+		prerequisite = {focus = UKR_slavyansk}
+		mutually_exclusive = {focus = UKR_trident}
+
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = dnr.3 }
+			}
+			set_country_flag = doentsk_children
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+
+###HOHOL####
+
+	focus = {
+		id = UKR_festung
+		icon = GFX_focus_UKR_festung
+		x = 8
+		y = 4
+
+		prerequisite = {focus = UKR_trident}
+		mutually_exclusive = { }
+		allow_branch = {has_country_flag = azov}
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = ukr.6 }
+			}
+		}
+	}
+
+	focus = {
+		id = UKR_mobilize_hohol
+		icon = GFX_focus_UKR_reinforce
+		x = 8
+		y = 5
+
+		prerequisite = {focus = UKR_festung}
+		mutually_exclusive = {}
+
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = dnr.2 }
+			}
+			DNR = {
+				add_manpower = 50000
+			}
+		}
+	}
+
+	focus = {
+		id = UKR_pipleine_hohol
+		icon = GFX_focus_DON_tap_in
+		x = 6
+		y = 5
+
+		prerequisite = {focus = UKR_festung}
+		mutually_exclusive = {}
+
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_manpower = -500
+			UKR = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 1000
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 500
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = UKR_too_little
+		icon = GFX_focus_FRA_report_to_himmler
+		x = 7
+		y = 6
+
+		prerequisite = {focus = UKR_pipleine_hohol}
+		prerequisite = {focus = UKR_mobilize_hohol}
+		mutually_exclusive = {}
+
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = ukr.8 }
+			}
+		}
+	}
+
+
+###DONETSK####
+
+	focus = {
+		id = UKR_beating_heart
+		icon = GFX_focus_UKR_beating_heart_of_ukraine
+		x = 10
+		y = 4
+
+		prerequisite = {focus = UKR_freedom}
+		mutually_exclusive = { }
+		allow_branch = {has_country_flag = doentsk_children}
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = dnr.1 }
+			}
+		}
+	}
+
+	focus = {
+		id = UKR_mobilize
+		icon = GFX_focus_SOV_mobik
+		x = 10
+		y = 5
+
+		prerequisite = {focus = UKR_beating_heart}
+		mutually_exclusive = {}
+
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			UKR = {
+				country_event = { id = dnr.2 }
+			}
+			DNR = {
+				add_manpower = 50000
+			}
+		}
+	}
+
+	focus = {
+		id = UKR_pipleine
+		icon = GFX_focus_DON_tap_in
+		x = 12
+		y = 5
+
+		prerequisite = {focus = UKR_beating_heart}
+		mutually_exclusive = {}
+
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			DNR = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 1500
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 700
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 100
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = UKR_hour
+		icon = GFX_focus_UKR_our_allies
+		x = 11
+		y = 6
+
+		prerequisite = {focus = UKR_pipleine}
+		prerequisite = {focus = UKR_mobilize}
+		mutually_exclusive = {}
+
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			DNR = {
+				country_event = { id = ita.51 }
+			}
+		}
+	}
+}

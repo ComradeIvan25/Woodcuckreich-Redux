@@ -2,7 +2,7 @@
 ####
 #### NO STEP BACK
 ####
-
+oob = "SOV_1936"
 give_guarantee = ISR
 
 recruit_character = SOV_yagoda_jew

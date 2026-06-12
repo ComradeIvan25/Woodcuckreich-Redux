@@ -26,18 +26,6 @@
 #	can be added to countries, states or unit leaders
 #	will only updated daily, unless forced by force_update_dynamic_modifier effect
 
-FRA_savior_of_west = { #Used as National Spirit
-	enable = { always = yes }
-
-	icon = GFX_idea_FRA_savior_of_west
-
-	political_power_gain = -0.05
-        war_support_weekly = 0.05
-	army_attack_factor = 0.05
-	army_org_factor = -0.05
-	research_speed_factor = 0.1
-}
-
 sabotaged_resources = {
 	remove_trigger = { 
 		ROOT = {

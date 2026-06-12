@@ -3,6 +3,11 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_idea_UKR_watchful_eye_icon"
+		texturefile = "gfx/interface/ideas/UKR_watchful_eye.png"
+	}
+
+	spriteType = {
 		name = "GFX_idea_KOM_hate_icon"
 		texturefile = "gfx/interface/ideas/KOM_hate.png"
 	}
@@ -35,7 +40,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/VLG_shield_of_the_front.png"
 	}
 	spriteType = {
-		name = "GFX_idea_FRA_savior_of_west"
+		name = "GFX_idea_FRA_savior_of_west_icon"
 		texturefile = "gfx/interface/ideas/FRA_savior_of_west.png"
 	}
 	spriteType = {

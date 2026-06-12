@@ -101,6 +101,7 @@ country_event = {
 		add_manpower = -7
 		add_stability = 0.1
 		retire_character = FRA_zero
+		load_focus_tree = france_himmler_ascension_focus
 	}
 }
 

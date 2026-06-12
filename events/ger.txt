@@ -219,36 +219,38 @@ country_event = {
 				country_event = { id = rk.1 days = 12 }
 			}
 			UKR = {
-				country_event = { id = rk.2 days = 7 }
+				country_event = { id = ukr.7 days = 2 }
 			}
 		GER = {country_lock_all_division_template = no}
 		PSY = {country_lock_all_division_template = no}
 		GLU = {country_lock_all_division_template = no}
 		SSK = {country_lock_all_division_template = no}
-
+		set_global_flag = russian_unification_wars_kazakhstan
+		set_global_flag = russian_unification_wars
+		set_global_flag = russian_unification_wars_siberia
 		WRS = {
-			country_event = { id = russia.2 days = 3 }
+			country_event = { id = russia.2}
 		}
 		RHR = {
-			country_event = { id = russia.2 days = 3 }
+			country_event = { id = russia.2}
 		}
 		VLG = {
-			country_event = { id = russia.2 days = 3 }
+			country_event = { id = russia.2}
 		}
 		TAT = {
-			country_event = { id = russia.2 days = 3 }
+			country_event = { id = russia.2}
 		}
 		BSK = {
-			country_event = { id = russia.2 days = 3 }
+			country_event = { id = russia.2}
 		}
 		BUK = {
-			country_event = { id = russia.2 days = 2 }
+			country_event = { id = russia.2}
 		}
 		UDM = {
-			country_event = { id = russia.2 days = 2 }
+			country_event = { id = russia.2}
 		}
 		KOM = {
-			country_event = { id = russia.2 days = 2 }
+			country_event = { id = russia.2}
 		}
 
 

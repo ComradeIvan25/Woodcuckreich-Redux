@@ -255,12 +255,64 @@ characters = {
 			civilian = {
 				large = "gfx/leaders/SOV/vor2.png"
 			}
+			army = {
+				small = "GFX_idea_kliment_voroshilov"
+				large = "gfx/leaders/SOV/vor2.png"
+			}
 		}
 		country_leader = {
 			ideology = leninism
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = kliment_voroshilov
+			allowed = {
+				original_tag = WRS
+			}
+		}
+		field_marshal = {
+			traits = { old_guard inflexible_strategist politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 405
+		}
+	}
+
+	WRS_mikhail_tukhachevsky = {
+		name = SOV_mikhail_tukhachevsky
+		portraits = {
+			army = {
+				small = "GFX_idea_mikhail_tukhachevsky"
+				large = "gfx/leaders/SOV/tukhachevsky.png"
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = mikhail_tukhachevsky
+			ledger = army
+			allowed = {
+				original_tag = WRS
+			}
+			traits = {
+				mass_assault_expert
+			}
+		}
+
+		field_marshal = {
+			traits = { brilliant_strategist career_officer trait_reckless infantry_officer offensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = 401
 		}
 	}
 

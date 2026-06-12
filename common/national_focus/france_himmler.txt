@@ -125,15 +125,15 @@ focus_tree = {
 		completion_reward = {
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = 1000
+				amount = 3500
 			}
 			add_equipment_to_stockpile = {
 				type = support_equipment
-				amount = 250
+				amount = 1500
 			}
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 100
+				amount = 300
 			}
 			add_equipment_to_stockpile = {
 				type = early_fighter
@@ -145,7 +145,7 @@ focus_tree = {
 			}
 			add_equipment_to_stockpile = {
 				type = basic_medium_tank_chassis
-				amount = 100
+				amount = 200
 			}
 		}
 	}
@@ -171,7 +171,7 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 25
-			add_manpower = 20000
+			add_manpower = 35000
 			add_war_support = 0.1
 		}
 	}

@@ -7,6 +7,10 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_struggle_sesh.dds"
 	}
 	spriteType = {
+		name = "GFX_report_event_partisans"
+		texturefile = "gfx/event_pictures/report_event_partisans.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_meloni"
 		texturefile = "gfx/event_pictures/report_event_meloni.dds"
 	}

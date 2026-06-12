@@ -550,5 +550,25 @@ ideas = {
 			}
 		}
 
+		FRA_savior_of_west = {
+			name = FRA_eagle_name
+
+			removal_cost = -1
+
+			picture = FRA_savior_of_west_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				war_support_weekly = 0.05				
+				army_attack_factor = 0.05
+				army_org_factor = -0.05
+				research_speed_factor = 0.1
+			}
+		}
+
 	}
 }
