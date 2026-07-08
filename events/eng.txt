@@ -1,0 +1,61 @@
+add_namespace = eng
+
+country_event = {
+	id = eng.1
+	title = eng.1.t
+	desc = eng.1.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = eng.1.a	
+                                add_popularity = {
+                                    ideology = fascism
+                                    popularity = 0.5
+                                }
+            			 ENG = {
+            			 add_ideas = ENG_rebirth
+            			 remove_ideas = ENG_lion
+            				set_politics = {
+            				ruling_party = fascism
+            				elections_allowed = no
+            				last_election = "1930.12.17"
+            				election_frequency = 48
+            				long_name = ENG_fascism_party_long
+            				name = ENG_fascism_party
+            			    }
+            			}
+		news_event = { id = wnews.86 days = 1 }
+	}
+	option = {
+		name = eng.1.b
+		retire_country_leader = yes
+		promote_character = ENG_fascist
+		news_event = { id = wnews.88 days = 1 }
+	}
+}
+
+country_event = {
+	id = eng.2
+	title = eng.2.t
+	desc = eng.2.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = eng.2.a	
+		news_event = { id = wnews.87 days = 1 }
+		ENG = {
+			country_event = { id = eng.1 days = 26 }
+		}
+	}
+}
+	
+
+
+
+

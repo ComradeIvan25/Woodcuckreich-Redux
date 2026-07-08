@@ -51,9 +51,9 @@
  ITA_navy:0 "Increase Naval Presence"
  ITA_navy_desc:0 ""
  ITA_w:0 "An Unexpected Victory"
- ITA_w_desc:0 ""
+ ITA_w_desc:0 "Italia has triumphed once more, cementing its rightfull place as the hegemon of the Middle East."
  ITA_l:0 "Yet Another Failure"
- ITA_l_desc:0 ""
+ ITA_l_desc:0 "As expected, we have suffered another cripling blow to our Empire..."
 
  ITA_border:0 "Reinforcing the Border"
  ITA_border_desc:0 "With Turks expelled from the Levant, we shall fortify the border with their Syrian puppet state to prevent future incursions."
@@ -90,7 +90,7 @@
  ITA_house_of_cards:0 "House of Cards"
  ITA_house_of_cards_desc:0 ""
  ITA_falling_apart:0 "Into the Dark"
- ITA_falling_apart_desc:0 ""
+ ITA_falling_apart_desc:0 "Pehaps Italian politics are more troubling than previously thought."
 
  ITA_scorza:0 "Trvst in Dvce"
  ITA_scorza_desc:0 ""
@@ -180,25 +180,10 @@
  ITA_ikea_desc:0 ""
  ITA_norway:0 "Back Norwegian Hitlerites"
  ITA_norway_desc:0 ""
- ITA_tank:0 "Iron Beasts of Fascism"
+ ITA_tank:0 "Iron Beasts of Left Communism"
  ITA_tank_desc:0 ""
 
-##WAR##
-
- ITA_rubble:0 "Trough the Rubble and Smoke..."
- ITA_rubble_desc:0 "NO SIGNAL"
- ITA_vengance:0 "...Vangance Awaits"
- ITA_vengance_desc:0 "NO SIGNAL"
- ITA_guns:0 "Every Gun Matters"
- ITA_guns_desc:0 "NO SIGNAL"
- ITA_pure:0 "A Pure Army"
- ITA_pure_desc:0 "NO SIGNAL"
- ITA_gas:0 "Purify the Land"
- ITA_gas_desc:0 "NO SIGNAL"
- ITA_drums:0 "Sound the Drums of War"
- ITA_drums_desc:0 "NO SIGNAL"
- ITA_funniomskreferenceomgomgtnofuckingnigger:0 "The Great Trial Awaits"
- ITA_funniomskreferenceomgomgtnofuckingnigger_desc:0 "NO SIGNAL"
+##SOVIET##
 
 
  SOV_zion:0 "Red Zion Over Eurasia"
@@ -215,20 +200,7 @@
  SOV_dead_desc:0 "So long, space cowboy..."
 
 
-###MOSKOWIEN###
-
- MOS_idks:0 "The Chosen Messiah "
- SOV_me_desc:0 ""
- SOV_purge1:0 "Begin the Purges"
- SOV_purge1_desc:0 ""
- SOV_purge2:0 "Clear the Presidium"
- SOV_purge2_desc:0 ""
- SOV_purge3:0 "Clear the Streets"
- SOV_purge3_desc:0 ""
- SOV_purge4:0 "Kill the Anti-Judeic Prophet"
- SOV_purge4_desc:0 ""
- SOV_purge5:0 "A Compromise with Yezhov"
- SOV_purge5_desc:0 ""
+###GERMANY###
 
 
  GER_spring:0 "Thousand Year Republik"

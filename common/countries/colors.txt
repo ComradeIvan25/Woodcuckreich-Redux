@@ -4,6 +4,10 @@ GER = {
 	color = rgb { 60 60 60 }
 	color_ui = rgb { 60 60 60 }
 }
+YUN = {
+	color = rgb { 67 78 142 }
+	color_ui = rgb { 67 78 142 }
+}
 HRZ = {
 	color = rgb { 91 124 77 }
 	color_ui = rgb { 91 124 77 }
@@ -64,14 +68,17 @@ LUX = {
 	color = rgb { 65 175 179 }
 	color_ui = rgb { 85 228 233 }
 }
-BEL = { color 	 = rgb { 193 171 8  }
-		color_ui = rgb { 251 222 10 }
-	  }
-HOL = {	color = rgb { 203 138 74 }
-		color_ui = rgb { 255 179 96 }
+BEL = { 
+	color = rgb { 193 171 8  }
+	color_ui = rgb { 251 222 10 }
 }
-CZE = {	color = rgb { 54 167 156 }
-		color_ui = rgb { 54 167 156 }
+HOL = {	
+	color = rgb { 203 138 74 }
+	color_ui = rgb { 255 179 96 }
+}
+CZE = {	
+	color = rgb { 54 167 156 }
+	color_ui = rgb { 54 167 156 }
 }
 POL = {
 	color = rgb { 46 41 61 }

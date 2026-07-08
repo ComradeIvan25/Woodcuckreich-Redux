@@ -374,6 +374,12 @@ defined_text = {
 		}
 		localization_key = zhirk
 	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = british_socialism
+		}
+		localization_key = british_socialism
+	}
 	
 }
 defined_text = {

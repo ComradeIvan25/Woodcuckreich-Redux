@@ -8,6 +8,11 @@ GER_republik_cosmetic = {
 	color_ui = rgb { 60 60 60 }
 }
 
+AUS_evropa_cosmetic = {
+	color = rgb { 33 46 119 }
+	color_ui = rgb { 33 46 119 }
+}
+
 GER_republik_red_cosmetic = {
 	color = rgb { 181 25 25 }
 	color_ui = rgb { 181 25 25 }

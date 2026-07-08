@@ -140,6 +140,17 @@ germany_reconquista_category = {
 	}
 }
 
+china_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_gcw	
+	priority = 1		
+	
+	allowed = {
+	}
+	visible = {
+	}
+}
+
 russia_category = {
 	icon = GFX_category_russia_icon
 	picture = GFX_category_image_rvssia	

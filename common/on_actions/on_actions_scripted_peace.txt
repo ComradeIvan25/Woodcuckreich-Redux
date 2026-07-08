@@ -8,6 +8,162 @@ on_actions = {
 	on_capitulation = {
 		effect = {	
 
+					### CHI VS MAN - CHI WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CHI
+							}
+							ROOT = {
+								original_tag = MAN
+							}
+						}
+
+						CHI = {
+							white_peace = MAN
+							white_peace = JAP
+							white_peace = FER
+							white_peace = KOR
+						}
+						
+						CHI = {
+							annex_country = {
+							target = MAN
+							transfer_troops = no
+							}
+							news_event = {id = wnews.98}
+						}
+						
+					}
+
+					### CHI VS JAP - JAP WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = JAP
+							}
+							ROOT = {
+								original_tag = CHI
+							}
+						}
+
+						JAP = {
+							white_peace = CHI
+						}
+						
+						MAN = {
+							annex_country = {
+							target = CHI
+							transfer_troops = no
+							}
+							news_event = {id = wnews.96}
+						}
+						
+					}
+
+					### CHI VS MAN - MAN WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = MAN
+							}
+							ROOT = {
+								original_tag = CHI
+							}
+						}
+
+						MAN = {
+							white_peace = CHI
+						}
+						
+						MAN = {
+							annex_country = {
+							target = CHI
+							transfer_troops = no
+							}
+							news_event = {id = wnews.96}
+						}
+						
+					}
+
+					### PRC VS MAN - PRC WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PRC
+							}
+							ROOT = {
+								original_tag = MAN
+							}
+						}
+
+						PRC = {
+							white_peace = MAN
+							white_peace = JAP
+							white_peace = FER
+							white_peace = KOR
+						}
+						
+						PRC = {
+							annex_country = {
+							target = MAN
+							transfer_troops = no
+							}
+							news_event = {id = wnews.97}
+						}
+						
+					}
+
+					### PRC VS JAP - JAP WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = JAP
+							}
+							ROOT = {
+								original_tag = PRC
+							}
+						}
+
+						JAP = {
+							white_peace = PRC
+						}
+						
+						MAN = {
+							annex_country = {
+							target = PRC
+							transfer_troops = no
+							}
+							news_event = {id = wnews.96}
+						}
+						
+					}
+
+					### PRC VS MAN - MAN WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = MAN
+							}
+							ROOT = {
+								original_tag = PRC
+							}
+						}
+
+						MAN = {
+							white_peace = PRC
+						}
+						
+						MAN = {
+							annex_country = {
+							target = PRC
+							transfer_troops = no
+							}
+							news_event = {id = wnews.96}
+						}
+						
+					}
+
 					### GER VS MOS ###
 					if = {   
 						limit = {

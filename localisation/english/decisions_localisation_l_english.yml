@@ -191,3 +191,9 @@
 
  wrrf_red_army_category:0 "Rebuilding the Red Army"
  wrrf_red_army_desc:0 "Workers' and Peasants' Red Army.\n\n§R"No power on earth will dare to encroach upon free Russia, if the bulwark of her liberty is an armed people which has destroyed the military caste, which has made all soldiers citizens and all citizens capable of bearing arms, soldiers."\n\n- Vladimir Lenin§!"
+
+ china_category:0 "Mandate of Heaven"
+ china_category_desc:0 "With China disunited, only one can come ontop."
+ china_end_cw:0 "Regain the Mandate of Heaven"
+ china_manchu_unif:0 "Unite the Motherland"
+ china_manchu_war:0 "Reclaim Manchuria"

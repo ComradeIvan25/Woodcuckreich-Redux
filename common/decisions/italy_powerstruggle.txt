@@ -17,6 +17,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		fire_only_once = no
 
 		activation = {
+			has_country_flag = powerstruggle_begins
 			tag = ITA
 		}
 
@@ -58,6 +59,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		fire_only_once = no
 
 		activation = {
+			has_country_flag = powerstruggle_begins
 			tag = ITA
 		}
 
@@ -99,6 +101,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		fire_only_once = no
 
 		activation = {
+			has_country_flag = powerstruggle_begins
 			tag = ITA
 		}
 
@@ -183,6 +186,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		remove_effect = {
 			add_to_variable = { var = woodcuck_influence_var value = 10 }
 			custom_effect_tooltip = woodcuck_influence_gain_10
+			add_army_xp = -10
 		}
 	}
 	
@@ -253,6 +257,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		remove_effect = {
 			add_to_variable = { var = meloni_influence_var value = -10 }
 			custom_effect_tooltip = meloni_influence_loss_10
+			add_stability = -0.05
 		}
 	}
 	
@@ -288,6 +293,7 @@ italy_powerstruggle_category = {		#Name of category that decisions will appear u
 		remove_effect = {
 			add_to_variable = { var = bordiga_influence_var value = -10 }
 			custom_effect_tooltip = bordiga_influence_loss_10
+			add_stability = -0.05
 		}
 	}
 

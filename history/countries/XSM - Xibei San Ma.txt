@@ -8,7 +8,7 @@ set_technology = {
 	mass_assault = 1
 }
 
-recruit_character = XSM_zhou
+recruit_character = XSM_agatha
 recruit_character = XSM_ma_hongbin
 recruit_character = XSM_mao_sun
 recruit_character = XSM_hsia_sun

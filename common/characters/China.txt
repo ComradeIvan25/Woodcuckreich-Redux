@@ -24,7 +24,7 @@ characters = {
 		}
 	}
 
-	GXC_agatha = {
+	XSM_agatha = {
 		name = "Agatha"
 		portraits = {
 			civilian = {
@@ -95,7 +95,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = jiang
+			ideology = marxism
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1

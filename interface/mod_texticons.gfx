@@ -7,6 +7,11 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	spriteType = {
+		name = "GFX_img_british_socialism"
+		texturefile = "gfx/texticons/ideologies/british_socialism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
 		name = "GFX_img_ddr_sokkkdem"
 		texturefile = "gfx/texticons/ideologies/ddr_sokkkdem.png"
 		legacy_lazy_load = no

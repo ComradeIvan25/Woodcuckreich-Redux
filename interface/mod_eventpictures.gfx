@@ -628,4 +628,48 @@ spriteTypes = {
 		name = "GFX_news_medvedev"
 		texturefile = "gfx/event_pictures/news_medvedev.dds"
 	}
+	spriteType = {
+		name = "GFX_news_thousand_year_starmerreich"
+		texturefile = "gfx/event_pictures/news_kier_march.dds"
+	}
+	spriteType = {
+		name = "GFX_news_parliament_starmer"
+		texturefile = "gfx/event_pictures/news_parliament_starmer.dds"
+	}
+	spriteType = {
+		name = "GFX_news_starmer_gone"
+		texturefile = "gfx/event_pictures/news_starmer_gone.dds"
+	}
+	spriteType = {
+		name = "GFX_news_gaw"
+		texturefile = "gfx/event_pictures/news_gaw.dds"
+	}
+	spriteType = {
+		name = "GFX_news_mao_w"
+		texturefile = "gfx/event_pictures/news_mao_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_left_kmt_w"
+		texturefile = "gfx/event_pictures/news_left_kmt_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_chiang_w"
+		texturefile = "gfx/event_pictures/news_chiang_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_house_won"
+		texturefile = "gfx/event_pictures/news_house_won.dds"
+	}
+	spriteType = {
+		name = "GFX_news_sinojap_chiang_w"
+		texturefile = "gfx/event_pictures/news_sinojap_chiang_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_sinojap_mao_w"
+		texturefile = "gfx/event_pictures/news_sinojap_mao_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_sinojap_jap_w"
+		texturefile = "gfx/event_pictures/news_sinojap_jap_w.dds"
+	}
 }

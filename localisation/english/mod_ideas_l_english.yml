@@ -128,8 +128,8 @@
 
  PRC_red_gvards_name:0 "The Red Gvards"
  PRC_red_gvards_name_desc:0 ""
- PRC_split_name:0 "The Sino-Soviet Split"
- PRC_split_name_desc:0 ""
+ PRC_split_name:0 "The Sino-Japanese Split"
+ PRC_split_name_desc:0 "After the fall of the Soviet Union at the hands of the SSocial DemoKKKratSS, leadership of the International Proletariat was left to the Japanese who had overthrown their imperial exploiters long time ago... or  so was believed.\n\nSoon after, the Great East Asian Cooprosperity Sphere was formed as a unified front against imperialism in Asia, but it turned out to be a farce. Behind the scenes, Tokyo revisionists and social imperialists saw to establish their own dominance over the continent. They saw revolution in China as a threat to these intentions and have thus witheld support to our cause. Not only that, they claimed that we were rushing too fast, that we should submit to their rules and advices which were ill faithed.\n\nWe soon cut ties to Tokyo and their social imperialist intentions, only to be met with rebellions of revisionist elements in Shangai. Now, we stand alone as the sole bearers of the mantle of Marx, Engels, Lenin and Stalin in Asia.\n\nWhen the time is right, we shall strike these revisionists with our full revolutionary force!"
 
  SIK_corn_name:0 "Khrushchevshchina"
  SIK_corn_name_desc:0 ""
@@ -233,7 +233,7 @@
  MAC_shield_name_desc:0 "To the far south, in the land commonly known as Macedonia lies Fork's personal state. Run by him and his clique, it is supposed to be shield of the front against Italian, Bulgarian and Albanian menace."
 
  ROM_sabotage_name:0 "Serbian Sabotage"
- ROM_sabotage_name_desc:0 "Fucking nigg-"
+ ROM_sabotage_name_desc:0 ""
 
  FRA_eagle_name:0 "The Eagle Triumphant"
  FRA_eagle_name_desc:0 "The Great Woodcuckkrieg was a catastrophy for all of the server, but for France, it was a murder.\n\nThe combination of overconfidence, political and military corruption as well as Macron's incompetence, lead to German troops parading around the Paris in their triumphant march. Soon enough, a new state was born, Ordenstaat Burgundy (TNO reference!!!!) which was supposed to bring peace and stability as well as submit the French to the German rule.\n\nNow, French morale and hope are at their all time low as the German Eagle proudly stands over Paris, §Rbut this state might bring about a darker reaction than the Germans have hoped for.§!"
@@ -408,5 +408,8 @@
 
  RUS_bomb_name:0 "Luftwaffe Terror Bombings"
  RUS_bomb_name_desc:0 "From many airfields across Moskowien, thousands of Luftwaffe bombers take off to bomb the last remaining industrial and military centers in the territories of the former West Russian Revolutionary Front as a demented form of "pilot training". Entire generation has been born and raised under the bombings. §RWe just wait the day the iron storm will stop...§!"
+
+ ENG_rebirth_name:0 "Rebirth"
+ ENG_rebirth_name_desc:0 ""
 
 "§R§!"

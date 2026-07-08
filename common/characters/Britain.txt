@@ -15,4 +15,34 @@ characters = {
 		}
 	}
 
+	ENG_kier_starmer = {
+		name = "Kier Starmer"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/ENG_Kier_Starmer.png"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	ENG_sturmer = {
+		name = "Kier SStürmer"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ENG/ENG_sturmer.png"
+			}
+		}
+		country_leader = {
+			ideology = british_socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 }

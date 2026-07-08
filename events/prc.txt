@@ -14,14 +14,16 @@ country_event = {
 		name = prc.1.a	
 
             PRC = {
-		    declare_war_on = {
+		annex_country = {
+			target = XSM
+			transfer_troops = yes
+		}
+		declare_war_on = {
 		    type = annex_everything
 		    target = CHI
-		    }	
-			PRC = {
-				country_event = { id = prc.2 days = 20 }
-			}
-
+		 }	
+		country_event = { id = prc.2 days = 25 }
+	    }
 	}
 }
 
@@ -37,49 +39,38 @@ country_event = {
 	
 	option = {
 		name = prc.2.a	
+		set_global_flag = china_civil_war
 		news_event = { id = wnews.16 days = 1 }
-            MAN = {
+            SHX = {
 		    declare_war_on = {
 		    type = annex_everything
 		    target = CHI
 		    }
-	    }		
-            MAN = {
+	    }	
+            SHX = {
 		    declare_war_on = {
 		    type = annex_everything
 		    target = PRC
-		    }	
+		    }
 	    }
             SHX = {
 		    declare_war_on = {
 		    type = annex_everything
-		    target = CHI
+		    target = YUN
 		    }
 	    }	
-            SHX = {
+            PRC = {
 		    declare_war_on = {
 		    type = annex_everything
-		    target = PRC
+		    target = YUN
 		    }
 	    }	
-            GXC = {
+            CHI = {
 		    declare_war_on = {
 		    type = annex_everything
-		    target = CHI
+		    target = YUN
 		    }
-	    }	
-            GXC = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = SHX
-		    }
-	    }	
-            GXC = {
-		    declare_war_on = {
-		    type = annex_everything
-		    target = MAN
-		    }
-	    }	
+	    }		
 
 	}
 }

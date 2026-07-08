@@ -120,6 +120,96 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.98
+	title = wnews.98.t
+	desc = wnews.98.d
+	picture = GFX_news_sinojap_chiang_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.98.a
+	}
+}
+
+news_event = {
+	id = wnews.96
+	title = wnews.96.t
+	desc = wnews.96.d
+	picture = GFX_news_sinojap_jap_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.96.a
+	}
+}
+
+news_event = {
+	id = wnews.97
+	title = wnews.97.t
+	desc = wnews.97.d
+	picture = GFX_news_sinojap_mao_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.97.a
+	}
+}
+
+news_event = {
+	id = wnews.86
+	title = wnews.86.t
+	desc = wnews.86.d
+	picture = GFX_news_thousand_year_starmerreich
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.86.a
+	}
+}
+
+news_event = {
+	id = wnews.87
+	title = wnews.87.t
+	desc = wnews.87.d
+	picture = GFX_news_parliament_starmer
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.87.a
+	}
+}
+
+news_event = {
+	id = wnews.88
+	title = wnews.88.t
+	desc = wnews.88.d
+	picture = GFX_news_starmer_gone
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.88.a
+	}
+}
+
+news_event = {
 	id = wnews.69
 	title = wnews.69.t
 	desc = wnews.69.d
@@ -135,17 +225,77 @@ news_event = {
 }
 
 news_event = {
-	id = wnews.85
-	title = wnews.85.t
-	desc = wnews.85.d
-	picture = GFX_news_german_east
+	id = wnews.91
+	title = wnews.91.t
+	desc = wnews.91.d
+	picture = GFX_news_chiang_w
 
 	major = yes
 
 	is_triggered_only = yes
 
 	option ={
-		name = wnews.85.a
+		name = wnews.91.a
+	}
+}
+
+news_event = {
+	id = wnews.92
+	title = wnews.92.t
+	desc = wnews.92.d
+	picture = GFX_news_mao_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.92.a
+	}
+}
+
+news_event = {
+	id = wnews.93
+	title = wnews.93.t
+	desc = wnews.93.d
+	picture = GFX_news_left_kmt_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.93.a
+	}
+}
+
+news_event = {
+	id = wnews.94
+	title = wnews.94.t
+	desc = wnews.94.d
+	picture = GFX_news_house_won
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.94.a
+	}
+}
+
+news_event = {
+	id = wnews.95
+	title = wnews.95.t
+	desc = wnews.95.d
+	picture = GFX_news_gaw
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.95.a
 	}
 }
 
@@ -288,7 +438,7 @@ news_event = {
 	id = wnews.82
 	title = wnews.82.t
 	desc = wnews.82.d
-	picture = GFX_news_wagner_kazakhstan_unification
+	picture = GFX_news_pvtin_kazakhstan_unification
 
 	major = yes
 
@@ -303,7 +453,7 @@ news_event = {
 	id = wnews.83
 	title = wnews.83.t
 	desc = wnews.83.d
-	picture = GFX_news_pvtin_kazakhstan_unification
+	picture = GFX_news_wagner_kazakhstan_unification
 
 	major = yes
 

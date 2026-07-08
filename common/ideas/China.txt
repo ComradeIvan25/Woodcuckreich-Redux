@@ -90,7 +90,9 @@ ideas = {
 			modifier = {
 				political_power_gain = 0.1
 				stability_factor = -0.15
-				war_support_factor = 0.2
+				war_support_factor = 0.3
+				army_attack_against_major_factor = 0.4
+				army_defence_against_major_factor = 0.4
 			}
 		}
 
@@ -106,9 +108,12 @@ ideas = {
 			}
 
 			modifier = {
-				stability_factor = 0.05
+				conscription_factor = 0.35
+				mobilization_laws_cost_factor = 0.2
 				army_defence_factor = 0.05
-				army_attack_factor = 0.05
+				army_attack_factor = 0.1
+				army_speed_factor = 0.4
+				army_org_factor = -0.3
 			}
 		}
 

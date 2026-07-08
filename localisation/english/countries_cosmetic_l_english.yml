@@ -48,8 +48,16 @@
  GER_republik_cosmetic:0 "Grossgermanisches Bundesrespublik"
  GER_republik_cosmetic_DEF:0 "the Grossgermanisches Bundesrespublik"
 
+ AUS_evropa_cosmetic:0 "Evropa"
+ AUS_evropa_cosmetic_DEF:0 "Evropa"
+
  GER_republik_red_cosmetic:0 "Deutsche Demokratische Republik"
  GER_republik_red_cosmetic_DEF:0 "the Deutsche Demokratische Republik"
+
+ CHI_republik_cosmetic:0 "Repvblic of China"
+ CHI_republik_cosmetic_DEF:0 "the Repvblic of China"
+ PRC_republik_cosmetic:0 "People's Repvblic of China"
+ PRC_republik_cosmetic_DEF:0 "the People's Repvblic of China"
 
  KAU_republik_red_cosmetic:0 "Volkskommissariat Kaukasien"
  KAU_republik_red_cosmetic_DEF:0 "the Volkskommissariat Kaukasien"

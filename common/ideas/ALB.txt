@@ -43,6 +43,27 @@ ideas = {
 			}
 		}
 
+		ENG_rebirth = {
+			name = ENG_rebirth_name
+
+			removal_cost = -1
+
+			picture = ENG_our_march_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				drift_defence_factor = 0.4
+				political_power_factor = 0.05
+				stability_factor = 0.15
+				war_support = 0.35
+                                conscription_factor = 0.25
+				army_attack_factor = 0.3
+			}
+		}
+
 		OGA_no = {
 			name = OGA_no_name
 

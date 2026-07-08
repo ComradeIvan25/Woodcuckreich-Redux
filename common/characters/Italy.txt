@@ -156,6 +156,7 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/ITA/bordiga.png"
+				small = "gfx/leaders/ITA/ITA_bordiga.png"
 			}
 		}
 		country_leader = {
@@ -200,6 +201,7 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/ITA/girlboss_fascist.png"
+				small = "gfx/leaders/ITA/ITA_meloni.png"
 			}
 		}
 		country_leader = {

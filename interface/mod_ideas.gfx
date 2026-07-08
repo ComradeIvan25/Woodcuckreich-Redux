@@ -6,7 +6,10 @@ spriteTypes = {
 		name = "GFX_idea_UKR_watchful_eye_icon"
 		texturefile = "gfx/interface/ideas/UKR_watchful_eye.png"
 	}
-
+	spriteType = {
+		name = "GFX_idea_ENG_our_march_icon"
+		texturefile = "gfx/interface/ideas/ENG_our_march.png"
+	}
 	spriteType = {
 		name = "GFX_idea_KOM_hate_icon"
 		texturefile = "gfx/interface/ideas/KOM_hate.png"

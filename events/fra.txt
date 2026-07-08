@@ -555,8 +555,6 @@ country_event = {
 	
 	option = {
 		name = fra.19.a
-		add_dynamic_modifier = { modifier = FRA_savior_of_west}
-                FRA = {set_country_flag = FRA_burgundy_alone}
 	}
 }
 

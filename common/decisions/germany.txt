@@ -62,32 +62,33 @@ germany_category = {
 				}
 				news_event = {id = wnews.57}
 			}
-			if = { #schroder
+			if = { #fehlinger
 				limit = {
 					original_tag = AUS
 				}
 				news_event = {id = wnews.84}
-			set_cosmetic_tag = GER_republik_cosmetic
+			set_cosmetic_tag = AUS_evropa_cosmetic
 			}
-			if = { #schroder
+			if = { #ddr
 				limit = {
 					original_tag = SSK
 				}
 				news_event = {id =  wnews.7}
 			set_cosmetic_tag = GER_republik_red_cosmetic
 			}
-			if = { #schroder
+			if = { #psycho
 				limit = {
 					original_tag = PSY
 				}
 				news_event = {id = wnews.5}
 			set_cosmetic_tag = GER_republik_cosmetic
 			}
-			if = { #schroder
+			if = { #legalismus
 				limit = {
 					original_tag = GLU
 				}
 				news_event = {id = wnews.6}
+			set_cosmetic_tag = GER_republik_red_cosmetic
 			}
 		}
 	}
@@ -153,7 +154,6 @@ germany_reconquista_category = {
 			original_tag = SSK
 			original_tag = PSY
 			original_tag = GLU
-			original_tag = AUS
 			}
 		}
 		visible = {
@@ -200,7 +200,6 @@ germany_reconquista_category = {
 			OR = {
 			original_tag = GER
 			original_tag = PSY
-			original_tag = AUS
 			}
 		}
 		visible = {
@@ -276,7 +275,6 @@ germany_reconquista_category = {
 			original_tag = SSK
 			original_tag = PSY
 			original_tag = GLU
-			original_tag = AUS
 			}
 		}
 		visible = {
@@ -324,7 +322,6 @@ germany_reconquista_category = {
 			OR = {
 			original_tag = GER
 			original_tag = PSY
-			original_tag = AUS
 			}
 		}
 		visible = {

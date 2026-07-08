@@ -1,0 +1,164 @@
+china_category = {		
+	
+	china_end_cw = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = CHI
+			original_tag = PRC
+			original_tag = YUN
+			original_tag = SHX
+			}
+		}
+		visible = {
+			has_global_flag = china_civil_war
+		}
+
+		available = {
+			has_war = no
+			325 = {
+				is_owned_by = FROM
+			}
+			613= {
+				is_owned_by = FROM
+			}
+			594 = {
+				is_owned_by = FROM
+			}
+			622 = {
+				is_owned_by = FROM
+			}
+		}
+		priority = 50
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			set_global_flag = china_civil_war_ended
+			set_country_flag = china_united
+			clr_global_flag = china_civil_war
+			set_capital = {
+				state = 615
+				remember_old_capital = no
+			}
+			every_owned_state = {
+				add_core_of = FROM
+			}
+			if = { #chiang
+				limit = {
+					original_tag = CHI
+				}
+				news_event = {id = wnews.91}
+			set_cosmetic_tag = CHI_republik_cosmetic
+			}
+			if = { #leftkmt
+				limit = {
+					original_tag = YUN
+				}
+				news_event = {id = wnews.93}
+			set_cosmetic_tag = CHI_republik_cosmetic
+			}
+			if = { #ddr
+				limit = {
+					original_tag = PRC
+				}
+				news_event = {id =  wnews.92}
+			set_cosmetic_tag = PRC_republik_cosmetic
+			}
+			if = { #psycho
+				limit = {
+					original_tag = SHX
+				}
+				news_event = {id = wnews.94}
+			set_cosmetic_tag = PRC_republik_cosmetic
+			}
+		}
+	}
+
+	china_manchu_war = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = PRC
+			original_tag = CHI
+			}
+		}
+		visible = {
+			has_country_flag = china_united
+		}
+
+		available = {
+			has_war = no
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			news_event = {id = wnews.95 days = 1}
+			declare_war_on = {
+			     type = annex_everything
+			     target = MAN
+			}
+			declare_war_on = {
+			     type = annex_everything
+			     target = JAP
+			}
+		}
+	}
+
+	china_manchu_unif = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = SHX
+			original_tag = YUN
+			}
+		}
+		visible = {
+			has_country_flag = china_united
+		}
+
+		available = {
+			has_war = no
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			annex_country = {
+				target = MAN
+				transfer_troops = yes
+			}
+			JAP = {
+				add_to_faction = FROM
+			}
+		}
+	}
+
+}

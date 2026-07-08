@@ -287,6 +287,9 @@ ideologies = {
 
 			nazi_maoism = {
 			}
+
+			british_socialism = {
+			}
 		}
 		
 		dynamic_faction_names = {

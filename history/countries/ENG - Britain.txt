@@ -1,63 +1,13 @@
 ﻿capital = 126
 
-if = {
-	limit = {
-		NOT = {
-			has_dlc = "No Step Back"
-		}
-	}
-	set_oob = "ENG_1936"
-}
-if = {
-	limit = {
-		has_dlc = "No Step Back"
-	}
-	set_oob = "ENG_1936_nsb"
-}
 
-starting_train_buffer = 4
-
-if = {
-	limit = {
-		has_dlc = "Man the Guns"
-	}
-	set_naval_oob = "ENG_1936_Naval"
-	else = {
-		set_naval_oob = "ENG_1936_Naval_Legacy"
-	}
-}
-
-if = {
-	limit = { has_dlc = "By Blood Alone" }
-		set_air_oob = "ENG_1936_air_bba"
-		set_technology = {
-			aa_lmg = 1
-			engines_1 = 1
-			engines_2 = 1
-			early_bombs = 1
-			aircraft_construction = 1
-			iw_small_airframe = 1
-			iw_medium_airframe = 1
-			iw_large_airframe = 1
-			basic_medium_airframe = 1
-			basic_small_airframe = 1
-		}
-	else = {
-		set_air_oob = "ENG_1936_air_legacy"
-		set_technology = {
-			early_fighter = 1
-			cv_early_fighter = 1
-			cv_naval_bomber1 = 1
-			naval_bomber1 = 1
-			early_bomber = 1
-			CAS1 = 1
-		}
-	}
-}
+set_oob = "ENG_1936_nsb"
+set_naval_oob = "ENG_1936_Naval"
+set_air_oob = "ENG_1936_air_bba"
 
 load_oob = "ENG_Motorized"
 
-set_research_slots = 4
+set_research_slots = 3
 
 set_stability = 0.6
 set_war_support = 0.1
@@ -81,6 +31,16 @@ set_technology = {
 	radio_detection = 1
 	fuel_silos = 1
 	fuel_refining = 1
+			aa_lmg = 1
+			engines_1 = 1
+			engines_2 = 1
+			early_bombs = 1
+			aircraft_construction = 1
+			iw_small_airframe = 1
+			iw_medium_airframe = 1
+			iw_large_airframe = 1
+			basic_medium_airframe = 1
+			basic_small_airframe = 1
 }
 
 if = {
@@ -165,14 +125,7 @@ if = {
 }
 	
 
-set_convoys = 800
-
-
-if = {
-	limit = { has_dlc = "Together for Victory" }
-
-	add_to_tech_sharing_group = commonwealth_research
-}
+set_convoys = 400
 
 add_ideas = ENG_lion
 
@@ -180,74 +133,18 @@ add_ideas = ENG_lion
 	
 	#adding ministers
 	add_ideas = {
-		ENG_ernest_bevin
-		bernard_montgomery
-		rsaf_enfield
-		archibald_wavell
-		charles_portal
-		english_electric		
-
 		#laws
 		partial_economic_mobilisation
 		limited_conscription
 	}
 
+	recruit_character = ENG_kier_starmer
+	recruit_character = ENG_sturmer
 	recruit_character = ENG_fascist
-	promote_character = ENG_fascist
-	retire_character = ENG_stanley_baldwin
 
-	if = {
-		limit = {
-			NOT = {
-				has_dlc = "No Step Back"
-			}
-		}
-		set_oob = "ENG_1939"
-	}
-	if = {
-		limit = {
-			has_dlc = "No Step Back"
-		}
-		set_oob = "ENG_1939_nsb"
-	}
-	if = {
-		limit = {
-			has_dlc = "Man the Guns"
-		}
-		set_naval_oob = "ENG_1939_Naval"
-		else = {
-			set_naval_oob = "ENG_1939_Naval_Legacy"
-		}
-	}
-	if = {
-		limit = { has_dlc = "By Blood Alone" }
-		set_air_oob = "ENG_1939_air_bba"
-		set_technology = {
-			basic_small_airframe = 1
-			improved_small_airframe = 1
-			basic_medium_airframe = 1
-			basic_large_airframe = 1
-			aa_cannon_1 = 1
-			engines_3 = 1
-			range_improvements = 1
-		}
-		else = {
-			set_air_oob = "ENG_1939_air_legacy"
-			set_technology = {
-				fighter1 = 1
-				fighter2 = 1
-				heavy_fighter1 = 1
-				heavy_fighter2 = 1
-				CAS2 = 1
-				naval_bomber2 = 1
-				tactical_bomber1 = 1
-				tactical_bomber2 = 1
-				strategic_bomber1 = 1
-				cv_CAS1 = 1
-				cv_fighter1 = 1
-			}
-		}
-}
+	set_oob = "ENG_1936_nsb"
+	set_naval_oob = "ENG_1936_Naval"
+	set_air_oob = "ENG_1936_air_bba"
 
 	set_technology = {
 		
@@ -256,7 +153,13 @@ add_ideas = ENG_lion
 		infantry_weapons2 = 1
 		support_weapons = 1
 		support_weapons2 = 1
-		
+		basic_small_airframe = 1
+		improved_small_airframe = 1
+		basic_medium_airframe = 1
+		basic_large_airframe = 1
+		aa_cannon_1 = 1
+		engines_3 = 1
+		range_improvements = 1
 
 		#doctrines
 		#Air
@@ -375,7 +278,6 @@ set_popularities = {
 
 # Order matters - here Chamberlain becomes starting leader
 recruit_character = ENG_oswald_mosley
-recruit_character = ENG_stanley_baldwin
 recruit_character = ENG_winston_churchill
 recruit_character = ENG_harry_pollitt
 recruit_character = ENG_alan_brooke
@@ -436,83 +338,6 @@ recruit_character = ENG_cyril_newall
 recruit_character = ENG_sholto_douglas
 recruit_character = ENG_edward_ellington
 
-
-
-recruit_character = ENG_john_beckett
-recruit_character = ENG_corgis_1
-recruit_character = ENG_corgis_2
-recruit_character = ENG_corgis_3
-recruit_character = ENG_alan_turing
-recruit_character = ENG_clement_attlee
-recruit_character = ENG_ernest_bevin
-recruit_character = ENG_leslie_hore_belisha
-recruit_character = ENG_george_orwell
-recruit_character = ENG_nevile_henderson
-recruit_character = ENG_random_communist_minister_8
-recruit_character = ENG_random_communist_minister_9
-recruit_character = ENG_david_lloyd_george
-recruit_character = ENG_random_communist_minister_1
-recruit_character = ENG_random_communist_minister_2
-recruit_character = ENG_random_communist_minister_3
-recruit_character = ENG_random_communist_minister_4
-recruit_character = ENG_random_communist_minister_5
-recruit_character = ENG_random_communist_minister_6
-recruit_character = ENG_random_communist_minister_7
-recruit_character = ENG_random_communist_minister_13
-recruit_character = ENG_random_communist_minister_12
-recruit_character = ENG_random_communist_minister_11
-recruit_character = ENG_random_communist_minister_10
-recruit_character = ENG_mary_sophia_allen
-recruit_character = ENG_philip_kerr
-recruit_character = ENG_sylvia_pankhurst
-recruit_character = ENG_stewart_menzies
-recruit_character = ENG_maxwell_aitken
-recruit_character = ENG_thomas_moore
-
-
-
-if = {
-	limit = {
-		has_dlc = "La Resistance"
-	}
-	create_operative_leader = {
-		name = "Nancy Wake"
-		GFX = GFX_portrait_nancy_wake
-		traits = { operative_escape_artist }
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		female = yes
-		nationalities = { ENG }
-	}
-
-	create_operative_leader = {
-		name = "Diana Rowden"
-		GFX = GFX_portrait_diana_rowden
-		traits = { }
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		female = yes
-		nationalities = { ENG }
-	}
-
-	create_operative_leader = {
-		name = "Juan Pujol"
-		GFX = GFX_portrait_juan_pujol
-		traits = { operative_double_agent }
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		nationalities = { ENG GER }
-	}
-
-	create_operative_leader = {
-		name = "Dusko Popov"
-		GFX = GFX_portrait_dusko_popov
-		traits = { operative_double_agent }
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		nationalities = { ENG GER YUG }
-	}
-}
 
 
 ### Ship Variants ###
