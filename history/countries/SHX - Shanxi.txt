@@ -38,9 +38,6 @@ add_ideas = {
 
 1939.1.1 = {
 
-	add_political_power = 1198
-	add_command_power = 100
-
 	if = {
 		limit = {
 			has_dlc = "Waking the Tiger"

@@ -135,6 +135,21 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.99
+	title = wnews.99.t
+	desc = wnews.99.d
+	picture = GFX_news_chinese_unif
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.99.a
+	}
+}
+
+news_event = {
 	id = wnews.96
 	title = wnews.96.t
 	desc = wnews.96.d
@@ -293,6 +308,14 @@ news_event = {
 	major = yes
 
 	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = great_chinese_war
+		play_song = "super_ccw"
+		}
+	}
 
 	option ={
 		name = wnews.95.a
@@ -1009,14 +1032,6 @@ news_event = {
 
 	is_triggered_only = yes
 
-	immediate = {
-		hidden_effect = {
-        	set_global_flag = Super_Event_Visible
-        	set_global_flag = great_chinese_war
-		play_song = "super_ccw"
-		}
-	}
-
 	option ={
 		name = wnews.16.a
 	}
@@ -1223,9 +1238,9 @@ news_event = {
 
 	immediate = {
 		hidden_effect = {
-        set_global_flag = Super_Event_Visible
-        set_global_flag = race_war
-	play_song = "super_nigger_war"
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = race_war
+		play_song = "super_nigger_war"
 		}
 	}
 

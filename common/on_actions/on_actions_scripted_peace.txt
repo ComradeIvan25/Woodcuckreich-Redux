@@ -8,6 +8,415 @@ on_actions = {
 	on_capitulation = {
 		effect = {	
 
+					### CHI VS SIK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CHI
+							}
+							ROOT = {
+								original_tag = SIK
+							}
+						}
+
+						CHI = {
+							white_peace = SIK
+						}
+						
+						CHI = {
+							annex_country = {
+							target = SIK
+							transfer_troops = no
+							}
+						}
+
+						SIK = {
+							every_core_state = {
+								add_core_of = CHI
+							}
+						}
+						
+					}
+
+					### PRC VS SIK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PRC
+							}
+							ROOT = {
+								original_tag = SIK
+							}
+						}
+
+						PRC = {
+							white_peace = SIK
+						}
+						
+						PRC = {
+							annex_country = {
+							target = SIK
+							transfer_troops = no
+							}
+						}
+
+						SIK = {
+							every_core_state = {
+								add_core_of = PRC
+							}
+						}
+						
+					}
+
+					### SHX VS SIK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SHX
+							}
+							ROOT = {
+								original_tag = SIK
+							}
+						}
+
+						SHX = {
+							white_peace = SIK
+						}
+						
+						SHX = {
+							annex_country = {
+							target = SIK
+							transfer_troops = no
+							}
+						}
+
+						SIK = {
+							every_core_state = {
+								add_core_of = SHX
+							}
+						}
+						
+					}
+
+					### YUN VS SIK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = YUN
+							}
+							ROOT = {
+								original_tag = SIK
+							}
+						}
+
+						YUN = {
+							white_peace = SIK
+						}
+						
+						YUN = {
+							annex_country = {
+							target = SIK
+							transfer_troops = no
+							}
+						}
+
+						SIK = {
+							every_core_state = {
+								add_core_of = YUN
+							}
+						}
+						
+					}
+
+
+					### CHI VS PRC - CHI WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CHI
+							}
+							ROOT = {
+								original_tag = PRC
+							}
+						}
+
+						CHI = {
+							white_peace = PRC
+						}
+	
+						CHI = {
+							annex_country = {
+							target = PRC
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### CHI VS PRC - PRC WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PRC
+							}
+							ROOT = {
+								original_tag = CHI
+							}
+						}
+
+						PRC = {
+							white_peace = CHI
+						}
+						
+						PRC = {
+							annex_country = {
+							target = CHI
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### CHI VS YUN - CHI WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CHI
+							}
+							ROOT = {
+								original_tag = YUN
+							}
+						}
+
+						CHI = {
+							white_peace = YUN
+						}
+	
+						CHI = {
+							annex_country = {
+							target = YUN
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### CHI VS YUN - YUN WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = YUN
+							}
+							ROOT = {
+								original_tag = CHI
+							}
+						}
+
+						YUN = {
+							white_peace = CHI
+						}
+						
+						YUN = {
+							annex_country = {
+							target = CHI
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### PRC VS YUN - CHI WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PRC
+							}
+							ROOT = {
+								original_tag = YUN
+							}
+						}
+
+						PRC = {
+							white_peace = YUN
+						}
+	
+						PRC = {
+							annex_country = {
+							target = YUN
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### PRC VS YUN - YUN WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = YUN
+							}
+							ROOT = {
+								original_tag = PRC
+							}
+						}
+
+						YUN = {
+							white_peace = PRC
+						}
+						
+						YUN = {
+							annex_country = {
+							target = PRC
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### PRC VS SHX - PRC WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PRC
+							}
+							ROOT = {
+								original_tag = SHX
+							}
+						}
+
+						PRC = {
+							white_peace = SHX
+						}
+	
+						PRC = {
+							annex_country = {
+							target = SHX
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### PRC VS SHX - SHX WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SHX
+							}
+							ROOT = {
+								original_tag = PRC
+							}
+						}
+
+						SHX = {
+							white_peace = PRC
+						}
+						
+						SHX = {
+							annex_country = {
+							target = PRC
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### CHI VS SHX - CHI WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CHI
+							}
+							ROOT = {
+								original_tag = SHX
+							}
+						}
+
+						CHI = {
+							white_peace = SHX
+						}
+	
+						CHI = {
+							annex_country = {
+							target = SHX
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### CHI VS SHX - SHX WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SHX
+							}
+							ROOT = {
+								original_tag = CHI
+							}
+						}
+
+						SHX = {
+							white_peace = CHI
+						}
+						
+						SHX = {
+							annex_country = {
+							target = CHI
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### YUN VS SHX - YUN WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = YUN
+							}
+							ROOT = {
+								original_tag = SHX
+							}
+						}
+
+						YUN = {
+							white_peace = SHX
+						}
+	
+						YUN = {
+							annex_country = {
+							target = SHX
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### YUN VS SHX - SHX WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SHX
+							}
+							ROOT = {
+								original_tag = YUN
+							}
+						}
+
+						SHX = {
+							white_peace = YUN
+						}
+						
+						SHX = {
+							annex_country = {
+							target = YUN
+							transfer_troops = no
+							}
+						}
+						
+					}
+
 					### CHI VS MAN - CHI WIN ###
 					if = {   
 						limit = {
@@ -31,7 +440,22 @@ on_actions = {
 							target = MAN
 							transfer_troops = no
 							}
+							set_capital = {
+								state = 608
+								remember_old_capital = no
+							}
+							transfer_state = 745
+							transfer_state = 326
+							transfer_state = 729
+							transfer_state = 591
+							transfer_state = 524
 							news_event = {id = wnews.98}
+						}
+
+						MAN = {
+							every_core_state = {
+								add_core_of = CHI
+							}
 						}
 						
 					}
@@ -58,6 +482,12 @@ on_actions = {
 							}
 							news_event = {id = wnews.96}
 						}
+
+						CHI = {
+							every_core_state = {
+								add_core_of = MAN
+							}
+						}
 						
 					}
 
@@ -82,6 +512,12 @@ on_actions = {
 							transfer_troops = no
 							}
 							news_event = {id = wnews.96}
+						}
+
+						CHI = {
+							every_core_state = {
+								add_core_of = MAN
+							}
 						}
 						
 					}
@@ -110,6 +546,21 @@ on_actions = {
 							transfer_troops = no
 							}
 							news_event = {id = wnews.97}
+							set_capital = {
+								state = 608
+								remember_old_capital = no
+							}
+							transfer_state = 745
+							transfer_state = 326
+							transfer_state = 729
+							transfer_state = 591
+							transfer_state = 524
+						}
+
+						MAN = {
+							every_core_state = {
+								add_core_of = PRC
+							}
 						}
 						
 					}
@@ -136,6 +587,12 @@ on_actions = {
 							}
 							news_event = {id = wnews.96}
 						}
+
+						PRC = {
+							every_core_state = {
+								add_core_of = MAN
+							}
+						}
 						
 					}
 
@@ -160,6 +617,12 @@ on_actions = {
 							transfer_troops = no
 							}
 							news_event = {id = wnews.96}
+						}
+
+						PRC = {
+							every_core_state = {
+								add_core_of = MAN
+							}
 						}
 						
 					}
@@ -3218,7 +3681,7 @@ on_actions = {
 						
 					}
 
-					### TEX VS WAS - LUS WIN ###
+					### TEX VS WAS - TEX WIN ###
 					if = {   
 						limit = {
 							FROM = {

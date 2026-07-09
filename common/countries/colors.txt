@@ -374,8 +374,8 @@ GXC = {
 }
 
 SHX = {
-	color = rgb { 82  2  15 }
-	color_ui = rgb { 82  2  15 }
+	color = rgb { 165 51 51 }
+	color_ui = rgb { 165 51 51 }
 }
 
 XSM = {

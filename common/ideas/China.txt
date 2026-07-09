@@ -91,8 +91,8 @@ ideas = {
 				political_power_gain = 0.1
 				stability_factor = -0.15
 				war_support_factor = 0.3
-				army_attack_against_major_factor = 0.4
-				army_defence_against_major_factor = 0.4
+				army_attack_against_major_factor = 0.25
+				army_defence_against_major_factor = 0.25
 			}
 		}
 

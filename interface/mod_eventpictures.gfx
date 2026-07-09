@@ -672,4 +672,8 @@ spriteTypes = {
 		name = "GFX_news_sinojap_jap_w"
 		texturefile = "gfx/event_pictures/news_sinojap_jap_w.dds"
 	}
+	spriteType = {
+		name = "GFX_news_chinese_unif"
+		texturefile = "gfx/event_pictures/news_chinese_unif.dds"
+	}
 }
