@@ -260,7 +260,8 @@ focus_tree = {
 		prerequisite = {focus = FRA_zones}
 		mutually_exclusive = { }
 		relative_position_id = FRA_eagle
-		
+		allowed = {has_country_flag = FRA_complete_the_final_focus}
+
 		cost = 3
 		ai_will_do = {
 			factor = 1

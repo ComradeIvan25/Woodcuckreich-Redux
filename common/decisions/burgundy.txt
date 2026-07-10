@@ -265,7 +265,7 @@ burgundy_charlemagne_category = {
 			hidden_trigger = { always = no }
 		}
 
-		days_mission_timeout = 500
+		days_mission_timeout = 450
 
 		fire_only_once = yes
 
@@ -285,6 +285,7 @@ burgundy_charlemagne_category = {
 		timeout_effect = {
 			clr_country_flag = FRA_investigation_begins
 			clr_country_flag = FRA_charlemagne_suspicion
+			set_country_flag = FRA_complete_the_final_focus
 			IF = {
 				limit = { has_country_flag = FRA_charlemagne_backed }
 				clr_country_flag = FRA_charlemagne_backed	

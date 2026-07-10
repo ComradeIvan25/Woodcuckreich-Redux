@@ -213,13 +213,13 @@ country_event = {
 				country_event = { id = aus.1 days = 30 }
 			}
 			MOS = {
-				country_event = { id = rk.3 days = 15 }
+				country_event = { id = rk.3 days = 16 }
 			}
 			BLR = {
 				country_event = { id = rk.1 days = 12 }
 			}
 			UKR = {
-				country_event = { id = ukr.7 days = 2 }
+				country_event = { id = rk.2 days = 14 }
 			}
 		GER = {country_lock_all_division_template = no}
 		PSY = {country_lock_all_division_template = no}

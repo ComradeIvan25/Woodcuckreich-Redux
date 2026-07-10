@@ -200,6 +200,7 @@ focus_tree = {
 		completion_reward = {
 		custom_effect_tooltip = FRA_invasion
 		 hidden_effect = {
+		news_event = { id = wnews.41 days = 1 }
 			set_country_flag = FRA_war_with_france
 			FRA = {
 		    		declare_war_on = {
@@ -363,7 +364,7 @@ focus_tree = {
 		y = 4
 
 		prerequisite = {focus = FRA_bundeswehr}
-		mutually_exclusive = {focus = FRA_bundeswehr}
+		mutually_exclusive = {focus = FRA_fdp}
 		relative_position_id = FRA_eagle
 		
 		cost = 2
@@ -380,6 +381,7 @@ focus_tree = {
 			custom_effect_tooltip = burgundy_charlemagne_zerohybrid_gain_10
 			add_to_variable = { var = ordenstaat_stability_var value = -5 }
 			custom_effect_tooltip = burgundy_charlemagne_stability_loss_5
+			add_manpower = 80000
  			add_political_power = 10
 			army_experience = 30
 			air_experience = 25
