@@ -86,6 +86,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			FRA = {
+				country_event = { id = fra.40 }
+			}
 				swap_ideas = {
 					remove_idea = FRA_pacification
 					add_idea = FRA_pacification_1
@@ -117,6 +120,10 @@ focus_tree = {
  			add_manpower = 10000
 			add_stability = 0.05
 			add_ideas = FRA_10_1
+			add_to_variable = { var = ordenstaat_stability_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_gain_10
+			add_to_variable = { var = zerohybrid_influence_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_zerohybrid_gain_10
 		}
 	}
 
@@ -146,11 +153,11 @@ focus_tree = {
 			}
 			add_equipment_to_stockpile = {
 				type = support_equipment
-				amount = 2500
+				amount = 4000
 			}
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 200
+				amount = 250
 			}
 		}
 	}
@@ -203,6 +210,8 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			add_to_variable = { var = zerohybrid_influence_var value = 15 }
+			custom_effect_tooltip = burgundy_charlemagne_zerohybrid_gain_15
 				swap_ideas = {
 					remove_idea = FRA_loyalty
 					add_idea = FRA_loyalty_1

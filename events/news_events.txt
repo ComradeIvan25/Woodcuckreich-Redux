@@ -165,6 +165,51 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.100
+	title = wnews.100.t
+	desc = wnews.100.d
+	picture = GFX_news_spain_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.100.a
+	}
+}
+
+news_event = {
+	id = wnews.101
+	title = wnews.101.t
+	desc = wnews.101.d
+	picture = GFX_news_morokkko_w
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.101.a
+	}
+}
+
+news_event = {
+	id = wnews.102
+	title = wnews.102.t
+	desc = wnews.102.d
+	picture = GFX_news_germania_standoff
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.102.a
+	}
+}
+
+news_event = {
 	id = wnews.97
 	title = wnews.97.t
 	desc = wnews.97.d

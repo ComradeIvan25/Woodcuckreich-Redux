@@ -3,6 +3,11 @@ PAL_mao_cosmetic = {
     color_ui = rgb { 173 48 48 }
 }
 
+MOR_puppet_cosmetic = {
+	color = rgb { 198 172 130 }
+	color_ui = rgb { 198 172 130 }
+}
+
 GER_republik_cosmetic = {
 	color = rgb { 60 60 60 }
 	color_ui = rgb { 60 60 60 }

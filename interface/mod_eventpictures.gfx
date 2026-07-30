@@ -676,4 +676,16 @@ spriteTypes = {
 		name = "GFX_news_chinese_unif"
 		texturefile = "gfx/event_pictures/news_chinese_unif.dds"
 	}
+	spriteType = {
+		name = "GFX_news_morokkko_w"
+		texturefile = "gfx/event_pictures/news_morokkko_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_spain_w"
+		texturefile = "gfx/event_pictures/news_spain_w.dds"
+	}
+	spriteType = {
+		name = "GFX_news_germania_standoff"
+		texturefile = "gfx/event_pictures/news_germania_standoff.dds"
+	}
 }

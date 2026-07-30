@@ -266,6 +266,31 @@ country_event = {
 	}
 }
 
+#resistance#
+country_event = {
+	id = fra.40
+	title = fra.40.t
+	desc = fra.40.d
+	picture = GFX_report_event_documents
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.40.a
+			add_to_variable = { var = ordenstaat_stability_var value = -20 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_loss_20
+			add_to_variable = { var = himmler_influence_var value = 15 }
+			custom_effect_tooltip = burgundy_charlemagne_himmler_gain_15
+	}
+	option = {
+		name = fra.40.b
+			add_to_variable = { var = ordenstaat_stability_var value = 15 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_gain_15
+			add_to_variable = { var = zerohybrid_influence_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_zerohybrid_gain_10
+	}
+}
+
 #civil war zero#
 country_event = {
 	id = fra.21

@@ -84,19 +84,19 @@ focus_tree = {
 		completion_reward = {
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = 4000
+				amount = 7000
 			}
 			add_equipment_to_stockpile = {
 				type = support_equipment
-				amount = 1000
+				amount = 4000
 			}
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 200
+				amount = 400
 			}
 			add_equipment_to_stockpile = {
 				type = early_fighter
-				amount = 150
+				amount = 200
 			}
 		}
 	}

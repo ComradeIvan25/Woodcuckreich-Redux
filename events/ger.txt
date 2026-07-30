@@ -13,9 +13,29 @@ country_event = {
 		name = ger.3.a
 		add_stability = -0.05
 			GER = {
-				country_event = { id = ger.1 days = 2 }
+				country_event = { id = ger.16 days = 5 }
 			}
 		news_event = { id = wnews.3 days = 1 }
+	}
+}
+
+#standoff#
+country_event = {
+	id = ger.17
+	title = ger.17.t
+	desc = ger.17.d
+	picture = GFX_report_event_urban_fight
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.17.a
+		add_stability = -0.1
+			GER = {
+				country_event = { id = ger.1 days = 5 }
+			}
+		news_event = { id = wnews.102 days = 1 }
+		64 = {set_demilitarized_zone = yes }
 	}
 }
 
@@ -114,6 +134,7 @@ country_event = {
 	
 	option = {
 		name = ger.14.a
+		set_country_flag = psykkko
                 add_popularity = {
                 ideology = essoteric_liberalism
                 popularity = 0.2
@@ -312,8 +333,8 @@ country_event = {
 			}
 
 		remove_ideas = GER_phoenix
-		remove_ideas = GER_power
-		remove_ideas = GER_euro
+		remove_ideas = GER_power1
+		remove_ideas = GER_euro1
                 add_ideas = GER_war
                 add_ideas = GER_true
                 add_ideas = GER_gazprom
@@ -500,7 +521,15 @@ country_event = {
 				add_state_core = 9
 		}
 
-		GLU = {load_oob = "GLU_1936"}
+		if = {
+			limit = {
+				has_country_flag = legalismus
+			}
+			GLU = {load_oob = "GLU_1937"}
+		}
+		else = {
+		    	GLU = {load_oob = "GLU_1936"}
+		}
 		GLU = {load_oob = "GLU_1936_air_bba"}
 
             GLU = {
@@ -554,7 +583,15 @@ country_event = {
 				add_state_core = 7
 		}
 
-		SSK = {load_oob = "SSK_1936"}
+		if = {
+			limit = {
+				has_country_flag = honecker
+			}
+			SSK = {load_oob = "SSK_1937"}
+		}
+		else = {
+		    	SSK = {load_oob = "SSK_1936"}
+		}
 		SSK = {load_oob = "SSK_1936_air_bba"}
 
             SSK = {

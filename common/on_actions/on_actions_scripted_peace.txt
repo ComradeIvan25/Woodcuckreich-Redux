@@ -1788,6 +1788,46 @@ on_actions = {
 						
 					}
 
+					### ITA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ITA
+							}
+							ROOT = {
+								original_tag = SYR
+							}
+						}
+
+						ITA = {
+							white_peace = SYR
+							white_peace = TUR
+							white_peace = GRE
+						}
+
+						PAL = {
+							white_peace = SYR
+							white_peace = TUR
+							white_peace = GRE
+						}
+						
+						PAL = {
+							news_event = { id = wnews.22 days = 1 }
+							country_event = { id = pal.2 days = 30 }
+							554 = { set_demilitarized_zone = yes }
+							553 = { set_demilitarized_zone = yes }
+						}
+
+						SYR = {
+							country_event = { id = pal.77 days = 10 }
+						}
+
+						ITA = {
+							country_event = { id = ita.37 hours = 6 }
+						}
+						
+					}
+
 
 					### ITA VS TUR ###
 					### ITA WIN ###
@@ -2914,6 +2954,7 @@ on_actions = {
 
 						MOR = {
 							white_peace = SPR
+							news_event = { id = wnews.101 days = 1 }
 						}
 	
 						MOR = {
@@ -2942,11 +2983,17 @@ on_actions = {
 
 						SPR = {
 							white_peace = MOR
+							news_event = { id = wnews.100 days = 1 }
 						}
 						
 						SPR = {
 							puppet = MOR
 						}
+
+						MOR = {
+							set_cosmetic_tag = MOR_puppet_cosmetic
+						}
+
 						
 					}	
 
