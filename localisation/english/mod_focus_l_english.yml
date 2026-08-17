@@ -414,9 +414,9 @@
 
 
  FRA_dawn:0 "Dawn Breaks"
- FRA_dawn_desc:0 ""
+ FRA_dawn_desc:0 "After decades of humiliation and servitude, first to Germania, then to Himmler, we shall no longer kneel under the foreign boot."
  FRA_worthy:0 "Take the Worthy"
- FRA_worthy_desc:0 ""
+ FRA_worthy_desc:0 "Truthfully, with Germans came some sense of order in our administration and military. Now that they are gone and we are returning to the rightfull French rule, we will utilize some leftovers such as good administratiors and officers."
  FRA_records:0 "Scourage the Records"
  FRA_records_desc:0 ""
  FRA_remains:0 "Flush Out the Remains"
@@ -468,7 +468,7 @@
  FRA_teutons_desc:0 "Germania delenda est."
  FRA_masons:0 "Masonic Annihilation"
  FRA_masons_desc:0 ""
- FRA_crusade:0 "Crusade Against Judeo-Bolshevism"
+ FRA_crusade:0 "Crusade to the East"
  FRA_crusade_desc:0 ""
  FRA_spirit:0 "Spread the Spirit of Gaul"
  FRA_spirit_desc:0 ""

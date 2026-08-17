@@ -126,30 +126,7 @@ division_template = {
 
 
 ##### OOB #####
-units = {
-	# 19ya Strelkoviy Korpus		
-	division= {	# "16ya Strelk. Div."		
-		division_name = {
-			is_name_ordered = yes
-			name_order = 16
-		}
-		location = 7708
-		division_template = "Strelkovaya Diviziya"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.85
-
-	}			
-	division= {	# "56ya 'Moskva' Strelk. Div."		
-		division_name = {
-			is_name_ordered = yes
-			name_order = 56
-		}
-		location = 7708
-		division_template = "Strelkovaya Diviziya"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.85
-
-	}
+units = {			
 	division= {	# "57ya 'Moskva' Strelk. Div."		
 		division_name = {
 			is_name_ordered = yes
@@ -193,6 +170,18 @@ units = {
 		division_name = {
 			is_name_ordered = yes
 			name_order = 1
+		}
+		location = 7708
+		division_template = "Motostrelkovaya Diviziya"
+		start_experience_factor = 0.3
+	}
+
+	#### Moskva Voennyii Okrug (Moscow Military District) -- Moscow ####
+	# 2ya Strelkoviy Korpus		
+	division= {		# "Moskva Motostrelk. Div."		
+		division_name = {
+			is_name_ordered = yes
+			name_order = 4
 		}
 		location = 7708
 		division_template = "Motostrelkovaya Diviziya"

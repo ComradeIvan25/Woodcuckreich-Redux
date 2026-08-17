@@ -8,6 +8,758 @@ on_actions = {
 	on_capitulation = {
 		effect = {	
 
+					### RVSSIA ###
+
+					### WRS VS KOM ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WRS
+							}
+							ROOT = {
+								original_tag = KOM
+							}
+						}
+
+						WRS = {
+							white_peace = KOM
+						}
+						
+						WRS = {
+							annex_country = {
+							target = KOM
+							transfer_troops = no
+							}
+						}
+
+						KOM = {
+							every_core_state = {
+								add_core_of = WRS
+							}
+						}
+						
+					}
+
+					### WRS VS RHR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WRS
+							}
+							ROOT = {
+								original_tag = RHR
+							}
+						}
+
+						WRS = {
+							white_peace = RHR
+						}
+						
+						WRS = {
+							annex_country = {
+							target = RHR
+							transfer_troops = no
+							}
+						}
+
+						RHR = {
+							every_core_state = {
+								add_core_of = WRS
+							}
+						}
+						
+					}
+
+					### WRS VS BSK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WRS
+							}
+							ROOT = {
+								original_tag = BSK
+							}
+						}
+
+						WRS = {
+							white_peace = BSK
+						}
+						
+						WRS = {
+							annex_country = {
+							target = BSK
+							transfer_troops = no
+							}
+						}
+
+						BSK = {
+							every_core_state = {
+								add_core_of = WRS
+							}
+						}
+						
+					}
+
+					### WRS VS TAT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WRS
+							}
+							ROOT = {
+								original_tag = TAT
+							}
+						}
+
+						WRS = {
+							white_peace = TAT
+						}
+						
+						WRS = {
+							annex_country = {
+							target = TAT
+							transfer_troops = no
+							}
+						}
+
+						TAT = {
+							every_core_state = {
+								add_core_of = WRS
+							}
+						}
+						
+					}
+
+					### WRS VS UDM ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = WRS
+							}
+							ROOT = {
+								original_tag = UDM
+							}
+						}
+
+						WRS = {
+							white_peace = UDM
+						}
+						
+						WRS = {
+							annex_country = {
+							target = UDM
+							transfer_troops = no
+							}
+						}
+
+						UDM = {
+							every_core_state = {
+								add_core_of = WRS
+							}
+						}
+						
+					}
+
+					### KOM VS UDM ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KOM
+							}
+							ROOT = {
+								original_tag = UDM
+							}
+						}
+
+						KOM = {
+							white_peace = UDM
+						}
+						
+						KOM = {
+							annex_country = {
+							target = UDM
+							transfer_troops = no
+							}
+						}
+
+						UDM = {
+							every_core_state = {
+								add_core_of = KOM
+							}
+						}
+						
+					}
+
+					### KOM VS TAT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KOM
+							}
+							ROOT = {
+								original_tag = TAT
+							}
+						}
+
+						KOM = {
+							white_peace = TAT
+						}
+						
+						KOM = {
+							annex_country = {
+							target = TAT
+							transfer_troops = no
+							}
+						}
+
+						TAT = {
+							every_core_state = {
+								add_core_of = KOM
+							}
+						}
+						
+					}
+
+					### KOM VS BSK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KOM
+							}
+							ROOT = {
+								original_tag = BSK
+							}
+						}
+
+						KOM = {
+							white_peace = BSK
+						}
+						
+						KOM = {
+							annex_country = {
+							target = BSK
+							transfer_troops = no
+							}
+						}
+
+						BSK = {
+							every_core_state = {
+								add_core_of = KOM
+							}
+						}
+						
+					}
+
+					### KOM VS RHR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KOM
+							}
+							ROOT = {
+								original_tag = RHR
+							}
+						}
+
+						KOM = {
+							white_peace = RHR
+						}
+						
+						KOM = {
+							annex_country = {
+							target = RHR
+							transfer_troops = no
+							}
+						}
+
+						RHR = {
+							every_core_state = {
+								add_core_of = KOM
+							}
+						}
+						
+					}
+
+					### KOM VS WRS ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KOM
+							}
+							ROOT = {
+								original_tag = WRS
+							}
+						}
+
+						KOM = {
+							white_peace = WRS
+						}
+						
+						KOM = {
+							annex_country = {
+							target = WRS
+							transfer_troops = no
+							}
+						}
+
+						WRS = {
+							every_core_state = {
+								add_core_of = KOM
+							}
+						}
+						
+					}
+
+					### RHR VS KOM ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = RHR
+							}
+							ROOT = {
+								original_tag = KOM
+							}
+						}
+
+						RHR = {
+							white_peace = KOM
+						}
+						
+						RHR = {
+							annex_country = {
+							target = KOM
+							transfer_troops = no
+							}
+						}
+
+						KOM = {
+							every_core_state = {
+								add_core_of = RHR
+							}
+						}
+						
+					}
+
+					### WRS VS RHR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = RHR
+							}
+							ROOT = {
+								original_tag = WRS
+							}
+						}
+
+						RHR = {
+							white_peace = WRS
+						}
+						
+						RHR = {
+							annex_country = {
+							target = WRS
+							transfer_troops = no
+							}
+						}
+
+						WRS = {
+							every_core_state = {
+								add_core_of = RHR
+							}
+						}
+						
+					}
+
+					### RHR VS BSK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = RHR
+							}
+							ROOT = {
+								original_tag = BSK
+							}
+						}
+
+						RHR = {
+							white_peace = BSK
+						}
+						
+						RHR = {
+							annex_country = {
+							target = BSK
+							transfer_troops = no
+							}
+						}
+
+						BSK = {
+							every_core_state = {
+								add_core_of = RHR
+							}
+						}
+						
+					}
+
+					### RHR VS TAT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = RHR
+							}
+							ROOT = {
+								original_tag = TAT
+							}
+						}
+
+						RHR = {
+							white_peace = TAT
+						}
+						
+						RHR = {
+							annex_country = {
+							target = TAT
+							transfer_troops = no
+							}
+						}
+
+						TAT = {
+							every_core_state = {
+								add_core_of = RHR
+							}
+						}
+						
+					}
+
+					### RHR VS UDM ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = RHR
+							}
+							ROOT = {
+								original_tag = UDM
+							}
+						}
+
+						RHR = {
+							white_peace = UDM
+						}
+						
+						RHR = {
+							annex_country = {
+							target = UDM
+							transfer_troops = no
+							}
+						}
+
+						UDM = {
+							every_core_state = {
+								add_core_of = RHR
+							}
+						}
+						
+					}
+
+					### BSK VS UDM ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = BSK
+							}
+							ROOT = {
+								original_tag = UDM
+							}
+						}
+
+						BSK = {
+							white_peace = UDM
+						}
+						
+						BSK = {
+							annex_country = {
+							target = UDM
+							transfer_troops = no
+							}
+						}
+
+						UDM = {
+							every_core_state = {
+								add_core_of = BSK
+							}
+						}
+						
+					}
+
+					### BSK VS TAT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = BSK
+							}
+							ROOT = {
+								original_tag = TAT
+							}
+						}
+
+						BSK = {
+							white_peace = TAT
+						}
+						
+						BSK = {
+							annex_country = {
+							target = TAT
+							transfer_troops = no
+							}
+						}
+
+						TAT = {
+							every_core_state = {
+								add_core_of = BSK
+							}
+						}
+						
+					}
+
+					### KOM VS BSK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = BSK
+							}
+							ROOT = {
+								original_tag = KOM
+							}
+						}
+
+						BSK = {
+							white_peace = KOM
+						}
+						
+						BSK = {
+							annex_country = {
+							target = KOM
+							transfer_troops = no
+							}
+						}
+
+						KOM = {
+							every_core_state = {
+								add_core_of = BSK
+							}
+						}
+						
+					}
+
+					### BSK VS RHR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = BSK
+							}
+							ROOT = {
+								original_tag = RHR
+							}
+						}
+
+						BSK = {
+							white_peace = RHR
+						}
+						
+						BSK = {
+							annex_country = {
+							target = RHR
+							transfer_troops = no
+							}
+						}
+
+						RHR = {
+							every_core_state = {
+								add_core_of = BSK
+							}
+						}
+						
+					}
+
+					### BSK VS WRS ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = BSKBSK
+							}
+							ROOT = {
+								original_tag = WRS
+							}
+						}
+
+						BSK = {
+							white_peace = WRS
+						}
+						
+						BSK = {
+							annex_country = {
+							target = WRS
+							transfer_troops = no
+							}
+						}
+
+						WRS = {
+							every_core_state = {
+								add_core_of = BSK
+							}
+						}
+						
+					}
+
+					### TAT VS KOM ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TAT
+							}
+							ROOT = {
+								original_tag = KOM
+							}
+						}
+
+						TAT = {
+							white_peace = KOM
+						}
+						
+						TAT = {
+							annex_country = {
+							target = KOM
+							transfer_troops = no
+							}
+						}
+
+						KOM = {
+							every_core_state = {
+								add_core_of = TAT
+							}
+						}
+						
+					}
+
+					### WRS VS TAT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TAT
+							}
+							ROOT = {
+								original_tag = WRS
+							}
+						}
+
+						TAT = {
+							white_peace = WRS
+						}
+						
+						TAT = {
+							annex_country = {
+							target = WRS
+							transfer_troops = no
+							}
+						}
+
+						WRS = {
+							every_core_state = {
+								add_core_of = TAT
+							}
+						}
+						
+					}
+
+					### TAT VS BSK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TAT
+							}
+							ROOT = {
+								original_tag = BSK
+							}
+						}
+
+						TAT = {
+							white_peace = BSK
+						}
+						
+						TAT = {
+							annex_country = {
+							target = BSK
+							transfer_troops = no
+							}
+						}
+
+						BSK = {
+							every_core_state = {
+								add_core_of = TAT
+							}
+						}
+						
+					}
+
+					### RHR VS TAT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TAT
+							}
+							ROOT = {
+								original_tag = RHR
+							}
+						}
+
+						TAT = {
+							white_peace = RHR
+						}
+						
+						TAT = {
+							annex_country = {
+							target = RHR
+							transfer_troops = no
+							}
+						}
+
+						RHR = {
+							every_core_state = {
+								add_core_of = TAT
+							}
+						}
+						
+					}
+
+					### TAT VS UDM ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = TAT
+							}
+							ROOT = {
+								original_tag = UDM
+							}
+						}
+
+						TAT = {
+							white_peace = UDM
+						}
+						
+						TAT = {
+							annex_country = {
+							target = UDM
+							transfer_troops = no
+							}
+						}
+
+						UDM = {
+							every_core_state = {
+								add_core_of = TAT
+							}
+						}
+						
+					}
+
 					### CHI VS SIK ###
 					if = {   
 						limit = {
@@ -2964,9 +3716,9 @@ on_actions = {
 							transfer_state = 783
 						}
 
-						SPR = {
-							country_event = { id = spr.2 days 30 }
-						}
+						##SPR = {
+							##country_event = { id = spr.2 days 30 }
+						##}
 						
 					}
 					
