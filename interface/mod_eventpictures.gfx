@@ -688,4 +688,8 @@ spriteTypes = {
 		name = "GFX_news_germania_standoff"
 		texturefile = "gfx/event_pictures/news_germania_standoff.dds"
 	}
+	spriteType = {
+		name = "GFX_news_black_sun_sets"
+		texturefile = "gfx/event_pictures/news_black_sun_sets.dds"
+	}
 }

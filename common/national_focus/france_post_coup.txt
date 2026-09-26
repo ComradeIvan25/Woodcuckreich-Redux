@@ -646,6 +646,8 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
+		news_event = { id = wnews.103 }
+
 		FRA = {
 		create_faction = "Le Nouvel Ordre"
 		}
@@ -870,41 +872,6 @@ focus_tree = {
             declare_war_on = {
             type = annex_everything
             target = POL
-                      }
-            }
-        }
-    }
-
-    focus = {
-        id = FRA_latin
-        icon = GFX_focus_FRA_italy
-        x = 31
-        y = 5
-
-        prerequisite = {focus = FRA_iberia}
-        prerequisite = {focus = FRA_teutons}
-        mutually_exclusive = {}
-
-        cost = 5
-        ai_will_do = {
-            factor = 1
-        }
-
-        bypass = {
-        }
-        cancel_if_invalid = yes
-        continue_if_invalid = no
-        completion_reward = {
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = ITA
-                      }
-            }
-            OCC = {
-            declare_war_on = {
-            type = annex_everything
-            target = ITA
                       }
             }
         }

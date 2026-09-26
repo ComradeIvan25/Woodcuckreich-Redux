@@ -596,7 +596,7 @@ news_event = {
 	id = wnews.63
 	title = wnews.63.t
 	desc = wnews.63.d
-	picture = GFX_news_france_zero
+	picture = GFX_news_black_sun_sets
 
 	major = yes
 
@@ -604,6 +604,21 @@ news_event = {
 
 	option ={
 		name = wnews.63.a
+	}
+}
+
+news_event = {
+	id = wnews.103
+	title = wnews.103.t
+	desc = wnews.103.d
+	picture = GFX_news_france_zero
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.103.a
 	}
 }
 

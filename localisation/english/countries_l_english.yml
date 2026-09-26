@@ -45,9 +45,9 @@
  RON_fascism_DEF:0 "the Russian Liberation Committee"
  RON_fascism_ADJ:0 "Russian"
 
- RHR_neutrality:0 "Principality of Russia"
- RHR_neutrality_DEF:0 "the Principality of Russia"
- RHR_neutrality_ADJ:0 "Russian"
+ RHR_democratic:0 "Novo-Khazariya"
+ RHR_democratic_DEF:0 "the Novo-Khazariya"
+ RHR_democratic_ADJ:0 "Khazar"
 
  FLO_democratic:0 "Republic of New Cuba"
  FLO_democratic_DEF:0 "the Republic of New Cuba"
