@@ -46,9 +46,9 @@ germany_category = {
 		}
 		
 		remove_effect = {
-			set_country_flag = german_cw_ended
-			set_global_flag = german_cw_ended
+			country_event = { id = ger.18 days = 70 }
 			clr_global_flag = german_cw
+			set_global_flag = german_cw_ended
 			set_capital = {
 				state = 64
 				remember_old_capital = no
@@ -144,6 +144,43 @@ germany_reconquista_category = {
 		}
 	}
 
+	germany_poland_austria = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = AUS
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+			original_tag = AUS
+		}
+
+		available = {
+			has_war = no
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+				AUS = {
+					annex_country = {
+					target = POL
+					transfer_troops = yes
+					}
+				}
+		}
+	}
+
 	germany_ukraina = {
 
 		icon = eng_propaganda_campaigns
@@ -162,6 +199,14 @@ germany_reconquista_category = {
 
 		available = {
 			has_war = no
+			IF = {
+			     limit = {UKR = exists}
+			     UKR = { has_war = no }
+			}
+			IF = {
+			     limit = {DNR = exists}
+			     DNR = { has_war = no }
+			}
 			has_country_flag = poland_l
 		}
 		priority = 50
@@ -192,6 +237,61 @@ germany_reconquista_category = {
 		}
 	}
 
+	germany_ukraina_1 = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = AUS
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+			IF = {
+			     limit = {UKR = exists}
+			     UKR = { has_war = no }
+			}
+			IF = {
+			     limit = {DNR = exists}
+			     DNR = { has_war = no }
+			}
+			has_country_flag = poland_l
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			IF = {
+			     limit = {UKR = exists}
+				AUS = {
+					annex_country = {
+					target = UKR
+					transfer_troops = yes
+					}
+				}
+		        }
+			IF = {
+			     limit = {DNR = exists}
+			     declare_war_on = {
+			     type = annex_everything
+			     target = DNR
+			     }
+		        }
+		}
+	}
+
 	germany_belarus = {
 
 		icon = eng_propaganda_campaigns
@@ -200,6 +300,7 @@ germany_reconquista_category = {
 			OR = {
 			original_tag = GER
 			original_tag = PSY
+			original_tag = AUS
 			}
 		}
 		visible = {
@@ -283,6 +384,14 @@ germany_reconquista_category = {
 
 		available = {
 			has_war = no
+			IF = {
+			     limit = {MOS = exists}
+			     MOS = { has_war = no }
+			}
+			IF = {
+			     limit = {RON = exists}
+			     RON = { has_war = no }
+			}
 			has_country_flag = ukraina_l
 			has_country_flag = belarus_l
 		}
@@ -303,6 +412,62 @@ germany_reconquista_category = {
 			   type = annex_everything
 			   target = MOS
 			   }
+		        }
+			IF = {
+			     limit = {RON = exists}
+			   declare_war_on = {
+			   type = annex_everything
+			   target = RON
+			   }
+		        }	
+		}
+	}
+
+	germany_moscow_1 = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = AUS
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+			IF = {
+			     limit = {MOS = exists}
+			     MOS = { has_war = no }
+			}
+			IF = {
+			     limit = {RON = exists}
+			     RON = { has_war = no }
+			}
+			has_country_flag = ukraina_l
+			has_country_flag = belarus_l
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			IF = {
+			     limit = {MOS = exists}
+				AUS = {
+					annex_country = {
+					target = MOS
+					transfer_troops = yes
+					}
+				}
 		        }
 			IF = {
 			     limit = {RON = exists}
@@ -380,6 +545,43 @@ germany_reconquista_category = {
 		    type = annex_everything
 		    target = KAU
 		    }
+		}
+	}
+
+	germany_kaukasien_2 = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = AUS
+			}
+		}
+		visible = {
+			has_country_flag = german_cw_ended
+		}
+
+		available = {
+			has_war = no
+			has_country_flag = moscow_l
+		}
+		priority = 50
+		cost = 35
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			AUS = {
+				annex_country = {
+				target = KAU
+				transfer_troops = yes
+				}
+			}
 		}
 	}
 

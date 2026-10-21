@@ -35,6 +35,7 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/ITA/dragi.png"
+				small = "gfx/leaders/ITA/ITA_dragi.png"
 			}
 		}
 		country_leader = {

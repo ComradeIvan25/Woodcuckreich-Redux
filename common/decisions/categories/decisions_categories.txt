@@ -37,8 +37,6 @@ italy_cw_category = {
 		always = yes
 	}
 	visible = {
-		original_tag = ITA
-		ITA = {has_country_flag = italian_civil_war}
 	}
 }
 
@@ -142,7 +140,7 @@ germany_reconquista_category = {
 
 china_category = {
 	icon = GFX_category_icon
-	picture = GFX_category_image_gcw	
+	picture = GFX_category_image_chinese	
 	priority = 1		
 	
 	allowed = {
@@ -174,3 +172,14 @@ america_category = {
 	}
 }
 
+morokkko_category = {
+	icon = GFX_category_russia_icon
+	picture = GFX_category_image_hyperwar	
+	priority = 1		
+	
+	allowed = {
+	}
+	visible = {
+
+	}
+}

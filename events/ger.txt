@@ -13,7 +13,7 @@ country_event = {
 		name = ger.3.a
 		add_stability = -0.05
 			GER = {
-				country_event = { id = ger.16 days = 5 }
+				country_event = { id = ger.17 days = 5 }
 			}
 		news_event = { id = wnews.3 days = 1 }
 	}
@@ -50,7 +50,21 @@ country_event = {
 	
 	option = {
 		name = ger.10.a
+	}
+}
 
+#ost1#
+country_event = {
+	id = ger.18
+	title = ger.18.t
+	desc = ger.18.d
+	picture = GFX_report_event_ost
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.18.a
+		set_country_flag = german_cw_ended
 	}
 }
 
@@ -234,44 +248,21 @@ country_event = {
 				country_event = { id = aus.1 days = 30 }
 			}
 			MOS = {
-				country_event = { id = rk.3 days = 16 }
+				country_event = { id = rk.3 days = 25 }
 			}
 			BLR = {
 				country_event = { id = rk.1 days = 12 }
 			}
 			UKR = {
-				country_event = { id = rk.2 days = 14 }
+				country_event = { id = rk.500 days = 18 }
 			}
 		GER = {country_lock_all_division_template = no}
 		PSY = {country_lock_all_division_template = no}
 		GLU = {country_lock_all_division_template = no}
 		SSK = {country_lock_all_division_template = no}
-		set_global_flag = russian_unification_wars_kazakhstan
-		set_global_flag = russian_unification_wars
 		set_global_flag = russian_unification_wars_siberia
-		WRS = {
-			country_event = { id = russia.2}
-		}
-		RHR = {
-			country_event = { id = russia.2}
-		}
-		VLG = {
-			country_event = { id = russia.2}
-		}
-		TAT = {
-			country_event = { id = russia.2}
-		}
-		BSK = {
-			country_event = { id = russia.2}
-		}
-		BUK = {
-			country_event = { id = russia.2}
-		}
-		UDM = {
-			country_event = { id = russia.2}
-		}
-		KOM = {
-			country_event = { id = russia.2}
+		AUS = {
+			set_cosmetic_tag = AUS_gcw_cosmetic
 		}
 
 

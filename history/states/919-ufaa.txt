@@ -2,7 +2,7 @@ state={
 	id=919
 	name="STATE_919"
 	history={
-		owner = TAT
+		owner = RHR
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 2
@@ -12,7 +12,7 @@ state={
 		victory_points = {
 			4354 1 
 		}
-		add_core_of = TAT
+		add_core_of = RHR
 
 	}
 	provinces={

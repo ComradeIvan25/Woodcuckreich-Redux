@@ -39,6 +39,26 @@ ideas = {
 			}
 		}
 
+		YUN_red_white = {
+			name = YUN_red_white_name
+
+			removal_cost = -1
+
+			picture = YUN_red_white_sun_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = -0.1
+				war_support_factor = 0.4
+				army_defence_factor = 0.25
+				army_org_factor = -0.2
+			}
+		}
+
 
 		CHI_dark_kmt = {
 			name = CHI_dark_kmt_name
@@ -52,8 +72,8 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_gain = 0.05
-				stability_factor = 0.1
+				political_power_gain = 0.1
+				stability_factor = 0.2
 				war_support_factor = 0.2
 			}
 		}
@@ -70,9 +90,10 @@ ideas = {
 			}
 
 			modifier = {
-				stability_factor = 0.05
-				army_defence_factor = 0.05
-				army_attack_factor = 0.05
+				army_defence_factor = 0.1
+				army_attack_factor = 0.15
+				army_org_factor = 0.1
+				army_speed_factor = -0.25
 			}
 		}
 
@@ -91,8 +112,8 @@ ideas = {
 				political_power_gain = 0.1
 				stability_factor = -0.15
 				war_support_factor = 0.3
-				army_attack_against_major_factor = 0.25
-				army_defence_against_major_factor = 0.25
+				army_attack_against_major_factor = 0.2
+				army_defence_against_major_factor = 0.3
 			}
 		}
 
@@ -108,10 +129,10 @@ ideas = {
 			}
 
 			modifier = {
-				conscription_factor = 0.35
-				mobilization_laws_cost_factor = 0.2
-				army_defence_factor = 0.05
-				army_attack_factor = 0.1
+				conscription_factor = 0.4
+				mobilization_laws_cost_factor = -0.5
+				army_defence_factor = 0.15
+				army_attack_factor = 0.2
 				army_speed_factor = 0.4
 				army_org_factor = -0.3
 			}
@@ -146,7 +167,7 @@ ideas = {
 
 			modifier = {
 				political_power_gain = 0.15
-				production_factory_efficiency_gain_factor = 0.07
+				production_factory_efficiency_gain_factor = 0.1
 			        production_speed_industrial_complex_factor = 0.1
 
 			}
@@ -164,9 +185,9 @@ ideas = {
 			}
 
 			modifier = {
-				stability_factor = 0.25
+				stability_factor = 0.3
 				war_support_factor = 0.1
-				army_attack_factor = 0.05
+				army_attack_factor = 0.15
 			}
 		}
 

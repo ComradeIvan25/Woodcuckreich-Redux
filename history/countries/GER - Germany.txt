@@ -27,6 +27,7 @@ add_to_faction = KAU
 add_to_faction = BLR
 add_to_faction = MOS
 add_to_faction = ISR
+add_to_faction = AUS
 
 country_lock_all_division_template = yes
 

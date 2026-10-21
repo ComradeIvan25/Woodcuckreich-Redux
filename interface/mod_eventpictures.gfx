@@ -692,4 +692,29 @@ spriteTypes = {
 		name = "GFX_news_black_sun_sets"
 		texturefile = "gfx/event_pictures/news_black_sun_sets.dds"
 	}
+
+	spriteType = {
+		name = "GFX_news_sablin_unif"
+		texturefile = "gfx/event_pictures/news_sablin_unif.dds"
+	}
+	spriteType = {
+		name = "GFX_news_yagoda_unif_sib"
+		texturefile = "gfx/event_pictures/news_yagoda_unif_sib.dds"
+	}
+	spriteType = {
+		name = "GFX_news_yeltsin_unif_sib"
+		texturefile = "gfx/event_pictures/news_yeltsin_unif_sib.dds"
+	}
+	spriteType = {
+		name = "GFX_news_faggot_unif"
+		texturefile = "gfx/event_pictures/news_faggot_unif.dds"
+	}
+	spriteType = {
+		name = "GFX_news_xi_unif"
+		texturefile = "gfx/event_pictures/news_xi_unif.dds"
+	}
+	spriteType = {
+		name = "GFX_news_zhirinovsky_unif"
+		texturefile = "gfx/event_pictures/news_zhirinovsky_unif.dds"
+	}
 }

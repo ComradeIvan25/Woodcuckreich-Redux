@@ -212,7 +212,7 @@ instant_effect = {
 			type = infantry_equipment_1
 			creator = "KOM"
 		}
-		requested_factories = 7
+		requested_factories = 1
 		progress = 0.1
 		efficiency = 50
 	}

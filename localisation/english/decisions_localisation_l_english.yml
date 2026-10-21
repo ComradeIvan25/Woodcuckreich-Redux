@@ -90,6 +90,13 @@
  ideology_loss_15:0 "§ROur Ideological Purity Will Decrease by 15%§!"
  ideology_loss_20:0 "§ROur Ideological Purity Will Decrease by 20%§!"
 
+ italy_dvce_category:0 "The Cvlt of Dvce
+ italy_dvce_category_desc:0 ""
+
+ dvce_gain_10:0 "§GDvce's Cult Legitimacy VVill Increase by 10%§!"
+ dvce_gain_15:0 "§GDvce's Cult Legitimacy VVill Increase by 15%§!"
+ dvce_gain_20:0 "§GDvce's Cult Legitimacy VVill Increase by 20%§!"
+
  burgundy_category:0 "Burgundian Destiny"
  burgundy_category_desc:0 "As chaos has engulfed the Fatherland, we remain as the only standing VVestern DemoKKKracy, but this fact alone is not enough to fight against the Judeo-Bolsheviks.\n\nThe Reichsführer has embarked on several campaigns to prepare the Ordenstaat for the inevitable confrontation with all the enemies of the liberal free world."
  burgundy_kult:0 "Intensify the Kulturkampf"
@@ -172,6 +179,15 @@
  russia_attack_ALT:0 "Attack the Wagner Group"
  russia_attack_MEL:0 "Attack the Holy Regency of the Holy Russ"
 
+ siberia_unify:0 "The Reunification of West Siberia"
+ russia_attack_TAY:0 "Attack the Siberian State"
+ russia_attack_YAM:0 "Attack Vorkuta"
+ russia_attack_SOV:0 "Attack the Presidium of the Supreme Zion"
+ russia_attack_YAK:0 "Attack the Chinese"
+ russia_attack_OVO:0 "Attack the Faggots"
+ russia_attack_CHU:0 "Attack the Siberian Republic"
+
+
  italy_cw_category:0 "Italian Civil War"
  italy_cw_category_desc:0 "With Italy engulfed in the chaos of civil war, one must do whatever is necessary to survive... and win.\n\n§YI can't wait for Italy to fall into chaos so MY ideology will rise from the ashes!§!"
  italy_cw_end:0 "Proclaim Victory in the Civil War"
@@ -184,12 +200,16 @@
  germany_reconquista_category:0 "Reconquering the East"
  germany_reconquista_category_desc:0 "With Germany now united and back on the world stage, we mvst reconquer the blood and soil that we have temporarily lost in the East."
  germany_poland:0 "Reclaim Poland"
+ germany_poland_austria:0 "Reclaim Poland"
  germany_belarus:0 "Reclaim Belarus"
  germany_belarus_1:0 "Reclaim Belarus"
  germany_ukraina:0 "Reclaim Ukraine"
+ germany_ukraina_1:0 "Reclaim Ukraine"
  germany_moscow:0 "Reclaim Moskowien"
+ germany_moscow_1:0 "Reclaim Moskowien"
  germany_kaukasien:0 "Reclaim Kaukasien"
  germany_kaukasien_1:0 "Reclaim Kaukasien"
+ germany_kaukasien_2:0 "Reclaim Kaukasien"
 
  wrrf_red_army_category:0 "Rebuilding the Red Army"
  wrrf_red_army_desc:0 "Workers' and Peasants' Red Army.\n\n§R"No power on earth will dare to encroach upon free Russia, if the bulwark of her liberty is an armed people which has destroyed the military caste, which has made all soldiers citizens and all citizens capable of bearing arms, soldiers."\n\n- Vladimir Lenin§!"
@@ -200,3 +220,7 @@
  china_manchu_unif:0 "Unite the Motherland"
  china_manchu_war:0 "Reclaim Manchuria"
  china_khrushchev_war:0 "Reclaim the West"
+
+ morokkko_category:0 "Spanish-Morokkkan Hyperwar"
+ morokkko_category_desc:0 "Chud on chud violence."
+ morokkko_end_war:0 "Proclaim Victory"

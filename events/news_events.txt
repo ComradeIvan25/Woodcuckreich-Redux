@@ -120,6 +120,96 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.110
+	title = wnews.110.t
+	desc = wnews.110.d
+	picture = GFX_news_yagoda_unif_sib
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.110.a
+	}
+}
+
+news_event = {
+	id = wnews.105
+	title = wnews.105.t
+	desc = wnews.105.d
+	picture = GFX_news_yeltsin_unif_sib
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.105.a
+	}
+}
+
+news_event = {
+	id = wnews.106
+	title = wnews.106.t
+	desc = wnews.106.d
+	picture = GFX_news_faggot_unif
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.106.a
+	}
+}
+
+news_event = {
+	id = wnews.107
+	title = wnews.107.t
+	desc = wnews.107.d
+	picture = GFX_news_sablin_unif
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.107.a
+	}
+}
+
+news_event = {
+	id = wnews.108
+	title = wnews.108.t
+	desc = wnews.108.d
+	picture = GFX_news_xi_unif
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.108.a
+	}
+}
+
+news_event = {
+	id = wnews.109
+	title = wnews.109.t
+	desc = wnews.109.d
+	picture = GFX_news_zhirinovsky_unif
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.109.a
+	}
+}
+
+news_event = {
 	id = wnews.98
 	title = wnews.98.t
 	desc = wnews.98.d

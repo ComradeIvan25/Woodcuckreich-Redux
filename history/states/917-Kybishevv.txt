@@ -5,13 +5,13 @@ state={
 		steel=10.000
 	}
 	history={
-		owner = TAT
+		owner = RHR
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
 
 		}
-		add_core_of = TAT
+		add_core_of = RHR
 		victory_points = {
 			11273 1 
 		}

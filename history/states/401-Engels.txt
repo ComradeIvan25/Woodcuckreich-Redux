@@ -12,11 +12,11 @@ state = {
 	}
 
 	history = {
-		owner = TAT
+		owner = RHR
 		buildings = {
 			infrastructure = 2
 		}
-		add_core_of = TAT
+		add_core_of = RHR
 		victory_points = {
 			6502 1
 		}

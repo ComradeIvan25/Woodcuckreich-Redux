@@ -50,15 +50,6 @@ country_event = {
 			}
 		country_event = { id = russia.3 days = 7 }
 		}
-		if = {
-			limit = {
-				original_tag = OVO
-				original_tag = SOV
-				original_tag = CHU
-				original_tag = YAM
-			}
-		set_country_flag = russian_unification_wars_siberia
-		}
 		remove_ideas = RUS_bomb
 	}
 }

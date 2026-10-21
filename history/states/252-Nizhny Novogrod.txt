@@ -7,7 +7,7 @@ state={
 	state_category = city
 
 	history={
-		owner = RHR
+		owner = TAT
 		victory_points = {
 			11375 10
 		}
@@ -17,7 +17,7 @@ state={
 			industrial_complex = 1
 			air_base = 1
 		}
-		add_core_of = RHR
+		add_core_of = TAT
 		1939.1.1 = {
 			buildings = {
 				arms_factory = 3

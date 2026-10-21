@@ -1,5 +1,21 @@
 characters = {
 
+
+	RHR_comradegrok = {
+		name = "ComradeGrok"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/RHR/ComradeGrok.png"
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	RHR_alpha = {
 		name = "Alpha1918"
 		portraits = {

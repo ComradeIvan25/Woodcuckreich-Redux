@@ -34,6 +34,26 @@ ideas = {
 			}
 		}
 
+		ITA_times_of_lead = {
+			name = ITA_times_of_lead_name
+
+			removal_cost = -1
+
+			picture = ITA_year_of_lead_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				stability_factor = -0.2
+				war_support_factor = 0.15
+				manpower_factor = 0.35
+				army_attack_factor = 0.25
+				army_org_factor = -0.1
+			}
+		}
+
 		ITA_kingdom = {
 			name = ITA_kingdom_name
 

@@ -657,32 +657,11 @@ focus_tree = {
         }
     }
 
-    focus = {
-        id = FRA_spirit
-        icon = GFX_focus_FRA_gaulic_spirit
-        x = 27
-        y = 2
-
-        prerequisite = {focus = FRA_strategy}
-        mutually_exclusive = {}
-
-        cost = 3
-        ai_will_do = {
-            factor = 1
-        }
-
-        bypass = {
-        }
-        cancel_if_invalid = yes
-        continue_if_invalid = no
-        completion_reward = {
-        }
-    }
 
     focus = {
         id = FRA_guns
         icon = GFX_focus_FRA_lmao
-        x = 29
+        x = 28
         y = 2
 
         prerequisite = {focus = FRA_strategy}
@@ -705,7 +684,7 @@ focus_tree = {
     focus = {
         id = FRA_lysenko
         icon = GFX_focus_FRA_high_lord
-        x = 31
+        x = 30
         y = 2
 
         prerequisite = {focus = FRA_strategy}
@@ -721,12 +700,22 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
-		FRA = { 
-		add_to_faction = MOL
-		}
-		OCC = { 
-		add_to_faction = MOL
-		}
+			if = { #schroder
+				limit = {
+					original_tag = FRA
+				}
+				FRA = { 
+					add_to_faction = MOL
+				}
+			}
+			if = { #schroder
+				limit = {
+					original_tag = OCC
+				}
+				OCC = { 
+					add_to_faction = MOL
+				}
+			}
         }
     }
 
@@ -785,17 +774,28 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = SPR
-            }
-        }
-            OCC = {
-            declare_war_on = {
-            type = annex_everything
-            target = SPR
-            }
+			if = { #schroder
+				limit = {
+					original_tag = FRA
+				}
+            			FRA = {
+            				declare_war_on = {
+            				type = annex_everything
+            				target = SPR
+            				}
+        			}
+       			}
+			if = { #schroder
+				limit = {
+					original_tag = oCC
+				}
+            			OCC = {
+            				declare_war_on = {
+            				type = annex_everything
+            				target = SPR
+            				}
+        			}
+       			}
         }
       }
    }
@@ -819,6 +819,10 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
+			if = { #schroder
+				limit = {
+					original_tag = FRA
+				}
             FRA = {
             declare_war_on = {
             type = annex_everything
@@ -849,7 +853,11 @@ focus_tree = {
             target = POL
                       }
             }
-
+            }
+			if = { #schroder
+				limit = {
+					original_tag = OCC
+				}
             OCC = {
             declare_war_on = {
             type = annex_everything
@@ -874,6 +882,7 @@ focus_tree = {
             target = POL
                       }
             }
+            }
         }
     }
 
@@ -897,37 +906,46 @@ focus_tree = {
         cancel_if_invalid = yes
         continue_if_invalid = no
         completion_reward = {
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = MOS
-                      }
-            }
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = RON
-                      }
-            }
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = UKR
-                      }
-            }
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = DNR
-                      }
-            }
-            FRA = {
-            declare_war_on = {
-            type = annex_everything
-            target = BLR
-                      }
-            }
+			if = { #schroder
+				limit = {
+					original_tag = FRA
+				}
+            			FRA = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = MOS
+            			          }
+            			}
+            			FRA = {
+            			declare_war_on = {
+            			type = annex_everything
+           			 target = RON
+           			           }
+            			}
+           			 FRA = {
+           			 declare_war_on = {
+           			 type = annex_everything
+          			  target = UKR
+              			        }
+          			  }
+            			FRA = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = DNR
+            			          }
+            			}
+            			FRA = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = BLR
+            			          }
+            			}
+			}
 
+			if = { #schroder
+				limit = {
+					original_tag = OCC
+				}
             OCC = {
             declare_war_on = {
             type = annex_everything
@@ -958,6 +976,8 @@ focus_tree = {
             target = BLR
                       }
             }
+			}
+
         }
     }
 

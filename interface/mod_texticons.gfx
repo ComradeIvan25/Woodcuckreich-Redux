@@ -176,4 +176,9 @@ spriteTypes = {
 		texturefile = "gfx/texticons/ideologies/homofascism.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_img_neutrality"
+		texturefile = "gfx/texticons/ideologies/niggerism.png"
+		legacy_lazy_load = no
+	}
 }

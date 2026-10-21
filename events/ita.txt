@@ -588,17 +588,18 @@ country_event = {
 		ITA = {
 			set_country_flag = italian_civil_war
 			remove_ideas = ITA_conspiracy_1
+		add_ideas = ITA_times_of_lead
 		}
-		RER = {load_oob = "RER_1936_cw"}
-		ITS = {load_oob = "ITS_cw"}
-		IRB = {load_oob = "IRB_1936"}
 		ITS = {
+		add_ideas = ITA_times_of_lead
 		set_country_flag = italian_civil_war
 		}
 		RER = {
+		add_ideas = ITA_times_of_lead
 		set_country_flag = italian_civil_war
 		}
 		IRB = {
+		add_ideas = ITA_times_of_lead
 		set_country_flag = italian_civil_war
 		}
 		RER = {
@@ -666,10 +667,13 @@ country_event = {
 
 		}
 
+
 		ETH = {
 		set_cosmetic_tag = ETH_afrika_cosmetic
 	        }
-
+	        IRB = {load_oob = "IRB_1936"}
+	        RER = {load_oob = "RER_1936"}
+	        ITS = {load_oob = "ITS_1936"}
 		ETH = {
 				transfer_state = 551
 				transfer_state = 886

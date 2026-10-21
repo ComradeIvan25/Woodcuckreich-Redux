@@ -1,0 +1,53 @@
+declare_war_diplomatic_action = {
+    selectable_trigger = {
+        always = no
+    }
+}
+
+justify_war_goal_diplomatic_action = {
+    selectable_trigger = {
+        always = no
+    }
+}
+
+guarantee_diplomatic_action = {
+    selectable_trigger = {
+        always = no
+    }
+}
+
+join_faction_diplomatic_action = {
+    selectable_trigger = {
+        always = no
+    }
+}
+
+kick_from_faction_diplomatic_action = {
+    selectable_trigger = {
+        always = no
+    }
+}
+
+send_volunteers_diplomatic_action = {
+    selectable_trigger = {
+        always = no
+    }
+}
+
+offer_peace_diplomatic_action = {
+    selectable_trigger = {
+        always = no
+    }
+}
+
+create_faction_diplomatic_action = {
+    selectable_trigger = {
+        always = no
+    }
+}
+
+join_faction_diplomatic_action = {
+    selectable_trigger = {
+        always = no
+    }
+}

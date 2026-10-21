@@ -1,4 +1,4 @@
-﻿capital = 252 #Gorky
+﻿capital = 251 #Gorky
 
 oob = "RHR_1936"
 
@@ -87,11 +87,9 @@ if = {
 	}
 }
 recruit_character = RHR_alpha
+recruit_character = RHR_comradegrok
 add_ideas = {
         RUS_bomb
-	RHR_tsaritsa
-	RHR_stain
-	RHR_opposition
 }
 set_politics = {
 	ruling_party = democratic

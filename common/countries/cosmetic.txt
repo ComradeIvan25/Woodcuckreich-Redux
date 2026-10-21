@@ -3,6 +3,11 @@ PAL_mao_cosmetic = {
     color_ui = rgb { 173 48 48 }
 }
 
+YUN_leftkmt_cosmetic = {
+	color = rgb { 67 78 142 }
+	color_ui = rgb { 67 78 142 }
+}
+
 MOR_puppet_cosmetic = {
 	color = rgb { 198 172 130 }
 	color_ui = rgb { 198 172 130 }
@@ -14,6 +19,11 @@ GER_republik_cosmetic = {
 }
 
 AUS_evropa_cosmetic = {
+	color = rgb { 33 46 119 }
+	color_ui = rgb { 33 46 119 }
+}
+
+AUS_gcw_cosmetic = {
 	color = rgb { 33 46 119 }
 	color_ui = rgb { 33 46 119 }
 }

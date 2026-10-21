@@ -1,6 +1,6 @@
-﻿capital = 251 #Kazan
+﻿capital = 252 #Kazan
 
-#oob = "TAT_1936"
+oob = "TAT_1936"
 
 set_research_slots = 3
 

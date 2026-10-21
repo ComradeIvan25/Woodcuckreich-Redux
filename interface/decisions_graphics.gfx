@@ -24,6 +24,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/decisions/category_image_vtaly.dds"
 	}
 	spriteType = {
+		name = "GFX_category_image_chinese"
+		texturefile = "gfx/interface/decisions/category_image_chinese.dds"
+	}
+	spriteType = {
 		name = "GFX_category_image_rvssia"
 		texturefile = "gfx/interface/decisions/category_image_rvssia.dds"
 	}
@@ -66,5 +70,9 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_category_image_reconquer_ost"
 		texturefile = "gfx/interface/decisions/category_image_reconquer_ost.dds"
+	}
+	spriteType = {
+		name = "GFX_category_image_hyperwar"
+		texturefile = "gfx/interface/decisions/category_image_hyperwar.dds"
 	}
 }

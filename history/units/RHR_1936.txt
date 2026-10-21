@@ -133,7 +133,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 16
 		}
-		location = 11375
+		location = 11225
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -144,7 +144,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 56
 		}
-		location = 11375
+		location = 11225
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -155,47 +155,49 @@ units = {
 			is_name_ordered = yes
 			name_order = 56
 		}
-		location = 11375
+		location = 11225
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
 
 	}						
-	division= {	# "57ya 'Moskva' Strelk. Div."		
-		division_name = {
-			is_name_ordered = yes
-			name_order = 57
-		}
-		location = 11375
-		division_template = "Strelkovaya Diviziya"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.85
-
-	}
-
 	# 7ya Kavaleriyskiy Korpus
 	division= {	# "7ya 'Chongarskaya' Kav. Div."		
 		division_name = {
 			is_name_ordered = yes
 			name_order = 7
 		}
-		location = 11375
+		location = 11225
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
 
 	}
 
-	#### Moskva Voennyii Okrug (Moscow Military District) -- Moscow ####
-	# 2ya Strelkoviy Korpus		
-	division= {		# "Moskva Motostrelk. Div."		
+	# 8ya Kavaleriyskiy Korpus
+	division= {	# "8ya 'Chongarskaya' Kav. Div."		
 		division_name = {
 			is_name_ordered = yes
-			name_order = 1
+			name_order = 8
 		}
-		location = 11375
-		division_template = "Motostrelkovaya Diviziya"
-		start_experience_factor = 0.3
+		location = 11225
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+
+	}
+
+	# 10ya Kavaleriyskiy Korpus
+	division= {	# "10ya 'Chongarskaya' Kav. Div."		
+		division_name = {
+			is_name_ordered = yes
+			name_order = 10
+		}
+		location = 11225
+		division_template = "Kavaleriyskaya Diviziya"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+
 	}					
 }					
 
@@ -212,7 +214,7 @@ instant_effect = {
 			type = infantry_equipment_1
 			creator = "RHR"
 		}
-		requested_factories = 7
+		requested_factories = 2
 		progress = 0.1
 		efficiency = 50
 	}

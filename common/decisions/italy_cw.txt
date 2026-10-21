@@ -60,6 +60,7 @@ italy_cw_category = {
 				limit = {
 					original_tag = IRB
 				}
+				set_cosmetic_tag = ITA_bordiga_cosmetic
 				news_event = {id =  wnews.72}
 			}
 			if = { #meloni
@@ -72,6 +73,7 @@ italy_cw_category = {
 				limit = {
 					original_tag = ITS
 				}
+				set_cosmetic_tag = ITA_p2_cosmetic
 				news_event = {id = wnews.71}
 			}
 		}

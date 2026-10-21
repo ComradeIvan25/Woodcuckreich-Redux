@@ -323,6 +323,40 @@ country_event = {
 	}
 }
 
+#ookraina#
+country_event = {
+	id = rk.500
+	title = rk.500.t
+	desc = rk.500.d
+	picture = GFX_report_event_partisans
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = rk.500.a
+		news_event = { id = wnews.46 days = 1 }
+		UKR = { 
+		        remove_ideas = UKR_donetsk 
+		}
+		218 = {set_demilitarized_zone = no }
+		227 = {set_demilitarized_zone = no }
+		228 = {set_demilitarized_zone = no }
+		DNR = {
+			transfer_state = 218
+			transfer_state = 227
+			transfer_state = 228
+			load_oob = "DON_1939"
+
+		    declare_war_on = {
+		    type = annex_everything
+		    target = UKR
+		    }
+	
+                }
+	}
+}
+
 
 #ookraina#
 country_event = {
@@ -403,6 +437,32 @@ country_event = {
 	option = {
 		name = rk.3.a
 		news_event = { id = wnews.47 days = 1 }
+		set_global_flag = russian_unification_wars_kazakhstan
+		set_global_flag = russian_unification_wars
+		WRS = {
+			country_event = { id = russia.2}
+		}
+		RHR = {
+			country_event = { id = russia.2}
+		}
+		VLG = {
+			country_event = { id = russia.2}
+		}
+		TAT = {
+			country_event = { id = russia.2}
+		}
+		BSK = {
+			country_event = { id = russia.2}
+		}
+		BUK = {
+			country_event = { id = russia.2}
+		}
+		UDM = {
+			country_event = { id = russia.2}
+		}
+		KOM = {
+			country_event = { id = russia.2}
+		}
 		MOS = { 
 			remove_ideas = MOS_ost 
 			remove_ideas = MOS_autonomy 

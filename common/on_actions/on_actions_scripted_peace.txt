@@ -8,6 +8,136 @@ on_actions = {
 	on_capitulation = {
 		effect = {	
 
+
+					###FRANCE CONQUEST###
+
+					### FRA VS MOS ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+							}
+							ROOT = {
+								original_tag = MOS
+							}
+						}
+
+						FRA = {
+							white_peace = MOS
+						}
+						
+						FRA = {
+							puppet = MOS
+						}	
+					}
+
+					### FRA VS POL ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+							}
+							ROOT = {
+								original_tag = POL
+							}
+						}
+
+						FRA = {
+							white_peace = POL
+						}
+						
+						FRA = {
+							puppet = POL
+						}	
+					}
+
+					### FRA VS BLR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+							}
+							ROOT = {
+								original_tag = BLR
+							}
+						}
+
+						FRA = {
+							white_peace = BLR
+						}
+						
+						FRA = {
+							puppet = BLR
+						}	
+					}
+
+					### FRA VS KAU ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+							}
+							ROOT = {
+								original_tag = KAU
+							}
+						}
+
+						FRA = {
+							white_peace = KAU
+						}
+						
+						FRA = {
+							puppet = KAU
+						}	
+					}
+
+					### FRA VS UKR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+							}
+							ROOT = {
+								original_tag = UKR
+							}
+						}
+
+						FRA = {
+							white_peace = UKR
+						}
+						
+						FRA = {
+							puppet = UKR
+						}	
+					}
+
+					### FRA VS DNR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+							}
+							ROOT = {
+								original_tag = DNR
+							}
+						}
+
+						FRA = {
+							white_peace = DNR
+						}
+
+						UKR = {
+							annex_country = {
+							target = DNR
+							transfer_troops = no
+							}
+						}
+						
+						FRA = {
+							puppet = UKR
+						}	
+					}
+
 					### RVSSIA ###
 
 					### WRS VS KOM ###
@@ -760,6 +890,554 @@ on_actions = {
 						
 					}
 
+					### KAZAKHSTAN ###
+
+					### BUK VS KAZ ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = BUK
+							}
+							ROOT = {
+								original_tag = KAZ
+							}
+						}
+
+						BUK = {
+							white_peace = KAZ
+						}
+						
+						BUK = {
+							annex_country = {
+							target = KAZ
+							transfer_troops = no
+							}
+						}
+
+						KAZ = {
+							every_core_state = {
+								add_core_of = BUK
+							}
+						}
+						
+					}
+
+					### BUK VS MEL ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = BUK
+							}
+							ROOT = {
+								original_tag = MEL
+							}
+						}
+
+						BUK = {
+							white_peace = MEL
+						}
+						
+						BUK = {
+							annex_country = {
+							target = MEL
+							transfer_troops = no
+							}
+						}
+
+						MEL = {
+							every_core_state = {
+								add_core_of = BUK
+							}
+						}
+						
+					}
+
+					### BUK VS ALT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = BUK
+							}
+							ROOT = {
+								original_tag = ALT
+							}
+						}
+
+						BUK = {
+							white_peace = ALT
+						}
+						
+						BUK = {
+							annex_country = {
+							target = ALT
+							transfer_troops = no
+							}
+						}
+
+						ALT = {
+							every_core_state = {
+								add_core_of = BUK
+							}
+						}
+						
+					}
+
+					### KAZ VS BUK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KAZ
+							}
+							ROOT = {
+								original_tag = BUK
+							}
+						}
+
+						KAZ = {
+							white_peace = BUK
+						}
+						
+						KAZ = {
+							annex_country = {
+							target = ALT
+							transfer_troops = no
+							}
+						}
+
+						BUK = {
+							every_core_state = {
+								add_core_of = KAZ
+							}
+						}
+						
+					}
+
+					### KAZ VS BUK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KAZ
+							}
+							ROOT = {
+								original_tag = BUK
+							}
+						}
+
+						KAZ = {
+							white_peace = BUK
+						}
+						
+						KAZ = {
+							annex_country = {
+							target = BUK
+							transfer_troops = no
+							}
+						}
+
+						BUK = {
+							every_core_state = {
+								add_core_of = KAZ
+							}
+						}
+						
+					}
+
+					### KAZ VS ALT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KAZ
+							}
+							ROOT = {
+								original_tag = ALT
+							}
+						}
+
+						KAZ = {
+							white_peace = ALT
+						}
+						
+						KAZ = {
+							annex_country = {
+							target = ALT
+							transfer_troops = no
+							}
+						}
+
+						ALT = {
+							every_core_state = {
+								add_core_of = KAZ
+							}
+						}
+						
+					}
+
+					### KAZ VS MEL ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KAZ
+							}
+							ROOT = {
+								original_tag = MEL
+							}
+						}
+
+						KAZ = {
+							white_peace = MEL
+						}
+						
+						KAZ = {
+							annex_country = {
+							target = ALT
+							transfer_troops = no
+							}
+						}
+
+						MEL = {
+							every_core_state = {
+								add_core_of = KAZ
+							}
+						}
+						
+					}
+
+					### ALT VS MEL ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ALT
+							}
+							ROOT = {
+								original_tag = MEL
+							}
+						}
+
+						ALT = {
+							white_peace = MEL
+							remove_ideas = ALT_just
+						}
+						
+						ALT = {
+							annex_country = {
+							target = ALT
+							transfer_troops = no
+							}
+						}
+
+						MEL = {
+							every_core_state = {
+								add_core_of = ALT
+							}
+						}
+						
+					}
+
+					### ALT VS KAZ ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ALT
+							}
+							ROOT = {
+								original_tag = KAZ
+							}
+						}
+
+						ALT = {
+							white_peace = KAZ
+						}
+						
+						ALT = {
+							annex_country = {
+							target = KAZ
+							transfer_troops = no
+							}
+						}
+
+						KAZ = {
+							every_core_state = {
+								add_core_of = ALT
+							}
+						}
+						
+					}
+
+					### ALT VS BUK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ALT
+							}
+							ROOT = {
+								original_tag = BUK
+							}
+						}
+
+						ALT = {
+							white_peace = BUK
+						}
+						
+						ALT = {
+							annex_country = {
+							target = BUK
+							transfer_troops = no
+							}
+						}
+
+						BUK = {
+							every_core_state = {
+								add_core_of = ALT
+							}
+						}
+						
+					}
+
+					### MEL VS BUK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = MEL
+							}
+							ROOT = {
+								original_tag = BUK
+							}
+						}
+
+						MEL = {
+							white_peace = BUK
+						}
+						
+						MEL = {
+							annex_country = {
+							target = BUK
+							transfer_troops = no
+							}
+						}
+
+						BUK = {
+							every_core_state = {
+								add_core_of = MEL
+							}
+						}
+						
+					}
+
+					### MEL VS KAZ ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = MEL
+							}
+							ROOT = {
+								original_tag = KAZ
+							}
+						}
+
+						MEL = {
+							white_peace = KAZ
+						}
+						
+						MEL = {
+							annex_country = {
+							target = KAZ
+							transfer_troops = no
+							}
+						}
+
+						KAZ = {
+							every_core_state = {
+								add_core_of = MEL
+							}
+						}
+						
+					}
+
+					### MEL VS ALT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = MEL
+							}
+							ROOT = {
+								original_tag = ALT
+							}
+						}
+
+						MEL = {
+							white_peace = ALT
+						}
+						
+						MEL = {
+							annex_country = {
+							target = ALT
+							transfer_troops = no
+							}
+						}
+
+						ALT = {
+							every_core_state = {
+								add_core_of = MEL
+							}
+						}
+						
+					}
+
+				###SIBERIA###
+
+					### SOV VS CHU ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SOV
+							}
+							ROOT = {
+								original_tag = CHU
+							}
+						}
+
+						SOV = {
+							white_peace = CHU
+						}
+						
+						SOV = {
+							annex_country = {
+							target = CHU
+							transfer_troops = no
+							}
+						}
+
+						CHU = {
+							every_core_state = {
+								add_core_of = SOV
+							}
+						}
+						
+					}
+
+					### SOV VS YAM ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SOV
+							}
+							ROOT = {
+								original_tag = YAM
+							}
+						}
+
+						SOV = {
+							white_peace = YAM
+						}
+						
+						SOV = {
+							annex_country = {
+							target = YAM
+							transfer_troops = no
+							}
+						}
+
+						YAM = {
+							every_core_state = {
+								add_core_of = SOV
+							}
+						}
+						
+					}
+
+					### SOV VS YAK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SOV
+							}
+							ROOT = {
+								original_tag = YAK
+							}
+						}
+
+						SOV = {
+							white_peace = YAK
+						}
+						
+						SOV = {
+							annex_country = {
+							target = YAK
+							transfer_troops = no
+							}
+						}
+
+						YAK = {
+							every_core_state = {
+								add_core_of = SOV
+							}
+						}
+						
+					}
+
+					### SOV VS OVO ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SOV
+							}
+							ROOT = {
+								original_tag = OVO
+							}
+						}
+
+						SOV = {
+							white_peace = OVO
+						}
+						
+						SOV = {
+							annex_country = {
+							target = OVO
+							transfer_troops = no
+							}
+						}
+
+						OVO = {
+							every_core_state = {
+								add_core_of = SOV
+							}
+						}
+						
+					}
+
+					### SOV VS TAY ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = SOV
+							}
+							ROOT = {
+								original_tag = TAY
+							}
+						}
+
+						SOV = {
+							white_peace = TAY
+						}
+						
+						SOV = {
+							annex_country = {
+							target = TAY
+							transfer_troops = no
+							}
+						}
+
+						TAY = {
+							every_core_state = {
+								add_core_of = SOV
+							}
+						}
+						
+					}
+
+
+				###CHINA###
+
 					### CHI VS SIK ###
 					if = {   
 						limit = {
@@ -1403,6 +2081,154 @@ on_actions = {
 						}	
 					}
 
+					### AUS VS MOS ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = MOS
+							}
+						}
+
+						AUS = {
+							white_peace = MOS
+						}
+						
+						AUS = {
+							annex_country = {
+							target = MOS
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### AUS VS KAU ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = KAU
+							}
+						}
+
+						AUS = {
+							white_peace = KAU
+						}
+						
+						AUS = {
+							annex_country = {
+							target = KAU
+							transfer_troops = no
+							}
+						}
+						
+					}
+
+					### AUS VS POL ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = POL
+							}
+						}
+
+						AUS = {
+							white_peace = POL
+						}
+						
+						AUS = {
+							annex_country = {
+							target = POL
+							transfer_troops = no
+							}
+							set_country_flag = poland_l
+						}
+						
+					}
+
+					### AUS VS UKR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = UKR
+							}
+						}
+
+						AUS = {
+							white_peace = UKR
+						}
+						
+						AUS = {
+							annex_country = {
+							target = UKR
+							transfer_troops = no
+							}
+							set_country_flag = ukraina_l
+						}
+						
+					}
+
+					### AUS VS DNR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = DNR
+							}
+						}
+
+						AUS = {
+							white_peace = DNR
+						}
+						
+						AUS = {
+							annex_country = {
+							target = DNR
+							transfer_troops = no
+							}
+							set_country_flag = ukraina_l
+						}
+						
+					}
+
+					### AUS VS BLR ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = AUS
+							}
+							ROOT = {
+								original_tag = BLR
+							}
+						}
+
+						AUS = {
+							white_peace = BLR
+						}
+						
+						AUS = {
+							annex_country = {
+							target = BLR
+							transfer_troops = no
+							}
+							set_country_flag = belarus_l
+						}
+						
+					}
+
 					### SSK VS KAU ###
 					if = {   
 						limit = {
@@ -1475,6 +2301,14 @@ on_actions = {
 						}
 
 						MOS = {	
+          					set_politics = {
+            						ruling_party = communism
+            						elections_allowed = no
+            						last_election = "1930.12.17"
+            						election_frequency = 48
+            						long_name = MOS_communism_party_long
+            						name = MOS_communism_party
+            			    		}
 						set_cosmetic_tag = MOS_republik_red_cosmetic
 						}	
 					}
@@ -1500,7 +2334,18 @@ on_actions = {
 							remove_country_flag = ukraina_l
 							remove_country_flag  = belarus_l
 							set_country_flag = moscow_l
-						}	
+						}
+
+						MOS = {	
+          					set_politics = {
+            						ruling_party = niggerism
+            						elections_allowed = no
+            						last_election = "1930.12.17"
+            						election_frequency = 48
+            						long_name = MOS_niggerism_party_long
+            						name = MOS_niggerism_party
+            			    		}
+						}
 					}
 
 					### GLU VS MOS ###
@@ -1624,6 +2469,14 @@ on_actions = {
 						}
 						
 						UKR = {
+          					set_politics = {
+            						ruling_party = communism
+            						elections_allowed = no
+            						last_election = "1930.12.17"
+            						election_frequency = 48
+            						long_name = UKR_communism_party_long
+            						name = UKR_communism_party
+            			    		}
 							annex_country = {
 							target = DNR
 							transfer_troops = no
@@ -1687,6 +2540,14 @@ on_actions = {
 						}
 
 						UKR = {	
+          					set_politics = {
+            						ruling_party = communism
+            						elections_allowed = no
+            						last_election = "1930.12.17"
+            						election_frequency = 48
+            						long_name = UKR_communism_party_long
+            						name = UKR_communism_party
+            			    		}
 						set_cosmetic_tag = UKR_republik_red_cosmetic
 						}	
 					}

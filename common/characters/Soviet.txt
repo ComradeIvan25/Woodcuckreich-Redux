@@ -252,7 +252,7 @@ characters = {
 		name = SOV_nikolay_vatutin
 		portraits = {
 			army = {
-				large = GFX_portrait_SOV_nikolay_vatutin
+				large = "gfx/leaders/SOV/WRS/WRF_Nikolay_Vatutin.dds"
 				small=GFX_portrait_SOV_nikolay_vatutin_small
 			}
 		}
@@ -268,12 +268,12 @@ characters = {
 		}
 	}
 
-	SOV_ivan_konev = {
-		name = SOV_ivan_konev
+	WRS_ivan_konev = {
+		name = "Ivan Konev"
 		portraits = {
 			army = {
 				small = "GFX_idea_SOV_ivan_konev"
-				large = "GFX_portrait_SOV_ivan_konev"
+				large = "gfx/leaders/SOV/WRS/WRF_Konev.png"
 			}
 		}
 		advisor = {
@@ -1236,30 +1236,6 @@ characters = {
 				close_air_support_proponent
 			}
 		}		
-	}
-
-	SOV_ivan_yumashev = {
-		name = SOV_ivan_yumashev
-		portraits = {
-			army = {
-				small = "GFX_idea_ivan_yumashev"
-			}
-		}
-
-		advisor = {
-			slot = navy_chief
-			idea_token = ivan_yumashev
-			allowed = {
-				original_tag = SOV
-			}
-			traits = {
-				navy_chief_decisive_battle_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 0.200
-			}
-		}
 	}
 
 	SOV_nikolay_kuznetsov = {

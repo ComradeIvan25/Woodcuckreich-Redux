@@ -87,24 +87,19 @@ country_event = {
 	
 	option = {
 		name = sov.4.a	
-		retire_country_leader = yes
-		promote_character = SOV_me 
-		news_event = { id = wnews.10 days = 1 }
 	}
 	option = {
 		name = sov.4.b
 		retire_country_leader = yes
 		promote_character = SOV_halal
-		news_event = { id = wnews.12 days = 1 }
+		set_party_name = {
+			 ideology = communism
+			 long_name =  SOV_communism_party_1_long
+			 name =  SOV_communism_party_1
+		}
             		 SOV = {
 			    set_cosmetic_tag = SOV_islam_cosmetic
             		   }
-	}
-	option = {
-		name = sov.4.c
-		retire_country_leader = yes
-		promote_character = SOV_real
-		news_event = { id = wnews.11 days = 1 }
 	}
 }
 

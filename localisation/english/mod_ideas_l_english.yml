@@ -27,6 +27,9 @@
  ITA_cult_name:0 "§RGrande Rivoluzione Culturale Proletaria§!"
  ITA_cult_name_desc:0 ""
 
+ ITA_times_of_lead_name:0 "Times of Lead"
+ ITA_times_of_lead_name_desc:0 ""
+
  OGA_no_name:0 "O.G.A.S."
  OGA_no_name_desc:0 ""
 
@@ -176,10 +179,10 @@
  SOV_terror_name_desc:0 "So zased. Kill the enemies of the revolution and reactionary children."
  SOV_israel_name:0 "Israeli Funding"
  SOV_israel_name_desc:0 "Shekels."
- SOV_lenin_name:0 "The Eternal Premier"
- SOV_lenin_name_desc:0 "Yagoda is more than 100 years old. When will this old fuck die??????"
+ SOV_lenin_name:0 "Bukharin's Protege"
+ SOV_lenin_name_desc:0 "Genrikh Yagoda took power over the collapsing Union in the closing days of the Great Woodcuckkrieg in the east. With the fall of Moscow, collapse of the front and rebellions rising up left and right, general secretary Bukharin, seeing the writing on the wall, handed over the regins of power to the head of the NKVD. This move would prove to be too little, too late.\n\nYagoda's crackdowns did little to stop the desintegration of the world's first socialist state, as the Union's territory soon swelled down to West Siberia and ultimatley the city of Omsk and its surrounding areas.\n\nDespite all the troubles of the Russian anarchy, the Omsk government, and ultimatley Yagoda, hold the title of the only legitemate successor of the old Union, thus making it easier for them to find legitemacy among the population and maintain limited foreign relations to friendly superpowers such as Japan."
  SOV_nkvd_name:0 "NKVD Jewish State"
- SOV_nkvd_name_desc:0 "KILL MURDER CHECKA IS CONTROLLED BY DA JOOOOS!"
+ SOV_nkvd_name_desc:0 "KILL MURDER CHECKA"
 
  GER_phoenix_name:0 "Endsieg?"
  GER_phoenix_name_desc:0 "Like Phoenix, Germany rises from the ashes of its past.\n\nGermany shaped its destiny with the iron clad will of the Volk and the social benefits of SSocial Demokkkracy. Its army marched victoriously to the west and to the east and now its empire spams from the Atlantic to the steppes of Russia.\n\nHowever... Many have begun to question if this victory has been hollow from its start. Germany conquered Russia, but the Asiatic hordes gave her a beating during the West Russian War, a beating for which it will take time to heal. Italy stands as a defiant power to the South, controlling both the Suez and the oil rich Arab lands. As its economy begins to stagnate, Germany wonders if this Endsieg was worth all the sacrifice?"
@@ -411,5 +414,8 @@
 
  ENG_rebirth_name:0 "Rebirth"
  ENG_rebirth_name_desc:0 ""
+
+ YUN_red_white_name:0 "Under a Red and White Sun"
+ YUN_red_white_name_desc:0 ""
 
 "§R§!"

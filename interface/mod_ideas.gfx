@@ -7,6 +7,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/UKR_watchful_eye.png"
 	}
 	spriteType = {
+		name = "GFX_idea_YUN_red_white_sun_icon"
+		texturefile = "gfx/interface/ideas/YUN_red_white_sun.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_year_of_lead_icon"
+		texturefile = "gfx/interface/ideas/ITA_year_of_lead.png"
+	}
+	spriteType = {
 		name = "GFX_idea_ENG_our_march_icon"
 		texturefile = "gfx/interface/ideas/ENG_our_march.png"
 	}
