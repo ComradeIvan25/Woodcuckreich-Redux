@@ -19,6 +19,12 @@ country_event = {
 		    target = PAL
 		    }	
             }
+            TUR = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = PAL
+		    }	
+            }
 
 		TUR = {
 		add_ideas = TUR_karaboga
@@ -211,12 +217,65 @@ country_event = {
 	option = {
 		name = pal.4.a	
 		news_event = { id = wnews.21 days = 1 }
-		news_event = { id = wnews.32 days = 6 }
+		news_event = { id = wnews.32 days = 5 }
 		PAL = {
-		country_event = { id = pal.7 days = 30 }
+		set_country_flag = italy_lost_jews
 		}
 		ITA = {
 		country_event = { id = ita.38 days = 1 }
+		}
+	}
+}
+
+#war in levant 2#
+country_event = {
+	id = pal.10
+	title = pal.10.t
+	desc = pal.10.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = pal.10.a	
+		news_event = { id = wnews.53 days = 1 }
+		set_politics = {
+				ruling_party = ultra_maoism
+		}
+		set_popularities = {
+				essoteric_liberalism = 15
+				fascism = 10
+				ultra_maoism = 40
+				communism = 35
+		}
+		PAL = {
+		set_cosmetic_tag = PAL_mao_cosmetic
+	        }
+		ISR = {
+		transfer_state = 454
+		}
+		PAL = {
+		    declare_war_on = {
+		    type = annex_everything
+		    target = ISR
+		    }	
+	        }
+		OGA = {
+		transfer_state = 11
+		transfer_state = 784
+		transfer_state = 815
+		transfer_state = 189
+		transfer_state = 809
+		transfer_state = 190
+		transfer_state = 810
+		transfer_state = 808
+		transfer_state = 12
+		transfer_state = 191
+		transfer_state = 13
+		transfer_state = 812
+		transfer_state = 813
+		transfer_state = 811
 		}
 	}
 }

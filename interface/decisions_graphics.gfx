@@ -75,4 +75,13 @@ spriteTypes = {
 		name = "GFX_category_image_hyperwar"
 		texturefile = "gfx/interface/decisions/category_image_hyperwar.dds"
 	}
+
+	spriteType = {
+		name = "GFX_category_image_france_expedition"
+		texturefile = "gfx/interface/decisions/category_image_france_expedition.dds"
+	}
+	spriteType = {
+		name = "GFX_category_image_france_empire"
+		texturefile = "gfx/interface/decisions/category_image_france_empire.dds"
+	}
 }

@@ -28,6 +28,52 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.115
+	title = wnews.115.t
+	desc = wnews.115.d
+	picture = GFX_news_dead_awake
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = zombies
+		play_song = "super_fall_germany"
+		}
+	}
+
+	option ={
+		name = wnews.115.a
+	}
+}
+
+news_event = {
+	id = wnews.116
+	title = wnews.116.t
+	desc = wnews.116.d
+	picture = GFX_news_franco_italian_war
+
+	major = yes
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+        	set_global_flag = Super_Event_Visible
+        	set_global_flag = Franco_Italian_War
+		play_song = "super_franco_italy"
+		}
+	}
+
+	option ={
+		name = wnews.116.a
+	}
+}
+
+news_event = {
 	id = wnews.57
 	title = wnews.57.t
 	desc = wnews.57.d
@@ -146,6 +192,96 @@ news_event = {
 
 	option ={
 		name = wnews.105.a
+	}
+}
+
+news_event = {
+	id = wnews.114
+	title = wnews.114.t
+	desc = wnews.114.d
+	picture = GFX_news_france_outbreak
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.114.a
+	}
+}
+
+news_event = {
+	id = wnews.111
+	title = wnews.111.t
+	desc = wnews.111.d
+	picture = GFX_news_spd_conference
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.111.a
+	}
+}
+
+news_event = {
+	id = wnews.117
+	title = wnews.117.t
+	desc = wnews.117.d
+	picture = GFX_news_germany_end
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.117.a
+	}
+}
+
+news_event = {
+	id = wnews.118
+	title = wnews.118.t
+	desc = wnews.118.d
+	picture = GFX_news_rape_of_jerusalum
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.118.a
+	}
+}
+
+news_event = {
+	id = wnews.112
+	title = wnews.112.t
+	desc = wnews.112.d
+	picture = GFX_news_spd_conference
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.112.a
+	}
+}
+
+news_event = {
+	id = wnews.113
+	title = wnews.113.t
+	desc = wnews.113.d
+	picture = GFX_news_spd_conference
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.113.a
 	}
 }
 

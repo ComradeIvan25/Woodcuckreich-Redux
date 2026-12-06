@@ -24,6 +24,18 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_SPEVNT_Dead_Awaken"
+		texturefile = "gfx/super_events/SPEVNT_Dead_Awaken.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Franco_Italian_War"
+		texturefile = "gfx/super_events/SPEVNT_Franco_Italian_War.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
 		name = "GFX_SPEVNT_spanish_dissaster"
 		texturefile = "gfx/super_events/SPEVNT_spanish_dissaster.dds"
 		legacy_lazy_load = no

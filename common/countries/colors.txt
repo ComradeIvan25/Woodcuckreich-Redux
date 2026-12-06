@@ -4,6 +4,10 @@ GER = {
 	color = rgb { 60 60 60 }
 	color_ui = rgb { 60 60 60 }
 }
+CHR = {
+    color = rgb { 48 44 61 }
+    color_ui = rgb { 48 44 61 }
+}
 CAN = {
 	color = rgb { 109 55 45 }
 	color_ui = rgb { 109 55 45 }
@@ -528,10 +532,11 @@ PAK = {
 #    color = rgb { 195 236 230 } # The colors are set to be more are less what we are used to
 #    color_ui = rgb { 225 255 255 }
 #}
-#DDR = {
-#    color = rgb { 120 150 80 }
-#    color_ui = rgb { 150 180 120 }
-#}
+
+DDR = {
+    color = rgb { 48 44 61 }
+    color_ui = rgb { 48 44 61 }
+}
 KOR = {
 	color = rgb { 165 51 51 }
 	color_ui = rgb { 165 51 51 }	
@@ -769,8 +774,8 @@ WUR = {
 	color_ui = rgb { 255 204 153 }
 }
 SHL = {
-	color = rgb { 51 51 255 }
-	color_ui = rgb { 51 51 255 }
+    color = rgb { 48 44 61 }
+    color_ui = rgb { 48 44 61 }
 }
 ALT = {
 	color = rgb { 64 64 64 }
@@ -950,8 +955,8 @@ KAZ = {
 	color_ui = rgb { 181 52 52 }
 }
 UZB = {
-	color = rgb { 155 43 64 }
-	color_ui = rgb { 155 43 64 }
+	color = rgb { 40 81 63 }
+	color_ui = rgb { 40 81 63 }
 }
 TMS = {
 	color = rgb { 140 166 175 }
@@ -974,8 +979,8 @@ GLU = {
 	color_ui = rgb { 142 87 87 }
 }
 SSK = {
-	color = rgb { 181 171 126 }
-	color_ui = rgb { 181 171 126 }
+	color = rgb { 196 43 35 }
+	color_ui = rgb { 196 43 35 }
 }
 OGA = {
 	color = rgb { 0 0 0 }

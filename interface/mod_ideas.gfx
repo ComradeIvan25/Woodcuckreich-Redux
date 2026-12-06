@@ -1,10 +1,29 @@
 spriteTypes = {	
 
 	## MOD ##
-
+	spriteType = {
+		name = "GFX_idea_FRA_night_of_the_living_dead_icon"
+		texturefile = "gfx/interface/ideas/FRA_night_of_the_living_dead.png"
+	}
+	spriteType = {
+		name = "GFX_idea_UZB_pacification_icon"
+		texturefile = "gfx/interface/ideas/UZB_pacification.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_spartan_icon"
+		texturefile = "gfx/interface/ideas/FRA_spartan.png"
+	}
 	spriteType = {
 		name = "GFX_idea_UKR_watchful_eye_icon"
 		texturefile = "gfx/interface/ideas/UKR_watchful_eye.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_gallic_spirit_icon"
+		texturefile = "gfx/interface/ideas/FRA_gallic_spirit.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GER_legit_icon"
+		texturefile = "gfx/interface/ideas/GER_legit.png"
 	}
 	spriteType = {
 		name = "GFX_idea_YUN_red_white_sun_icon"
@@ -650,5 +669,5 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_AUS_fehlinger_doctrine_icon"
 		texturefile = "gfx/interface/ideas/AUS_fehlinger_doctrine.dds"
-	}
+	}s
 }

@@ -3,6 +3,11 @@ PAL_mao_cosmetic = {
     color_ui = rgb { 173 48 48 }
 }
 
+GER_french_cosmetic = {
+    color = rgb { 48 44 61 }
+    color_ui = rgb { 48 44 61 }
+}
+
 YUN_leftkmt_cosmetic = {
 	color = rgb { 67 78 142 }
 	color_ui = rgb { 67 78 142 }

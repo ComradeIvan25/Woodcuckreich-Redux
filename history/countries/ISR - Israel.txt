@@ -2,11 +2,6 @@
 
 set_convoys = 5
 
-1939.1.1 = {
-
-	add_political_power = 1198
-	add_command_power = 100
-
 recruit_character = ISR_jew
 add_ideas = ISR_baltic
 set_politics = {
@@ -19,6 +14,7 @@ set_popularities = {
 	essoteric_liberalism = 80
 	communism = 20
 }
+
 
 	oob = "LIT_1939"
 	if = {

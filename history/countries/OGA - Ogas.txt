@@ -1,5 +1,5 @@
 ﻿capital = 107
-
+country_lock_all_division_template = yes
 recruit_character = OGA_ogas
 
 set_technology = {

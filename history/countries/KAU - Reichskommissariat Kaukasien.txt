@@ -2,6 +2,7 @@
 
 recruit_character = KAU_olaf_scholz
 recruit_character = KAU_beria 
+recruit_character = KAU_charlemagne
 add_ideas = KAU_coal
 add_ideas = KAU_stratified
 

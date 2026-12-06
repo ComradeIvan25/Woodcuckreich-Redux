@@ -87,8 +87,8 @@ focus_tree = {
 				country_event = { id = fra.3 }
 			}
                                 add_popularity = {
-                                    ideology = fascism
-                                    popularity = 0.15
+                                    ideology = serbianism
+                                    popularity = 0.1
                                 }
 		   }
 		}
@@ -142,8 +142,8 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			add_political_power = 25
-			add_war_support = 0.1
-			add_stability = 0.1
+			add_war_support = 0.05
+			add_stability = 0.05
 			FRA = {
 				country_event = { id = fra.26 }
 			}

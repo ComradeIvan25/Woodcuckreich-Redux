@@ -885,6 +885,8 @@
 			add_political_power = 20
 			add_to_variable = { var = meloni_influence_var value = 15 }
 			custom_effect_tooltip = meloni_influence_gain_15
+			clamp_variable = { var = revolution_var min = 0 max = 100 }
+			clamp_variable = { var = unrest_var min = 0 max = 100 }
 		}
 	}
 

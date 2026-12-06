@@ -58,9 +58,28 @@ ideas = {
 			}
 
 			modifier = {
-				political_power_gain = 0.05
+				political_power_gain = -0.05
 				stability_factor = 0.15
-				compliance_gain = 0.100
+				compliance_gain = 0.5
+			}
+		}
+
+		BEL_stasi_1 = {
+			name = BEL_stasi_name
+
+			removal_cost = -1
+
+			picture = BEL_stasi_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.025
+				stability_factor = 0.2
+				compliance_gain = 0.8
+				resistance_damage_to_garrison = -0.5
 			}
 		}
 	}

@@ -3,16 +3,17 @@ state = {
 	name = "STATE_404" # Kyzyl Orda
 
 	history = {
-		owner = AFG
+		owner = UZB
 		victory_points = {
 			7597 1
 		}
-		add_core_of = KAZ
+		add_core_of = UZB
 		buildings = {
 			infrastructure = 1
+			arms_factory = 2
+			industrial_complex = 1
 
 		}
-		add_core_of = AFG
 
 	}
 

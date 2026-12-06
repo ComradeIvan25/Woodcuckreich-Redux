@@ -152,16 +152,13 @@ if = {
 	}
 }
 
-set_research_slots = 4
+set_research_slots = 3
 set_convoys = 200
-set_stability = 0.75 
-set_war_support = 0.3
+set_stability = 0.5 
+set_war_support = 0.7
 
 
 1939.1.1 = {
-	set_war_support = 0.7
-
-	add_political_power = 1197
 	add_command_power = 100
 	
 	#adding ministers

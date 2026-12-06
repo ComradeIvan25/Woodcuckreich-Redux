@@ -89,6 +89,7 @@ recruit_character = UKR_eternal_lenin
 recruit_character = UKR_syrsky
 recruit_character = UKR_oskar
 recruit_character = UKR_kyrylo_budanov
+recruit_character = UKR_charlemagne
 set_politics = {
 	ruling_party = essoteric_liberalism
 	last_election = "1933.3.5"

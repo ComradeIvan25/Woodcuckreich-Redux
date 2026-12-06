@@ -33,6 +33,7 @@ set_technology = {
 add_ideas = AUS_fehlinger
 
 recruit_character = AUS_gunther
+recruit_character = AUS_charlemagne
 recruit_character = AUS_karl_renner
 recruit_character = AUS_arthur_seyss-inquart
 recruit_character = AUS_alfred_klahr

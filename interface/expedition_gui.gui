@@ -1,0 +1,30 @@
+guiTypes = {
+    containerWindowType = {
+        name = "expedition_ui_window"
+        position = { x = 0 y = 0 }
+        size = { width = 100% height = 90 }
+
+        instantTextboxType = {
+            name = "expedition_title"
+            position = { x = 20 y = 10 }
+            font = "vt323_22_glow"
+            text = "Expedition Completion Progress"
+            maxWidth = 250
+        }
+
+        instantTextboxType = {
+            name = "expedition_val_text"
+            position = { x = 350 y = 10 }
+            font = "vt323_20_glow"
+            text = "[?expedition_progress|0]%"
+            format = right
+            maxWidth = 120
+        }
+
+        iconType = {
+            name = "expedition_progress_bar"
+            spriteType = "GFX_expedition_progress_bar"
+            position = { x = 20 y = 35 }
+        }
+    }
+}

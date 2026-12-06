@@ -10,9 +10,23 @@ defined_text = { #SUPER EVENT TITLES
 
     text = { 
         trigger = {
+            has_global_flag = zombies
+        }
+        localization_key = "GFX_SPEVNT_DEAD"
+    }
+
+    text = { 
+        trigger = {
             has_global_flag = Burgundian_CW
         }
         localization_key = "GFX_SPEVNT_BURG"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = Franco_Italian_War
+        }
+        localization_key = "GFX_SPEVNT_ITALO_FRENCH"
     }
 
     text = { 
@@ -370,5 +384,19 @@ defined_text = {
             has_global_flag = years_of_lead
         }
         localization_key = "GFX_SPEVNT_LEAD_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = Franco_Italian_War
+        }
+        localization_key = "GFX_SPEVNT_ITALO_FRENCH_TEXT"
+    }
+
+    text = { 
+        trigger = {
+            has_global_flag = zombies
+        }
+        localization_key = "GFX_SPEVNT_DEAD_TEXT"
     }
 }

@@ -181,4 +181,29 @@ spriteTypes = {
 		texturefile = "gfx/texticons/ideologies/niggerism.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_img_neoimperialism"
+		texturefile = "gfx/texticons/ideologies/neoimperialism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_zov"
+		texturefile = "gfx/texticons/ideologies/zov.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_legalism"
+		texturefile = "gfx/texticons/ideologies/legalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_spartanism"
+		texturefile = "gfx/texticons/ideologies/spartanism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_ultra_chudism"
+		texturefile = "gfx/texticons/ideologies/ultra_chudism.png"
+		legacy_lazy_load = no
+	}
 }

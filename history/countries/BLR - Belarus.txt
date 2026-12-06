@@ -89,6 +89,7 @@ if = {
 
 recruit_character = BLR_baerbock
 recruit_character = BLR_batka
+recruit_character = BLR_charlemagne
 add_ideas = BLR_batka
 set_politics = {
 	ruling_party = niggerism

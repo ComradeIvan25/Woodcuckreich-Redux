@@ -286,7 +286,7 @@ if = {
 	}
 }
 
-set_convoys = 300
+set_convoys = 150
 
 	add_ideas = {
 		FRA_shadow_state
@@ -308,12 +308,13 @@ set_politics = {
 }
 set_popularities = {
 	essoteric_liberalism = 75
-	fascism = 25
+	serbianism = 25
 }
 
 
 recruit_character = FRA_chungus
 recruit_character = FRA_zero 
+recruit_character = FRA_zero_zombie
 recruit_character = BRG_Leon_Degrelle
 recruit_character = BRG_Adolf_Eichmann
 recruit_character = BRG_Walter_Schellenberg

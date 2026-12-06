@@ -15,6 +15,785 @@ country_event = {
 	}
 }
 
+#collabs#
+country_event = {
+	id = fra.58
+	title = fra.58.t
+	desc = fra.58.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.58.a
+ 		add_political_power = -15
+ 		add_manpower = 25000
+		add_stability = 0.05
+		add_ideas = FRA_10_1
+	}
+}
+
+#collabs#
+country_event = {
+	id = fra.59
+	title = fra.59.t
+	desc = fra.59.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.59.a
+		add_stability = -0.05
+		add_war_support = 0.1
+	}
+}
+
+#new masters#
+country_event = {
+	id = fra.60
+	title = fra.60.t
+	desc = fra.60.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.60.a
+ 		add_political_power = -10
+ 		add_manpower = -2000
+	}
+}
+
+#new masters1#
+country_event = {
+	id = fra.61
+	title = fra.61.t
+	desc = fra.61.d
+	picture = GFX_report_event_himmler_reading
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.61.a
+ 		add_political_power = 35
+	}
+}
+
+#new france#
+country_event = {
+	id = fra.52
+	title = fra.52.t
+	desc = fra.52.d
+	picture = GFX_report_event_charlemagne
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.52.a
+                                ROOT = {
+				set_cosmetic_tag = OCC_char_cosmetic
+                                }
+                                add_popularity = {
+                                    ideology = serbianism
+                                    popularity = 0.25
+                                }
+	}
+}
+
+#italy#
+country_event = {
+	id = fra.53
+	title = fra.53.t
+	desc = fra.53.d
+	picture = GFX_report_event_gauls
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.53.a
+		news_event = { id = wnews.116 days = 1 }
+			if = {
+			     limit = {
+			          ITA = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = ITA
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          ITS = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = ITS
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          RER = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = RER
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          IRB = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = IRB
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          HRZ = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = HRZ
+            			      }
+            		      }
+			}
+	}
+}
+
+#gaul#
+country_event = {
+	id = fra.51
+	title = fra.51.t
+	desc = fra.51.d
+	picture = GFX_report_event_gauls
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.51.a
+		add_ideas = FRA_gaul 
+	}
+}
+
+#le nouve order#
+country_event = {
+	id = fra.49
+	title = fra.49.t
+	desc = fra.49.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.49.a
+		news_event = { id = wnews.103 }
+			if = { 
+				limit = {
+					original_tag = FRA
+				}
+				FRA = {
+				create_faction = "Le Nouvel Ordre"
+				}
+			}
+			if = { 
+				limit = {
+					original_tag = CHR
+				}
+				CHR = {
+				create_faction = "Le Nouvel Ordre"
+				}
+			}
+	}
+}
+
+#test#
+country_event = {
+	id = fra.50
+	title = fra.50.t
+	desc = fra.50.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.50.a
+		FRA = {
+		set_country_flag = start_expedition
+		}
+						
+						FRA = {
+							puppet = GER
+							puppet = SHL
+							puppet = DDR
+
+							transfer_state = 28
+							transfer_state = 8
+							transfer_state = 34
+							transfer_state = 6
+							transfer_state = 35
+							transfer_state = 42
+							transfer_state = 51
+						}
+
+						GER = {
+							set_cosmetic_tag = GER_french_cosmetic
+						}
+
+						SHL = {
+							transfer_state = 86
+							transfer_state = 80
+							transfer_state = 7
+							transfer_state = 5
+							transfer_state = 763
+							transfer_state = 188
+
+							add_state_core = 86
+							add_state_core = 80
+							add_state_core = 7
+							add_state_core = 5
+							add_state_core = 763
+							add_state_core = 188
+						}
+						DDR = {
+							transfer_state = 64
+							transfer_state = 65
+							transfer_state = 62
+							transfer_state = 61
+							transfer_state = 63
+							transfer_state = 68
+							transfer_state = 66
+
+							add_state_core = 64
+							add_state_core = 65
+							add_state_core = 62
+							add_state_core = 61
+							add_state_core = 63
+							add_state_core = 68
+							add_state_core = 66
+						}
+
+						FRA = {
+							puppet = POL
+						}
+
+						POL = {
+							transfer_state = 98
+							transfer_state = 87
+							transfer_state = 67
+							transfer_state = 97
+							transfer_state = 814
+
+							add_state_core = 98
+							add_state_core = 87
+							add_state_core = 67
+							add_state_core = 97
+							add_state_core = 814
+						}
+	}
+}
+
+#schwarz#
+country_event = {
+	id = fra.47
+	title = fra.47.t
+	desc = fra.47.d
+	picture = GFX_report_event_ss
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.47.a
+		news_event = { id = wnews.37 days = 1 }
+			if = {
+			     limit = {
+			          GER = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = GER
+            			      }
+            		      }
+			}
+ 			if = {
+			     limit = {
+			          SSK = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = SSK
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          AUS = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = AUS
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          PSY = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = PSY
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          GLU = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = GLU
+            			      }
+            		      }
+			}
+			ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = POL
+            			}
+            		}
+	}
+}
+
+#expedition#
+country_event = {
+	id = fra.41
+	title = fra.41.t
+	desc = fra.41.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.41.a
+	}
+}
+
+#expedition#
+country_event = {
+	id = fra.42
+	title = fra.42.t
+	desc = fra.42.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.42.a
+		add_stability = -0.05
+		add_political_power = -15
+	}
+}
+
+#expedition#
+country_event = {
+	id = fra.43
+	title = fra.43.t
+	desc = fra.43.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.43.a
+		add_stability = -0.08
+		add_political_power = -25
+	}
+}
+
+#expedition#
+country_event = {
+	id = fra.44
+	title = fra.44.t
+	desc = fra.44.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.44.a
+		add_stability = -0.1
+		add_political_power = -35
+	}
+}
+
+#expedition#
+country_event = {
+	id = fra.46
+	title = fra.46.t
+	desc = fra.46.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.46.a
+	}
+}
+
+#expedition#
+country_event = {
+	id = fra.45
+	title = fra.45.t
+	desc = fra.45.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.45.a
+		set_country_tag = expedition_complete_focus
+	}
+}
+
+#zombies 2#
+country_event = {
+	id = fra.54
+	title = fra.54.t
+	desc = fra.54.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.54.a
+			news_event = { id = wnews.115 days = 1}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = SWI
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = SPR
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = ITA
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = POL
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = ENG
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = ROM
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = YUG
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = HUN
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = MAC
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = CRO
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = KAU
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = SLV
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = MON
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = BOS
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = GRE
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = TUR
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = BUL
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = BLR
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = KAU
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = SWE
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = NOR
+            			}
+        		}
+            		ROOT = {
+            			declare_war_on = {
+            			type = annex_everything
+            			target = ALB
+            			}
+        		}
+			if = {
+			     limit = {
+			          GER = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = GER
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          SSK = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = SSK
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          PSY = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = PSY
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          GLU = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = GLU
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          MOS = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = MOS
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          DNR = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = DNR
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          UKR = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = UKR
+            			      }
+            		      }
+			}
+			if = {
+			     limit = {
+			          RON = { 
+			                   exists = yes 
+ 			                   is_subject = no 
+			          }
+ 			      }
+			      ROOT = {
+            			      declare_war_on = {
+            			      type = annex_everything
+            			      target = RON
+            			      }
+            		      }
+			}
+	}
+}
+
+#zombies#
+country_event = {
+	id = fra.48
+	title = fra.48.t
+	desc = fra.48.d
+	picture = GFX_report_event_paris
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.48.a
+			if = {
+				limit = {
+					original_tag = FRA
+				}
+				retire_country_leader = yes
+				promote_character = FRA_zero_zombie
+			}
+			if = {
+				limit = {
+					original_tag = CHR
+				}
+				retire_country_leader = yes
+				promote_character = CHR_zero_zombie
+			}
+			ROOT = {
+				country_event = { id = fra.54 days = 5 }
+			add_ideas = FRA_zombies
+			set_country_tag = FRA_zombie_mode
+			}
+			news_event = { id = wnews.114 }
+			set_cosmetic_tag = FRA_zombies
+	}
+}
+
 #liberty#
 country_event = {
 	id = fra.27
@@ -119,7 +898,7 @@ country_event = {
 		add_stability = 0.1
 		load_focus_tree = france_post_coup_focus
                                 add_popularity = {
-                                    ideology = fascism
+                                    ideology = serbianism
                                     popularity = 0.3
                                 }
                 add_ideas = FRA_ss_insurgency
@@ -311,7 +1090,7 @@ country_event = {
 		retire_character = FRA_zero
 		load_focus_tree = france_himmler_cw_focus
 		}
-		OCC = {
+		CHR = {
 				transfer_state = 17
 				transfer_state = 19
 				transfer_state = 14
@@ -325,7 +1104,7 @@ country_event = {
 				transfer_state = 26
 		}
 
-		OCC = {
+		CHR = {
 				add_state_core = 17
 				add_state_core = 19
 				add_state_core = 14
@@ -338,26 +1117,16 @@ country_event = {
 				add_state_core = 909
 				add_state_core = 26
 		}
-		OCC = {load_oob = "OCC_cw"}
-		OCC = {
+		CHR = {load_oob = "CHR_cw"}
+		CHR = {
 		    declare_war_on = {
 		    type = annex_everything
 		    target = FRA
 		    }	
 		load_focus_tree = france_zero_cw_focus
 		complete_national_focus = OCC_brudermort
-		set_cosmetic_tag = OCC_char_cosmetic
-		remove_ideas = OCC_eagle
-		remove_ideas = OCC_macron
 		add_ideas = FRA_revolution 	
-		set_politics = {
-			ruling_party = fascism
-			elections_allowed = no
-		}
-		set_popularities = {
-			fascism = 100
-		}
-                OCC = { change_tag_from = FRA }
+                CHR = { change_tag_from = FRA }
 		}
 	}
 }
@@ -383,7 +1152,7 @@ country_event = {
 		retire_character = FRA_zero
 		load_focus_tree = france_himmler_cw_focus
 		}
-		OCC = {
+		CHR = {
 				transfer_state = 17
 				transfer_state = 19
 				transfer_state = 14
@@ -397,7 +1166,7 @@ country_event = {
 				transfer_state = 26
 		}
 
-		OCC = {
+		CHR = {
 				add_state_core = 17
 				add_state_core = 19
 				add_state_core = 14
@@ -410,25 +1179,15 @@ country_event = {
 				add_state_core = 909
 				add_state_core = 26
 		}
-		OCC = {load_oob = "OCC_cw"}
-		OCC = {
+		CHR = {load_oob = "CHR_cw"}
+		CHR = {
 		    declare_war_on = {
 		    type = annex_everything
 		    target = FRA
 		    }	
 		load_focus_tree = france_zero_cw_focus
 		complete_national_focus = OCC_brudermort
-		set_cosmetic_tag = OCC_char_cosmetic
-		remove_ideas = OCC_eagle
-		remove_ideas = OCC_macron
 		add_ideas = FRA_revolution 		
-		set_politics = {
-			ruling_party = fascism
-			elections_allowed = no
-		}
-		set_popularities = {
-			fascism = 100
-		}
 		}
 	}
 }
@@ -507,21 +1266,27 @@ country_event = {
 		name = fra.6.a
 		load_focus_tree = france_post_coup_focus
                                 add_popularity = {
-                                    ideology = fascism
+                                    ideology = serbianism
                                     popularity = 0.3
                                 }
             			 FRA = {
             				set_politics = {
-            				ruling_party = fascism
+            				ruling_party = serbianism
             				elections_allowed = no
             				last_election = "2000.12.17"
             				election_frequency = 48
-            				long_name = FRA_fascism_party_long
-            				name = FRA_fascism_party
+            				long_name = FRA_serbianism_party_long
+            				name = FRA_serbianism_party
             			    }
             			}
                   add_ideas = FRA_ss_insurgency
                   remove_ideas = FRA_pacification
+                  remove_ideas = FRA_pacification_1
+                  remove_ideas = FRA_burgundian_system2
+                  remove_ideas = FRA_shadow_state1
+                  remove_ideas = FRA_death_1
+                  remove_ideas = FRA_loyalty_1
+                  remove_ideas = FRA_10_1
 		news_event = { id = wnews.13 days = 1 }
 	}
 }
@@ -681,6 +1446,7 @@ country_event = {
 		name = fra.14.a
                 clr_country_flag = FRA_war_with_france
 		load_focus_tree = france_himmler_two_focus
+		complete_national_focus = FRA_taste
 	}
 }
 

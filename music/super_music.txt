@@ -6,6 +6,12 @@ music = {
 	}
 }
 music = {
+	song = "super_franco_italy"
+	chance = {
+		factor = 0
+	}
+}
+music = {
 	song = "super_burgundy_ascension"
 	chance = {
 		factor = 0

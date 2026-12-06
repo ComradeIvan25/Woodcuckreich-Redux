@@ -453,5 +453,25 @@ ideas = {
 				conscription_factor = -0.15
 			}
 		}
+
+		UZB_terror = {
+			name = UZB_terror_name
+
+			removal_cost = -1
+
+			picture = UZB_pacification_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = 0.2
+				conscription_factor = -0.5
+				compliance_gain = 0.1
+				resistance_damage_to_garrison = -0.5
+			}
+		}
 	}
 }

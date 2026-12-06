@@ -287,9 +287,10 @@ set_politics = {
 	elections_allowed = no
 }
 set_popularities = {
-	neutrality = 55
+	neutrality = 45
 	essoteric_liberalism = 20
         serbianism = 25
+        communism = 10
 
 }
 

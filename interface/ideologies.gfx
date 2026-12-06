@@ -52,6 +52,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideologies/serbianism_group.dds"	
 }
 	SpriteType = {
+		name = "GFX_ideology_seseljism"
+		texturefile = "gfx/interface/ideologies/seseljism.dds"	
+}
+	SpriteType = {
 		name = "GFX_ideology_islamism"
 		texturefile = "gfx/interface/ideologies/islamism.dds"	
 }
@@ -158,5 +162,13 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_ideology_british_socialism"
 		texturefile = "gfx/interface/ideologies/british_socialism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_zovism"
+		texturefile = "gfx/interface/ideologies/zovism.dds"	
+}
+	SpriteType = {
+		name = "GFX_ideology_spartanism"
+		texturefile = "gfx/interface/ideologies/spartanism.dds"	
 }
 }

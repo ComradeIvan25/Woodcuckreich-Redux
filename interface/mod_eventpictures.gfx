@@ -3,8 +3,20 @@ spriteTypes = {
 	## MOD ##
 
 	spriteType = {
+		name = "GFX_report_event_charlemagne"
+		texturefile = "gfx/event_pictures/report_event_charlemagne.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_gauls"
+		texturefile = "gfx/event_pictures/report_event_gauls.dds"
+	}
+	spriteType = {
 		name = "GFX_report_event_struggle_sesh"
 		texturefile = "gfx/event_pictures/report_event_struggle_sesh.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_bundeswehr"
+		texturefile = "gfx/event_pictures/report_event_bundeswehr.dds"
 	}
 	spriteType = {
 		name = "GFX_report_event_partisans"
@@ -716,5 +728,25 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_news_zhirinovsky_unif"
 		texturefile = "gfx/event_pictures/news_zhirinovsky_unif.dds"
+	}
+	spriteType = {
+		name = "GFX_news_spd_conference"
+		texturefile = "gfx/event_pictures/news_spd_conference.dds"
+	}
+	spriteType = {
+		name = "GFX_news_franco_italian_war"
+		texturefile = "gfx/event_pictures/news_franco_italian_war.dds"
+	}
+	spriteType = {
+		name = "GFX_news_germany_end"
+		texturefile = "gfx/event_pictures/news_germany_end.dds"
+	}
+	spriteType = {
+		name = "GFX_news_france_outbreak"
+		texturefile = "gfx/event_pictures/news_france_outbreak.dds"
+	}
+	spriteType = {
+		name = "GFX_news_dead_awake"
+		texturefile = "gfx/event_pictures/news_dead_awake.dds"
 	}
 }

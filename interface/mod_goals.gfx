@@ -7,6 +7,30 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_UKR_steel_heart_of_donbass.png"
 	}
 	SpriteType = {
+		name = "GFX_focus_AUS_purification"
+		texturefile = "gfx/interface/goals/focus_AUS_purification.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_ascension_zombies"
+		texturefile = "gfx/interface/goals/focus_FRA_ascension_zombies.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_question_of_empire"
+		texturefile = "gfx/interface/goals/focus_ITA_question_of_empire.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_SSK_long_hand_of_stasi"
+		texturefile = "gfx/interface/goals/focus_SSK_long_hand_of_stasi.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_spartan_life"
+		texturefile = "gfx/interface/goals/focus_FRA_spartan_life.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_GER_bundeswehr_report"
+		texturefile = "gfx/interface/goals/focus_GER_bundeswehr_report.png"
+	}
+	SpriteType = {
 		name = "GFX_focus_UKR_one_command"
 		texturefile = "gfx/interface/goals/focus_UKR_one_command.png"
 	}

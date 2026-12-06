@@ -183,3 +183,27 @@ morokkko_category = {
 
 	}
 }
+
+expedition_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_france_expedition
+	priority = 1		
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+	}
+}
+
+france_empire_category = {
+	icon = GFX_category_icon
+	picture = GFX_category_image_france_empire
+	priority = 1		
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+	}
+}

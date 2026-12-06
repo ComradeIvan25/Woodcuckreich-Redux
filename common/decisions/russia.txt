@@ -418,6 +418,7 @@ russia_category = {
 			original_tag = BUK
 			original_tag = MEL
 			original_tag = ALT
+			original_tag = UZB
 			}
 		}
 		visible = {
@@ -436,6 +437,9 @@ russia_category = {
 				is_owned_by = FROM
 			}
 			882 = {
+				is_owned_by = FROM
+			}
+			404 = {
 				is_owned_by = FROM
 			}
 		}
@@ -481,6 +485,12 @@ russia_category = {
 				}
 				news_event = {id = wnews.82}
 			}
+			if = { #syndrome
+				limit = {
+					original_tag = UZB
+				}
+				news_event = {id = wnews.109}
+			}
 		}
 	}
 
@@ -493,6 +503,7 @@ russia_category = {
 			original_tag = BUK
 			original_tag = MEL
 			original_tag = ALT
+			original_tag = UZB
 			}
 		}
 		visible = {
@@ -521,6 +532,44 @@ russia_category = {
 		}
 	}
 
+	russia_attack_UZB = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = BUK
+			original_tag = MEL
+			original_tag = ALT
+			original_tag = KAZ
+			}
+		}
+		visible = {
+			has_global_flag = russian_unification_wars_kazakhstan
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = UZB
+		}
+		priority = 51
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = UZB
+				type = annex_everything
+			}
+		}
+	}
+
 	russia_attack_BUK = {
 
 		icon = eng_propaganda_campaigns
@@ -530,6 +579,7 @@ russia_category = {
 			original_tag = KAZ
 			original_tag = MEL
 			original_tag = ALT
+			original_tag = UZB
 			}
 		}
 		visible = {
@@ -567,6 +617,7 @@ russia_category = {
 			original_tag = KAZ
 			original_tag = BUK
 			original_tag = ALT
+			original_tag = UZB
 			}
 		}
 		visible = {
@@ -604,6 +655,7 @@ russia_category = {
 			original_tag = BUK
 			original_tag = KAZ
 			original_tag = ALT
+			original_tag = UZB
 			}
 		}
 		visible = {
@@ -644,7 +696,6 @@ russia_category = {
 				original_tag = SOV
 				original_tag = CHU
 				original_tag = YAM
-				original_tag = YAK
 			}
 		}
 		visible = {
@@ -660,12 +711,6 @@ russia_category = {
 				is_owned_by = FROM
 			}
 			580 = {
-				is_owned_by = FROM
-			}
-			570 = {
-				is_owned_by = FROM
-			}
-			578 = {
 				is_owned_by = FROM
 			}
 			579 = {
@@ -738,10 +783,8 @@ russia_category = {
 
 		allowed = {
 			OR = {
-			original_tag = TAY
 			original_tag = YAM
 			original_tag = OVO
-			original_tag = YAK
 			original_tag = CHU
 			}
 		}
@@ -777,10 +820,8 @@ russia_category = {
 
 		allowed = {
 			OR = {
-			original_tag = TAY
 			original_tag = YAM
 			original_tag = SOV
-			original_tag = YAK
 			original_tag = CHU
 			}
 		}
@@ -816,10 +857,8 @@ russia_category = {
 
 		allowed = {
 			OR = {
-			original_tag = TAY
 			original_tag = YAM
 			original_tag = SOV
-			original_tag = YAK
 			original_tag = OVO
 			}
 		}
@@ -849,84 +888,6 @@ russia_category = {
 		}
 	}
 
-	russia_attack_TAY = {
-
-		icon = eng_propaganda_campaigns
-
-		allowed = {
-			OR = {
-			original_tag = CHU
-			original_tag = YAM
-			original_tag = SOV
-			original_tag = YAK
-			original_tag = OVO
-			}
-		}
-		visible = {
-			has_global_flag = russian_unification_wars_siberia
-		}
-
-		available = {
-			has_war = no
-			is_neighbor_of = TAY
-		}
-		priority = 54
-		cost = 0
-		fire_only_once = yes
-		ai_will_do = {
-			base = 50
-		}
-		
-		modifier = {
-		}
-		
-		remove_effect = {
-			declare_war_on = {
-				target = TAY
-				type = annex_everything
-			}
-		}
-	}
-
-	russia_attack_YAK = {
-
-		icon = eng_propaganda_campaigns
-
-		allowed = {
-			OR = {
-			original_tag = CHU
-			original_tag = YAM
-			original_tag = SOV
-			original_tag = TAY
-			original_tag = OVO
-			}
-		}
-		visible = {
-			has_global_flag = russian_unification_wars_siberia
-		}
-
-		available = {
-			has_war = no
-			is_neighbor_of = YAK
-		}
-		priority = 54
-		cost = 0
-		fire_only_once = yes
-		ai_will_do = {
-			base = 50
-		}
-		
-		modifier = {
-		}
-		
-		remove_effect = {
-			declare_war_on = {
-				target = YAK
-				type = annex_everything
-			}
-		}
-	}
-
 	russia_attack_YAM = {
 
 		icon = eng_propaganda_campaigns
@@ -934,9 +895,7 @@ russia_category = {
 		allowed = {
 			OR = {
 			original_tag = CHU
-			original_tag = YAK
 			original_tag = SOV
-			original_tag = TAY
 			original_tag = OVO
 			}
 		}

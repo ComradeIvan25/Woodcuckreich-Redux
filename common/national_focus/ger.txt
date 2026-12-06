@@ -39,7 +39,7 @@ focus_tree = {
 	focus = {
 		id = GER_shrodernomics
 		icon = GFX_focus_GER_gerhardnomics
-		x = -1
+		x = -2
 		y = 1
 
 		prerequisite = {focus = GER_spring}
@@ -84,6 +84,32 @@ focus_tree = {
 		completion_reward = {
 			GER = {
 				country_event = { id = ger.10 }
+			}
+		}
+	}
+
+	focus = {
+		id = GER_bundeswehr
+		icon = GFX_focus_GER_bundeswehr_report
+		x = -3
+		y = 2
+
+		prerequisite = {focus = GER_shrodernomics}
+		mutually_exclusive = { }
+		relative_position_id = GER_spring
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			GER = {
+				country_event = { id = ger.19 }
 			}
 		}
 	}
@@ -207,11 +233,12 @@ focus_tree = {
 		y = 3
 
 		prerequisite = {focus = GER_ost}
+		prerequisite = {focus = GER_bundeswehr}
 		prerequisite = {focus = GER_orthodoxy focus = GER_contact focus = GER_ddr}
 		mutually_exclusive = { }
 		relative_position_id = GER_spring
 		
-		cost = 6
+		cost = 10
 		ai_will_do = {
 			factor = 1
 		}

@@ -22,6 +22,36 @@ country_event = {
 	}
 }
 
+#war2#
+country_event = {
+	id = irq.2
+	title = irq.2.t
+	desc = irq.2.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = irq.2.a
+		if = {
+			limit = {
+				ISR = {
+				exists = yes
+				}
+			}
+            		IRQ = {
+				declare_war_on = {
+				type = annex_everything
+				target = ISR
+				}	
+            		}
+		}	
+		news_event = { id = wnews.17 days = 1 }
+	}
+}
+
+
 
 
 

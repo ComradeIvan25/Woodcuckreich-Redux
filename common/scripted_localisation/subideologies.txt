@@ -89,10 +89,27 @@ defined_text = {
 	name = GetSubIdeologySer
 	text = {
 		trigger = {
+			has_country_leader_ideology = serbianism_sub
+		}
+		localization_key = serbianism_sub		
+	}
+	text = {
+		trigger = {
 			has_country_leader_ideology = seseljism
 		}
-		localization_key = seseljism
-		
+		localization_key = seseljism		
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = falangism
+		}
+		localization_key = falangism		
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = zovism
+		}
+		localization_key = zovism		
 	}
 }
 defined_text = {
@@ -127,6 +144,12 @@ defined_text = {
 			has_country_leader_ideology = hoholism
 		}
 		localization_key = hoholism
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = spartanism
+		}
+		localization_key = spartanism
 	}
 }
 defined_text = {
@@ -313,13 +336,7 @@ defined_text = {
 			has_country_leader_ideology = fascism_ideology
 		}
 		localization_key = fascism_ideology
-	}
-	text = {
-		trigger = {
-			has_country_leader_ideology = falangism
-		}
-		localization_key = falangism
-	}
+	}s
 	text = {
 		trigger = {
 			has_country_leader_ideology = clerical_fascism

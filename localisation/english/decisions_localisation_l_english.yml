@@ -1,6 +1,6 @@
 ﻿l_english:
  italy_powerstruggle_category:0 "The Great Conspiracy"
- italy_powerstruggle_category_desc:0 "While Italy on the surface is seen as chaotic mess, following the Rome bombing, on the inside the things are much worse.\n\n§RWe must make sure that, despite all our factional differences, we do not let the Shadow Government prevail over Woodstock's rule.§!\n\nWoodcuck influence: [?woodcuck_influence_var|Y0]/100\n\nMeloni influence: [?meloni_influence_var|Y0]/100\n\nBordiga influence: [?bordiga_influence_var|Y0]/100\n\n§RP2 influence: [?p2_influence_var|Y0]/100§!"
+ italy_powerstruggle_category_desc:0 "While Italy on the surface is seen as chaotic mess, following the Rome bombing, on the inside the things are much worse.\n\nThe Party is on the verge of splitting itself apart as Dvce's authority is seemingly crumbling bit by bit under the weight of an internal shadow threat only known as Propaganda Due.\n\n§RWe must make sure that, despite all our factional differences, we do not let the Shadow Government prevail over Dvce's rule.§!\n\nWoodcuck's Influence: [?woodcuck_influence_var|Y0]\n\nMeloni's Influence: [?meloni_influence_var|Y0]\n\nBordiga's Influence: [?bordiga_influence_var|Y0]\n\n§RP2 Influence: [?p2_influence_var|Y0]!"
  
  italy_powerstruggle_meloni_influence_gain_mission:0 "§RMeloni is Gaining Influence!§!"
  meloni_influence_gain_10:0 "§YMeloni will gain 10 Points of Influence!§!"
@@ -153,8 +153,11 @@
  burgundy_charlemagne_assasinate_men:0 "Assasinate Their Soldiers"
  burgundy_charlemagne_reinforce_men_french:0 "Reinforce Garrisons with Charlemagne Soldiers"
 
- france_empire_category:0 "Jvpiter's Ambition"
+ france_empire_category:0 "Building an Empire"
  france_empire_category_desc:0 "With Germany engulfed in the chaos of civil war, one must do whatever is necessary to survive... and win.\n\n§RI can't wait for Germany to fall into chaos so MY ideology will rise from the ashes!§!"
+ deport_germans_alsace:0 "Jvpiter's Ambition"
+ deport_germans_lorraine:0 "Jvpiter's Ambition"
+ deport_germans_rhineland:0 "Jvpiter's Ambition"
 
 
  america_category:0 "Unifying the States"
@@ -175,9 +178,10 @@
 
  kazakh_unify:0 "The Reunification of Northern Kazakhstan"
  russia_attack_KAZ:0 "Attack the Kazakh SSR"
- russia_attack_POL:0 "Attack Nowa Polska"
  russia_attack_ALT:0 "Attack the Wagner Group"
  russia_attack_MEL:0 "Attack the Holy Regency of the Holy Russ"
+ russia_attack_BUK:0 "Attack Nowa Polska"
+ russia_attack_UZB:0 "Attack the Governorate of the Steppe"
 
  siberia_unify:0 "The Reunification of West Siberia"
  russia_attack_TAY:0 "Attack the Siberian State"
@@ -224,3 +228,13 @@
  morokkko_category:0 "Spanish-Morokkkan Hyperwar"
  morokkko_category_desc:0 "Chud on chud violence."
  morokkko_end_war:0 "Proclaim Victory"
+
+ expedition_category:0 "Expedition - Niflheim"
+ expedition_category_desc:0 "Winds of the North have been calling for the most trusted souls of the mortal earth.\n\nIn the cold north of the northern hemisphere lies the land of ancient Gods and myths. The names may range, from Thule to Hyperborea, but the call of this wild and unattained land seeks for the ones, the chosen tribe, to conquer it and unlock its true might, for they shall conquer the Earth.\n\nExpedition Progress: [?expedition_progress|Y0]"
+ conditions_worsen_mission:0 "§RConditions Worsen...§!"
+ send_scouting:0 "Send a Scouting Mission"
+ establish_forward_base:0 "Establish a Forward Base"
+ establish_supply_routes:0 "Establish Supply Routes"
+ increase_expedition_manpower:0 "Increase Expedition Menpower"
+ increase_shipment:0 "Increase Shipment"
+ claim_expedition_victory:0 "§RGaze Into the Abyss§!"

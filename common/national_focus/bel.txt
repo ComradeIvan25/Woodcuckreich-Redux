@@ -58,7 +58,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_manpower = 200000
+			add_manpower = 250000
 		}
 	}
 
@@ -72,7 +72,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = BEL_leader
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -92,7 +92,7 @@ focus_tree = {
 			}
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 400
+				amount = 500
 			}
 			add_equipment_to_stockpile = {
 				type = early_fighter
@@ -111,7 +111,7 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = BEL_leader
 		
-		cost = 3
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -125,18 +125,22 @@ focus_tree = {
 			add_political_power = -75
 			add_war_support = 0.05
 			add_offsite_building = { type = arms_factory level = 1 }
-			add_offsite_building = { type = civilian_factory level = 2 }
+			add_offsite_building = { type = industrial_complex level = 1 }
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
+				amount = 5000
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
 				amount = 2500
 			}
 		}
 	}
 
 	focus = {
-		id = BEL_grandpas
-		icon = GFX_focus_BEL_old
-		x = 0
+		id = BEL_stasi
+		icon = GFX_focus_SSK_long_hand_of_stasi
+		x = -1
 		y = 2
 
 		prerequisite = {focus = BEL_morbilise}
@@ -145,7 +149,60 @@ focus_tree = {
 		mutually_exclusive = { }
 		relative_position_id = BEL_leader
 		
-		cost = 5
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SSK = {
+				country_event = { id = ger.20 }
+			}
+		}
+	}
+
+	focus = {
+		id = BEL_factories
+		icon = GFX_focus_UKR_beating_heart_of_ukraine
+		x = 1
+		y = 2
+
+		prerequisite = {focus = BEL_morbilise}
+		prerequisite = {focus = BEL_old_guns}
+		prerequisite = {focus = BEL_help}
+		mutually_exclusive = { }
+		relative_position_id = BEL_leader
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 2 }
+		}
+	}
+
+	focus = {
+		id = BEL_grandpas
+		icon = GFX_focus_BEL_old
+		x = 0
+		y = 3
+
+		prerequisite = {focus = BEL_stasi}
+		prerequisite = {focus = BEL_factories}
+		mutually_exclusive = { }
+		relative_position_id = BEL_leader
+		
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -165,13 +222,13 @@ focus_tree = {
 		id = BEL_hitlerjugend
 		icon = GFX_focus_BEL_kids
 		x = -1
-		y = 3
+		y = 4
 
 		prerequisite = {focus = BEL_grandpas}
 		mutually_exclusive = { }
 		relative_position_id = BEL_leader
 		
-		cost = 4
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -181,7 +238,10 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_manpower = 10000
+			SSK = {
+				country_event = { id = ger.21 }
+			}
+			add_manpower = 100000
 			add_stability = -0.05
 			add_war_support = 0.1
 				swap_ideas = {
@@ -196,13 +256,13 @@ focus_tree = {
 		id = BEL_volk
 		icon = GFX_focus_BEL_volk
 		x = 1
-		y = 3
+		y = 4
 
 		prerequisite = {focus = BEL_grandpas}
 		mutually_exclusive = { }
 		relative_position_id = BEL_leader
 		
-		cost = 4
+		cost = 3
 		ai_will_do = {
 			factor = 1
 		}
@@ -221,7 +281,7 @@ focus_tree = {
 		id = BEL_for
 		icon = GFX_focus_BEL_charge
 		x = 0
-		y = 4
+		y = 5
 
 		prerequisite = {focus = BEL_volk}
 		prerequisite = {focus = BEL_hitlerjugend}

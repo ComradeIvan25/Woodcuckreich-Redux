@@ -10,11 +10,11 @@ state={
 		victory_points = {
 			8066 1
 		}
-		owner = OGA
+		owner = AFG
 		buildings = {
 			infrastructure = 1
 		}
-		add_core_of = OGA
+		add_core_of = AFG
 	}
 
 	provinces={

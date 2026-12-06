@@ -27,7 +27,7 @@
   GFX_SPEVNT_Arabs_TEXT:0 "Oh great Rais al-Sisi, revive the spirit of the Pharaoh, of Salahuddin, of Nasser, now is the time to unleash the sons of Egypt and once again conquer the Jews.\n §Y-The Woodstock-§!"
   GFX_SPEVNT_French_Invasion:0 "FALL SCHWARZ"
   GFX_SPEVNT_French_Invasion_TEXT:0 "Right action is better than knowledge; but in order to do what is right, we must know what is right.\n§Y-Charlemagne-§!"
-  GFX_SPEVNT_Austrian_Invasion:0 "AUSTRIAN UNIFICATION"
+  GFX_SPEVNT_Austrian_Invasion:0 "AVSTRIAN UNIFICATION"
   GFX_SPEVNT_Austrian_Invasion_TEXT:0 "I will destroy Austrian Neutrality now!\n§Y-Gunther Fehlinger-§!"
   GFX_SPEVNT_Russo_Afghan_War:0 "RUSSO-AFGHAN WAR"
   GFX_SPEVNT_Russo_Afghan_War_TEXT:0 "Why fly all the way to Germany? They are Afghan, just dump them in ocean.\n §Y-Bonty48-§!"
@@ -41,6 +41,10 @@
   GFX_SPEVNT_LEAD_TEXT:0 "The first method for estimating the intelligence of a ruler is to look at the men he has around him.\n §Y-Niccolò Machiavelli-§!"
   GFX_SPEVNT_BURG_ASC:0 "BURGUNDIAN ASCENSION"
   GFX_SPEVNT_BURG_ASC_TEXT:0 "My name is Ozymandias, King of Kings:\nLook on my works, ye Mighty, and despair!\n §Y-Ozymandias-§!"
+  GFX_SPEVNT_ITALO_FRENCH:0 "SECOND GALLIC WAR"
+  GFX_SPEVNT_ITALO_FRENCH_TEXT:0 "I have come not to make war on the Italians, but to aid the Italians against Rome.\n §Y-Hannibal-§!"
+  GFX_SPEVNT_DEAD:0 "DEAD AWAKEN"
+  GFX_SPEVNT_DEAD_TEXT:0 "Hell is empty, and all the devils are here.\n §Y-William Shakespeare-§!"
 
 
   GFX_SPEVNT_America:0 "AMERIKKKAN WAR"
@@ -60,5 +64,6 @@
   GFX_SPEVNT_America_Reunif_Conf:0 "AMERIKKKAN REUNIFICATION"
   GFX_SPEVNT_America_Reunif_Conf_TEXT:0 "The Spirit of Che, Franco and Castro guides the Revolutionary Brotherhood of Cuba and Spain.\n §Y-Lord Commissar-§!"
 
-
+  GFX_SPEVNT_Russian_Reunif_WRRF:0 "RUSSIAN REUNIFICATION"
+  GFX_SPEVNT_Russian_Reunif_WRRF_TEXT:0 "We shall paint the red stars on our tanks with the blood of the reactionary children.s\n §Y-Paco-§!"
 

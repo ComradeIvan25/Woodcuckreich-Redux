@@ -96,14 +96,14 @@ declare_war_on = {
 }
 
 set_politics = {
-	ruling_party = fascism
+	ruling_party = serbianism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	fascism = 100
+	serbianism = 100
 }
 
 recruit_character = ALT_prigozhin

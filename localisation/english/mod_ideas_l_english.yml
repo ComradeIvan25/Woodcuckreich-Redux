@@ -1,7 +1,7 @@
 ﻿l_english:
  ITA_wawa_name:0 "The Woodsotck"
  ITA_wawa_name_desc:0 ""
- ITA_victory_name:0 "Overfunded Military"
+ ITA_victory_name:0 "Overstreched Empire"
  ITA_victory_name_desc:0 ""
  ITA_bordiga_name:0 "The Bordiganomics"
  ITA_bordiga_name_desc:0 "To keep the economy and Bordiga alive, we must focus most of our industry on production of Lasagna. This, while it keeps our industry somewhat afloat and Bordiga alive, has also made our economic situation very difficult, thus leaving the European markets in complete German control."
@@ -72,7 +72,7 @@
  CSB_vanguard_name_desc:0 "Judeo-Bolshevism in America won't come easy it seems... When we revolted, we did his best, but it seems that the American lands are more reactionary than previously thought. Liberals, Sokkkdems, Maoists, all of them rejected the rightfull revolution that was brought to them, and for that, they shall pay!"
 
  WAS_vanguard_name:0 "New Vanguard of Maoism"
- WAS_vanguard_name_desc:0 "While comrade Nixon lead our party through tough times of the American collapse, he is no longer in state to lead it perfectly as Chairman Gonzalo would have wanted it. Therefor new vanguard shall take place, comrade Reagan shall lead American people to the victory in the Protracted People's War!"
+ WAS_vanguard_name_desc:0 "Our enemies are all those in the league with imperialism. The buerocrats, the big landlord class and the reactionary sections of the intelligentia. We shall elimenate them all and bring forth the victory in the Protracted Peoples' War!"
  WAS_long_march_name:0 "Memories of the Long March"
  WAS_long_march_name_desc:0 "In the wake of the Great Woodcuckkrieg, all order collapsed in America as many warlords saw to take their place on its land. One of them was president Biden, who declared his unquestioned rule in Washington, thus beginning the bloody July which saw martial law, murder and arrest of thousands of our fellow Maoist resistance fighters. In such tough conditions, central committee, lead by comrade Nixon, made a decision to undergo the "Long March" to the more favorable positions in Ohio. More than 20 000 of fighters followed the central committee on this dangerous journey, scoring several victories against our enemies and securing the survival of our revolutionary cause."
 
@@ -110,6 +110,10 @@
  FRA_new_army_name_desc:0 ""
  FRA_belgians_name:0 "Belgian Volunteers"
  FRA_belgians_name_desc:0 ""
+ FRA_spartanism_name:0 "Spartan Spirit"
+ FRA_spartanism_name_desc:0 ""
+ FRA_economy_name:0 "Economy of Destruction"
+ FRA_economy_name_desc:0 ""
 
  OCC_macron_name:0 "Macron's Legacy"
  OCC_macron_name_desc:0 ""
@@ -121,8 +125,8 @@
  PAL_finest_name_desc:0 ""
  PAL_jews_name:0 "Zionist Influence"
  PAL_jews_name_desc:0 ""
- PAL_mao_name:0 "Palestinian Maoist Resistance"
- PAL_mao_name_desc:0 ""
+ PAL_mao_name:0 "Memories of the Great Proletarian Intifada"
+ PAL_mao_name_desc:0 "When the economic crisis exploaded a decade ago and the Imperium's cracks showed up in the open, the Holy Land did not remain still. In combination with the Serbian revolt, Democratic Front of Palestine, a Maoist militant organization, rose up and began the Great Proletarian Intifada.\n\nTheir dream of a free Palestine did not come to pass, but Rome paid a heavy toll. The countryside has remained a free place for both the DFP and the Jews to fight over control as Italian garrisons are confined to the cities and the heavily militarized border with Syria.\n\nThe Intifada may not have succeeded, but it has given Italy a bloody nose and enough time to the Palestinians to organize and prepare for another major strike."
  PAL_reinforcements_name:0 "Increased Italian Presence"
  PAL_reinforcements_name_desc:0 ""
 
@@ -197,6 +201,9 @@
  GER_gazprom_name:0 "Gazprom Connections"
  GER_gazprom_name_desc:0 "Live Vladolf Putler Reaction"
 
+ GER_legitemate_name:0 "High Legitemacy"
+ GER_legitemate_name_desc:0 ""
+
 
  BEL_anarchists_name:0 "Anarchist Support"
  BEL_anarchists_name_desc:0 "There will never be succesful anarchist revolut-"
@@ -229,7 +236,7 @@
  YUG_vet_name_desc:0 "For more than 20 years we have fought. We have been there, on the first lines of defence of our fatherland since the first days of the war, since the first Italian invader set foot on our holy land. We didn't give up during the Great Woodcuckkrieg, we didn't give up during the Revolt and we sure as hell won't give up now!"
 
 
- HUN_terror_name:0 "Gas Terror Campaign"
+ HUN_terror_name:0 "Pacification Campaign"
  HUN_terror_name_desc:0 "Despite our most noble cause, many Bulgarians do not accept our rule here. That is why we must utilize the chemical weapons to purify and pacify the area."
 
  MAC_shield_name:0 "The Shield of Serbia"
@@ -249,9 +256,9 @@
  FRA_shadow_state_name:0 "Shadow State"
  FRA_shadow_state_name_desc:0 "Within the Ordensstaat, if we do not have total control then we have nothing. All information leaving our territory is closely monitored and highly restricted, with all media sources within controlled by the state. Foreign visitors are non existent, with access only rarely granted to high ranking officials from the wider Reich. They will know us only from what we want them to know. We are the Schattenstaat, or Shadow State, in the heart of Europe."
  FRA_fdp_officers_name:0 "Integrated Bundeswehr"
- FRA_fdp_officers_name_desc:0 ""
+ FRA_fdp_officers_name_desc:0 "With collapse of the Fatherland, many soldiers of Bundeswehr's border garrisons found themselves without a state. Naturally, many of them flocked over to us as we stand as the last remaining pure Aryan state."
  FRA_ss_insurgency_name:0 "SS Insurgency"
- FRA_ss_insurgency_name_desc:0 ""
+ FRA_ss_insurgency_name_desc:0 "while the core of the Himmler's state has been destroyed in a swift coup, there still remain those unwilling to accept the end of their beloved Ordenstaat."
  FRA_new_army_name:0 "New French Army"
  FRA_new_army_name_desc:0 ""
  FRA_leader_name:0 "Heil the Leader"
@@ -261,7 +268,7 @@
  FRA_arms_name:0 "Lords of War"
  FRA_arms_name_desc:0 ""
  FRA_10_1_name:0 "10:1"
- FRA_10_1_name_desc:0 "Despite our best efforts at increasing our manpower, it seems that we still find ourselves in deficit. While our Ordenstaat was holding only one part of France, we were able to establish German superiority in numbers, with roughly 2 German colonists to 1 French civilian. Now, with out recent expansion, the situation is different. We find oursevles outnumbered and despite our best efforts at recruiting native collaborators, our soldiers find themselves outnumbered 10 to 1, and even if only half of those civilians turn out to be resitance fighters, we are in grave trouble..."
+ FRA_10_1_name_desc:0 "Despite our best efforts at increasing our manpower, it seems that we still find ourselves in deficit. While our Ordenstaat was holding only one part of France, we were able to establish German superiority in numbers, with roughly 2 German colonists to 1 French civilian. Now, with out recent expansion, the situation is different. Despite our best efforts at recruiting native collaborators, our soldiers find themselves outnumbered 10 to 1, and even if only half of those civilians turn out to be resitance fighters, we are in grave trouble..."
  FRA_savior_of_west_name:0 "Saviors of the West"
  FRA_savior_of_west_name_desc:0 ""
  FRA_death_name:0 "Endsieg"
@@ -270,6 +277,10 @@
  FRA_revolution_name_desc:0 ""
  FRA_pure_ss_name:0 "Pure SS"
  FRA_pure_ss_name_desc:0 ""
+ FRA_gaul_name:0 "Gallic Identity"
+ FRA_gaul_name_desc:0 ""
+ FRA_zombies_name:0 "Army of the Dead"
+ FRA_zombies_name_desc:0 ""
 
  POL_nationality_name:0 "A Nation Erased"
  POL_nationality_name_desc:0 "§RPoland doesn't deserve to exist.§!"
@@ -403,9 +414,11 @@
 
  ENG_lion_name:0 "The Wounded Lion"
  ENG_lion_name_desc:0 ""
+ ENG_struggle_name:0 "The Inner Struggle"
+ ENG_struggle_name_desc:0 ""
 
  KOM_hate_name:0 "Fueled by Hate"
- KOM_hate_name_desc:0 "During the Last Trial, each of us saw and faced Hell on Earth. The Nazis razed our cities, slaughtered our families, and shattered the Union we worked so hard to build. And as the world unraveled around us, we resolved to never again allow the Teuton to despoil our homes. Never again would we tremble in fear as the jackboot trampled on our soil.\n\nWhatever the cost, whatever the sacrifice, the day of the §RGreat Trial§! will come.\n\nOn that day, they will feel our terrible vengeance."
+ KOM_hate_name_desc:0 "During the Last Trial, each of us saw and faced Hell on Earth. The Social-Democrats razed our cities, slaughtered our families, and shattered the Union we worked so hard to build. And as the world unraveled around us, we resolved to never again allow the Teuton to despoil our homes. Never again would we tremble in fear as the jackboot trampled on our soil.\n\nWhatever the cost, whatever the sacrifice, the day of the §RGreat Trial§! will come.\n\nOn that day, they will feel our terrible vengeance."
  KOM_z_name:0 "Z"
  KOM_z_name_desc:0 "I Z, therefor I POBEDA."
 
@@ -417,5 +430,8 @@
 
  YUN_red_white_name:0 "Under a Red and White Sun"
  YUN_red_white_name_desc:0 ""
+
+ UZB_terror_name:0 "Pacification Campaign"
+ UZB_terror_name_desc:0 ""
 
 "§R§!"

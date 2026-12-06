@@ -42,6 +42,93 @@ ideas = {
 			}
 		}
 
+		FRA_spartanism = {
+			name = FRA_spartanism_name
+
+			removal_cost = -1
+
+			picture = FRA_spartan_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+			        consumer_goods_factor = -0.2
+			}
+		}
+
+		FRA_economy = {
+			name = FRA_economy_name
+
+			removal_cost = -1
+
+			picture = FRA_spartan_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				factory_output_factor = 0.1
+			}
+		}
+
+		FRA_economy3 = {
+			name = FRA_economy_name
+
+			removal_cost = -1
+
+			picture = FRA_spartan_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				factory_output_factor = 0.2
+			        production_speed_industrial_complex_factor = -0.1
+			        production_speed_arms_factory_factor = 0.2
+			}
+		}
+
+		FRA_economy1 = {
+			name = FRA_economy_name
+
+			removal_cost = -1
+
+			picture = FRA_spartan_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				factory_output_factor = 0.15
+			        production_speed_industrial_complex_factor = 0.1
+			        production_speed_arms_factory_factor = 0.05
+			}
+		}
+
+		FRA_economy2 = {
+			name = FRA_economy_name
+
+			removal_cost = -1
+
+			picture = FRA_spartan_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				factory_output_factor = 0.2
+			        production_speed_industrial_complex_factor = 0.2
+			        production_speed_arms_factory_factor = 0.1
+			}
+		}
+
 		FRA_burgundian_system = {
 			name = FRA_burgundian_system_name
 
@@ -75,7 +162,7 @@ ideas = {
 			modifier = {
 				political_power_gain = -0.05
 				stability_factor = 0.2
-			        consumer_goods_factor = -0.05
+			        consumer_goods_factor = -0.1
 			        production_speed_industrial_complex_factor = -0.05
 			        production_speed_arms_factory_factor = 0.1
 			}
@@ -118,6 +205,44 @@ ideas = {
 				army_org_factor = 0.2
 				army_morale_factor = 0.15
 				conscription_factor = -0.35
+			}
+		}
+
+		FRA_zombies = {
+			name = FRA_zombies_name
+
+			removal_cost = -1
+
+			picture = FRA_night_of_the_living_dead_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				war_support_factor = 0.5
+				army_attack_factor = 0.3
+				army_defence_factor = 0.3
+				army_org_factor = -0.3
+				army_morale_factor = 0.2
+				conscription_factor = 0.7
+			}
+		}
+
+		FRA_gaul = {
+			name = FRA_gaul_name
+
+			removal_cost = -1
+
+			picture = FRA_gallic_spirit_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_core_defence_factor = 0.15
+				conscription_factor = 0.3
 			}
 		}
 
@@ -386,8 +511,28 @@ ideas = {
 
 			modifier = {
 				compliance_gain = -0.015
-				stability_factor = -0.1
+				resistance_damage_to_garrison = 0.2
+				stability_factor = -0.15
 				war_support_factor = -0.1
+			}
+		}
+
+		FRA_ss_insurgency_1 = {
+			name = FRA_ss_insurgency_name
+
+			removal_cost = -1
+
+			picture = FRA_pacification_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				compliance_gain = -0.01
+				resistance_damage_to_garrison = 0.1
+				stability_factor = -0.1
+				war_support_factor = -0.05
 			}
 		}
 
@@ -544,9 +689,7 @@ ideas = {
 			}
 
 			modifier = {
-				production_factory_efficiency_gain_factor = 0.15
-			        production_speed_industrial_complex_factor = 0.1
-			        production_speed_arms_factory_factor = 0.2
+			        production_speed_arms_factory_factor = 0.1
 			}
 		}
 

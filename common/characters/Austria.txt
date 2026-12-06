@@ -15,7 +15,7 @@ characters = {
 		}
 	}
 
-	AUS_pssykkko = {
+	PSY_pssykkko = {
 		name = "Psycho"
 		portraits = {
 			civilian = {
@@ -23,7 +23,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = essoteric_democracy
+			ideology = spartanism
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1

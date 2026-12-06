@@ -1,6 +1,5 @@
 characters = {
 
-
 	RHR_comradegrok = {
 		name = "ComradeGrok"
 		portraits = {
@@ -10,6 +9,21 @@ characters = {
 		}
 		country_leader = {
 			ideology = socialism
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	AFG_yiddishbro = {
+		name = "Afghan Yiddishbro"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ISR/Yiddishbro_afghan.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
@@ -54,7 +68,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = despotism
+			ideology = zovism
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
@@ -69,7 +83,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = fascism_ideology
+			ideology = zovism
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1
@@ -85,6 +99,21 @@ characters = {
 		}
 		country_leader = {
 			ideology = zhirk
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
+	UZB_zhirk = {
+		name = "Vladimir Zhirinovsky"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/TAY/zhirk_1.png"
+			}
+		}
+		country_leader = {
+			ideology = serbianism_sub
 			traits = {}
 			expire = "2050.3.1.1"
 			id = -1

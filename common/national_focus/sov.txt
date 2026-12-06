@@ -12,7 +12,7 @@ focus_tree = {
 	
 	default = no
 	focus = {
-		id = SOV_zion
+		id = SOV_remenant
 		icon = GFX_focus_SOV_evrazija
 		x = 9
 		y = 0
@@ -39,12 +39,12 @@ focus_tree = {
 	}
 	
 	focus = {
-		id = SOV_children
+		id = SOV_bukharin
 		icon = GFX_focus_SOV_children
 		x = -2
 		y = 1
 
-		prerequisite = {focus = SOV_zion}
+		prerequisite = {focus = SOV_remenant}
 		mutually_exclusive = { }
 		relative_position_id = SOV_zion
 		
@@ -68,12 +68,12 @@ focus_tree = {
 	}
 
 	focus = {
-		id = SOV_nkvd
+		id = SOV_yagoda
 		icon = GFX_focus_SOV_chekkka
 		x = 0
 		y = 1
 
-		prerequisite = {focus = SOV_zion}
+		prerequisite = {focus = SOV_remenant}
 		mutually_exclusive = { }
 		relative_position_id = SOV_zion
 		
@@ -98,12 +98,12 @@ focus_tree = {
 	}
 
 	focus = {
-		id = SOV_deport
+		id = SOV_goyim
 		icon = GFX_focus_SOV_deport
 		x = +2
 		y = 1
 
-		prerequisite = {focus = SOV_zion}
+		prerequisite = {focus = SOV_remenant}
 		mutually_exclusive = { }
 		relative_position_id = SOV_zion
 		
@@ -136,14 +136,14 @@ focus_tree = {
 	}
 
 	focus = {
-		id = SOV_speech
+		id = SOV_faith
 		icon = GFX_focus_SOV_speech
 		x = 0
 		y = 2
 
-		prerequisite = {focus = SOV_nkvd}
-		prerequisite = {focus = SOV_children}
-		prerequisite = {focus = SOV_deport}
+		prerequisite = {focus = SOV_bukharin}
+		prerequisite = {focus = SOV_yagoda}
+		prerequisite = {focus = SOV_goyim}
 		mutually_exclusive = { }
 		relative_position_id = SOV_zion
 		
@@ -164,12 +164,12 @@ focus_tree = {
 	}
 
 	focus = {
-		id = SOV_dead
+		id = SOV_presidium
 		icon = GFX_focus_SOV_dead
-		x = 0
+		x = -2
 		y = 3
 
-		prerequisite = {focus = SOV_speech}
+		prerequisite = {focus = SOV_faith}
 		mutually_exclusive = { }
 		relative_position_id = SOV_zion
 		
@@ -184,6 +184,60 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 		news_event = { id = news.2 }
+			SOV = {
+				country_event = { id = sov.4 days = 2 }
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_army
+		icon = GFX_focus_SOV_dead
+		x = 2
+		y = 3
+
+		prerequisite = {focus = SOV_faith}
+		mutually_exclusive = { }
+		relative_position_id = SOV_zion
+		
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		news_event = { id = news.2 }
+			SOV = {
+				country_event = { id = sov.4 days = 2 }
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_campaign
+		icon = GFX_focus_SOV_dead
+		x = 0
+		y = 4
+
+		prerequisite = {focus = SOV_presidium}
+		prerequisite = {focus = SOV_army}
+		mutually_exclusive = { }
+		relative_position_id = SOV_zion
+		
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
 			SOV = {
 				country_event = { id = sov.4 days = 2 }
 			}

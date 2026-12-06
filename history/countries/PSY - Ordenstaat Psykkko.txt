@@ -306,7 +306,7 @@ add_ideas = AUS_libs
 
 add_ideas = PSY_Herbert_Otto_Gille_adv
 
-recruit_character = AUS_pssykkko
+recruit_character = PSY_pssykkko
 
 recruit_character = GER_felix_steiner
 recruit_character = GER_heinz_guderian

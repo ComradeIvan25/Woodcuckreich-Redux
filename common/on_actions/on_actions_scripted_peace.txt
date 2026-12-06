@@ -6,28 +6,828 @@ on_actions = {
 	### ROOT is the county that loses the war and the tag below should the country that loses ###
 	
 	on_capitulation = {
-		effect = {	
+		effect = {
+					
+					### ISR VS PAL - ISR W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ISR
+							}
+							ROOT = {
+								original_tag = PAL
+							}
+						}
+
+						ISR = {
+							white_peace = PAL
+							news_event = { id = wnews.19 days = 1 }
+						}
+	
+						ISR = {
+							annex_country = {
+							target = PAL
+							transfer_troops = no
+							}
+						}
+						PAL = {
+							every_core_state = {
+								add_core_of = ISR
+							}
+						}
+						
+					}
+					
+					### ISR VS PAL - PAL W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PAL
+							}
+							ROOT = {
+								original_tag = ISR
+							}
+						}
+
+						PAL = {
+							white_peace = ISR
+							news_event = { id = wnews.53 days = 1 }
+						}
+	
+						PAL = {
+							annex_country = {
+							target = ISR
+							transfer_troops = no
+							}
+						}
+						ISR = {
+							every_core_state = {
+								add_core_of = PAL
+							}
+						}
+						
+					}
+
+					### ISR VS IRQ - ISR W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ISR
+							}
+							ROOT = {
+								original_tag = IRQ
+							}
+						}
+
+						ISR = {
+							white_peace = IRQ
+						}
+	
+						ISR = {
+							annex_country = {
+							target = IRQ
+							transfer_troops = no
+							}
+						}
+						
+					}
+					
+					### ISR VS IRQ - IRQ W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = IRQ
+							}
+							ROOT = {
+								original_tag = ISR
+							}
+						}
+
+						IRQ = {
+							white_peace = ISR
+						}
+	
+						IRQ = {
+							annex_country = {
+							target = ISR
+							transfer_troops = no
+							}
+						}
+						ISR = {
+							every_core_state = {
+								add_core_of = IRQ
+							}
+						}
+						
+					}
 
 
 					###FRANCE CONQUEST###
+
+					### FRA VS ALB - FRA W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = ALB
+							}
+						}
+
+						FROM = {
+							white_peace = ALB
+						}
+	
+						FROM = {
+							annex_country = {
+							target = ALB
+							transfer_troops = no
+							}
+						}
+						ALB = {
+							every_core_state = {
+								add_core_of = FROM
+							}
+						}
+						
+					}
+
+					### FRA VS BUL - BUL W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = BUL
+							}
+						}
+
+						FROM = {
+							white_peace = BUL
+						}
+	
+						FROM = {
+							annex_country = {
+							target = BUL
+							transfer_troops = no
+							}
+						}
+						BUL = {
+							every_core_state = {
+								add_core_of = FROM
+							}
+						}
+						
+					}
+
+					### FRA VS ITA - FRA W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = ITA
+							}
+						}
+
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								white_peace = PAL
+								white_peace = ETH
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+							ITA = {
+								every_core_state = {
+									add_core_of = FROM
+								}
+							}
+						ETH = {
+								transfer_state = 551
+								transfer_state = 886
+								transfer_state = 883
+								transfer_state = 457
+								transfer_state = 456
+								transfer_state = 907
+								transfer_state = 453
+								transfer_state = 446
+								transfer_state = 447
+								transfer_state = 767
+								transfer_state = 552
+								transfer_state = 452
+								transfer_state = 273
+								transfer_state = 775
+								transfer_state = 663
+								transfer_state = 451
+								transfer_state = 450
+								transfer_state = 662
+								transfer_state = 449
+								transfer_state = 661
+								transfer_state = 448
+								transfer_state = 665
+								transfer_state = 458
+						}
+
+						ETH = {
+								add_state_core = 551
+								add_state_core = 886
+								add_state_core = 883
+								add_state_core = 457
+								add_state_core = 456
+								add_state_core = 907
+								add_state_core = 453
+								add_state_core = 446
+								add_state_core = 447
+								add_state_core = 767
+								add_state_core = 552
+								add_state_core = 452
+								add_state_core = 273
+								add_state_core = 775
+								add_state_core = 663
+								add_state_core = 451
+								add_state_core = 450
+								add_state_core = 662
+								add_state_core = 449
+								add_state_core = 661
+								add_state_core = 448
+								add_state_core = 665
+								add_state_core = 458
+						}
+						}
+						else = {
+
+						FROM = {
+							white_peace = ITA
+							white_peace = ETH
+							white_peace = PAL
+						}
+	
+						FROM = {
+							puppet = ITA
+							transfer_state = 158
+							transfer_state = 735
+							transfer_state = 32
+							transfer_state = 21
+							transfer_state = 1
+						}
+						ITA = {
+							end_puppet = ETH
+							end_puppet = PAL
+						}
+						ETH = {
+								transfer_state = 551
+								transfer_state = 886
+								transfer_state = 883
+								transfer_state = 457
+								transfer_state = 456
+								transfer_state = 907
+								transfer_state = 453
+								transfer_state = 446
+								transfer_state = 447
+								transfer_state = 767
+								transfer_state = 552
+								transfer_state = 452
+								transfer_state = 273
+								transfer_state = 775
+								transfer_state = 663
+								transfer_state = 451
+								transfer_state = 450
+								transfer_state = 662
+								transfer_state = 449
+								transfer_state = 661
+								transfer_state = 448
+								transfer_state = 665
+								transfer_state = 458
+						}
+
+						ETH = {
+								add_state_core = 551
+								add_state_core = 886
+								add_state_core = 883
+								add_state_core = 457
+								add_state_core = 456
+								add_state_core = 907
+								add_state_core = 453
+								add_state_core = 446
+								add_state_core = 447
+								add_state_core = 767
+								add_state_core = 552
+								add_state_core = 452
+								add_state_core = 273
+								add_state_core = 775
+								add_state_core = 663
+								add_state_core = 451
+								add_state_core = 450
+								add_state_core = 662
+								add_state_core = 449
+								add_state_core = 661
+								add_state_core = 448
+								add_state_core = 665
+								add_state_core = 458
+						}
+						}
+						
+					}
+
+					### FRA VS SPR - FRA W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = SPR
+							}
+						}
+
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+							SPR = {
+								every_core_state = {
+									add_core_of = FROM
+								}
+							}
+						}
+						else = {
+
+							FROM = {
+								white_peace = SPR
+							}
+	
+							FROM = {
+								puppet = SPR
+								transfer_state = 165
+							}
+						}
+						
+					}
+
+					### FRA VS ROM - FRA W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = ROM
+							}
+						}
+
+						FROM = {
+							white_peace = ROM
+						}
+	
+						FROM = {
+							annex_country = {
+							target = ROM
+							transfer_troops = no
+							}
+						}
+						ROM = {
+							every_core_state = {
+								add_core_of = FROM
+							}
+						}
+						
+					}
+
+					### FRA VS YUG - FRA W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = YUG
+							}
+						}
+
+						FROM = {
+							white_peace = YUG
+						}
+	
+						FROM = {
+							annex_country = {
+							target = YUG
+							transfer_troops = no
+							}
+						}
+						YUG = {
+							every_core_state = {
+								add_core_of = FROM
+							}
+						}
+						
+					}
+
+					### FRA VS CRO - FRA W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = CRO
+							}
+						}
+
+						FROM = {
+							white_peace = CRO
+						}
+	
+						FROM = {
+							annex_country = {
+							target = CRO
+							transfer_troops = no
+							}
+						}
+						CRO = {
+							every_core_state = {
+								add_core_of = FROM
+							}
+						}
+						
+					}
+
+					### FRA VS BOS - FRA W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = BOS
+							}
+						}
+
+						FROM = {
+							white_peace = BOS
+						}
+	
+						FROM = {
+							annex_country = {
+							target = BOS
+							transfer_troops = no
+							}
+						}
+						BOS = {
+							every_core_state = {
+								add_core_of = FROM
+							}
+						}
+						
+					}
+
+					### FRA VS SWI ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = SWI
+							}
+						}
+
+						FROM = {
+							white_peace = SWI
+						}
+
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}	
+						else = { 				
+							FROM = {
+								puppet = SWI
+								transfer_state = 845
+							}
+						}	
+					}
+
+					### FRA VS GER ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = GER
+							}
+						}
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}
+						else = { 
+						FROM = {
+							white_peace = GER
+							news_event = { id = wnews.117 days = 1 }
+						}
+						
+						FROM = {
+							puppet = GER
+							puppet = SHL
+							puppet = DDR
+							puppet = AUS
+
+							transfer_state = 28
+							transfer_state = 8
+							transfer_state = 34
+							transfer_state = 6
+							transfer_state = 35
+							transfer_state = 42
+							transfer_state = 51
+							transfer_state = 7
+							transfer_state = 36
+						}
+						GER = {
+							set_cosmetic_tag = GER_french_cosmetic
+						}
+						SHL = {
+							transfer_state = 86
+							transfer_state = 807
+							transfer_state = 5
+							transfer_state = 763
+							transfer_state = 188
+
+							add_state_core = 86
+							add_state_core = 807
+							add_state_core = 5
+							add_state_core = 763
+							add_state_core = 188
+						}
+						AUS = {
+							transfer_state = 704
+							transfer_state = 152
+							transfer_state = 153
+							transfer_state = 848
+						}
+						DDR = {
+							transfer_state = 64
+							transfer_state = 65
+							transfer_state = 62
+							transfer_state = 61
+							transfer_state = 63
+							transfer_state = 68
+							transfer_state = 66
+							transfer_state = 69
+							transfer_state = 9
+							transfer_state = 75
+							transfer_state = 74
+
+							add_state_core = 64
+							add_state_core = 65
+							add_state_core = 62
+							add_state_core = 61
+							add_state_core = 63
+							add_state_core = 68
+							add_state_core = 66
+							add_state_core = 69
+							add_state_core = 9
+							add_state_core = 75
+							add_state_core = 74
+						}
+						}	
+					}
+
+					### FRA VS all other GERs ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = AUS
+								original_tag = SSK
+								original_tag = PSY
+								original_tag = GLU
+							}
+						}
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}	
+						else = { 
+						FROM = {
+							white_peace = ROOT
+							news_event = { id = wnews.117 days = 1 }
+						}
+
+						GER = {
+							set_cosmetic_tag = GER_french_cosmetic
+							annex_country = {
+							target = ROOT
+							transfer_troops = no
+							}
+						}
+
+						
+						FROM = {
+							puppet = GER
+							puppet = SHL
+							puppet = DDR
+							puppet = AUS
+
+							transfer_state = 28
+							transfer_state = 8
+							transfer_state = 34
+							transfer_state = 6
+							transfer_state = 35
+							transfer_state = 42
+							transfer_state = 51
+							transfer_state = 7
+							transfer_state = 36
+						}
+
+						SHL = {
+							transfer_state = 86
+							transfer_state = 807
+							transfer_state = 5
+							transfer_state = 763
+							transfer_state = 188
+
+							add_state_core = 86
+							add_state_core = 807
+							add_state_core = 5
+							add_state_core = 763
+							add_state_core = 188
+						}
+
+						AUS = {
+							transfer_state = 704
+							transfer_state = 152
+							transfer_state = 153
+							transfer_state = 848
+						}
+
+						DDR = {
+							transfer_state = 64
+							transfer_state = 65
+							transfer_state = 62
+							transfer_state = 61
+							transfer_state = 63
+							transfer_state = 68
+							transfer_state = 66
+							transfer_state = 69
+							transfer_state = 9
+							transfer_state = 75
+							transfer_state = 74
+
+							add_state_core = 64
+							add_state_core = 65
+							add_state_core = 62
+							add_state_core = 61
+							add_state_core = 63
+							add_state_core = 68
+							add_state_core = 66
+							add_state_core = 69
+							add_state_core = 9
+							add_state_core = 75
+							add_state_core = 74
+						}
+						}	
+					}
 
 					### FRA VS MOS ###
 					if = {   
 						limit = {
 							FROM = {
 								original_tag = FRA
+								original_tag = CHR
 							}
 							ROOT = {
 								original_tag = MOS
 							}
 						}
-
-						FRA = {
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}	
+						else = { 
+						FROM = {
 							white_peace = MOS
 						}
 						
-						FRA = {
+						FROM = {
 							puppet = MOS
+						}
+						}	
+					}
+
+					### FRA VS RON ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = RON
+							}
+						}
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}	
+						else = { 
+						FROM = {
+							white_peace = RON
+						}
+
+						MOS = {
+							annex_country = {
+							target = RON
+							transfer_troops = no
+							}
+						}
+						
+						FROM = {
+							puppet = MOS
+						}
 						}	
 					}
 
@@ -36,19 +836,51 @@ on_actions = {
 						limit = {
 							FROM = {
 								original_tag = FRA
+								original_tag = CHR
 							}
 							ROOT = {
 								original_tag = POL
 							}
 						}
-
-						FRA = {
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}	
+						else = {
+						FROM = {
 							white_peace = POL
 						}
 						
-						FRA = {
+						FROM = {
 							puppet = POL
-						}	
+						}
+
+						POL = {
+							transfer_state = 98
+							transfer_state = 87
+							transfer_state = 67
+							transfer_state = 97
+							transfer_state = 814
+							transfer_state = 762
+
+							add_state_core = 98
+							add_state_core = 87
+							add_state_core = 67
+							add_state_core = 97
+							add_state_core = 814
+							add_state_core = 762
+						}
+						}		
 					}
 
 					### FRA VS BLR ###
@@ -56,19 +888,35 @@ on_actions = {
 						limit = {
 							FROM = {
 								original_tag = FRA
+								original_tag = CHR
 							}
 							ROOT = {
 								original_tag = BLR
 							}
 						}
-
-						FRA = {
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}
+						else = {
+						FROM = {
 							white_peace = BLR
 						}
 						
-						FRA = {
+						FROM = {
 							puppet = BLR
 						}	
+						}
 					}
 
 					### FRA VS KAU ###
@@ -76,18 +924,34 @@ on_actions = {
 						limit = {
 							FROM = {
 								original_tag = FRA
+								original_tag = CHR
 							}
 							ROOT = {
 								original_tag = KAU
 							}
 						}
-
-						FRA = {
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}
+						else = {
+						FROM = {
 							white_peace = KAU
 						}
 						
-						FRA = {
+						FROM = {
 							puppet = KAU
+						}
 						}	
 					}
 
@@ -96,18 +960,34 @@ on_actions = {
 						limit = {
 							FROM = {
 								original_tag = FRA
+								original_tag = CHR
 							}
 							ROOT = {
 								original_tag = UKR
 							}
 						}
-
-						FRA = {
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}
+						else = {
+						FROM = {
 							white_peace = UKR
 						}
 						
-						FRA = {
+						FROM = {
 							puppet = UKR
+						}
 						}	
 					}
 
@@ -116,13 +996,28 @@ on_actions = {
 						limit = {
 							FROM = {
 								original_tag = FRA
+								original_tag = CHR
 							}
 							ROOT = {
 								original_tag = DNR
 							}
 						}
-
-						FRA = {
+						if = {   
+							limit = {
+								FROM = {
+								has_country_tag = FRA_zombie_mode
+								}
+							}	
+							FROM = {
+								white_peace = ROOT
+								annex_country = {
+								target = ROOT
+								transfer_troops = no
+								}
+							}
+						}
+						else = {
+						FROM = {
 							white_peace = DNR
 						}
 
@@ -133,8 +1028,9 @@ on_actions = {
 							}
 						}
 						
-						FRA = {
+						FROM = {
 							puppet = UKR
+						}
 						}	
 					}
 
@@ -917,6 +1813,246 @@ on_actions = {
 						KAZ = {
 							every_core_state = {
 								add_core_of = BUK
+							}
+						}
+						
+					}
+
+					### BUK VS UZB ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = BUK
+							}
+							ROOT = {
+								original_tag = UZB
+							}
+						}
+
+						BUK = {
+							white_peace = UZB
+						}
+						
+						BUK = {
+							annex_country = {
+							target = UZB
+							transfer_troops = no
+							}
+						}
+
+						UZB = {
+							every_core_state = {
+								add_core_of = BUK
+							}
+						}
+						
+					}
+
+					### KAZ VS UZB ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = KAZ
+							}
+							ROOT = {
+								original_tag = UZB
+							}
+						}
+
+						KAZ = {
+							white_peace = UZB
+						}
+						
+						KAZ = {
+							annex_country = {
+							target = UZB
+							transfer_troops = no
+							}
+						}
+
+						UZB = {
+							every_core_state = {
+								add_core_of = KAZ
+							}
+						}
+						
+					}
+
+					### MEL VS UZB ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = MEL
+							}
+							ROOT = {
+								original_tag = UZB
+							}
+						}
+
+						MEL = {
+							white_peace = UZB
+						}
+						
+						MEL = {
+							annex_country = {
+							target = UZB
+							transfer_troops = no
+							}
+						}
+
+						UZB = {
+							every_core_state = {
+								add_core_of = MEL
+							}
+						}
+						
+					}
+
+					### ALT VS UZB ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = ALT
+							}
+							ROOT = {
+								original_tag = UZB
+							}
+						}
+
+						ALT = {
+							white_peace = UZB
+						}
+						
+						ALT = {
+							annex_country = {
+							target = UZB
+							transfer_troops = no
+							}
+						}
+
+						UZB = {
+							every_core_state = {
+								add_core_of = ALT
+							}
+						}
+						
+					}
+
+					### UZB VS ALT ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = UZB
+							}
+							ROOT = {
+								original_tag = ALT
+							}
+						}
+
+						UZB = {
+							white_peace = ALT
+						}
+						
+						UZB = {
+							annex_country = {
+							target = ALT
+							transfer_troops = no
+							}
+						}
+
+						ALT = {
+							every_core_state = {
+								add_core_of = UZB
+							}
+						}
+						
+					}
+
+					### UZB VS BUK ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = UZB
+							}
+							ROOT = {
+								original_tag = BUK
+							}
+						}
+
+						UZB = {
+							white_peace = BUK
+						}
+						
+						UZB = {
+							annex_country = {
+							target = BUK
+							transfer_troops = no
+							}
+						}
+
+						BUK = {
+							every_core_state = {
+								add_core_of = UZB
+							}
+						}
+						
+					}
+
+					### UZB VS MEL ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = UZB
+							}
+							ROOT = {
+								original_tag = MEL
+							}
+						}
+
+						UZB = {
+							white_peace = MEL
+						}
+						
+						UZB = {
+							annex_country = {
+							target = MEL
+							transfer_troops = no
+							}
+						}
+
+						MEL = {
+							every_core_state = {
+								add_core_of = UZB
+							}
+						}
+						
+					}
+
+					### UZB VS KAZ ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = UZB
+							}
+							ROOT = {
+								original_tag = KAZ
+							}
+						}
+
+						UZB = {
+							white_peace = KAZ
+						}
+						
+						UZB = {
+							annex_country = {
+							target = KAZ
+							transfer_troops = no
+							}
+						}
+
+						KAZ = {
+							every_core_state = {
+								add_core_of = UZB
 							}
 						}
 						
@@ -2853,11 +3989,12 @@ on_actions = {
 							target = SAU
 							transfer_troops = no
 							}
+						country_event = { id = irq.2 days = 400 }
 
 						}
-						IRQ = {
+						SAU = {
 							every_core_state = {
-								add_core_of = ITA
+								add_core_of = IRQ
 							}
 						}
 						
@@ -2885,9 +4022,9 @@ on_actions = {
 							transfer_troops = no
 							}
 						}
-						SAU = {
+						IRQ = {
 							every_core_state = {
-								add_core_of = IRQ
+								add_core_of = SAU
 							}
 						}
 						
@@ -3260,6 +4397,63 @@ on_actions = {
 						
 					}
 
+					### FRA VS CHR ###
+					### FRA WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+							}
+							ROOT = {
+								original_tag = CHR
+							}
+						}
+
+						FRA = {
+							white_peace = CHR
+						}
+						
+						FRA = {
+							annex_country = {
+							target = CHR
+							transfer_troops = no
+							}
+							news_event = { id = wnews.64 days = 1 }
+                                                        clr_global_flag = burgundian_civil_war
+
+						}
+						
+					}
+
+					### FRA VS CHR ###
+					### CHR WIN ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = FRA
+							}
+						}
+
+						CHR = {
+							white_peace = FRA
+						}
+						
+						CHR = {
+							annex_country = {
+							target = FRA
+							transfer_troops = no
+							}
+							set_cosmetic_tag = FRA_legion
+							news_event = { id = wnews.63 days = 1 }
+                                                        clr_global_flag = burgundian_civil_war
+						}
+						
+					}
+
+
 
 					### FRA VS OCC ###
 					### FRA WIN ###
@@ -3281,21 +4475,9 @@ on_actions = {
 							annex_country = {
 							target = OCC
 							transfer_troops = no
-							}
-							if = { 
-							     limit = {
-                                                             has_country_flag = FRA_war_with_france
-				                             }
+				                        }
 							country_event = { id = fra.14 days = 1 }
 							news_event = { id = wnews.42 days = 1 }
-				                        }
-							if = { 
-							     limit = {
-                                                             has_global_flag = burgundian_civil_war
-				                             }
-							news_event = { id = wnews.64 days = 1 }
-                                                        clr_global_flag = burgundian_civil_war
-				                        }
 
 						}
 						
@@ -3353,13 +4535,13 @@ on_actions = {
 						
 						PAL = {
 							news_event = { id = wnews.22 days = 1 }
-							country_event = { id = pal.2 days = 30 }
+							set_country_flag = italy_won_jews
 							554 = { set_demilitarized_zone = yes }
 							553 = { set_demilitarized_zone = yes }
 						}
 
 						SYR = {
-							country_event = { id = pal.77 days = 10 }
+							country_event = { id = pal.77 days = 25 }
 						}
 
 						ITA = {
@@ -3387,10 +4569,6 @@ on_actions = {
 							white_peace = PAL
 						}
 						GRE = {
-							white_peace = PAL
-						}
-
-						PAL = {
 							white_peace = PAL
 						}				
 
@@ -3426,7 +4604,7 @@ on_actions = {
 						
 						PAL = {
 							news_event = { id = wnews.22 days = 1 }
-							country_event = { id = pal.2 days = 30 }
+							set_country_flag = italy_won_jews
 							554 = { set_demilitarized_zone = yes }
 							553 = { set_demilitarized_zone = yes }
 						}
@@ -3467,7 +4645,9 @@ on_actions = {
 							transfer_state = 187
 							797 = { set_demilitarized_zone = yes }
 						}
-
+						PAL = {
+							set_country_flag = italy_won_jews
+						}
 						SYR = {
 							 remove_ideas = SYR_erdogan
 							 remove_ideas = SYR_bashar 
@@ -3495,6 +4675,10 @@ on_actions = {
 						TUR = {
 							454 = { set_demilitarized_zone = yes }
 							transfer_state = 164
+						}
+
+						PAL = {
+							set_country_flag = italy_lost_jews
 						}
 
 						ITA = {

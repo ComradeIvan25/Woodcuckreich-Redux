@@ -30,14 +30,8 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-		custom_effect_tooltip = FRA_alone
-		hidden_effect = {
-			FRA = {
-				country_event = { id = fra.13 }
-			}
  			add_political_power = 30
 			add_stability = 0.1
-		   }
 		}
 	}
 	
@@ -62,8 +56,10 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			FRA = {
-				country_event = { id = fra.2 }
+				country_event = { id = fra.61 }
 			}
+			add_to_variable = { var = himmler_influence_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_himmler_gain_10
 		}
 	}
 	focus = {
@@ -116,10 +112,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
- 			add_political_power = -15
- 			add_manpower = 10000
-			add_stability = 0.05
-			add_ideas = FRA_10_1
+			FRA = {
+			country_event = { id = fra.58 }
+			}
 			add_to_variable = { var = ordenstaat_stability_var value = 10 }
 			custom_effect_tooltip = burgundy_charlemagne_stability_gain_10
 			add_to_variable = { var = zerohybrid_influence_var value = 10 }
@@ -149,15 +144,15 @@ focus_tree = {
 		completion_reward = {
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = 75000
+				amount = 35000
 			}
 			add_equipment_to_stockpile = {
 				type = support_equipment
-				amount = 4000
+				amount = 15000
 			}
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 250
+				amount = 500
 			}
 		}
 	}
@@ -182,11 +177,41 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
- 			add_political_power = 20
-			add_stability = 0.05
 			FRA = {
-				country_event = { id = fra.4 }
+				country_event = { id = fra.60 }
 			}
+			add_to_variable = { var = himmler_influence_var value = 5 }
+			custom_effect_tooltip = burgundy_charlemagne_himmler_gain_5
+			add_to_variable = { var = ordenstaat_stability_var value = -10 }
+			custom_effect_tooltip = burgundy_charlemagne_stability_loss_10
+		}
+	}
+
+	focus = {
+		id = FRA_burgundische
+		icon = GFX_focus_AUS_conscript
+		x = 4
+		y = 2
+
+		prerequisite = {focus = FRA_west}
+		mutually_exclusive = {focus = FRA_perfect_job}
+		relative_position_id = FRA_eagle
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			FRA = {
+				country_event = { id = fra.59 }
+			}
+			add_to_variable = { var = himmler_influence_var value = 10 }
+			custom_effect_tooltip = burgundy_charlemagne_himmler_gain_10
 		}
 	}
 
@@ -197,10 +222,10 @@ focus_tree = {
 		y = 2
 
 		prerequisite = {focus = FRA_west}
-		mutually_exclusive = { }
+		mutually_exclusive = {focus = FRA_burgundische}
 		relative_position_id = FRA_eagle
 		
-		cost = 4
+		cost = 2
 		ai_will_do = {
 			factor = 1
 		}
@@ -210,6 +235,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+			        FRA = {
+				country_event = { id = fra.57 }
+			        }
 			add_to_variable = { var = zerohybrid_influence_var value = 15 }
 			custom_effect_tooltip = burgundy_charlemagne_zerohybrid_gain_15
 				swap_ideas = {
@@ -222,10 +250,10 @@ focus_tree = {
 	focus = {
 		id = FRA_zones
 		icon = GFX_focus_FRA_new_zones
-		x = 2
+		x = 3
 		y = 3
 
-		prerequisite = {focus = FRA_perfect_job}
+		prerequisite = {focus = FRA_burgundische focus = FRA_perfect_job}
 		mutually_exclusive = { }
 		relative_position_id = FRA_eagle
 		
@@ -239,6 +267,8 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
+		add_to_variable = { var = ordenstaat_stability_var value = 10 }
+		custom_effect_tooltip = burgundy_charlemagne_stability_gain_10
 		FRA = {
 				add_state_core = 15
 				add_state_core = 909

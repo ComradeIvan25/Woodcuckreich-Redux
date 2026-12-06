@@ -1,0 +1,18 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_expedition_progress_bar_bg"
+        texturefile = "gfx/interface/progress_bar/decision_progress_bg.dds"
+    }
+
+    progressbartype = {
+        name = "GFX_expedition_progress_bar"
+        color = { 1.0 1.0 1.0 }
+        colortwo = { 1.0 1.0 1.0 }
+        textureFile1 = "gfx/interface/progress_bar/decision_progress_bg.dds"
+        textureFile2 = "gfx/interface/progress_bar/decision_progress_good.dds"
+        size = { x = 450 y = 25 }
+        effectFile = "gfx/FX/progress.lua"
+        horizontal = yes
+    }
+}

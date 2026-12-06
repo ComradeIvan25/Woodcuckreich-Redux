@@ -100,6 +100,56 @@ country_event = {
 	}
 }
 
+#stasi#
+country_event = {
+	id = ger.20
+	title = ger.20.t
+	desc = ger.20.d
+	picture = GFX_report_event_ddr
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.20.a
+		swap_ideas = {
+			remove_idea = BEL_stasi
+			add_idea = BEL_stasi_1
+		}
+	}
+}
+
+#purification#
+country_event = {
+	id = ger.22
+	title = ger.22.t
+	desc = ger.22.d
+	picture = GFX_report_event_bundeswehr
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.22.a
+		swap_ideas = {
+			remove_idea = AUS_fdp
+			add_idea = AUS_fdp_1
+		}
+	}
+}
+
+#bundeswehr#
+country_event = {
+	id = ger.19
+	title = ger.19.t
+	desc = ger.19.d
+	picture = GFX_report_event_bundeswehr
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.19.a
+	}
+}
+
 #ddr#
 country_event = {
 	id = ger.12
@@ -111,14 +161,23 @@ country_event = {
 	
 	option = {
 		name = ger.12.a
-                                add_popularity = {
-                                    ideology = communism
-                                    popularity = 0.15
-                                }
+		custom_effect_tooltip = GER_legitemate
                                 add_popularity = {
                                     ideology = democracy
                                     popularity = 0.05
                                 }
+		       set_country_flag = honecker
+		news_event = { id = wnews.111 days = 1 }
+	}
+	option = {
+		name = ger.12.b
+		custom_effect_tooltip = GER_legitemate
+                       add_popularity = {
+                          ideology = communism
+                          popularity = 0.15
+                       }
+		       set_country_flag = legalismus
+		news_event = { id = wnews.112 days = 1 }
 	}
 }
 
@@ -148,11 +207,13 @@ country_event = {
 	
 	option = {
 		name = ger.14.a
+		custom_effect_tooltip = GER_legitemate
 		set_country_flag = psykkko
                 add_popularity = {
                 ideology = essoteric_liberalism
                 popularity = 0.2
                 }
+		news_event = { id = wnews.113 days = 1 }
 	}
 }
 
@@ -171,6 +232,20 @@ country_event = {
                                     ideology = democracy
                                     popularity = 0.1
                                 }
+	}
+}
+
+#bundeswehr#
+country_event = {
+	id = ger.18
+	title = ger.18.t
+	desc = ger.18.d
+	picture = GFX_report_event_bundeswehr
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.18.a
 	}
 }
 
@@ -230,6 +305,20 @@ country_event = {
 	}
 }
 
+#sokkkdem#
+country_event = {
+	id = ger.21
+	title = ger.21.t
+	desc = ger.21.d
+	picture = GFX_report_event_republik_enjoyer
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ger.21.a
+	}
+}
+
 #burgerkrieg#
 country_event = {
 	id = ger.1
@@ -260,10 +349,48 @@ country_event = {
 		PSY = {country_lock_all_division_template = no}
 		GLU = {country_lock_all_division_template = no}
 		SSK = {country_lock_all_division_template = no}
+		set_global_flag = russian_unification_wars
+		set_global_flag = russian_unification_wars_kazakhstan
 		set_global_flag = russian_unification_wars_siberia
 		AUS = {
 			set_cosmetic_tag = AUS_gcw_cosmetic
 		}
+			WRS = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			RHR = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			UDM = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			BSK = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			CHU = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			KOM = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			TAT = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			KAZ = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			BUK = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			MEL = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			ALT = {
+				country_event = { id = russia.1 days = 1 }
+			}
+			UZB = {
+				country_event = { id = russia.1 days = 1 }
+			}
 
 
 		GER = {
@@ -415,9 +542,9 @@ country_event = {
 		}
 
 
-			GER = {
-		              load_focus_tree = ger_civil_war_focus
-			}
+		GER = {
+		    load_focus_tree = ger_civil_war_focus
+		}
 	
 		PSY = {
 				transfer_state = 28
@@ -456,9 +583,15 @@ country_event = {
 		}
 		if = {
 			limit = {
+				GER = {
 				has_country_flag = psykkko
+				}
 			}
-			PSY = {load_oob = "PSY_1937"}
+			PSY = {
+			     load_oob = "PSY_1937"
+			     add_timed_idea = { idea = GER_legitemate days = 60 } 
+			}
+			GER = {remove_country_flag = legalismus}
 		}
 		else = {
 		    	PSY = {load_oob = "PSY_1936"}
@@ -514,9 +647,15 @@ country_event = {
 
 		if = {
 			limit = {
+				GER = {
 				has_country_flag = legalismus
+			        }
 			}
-			GLU = {load_oob = "GLU_1937"}
+			GLU = {
+			     load_oob = "GLU_1937"
+			     add_timed_idea = { idea = GER_legitemate days = 60 } 
+			}
+			GER = {remove_country_flag = legalismus}
 		}
 		else = {
 		    	GLU = {load_oob = "GLU_1936"}
@@ -576,9 +715,15 @@ country_event = {
 
 		if = {
 			limit = {
+				GER = {
 				has_country_flag = honecker
+				}
 			}
-			SSK = {load_oob = "SSK_1937"}
+			SSK = {
+			      load_oob = "SSK_1937"
+			      add_timed_idea = { idea = GER_legitemate days = 60 }
+			}
+			GER = {remove_country_flag = honecker}
 		}
 		else = {
 		    	SSK = {load_oob = "SSK_1936"}

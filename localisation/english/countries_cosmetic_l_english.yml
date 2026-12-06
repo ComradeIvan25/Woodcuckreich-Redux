@@ -17,7 +17,10 @@
  FLO_america_cosmetic_DEF:0 "the LatinX People's Republic of America"
  OCC_char_cosmetic:0 "Frankish Empire"
  OCC_char_cosmetic_DEF:0 "the Frankish Empire"
-
+ FRA_legion:0 "Legionary France"
+ FRA_legion_DEF:0 "the Legionary France"
+ FRA_zombies:0 "Undead Legions"
+ FRA_zombies_DEF:0 "the Undead Legions"
  YAM_sib_cosmetic:0 "West Siberian Soviet Republic"
  YAM_sib_cosmetic_DEF:0 "the West Siberian Soviet Republic"
 
@@ -60,6 +63,9 @@
 
  GER_republik_red_cosmetic:0 "Deutsche Demokratische Republik"
  GER_republik_red_cosmetic_DEF:0 "the Deutsche Demokratische Republik"
+
+ GER_french_cosmetic:0 "Zone de Pacification Ouest-Allemande"
+ GER_french_cosmetic_DEF:0 "the Zone de Pacification Ouest-Allemande"
 
  CHI_republik_cosmetic:0 "Repvblic of China"
  CHI_republik_cosmetic_DEF:0 "the Repvblic of China"

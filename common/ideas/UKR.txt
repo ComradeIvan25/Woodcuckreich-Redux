@@ -120,8 +120,9 @@ ideas = {
 			}
 
 			modifier = {
+				custom_modifier_tooltip = army_skript
 				political_power_factor = 0.05
-				stability_factor = 0.2
+				stability_factor = 0.5
 				conscription_factor = -0.85
 			}
 		}

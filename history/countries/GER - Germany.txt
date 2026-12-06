@@ -366,7 +366,7 @@ recruit_character = GER_eduard_wagner
 recruit_character = GER_alfred_zerbel
 recruit_character = GER_albert_schnez
 recruit_character = GER_adolf_heusinger
-
+recruit_character = GER_charlemagne
 
 
 if = {
