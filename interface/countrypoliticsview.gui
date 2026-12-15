@@ -607,7 +607,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "title"
 			position = { x = 0 y = 4 }
-			font = "hoi_20b"
+			font = "vt323_24_glow"
 			text = "Economic Laws"
 			maxWidth = 450
 			maxHeight = 20
@@ -616,7 +616,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "switch"
 			position = { x = 0 y = 26 }
-			font = "hoi_18b"
+			font = "vt323_20_glow"
 			text = "Switch out Henschel"
 			maxWidth = 450
 			maxHeight = 20

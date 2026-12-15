@@ -163,7 +163,7 @@ focus_tree = {
 
 	focus = {
 		id = AUS_factories
-		icon = GFX_focus_FRAA_burgundische_industrie
+		icon = GFX_focus_PSY_economy
 		x = 1
 		y = 2
 

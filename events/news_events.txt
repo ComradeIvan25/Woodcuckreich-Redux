@@ -41,7 +41,7 @@ news_event = {
 		hidden_effect = {
         	set_global_flag = Super_Event_Visible
         	set_global_flag = zombies
-		play_song = "super_fall_germany"
+		play_song = "super_vuvsh"
 		}
 	}
 
@@ -192,6 +192,21 @@ news_event = {
 
 	option ={
 		name = wnews.105.a
+	}
+}
+
+news_event = {
+	id = wnews.122
+	title = wnews.122.t
+	desc = wnews.122.d
+	picture = GFX_news_siberia_trump
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.122.a
 	}
 }
 

@@ -215,13 +215,47 @@ country_event = {
 	id = ita.74
 	title = ita.74.t
 	desc = ita.74.d
-	picture = GFX_report_event_roma
+	picture = GFX_report_event_conference
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = ita.74.a	
+			ITA = {
+				country_event = { id = ita.75 days = 5 }
+			}
+	}
+	option = {
+		name = ita.74.b	
+			ITA = {
+				country_event = { id = ita.76 days = 5 }
+			}
+	}
+}
+
+#jews#
+country_event = {
+	id = ita.75
+	title = ita.75.t
+	desc = ita.75.d
+	picture = GFX_report_event_conference
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.75.a
+		if = {
+			limit = {
+				PAL = {
+				has_country_flag = italy_won_jews
+				}
+			}
+			PAL = {
+				country_event = { id = pal.2 days = 60 }
+			}
+		}
 		if = {
 			limit = {
 				PAL = {
@@ -229,37 +263,44 @@ country_event = {
 				}
 			}
 			PAL = {
-				country_event = { id = pal.10 days = 35 }
+				country_event = { id = pal.10 days = 60 }
 			}
-		}
+		}	
+	}
+}
+
+#maoists#
+country_event = {
+	id = ita.76
+	title = ita.76.t
+	desc = ita.76.d
+	picture = GFX_report_event_conference
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.76s.a
 		if = {
 			limit = {
 				PAL = {
 				has_country_flag = italy_won_jews
 				}
 			}
-			ITA = {
-				country_event = { id = ita.75 days = 5 }
+			PAL = {
+				country_event = { id = pal.7 days = 60 }
 			}
 		}
-	}
-}
-
-#caligula#
-country_event = {
-	id = ita.75
-	title = ita.75.t
-	desc = ita.75.d
-	picture = GFX_report_event_cigarete
-	
-	is_triggered_only = yes
-	
-	
-	option = {
-		name = ita.75.a
-		PAL = {
-			country_event = { id = pal.2 days = 45 }
-		}	
+		if = {
+			limit = {
+				PAL = {
+				has_country_flag = italy_lost_jews
+				}
+			}
+			PAL = {
+				country_event = { id = pal.10 days = 60 }
+			}
+		}
 	}
 }
 

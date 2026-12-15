@@ -445,7 +445,7 @@ focus_tree = {
 
 	focus = {
 		id = FRA_armament
-		icon = GFX_focus_FRA_ensrine
+		icon = GFX_focus_FRA_arms
 		x = 13
 		y = 1
 
@@ -468,7 +468,7 @@ focus_tree = {
 
 	focus = {
 		id = FRA_nationalize
-		icon = GFX_focus_FRA_ensrine
+		icon = GFX_focus_FRA_nationalize
 		x = 15
 		y = 1
 
@@ -492,7 +492,7 @@ focus_tree = {
 
 	focus = {
 		id = FRA_investors
-		icon = GFX_focus_FRA_ensrine
+		icon = GFX_focus_FRA_investments
 		x = 17
 		y = 1
 

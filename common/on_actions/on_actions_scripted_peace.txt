@@ -7,6 +7,64 @@ on_actions = {
 	
 	on_capitulation = {
 		effect = {
+
+					### IRQ VS PER - IRQ W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = IRQ
+							}
+							ROOT = {
+								original_tag = PERs
+							}
+						}
+
+						IRQ = {
+							white_peace = PER
+						}
+	
+						IRQ = {
+							annex_country = {
+							target = PER
+							transfer_troops = no
+							}
+						}
+						PER = {
+							every_core_state = {
+								add_core_of = IRQ
+							}
+						}
+						
+					}
+
+					### IRQ VS PER - PER W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = PER
+							}
+							ROOT = {
+								original_tag = IRQ
+							}
+						}
+
+						PER = {
+							white_peace = IRQ
+						}
+	
+						PER = {
+							annex_country = {
+							target = IRQ
+							transfer_troops = no
+							}
+						}
+						IRQ = {
+							every_core_state = {
+								add_core_of = PER
+							}
+						}
+						
+					}
 					
 					### ISR VS PAL - ISR W ###
 					if = {   

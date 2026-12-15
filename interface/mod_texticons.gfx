@@ -206,4 +206,14 @@ spriteTypes = {
 		texturefile = "gfx/texticons/ideologies/ultra_chudism.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_img_judaism"
+		texturefile = "gfx/texticons/ideologies/judaism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_img_judaism_1"
+		texturefile = "gfx/texticons/ideologies/judaism_1.png"
+		legacy_lazy_load = no
+	}
 }

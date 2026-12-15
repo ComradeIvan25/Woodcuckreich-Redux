@@ -22,6 +22,45 @@ ideas = {
 			}
 		}
 
+		CKK_degradation = {
+			name = CKK_degradation_name
+
+			removal_cost = -1
+
+			picture = CKK_degeneration_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.1
+				stability_factor = 0.2
+				war_support_factor = -0.1
+				army_defence_factor = 0.2
+			}
+		}
+
+		CKK_influence = {
+			name = CKK_influence_name
+
+			removal_cost = -1
+
+			picture = CKK_between_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				army_org_factor = -0.05
+			        consumer_goods_factor = -0.1
+				industrial_capacity_factory = 0.05
+				command_power_gain_mult = -0.2
+			}
+		}
+
 		KOM_hate = {
 			name = KOM_hate_name
 
@@ -155,7 +194,7 @@ ideas = {
 				army_morale_factor = 0.1
 				experience_gain_army = 0.05
 			        consumer_goods_factor = -0.25
-				factory_output_factor = 0.15
+				industrial_capacity_factory_factor = 0.15
 			}
 		}
 
@@ -196,7 +235,7 @@ ideas = {
 				stability_support_factor = -0.15
 				army_org_factor = -0.1
 				conscription_factor = -0.15
-				factory_output_factor = -0.1
+				industrial_capacity_factory_factor = -0.1
 			}
 		}
 

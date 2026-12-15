@@ -171,4 +171,8 @@ spriteTypes = {
 		name = "GFX_ideology_spartanism"
 		texturefile = "gfx/interface/ideologies/spartanism.dds"	
 }
+	SpriteType = {
+		name = "GFX_ideology_moderatism"
+		texturefile = "gfx/interface/ideologies/moderatism.dds"	
+}
 }

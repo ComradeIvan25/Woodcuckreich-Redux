@@ -749,4 +749,8 @@ spriteTypes = {
 		name = "GFX_news_dead_awake"
 		texturefile = "gfx/event_pictures/news_dead_awake.dds"
 	}
+	spriteType = {
+		name = "GFX_news_siberia_trump"
+		texturefile = "gfx/event_pictures/news_siberia_trump.dds"
+	}
 }

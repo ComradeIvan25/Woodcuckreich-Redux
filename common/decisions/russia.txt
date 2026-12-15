@@ -925,4 +925,216 @@ russia_category = {
 		}
 	}
 
+###SIBERIA 2###
+
+	siberia_unify_two = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+				original_tag = CKK
+				original_tag = YAK
+				original_tag = TAY
+			}
+		}
+		visible = {
+			has_global_flag = russian_unification_wars_siberia_east
+		}
+
+		available = {
+			has_war = no 
+			570 = {
+				is_owned_by = FROM
+			}
+			578 = {
+				is_owned_by = FROM
+			}
+			588 = {
+				is_owned_by = FROM
+			}
+		}
+		priority = 50
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			clr_global_flag = russian_unification_wars_siberia_east
+			every_owned_state = {
+				add_core_of = FROM
+			}
+
+			if = { #yagoda
+				limit = {
+					original_tag = CKK
+				}
+				set_cosmetic_tag = CKK_siberia_cosmetic
+				news_event = {id = wnews.122}
+			}
+			if = { #xi
+				limit = {
+					original_tag = YAK
+				}
+				news_event = {id = wnews.108}
+			}
+			if = { #zhirk
+				limit = {
+					original_tag = TAY
+				}
+				news_event = {id = wnews.123}
+			}
+		}
+	}
+
+	russia_attack_CKK = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = YAK
+			original_tag = TAY
+			}
+		}
+		visible = {
+			has_global_flag = russian_unification_wars_siberia_east
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = CKK
+		}
+		priority = 54
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = CKK
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_TAY = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = YAK
+			original_tag = CKK
+			}
+		}
+		visible = {
+			has_global_flag = russian_unification_wars_siberia_east
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = TAY
+		}
+		priority = 54
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = TAY
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_YAK = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = CKK
+			original_tag = TAY
+			}
+		}
+		visible = {
+			has_global_flag = russian_unification_wars_siberia_east
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = YAK
+		}
+		priority = 54
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = YAK
+				type = annex_everything
+			}
+		}
+	}
+
+	russia_attack_YAM = {
+
+		icon = eng_propaganda_campaigns
+
+		allowed = {
+			OR = {
+			original_tag = CHU
+			original_tag = SOV
+			original_tag = OVO
+			}
+		}
+		visible = {
+			has_global_flag = russian_unification_wars_siberia
+		}
+
+		available = {
+			has_war = no
+			is_neighbor_of = YAM
+		}
+		priority = 54
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 50
+		}
+		
+		modifier = {
+		}
+		
+		remove_effect = {
+			declare_war_on = {
+				target = YAM
+				type = annex_everything
+			}
+		}
+	}
+
 }

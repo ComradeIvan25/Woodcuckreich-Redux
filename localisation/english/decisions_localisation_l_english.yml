@@ -118,6 +118,7 @@
  burgundy_charlemagne_himmler_influence_gain_mission:0 "Himmler is Gaining Influence!"
  burgundy_charlemagne_himmler_gain_5:0 "§RHimmler will gain 5 points of influence!§!"
  burgundy_charlemagne_himmler_gain_10:0 "§RHimmler will gain 10 points of influence!§!"
+ burgundy_charlemagne_himmler_gain_15:0 "§RHimmler will gain 15 points of influence!§!"
  burgundy_charlemagne_himmler_loss_5:0 "§RHimmler will lose 5 points of influence!§!"
  burgundy_charlemagne_himmler_loss_10:0 "§RHimmler will lose 10 points of influence!§!"
  burgundy_charlemagne_himmler_loss_15:0 "§RHimmler will lose 15 points of influence!§!"
@@ -183,13 +184,16 @@
  russia_attack_BUK:0 "Attack Nowa Polska"
  russia_attack_UZB:0 "Attack the Governorate of the Steppe"
 
- siberia_unify:0 "The Reunification of West Siberia"
- russia_attack_TAY:0 "Attack the Siberian State"
+ siberia_unify:0 "The Reunification of Western Siberia"
  russia_attack_YAM:0 "Attack Vorkuta"
  russia_attack_SOV:0 "Attack the Presidium of the Supreme Zion"
- russia_attack_YAK:0 "Attack the Chinese"
  russia_attack_OVO:0 "Attack the Faggots"
  russia_attack_CHU:0 "Attack the Siberian Republic"
+
+ siberia_unify_two:0 "The Reunification of Siberia"
+ russia_attack_CKK:0 "Attack the People's Commissariat of Novosibirsk"
+ russia_attack_TAY:0 "Attack the Siberian Ukraine"
+ russia_attack_YAK:0 "Attack the Chinese Expeditionary Forces"
 
 
  italy_cw_category:0 "Italian Civil War"
@@ -198,7 +202,7 @@
  italy_dalmatia:0 "Annex Dalmatia"
 
  germany_category:0 "Der Nothingbürgerkrieg"
- germany_category_desc:0 "With Germany engulfed in the chaos of civil war, one must do whatever is necessary to survive... and win.\n\n§YI can't wait for Germany to fall into chaos so MY ideology will rise from the ashes!§!"
+ germany_category_desc:0 "Years and decades of Fatherland's contradiction have finally culminated in a bitter and bloody struggle over the European throne.\n\nWith Germany engulfed in the chaos of civil war, one must do whatever is necessary to survive... and win.\n\n§YI can't wait for Germany to fall into chaos so MY ideology will rise from the ashes!§!"
  germany_end_cw:0 "Proclaim Victory in the Nothingbürgerkrieg"
 
  germany_reconquista_category:0 "Reconquering the East"

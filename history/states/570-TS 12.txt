@@ -7,21 +7,17 @@ state={
 	state_category = town
 
 	history={
-		owner = TAY
+		owner = CKK
 		victory_points = {
 			7274 3 
 		}
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 2
+			industrial_complex = 3
+			arms_factory = 2
 			air_base = 1
 		}
-		add_core_of = TAY
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 3
-			}
-		}
+		add_core_of = CKK
 	}
 
 	provinces={

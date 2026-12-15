@@ -7,6 +7,22 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_UKR_steel_heart_of_donbass.png"
 	}
 	SpriteType = {
+		name = "GFX_focus_FRA_arms"
+		texturefile = "gfx/interface/goals/focus_FRA_arms.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_nationalize"
+		texturefile = "gfx/interface/goals/focus_FRA_nationalize.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_investments"
+		texturefile = "gfx/interface/goals/focus_FRA_investments.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_PSY_economy"
+		texturefile = "gfx/interface/goals/focus_PSY_economy.png"
+	}
+	SpriteType = {
 		name = "GFX_focus_AUS_purification"
 		texturefile = "gfx/interface/goals/focus_AUS_purification.png"
 	}
@@ -1220,24 +1236,36 @@ spriteTypes = {
         ###SOV###
 
 	SpriteType = {
-		name = "GFX_focus_SOV_evrazija"
-		texturefile = "gfx/interface/goals/focus_SOV_eurasia.png"
+		name = "GFX_focus_SOV_bitter_remenant"
+		texturefile = "gfx/interface/goals/focus_SOV_bitter_remenant.png"
 	}	
 	SpriteType = {
-		name = "GFX_focus_SOV_children"
-		texturefile = "gfx/interface/goals/focus_SOV_industry.png"
+		name = "GFX_focus_SOV_the_true_dialectic"
+		texturefile = "gfx/interface/goals/focus_SOV_the_true_dialectic.png"
 	}	
 	SpriteType = {
-		name = "GFX_focus_SOV_chekkka"
-		texturefile = "gfx/interface/goals/focus_SOV_chekkka_influence.png"
+		name = "GFX_focus_WRF_those_who_fight"
+		texturefile = "gfx/interface/goals/focus_WRF_those_who_fight.png"
 	}		
 	SpriteType = {
-		name = "GFX_focus_SOV_deport"
-		texturefile = "gfx/interface/goals/focus_SOV_deport.png"
+		name = "GFX_focus_WRS_mistakes_of_past"
+		texturefile = "gfx/interface/goals/focus_WRS_mistakes_of_past.png"
 	}
 	SpriteType = {
-		name = "GFX_focus_SOV_speech"
-		texturefile = "gfx/interface/goals/focus_SOV_speech.png"
+		name = "GFX_focus_SOV_yagoda"
+		texturefile = "gfx/interface/goals/focus_SOV_yagoda.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_presidiums_decisions"
+		texturefile = "gfx/interface/goals/focus_SOV_presidiums_decisions.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_shame_on_the_goyim"
+		texturefile = "gfx/interface/goals/focus_SOV_shame_on_the_goyim.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_SOV_siberian_campaign"
+		texturefile = "gfx/interface/goals/focus_SOV_siberian_campaign.png"
 	}
 	SpriteType = {
 		name = "GFX_focus_SOV_dead"

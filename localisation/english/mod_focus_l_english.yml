@@ -58,11 +58,11 @@
  ITA_border:0 "Reinforcing the Border"
  ITA_border_desc:0 "With Turks expelled from the Levant, we shall fortify the border with their Syrian puppet state to prevent future incursions."
  ITA_reparations:0 "Enforce Turkish War Reparations"
- ITA_reparations_desc:0 ""
+ ITA_reparations_desc:0 "Ghost of Ankara will shoot down his own economy."
  ITA_new_tact:0 "Adapting New Tactics"
  ITA_new_tact_desc:0 ""
  ITA_promote:0 "Promotion for Berlusconi"
- ITA_promote_desc:0 ""
+ ITA_promote_desc:0 "Every victory needs a hero, a protagonist, someone who can embody the spirit of the Empire. Berlusconi will, despite all his faults, suffice for the role model of the new and revitalised Italian state."
 
 
  ITA_analyze:0 "The Ugly Face of War"
@@ -77,7 +77,7 @@
  ITA_eagle:0 "Rethinking the Colonial Policy"
  ITA_eagle_desc:0 "With the winds of war behind us, we must firmly recognize the failings of our colonial policies which put our empire at risk. Better course is needed if we want to see the fruits of our long struggle survive in the long run."
  ITA_all_well:0 "New Dawn"
- ITA_all_well_desc:0 ""
+ ITA_all_well_desc:0 "Despite all the turbulance, Italia triumphs, the life goes on and the pillars of our state remain firm."
 
 ##3rd TREE##
 
@@ -128,6 +128,30 @@
  ITA_mobilization_desc:0 ""
  ITA_rome_burn:0 "Cutting the Tall Trees"
  ITA_rome_burn_desc:0 ""
+
+ ITA_holy_land:0 "Fire in the Holy Land"
+ ITA_holy_land_desc:0 ""
+ ITA_intifada:0 "Support the Intifada"
+ ITA_intifada_desc:0 ""
+ ITA_stockpiles:0 "Hand Over Our Stockpiles"
+ ITA_stockpiles_desc:0 ""
+ ITA_instructors:0 "Instructors on the Ground"
+ ITA_instructors_desc:0 ""
+ ITA_unofficial_help:0 "Unofficial Help"
+ ITA_unofficial_help_desc:0 ""
+ ITA_normalisation:0 "Normalization Through Baghdad"
+ ITA_normalisation_desc:0 ""
+
+ ITA_support_jews:0 "Support the Aliya"
+ ITA_support_jews_desc:0 ""
+ ITA_jews_stockpiles:0 "Hand Over Our Stockpiles"
+ ITA_jews_stockpiles_desc:0 ""
+ ITA_jews_instructors:0 "Instructors on the Ground"
+ ITA_jews_instructors_desc:0 ""
+ ITA_jews_unofficial_help:0 "Blockade of Levant"
+ ITA_jews_unofficial_help_desc:0 ""
+ ITA_future_plans:0 "The Baghdad Connection"
+ ITA_future_plans_desc:0 ""
 
 
 
@@ -194,6 +218,17 @@
  ITA_call_on_the_empire:0 "Call on the Empire"
  ITA_call_on_the_empire_desc:0 ""
 
+##MEDVEDEV##
+
+ KOM_pain:0 "Pain"
+ KOM_pain_desc:0 ""
+ KOM_bitter:0 "Bitterness"
+ KOM_bitter_desc:0 ""
+ KOM_hate:0 "Hate"
+ KOM_hate_desc:0 ""
+ KOM_son:0 "Russia's One True Son"
+ KOM_son_desc:0 ""
+
 ##SOVIET##
 
  SOV_remenant:0 "The Last Remenant"
@@ -229,7 +264,8 @@
  WRS_those_who_fight_desc:0 ""
  WRS_home_front:0 "Exhausted Homefront"
  WRS_home_front_desc:0 ""
-
+ WRS_specter:0 "Specter of War Communism"
+ WRS_specter_desc:0 "Front has for too long tried to somewhat maintain the pre-war civilian society of the old Union, all to its own detriment. Extraordinary circumstances require harsher measurse, and War Communism has been tried and proven to be up to the task."
 
 
 ###GERMANY###
@@ -265,9 +301,9 @@
  AUS_help:0 "Black Sun's Arsenal"
  AUS_help_desc:0 "With our backs turned to the wall and our industry being in a dire state, we must turn to some international help. Thankfully, our patrons from Ost-Paris shall not leave us to our fate."
  AUS_factories:0 "Industry of Destruction"
- AUS_factories_desc:0 ""
+ AUS_factories_desc:0 "The Free Market demands blood."
  AUS_terror:0 "Purification of the Fatherland"
- AUS_terror_desc:0 ""
+ AUS_terror_desc:0 "For decades the Fatherland stagnated and let the rot of Judeo-Bolshevism take root through the filthy practice of welfare. We shall be the new rejuvinating force which shall sweep away the disgusting rot with purifying fires of Liberalism."
  AUS_grandpas:0 "Extend the Conscription Age"
  AUS_grandpas_desc:0 "Due to shortage of manpower, we must extend conscription age. Now both children, parents and grandparents can serve in the same units."
  AUS_hitlerjugend:0 "Deploy the FDP Youth Brigades"
@@ -275,7 +311,7 @@
  AUS_volk:0 "Deploy the Volkssturm"
  AUS_volk_desc:0 "I WANT MORE OLD PEOPLE IN THE FIELD. I DON'T CARE IF YOU NEED TO PULL THEM FROM THEIR WHEELCHAIRS, MAKE THEM FIGHT FOR US!"
  AUS_for:0 "Endsieg"
- AUS_for_desc:0 "LIBERALISMUS ENDSIEG"
+ AUS_for_desc:0 "The walls of the old, unpure world are falling. The markets march triumphant. Germany will be free of the rot of welfare statism or it shall not be at all."
 
 
 
@@ -323,21 +359,21 @@
 
 
  GER_leader:0 "The Sea of Trechery"
- GER_leader_desc:0 ""
+ GER_leader_desc:0 "While one was building, others were undermining him. Gerhard may have carried on the Fatherland's problems on his shoulder, but others were doing everything in their power to destroy the foundation of his work. With crisis at hand, their true intetions have come out in the open..."
  GER_morbilise:0 "Emergency Conscription"
- GER_morbilise_desc:0 ""
- GER_old_guns:0 "Uncover Old Equipment"
- GER_old_guns_desc:0 ""
+ GER_morbilise_desc:0 "The Army may have sided mostly with us, but the sudden collapse of the central authority and rebellions have created gaps in our lines which need to be filled. Every proud and patriotic Social Demokrat is thus expected to take up arms to defend the Bundesrepublik."
+ GER_old_guns:0 "Bundeswehr's Stock"
+ GER_old_guns_desc:0 "With the main part of the Bundeswehr under our command, we have easy access to the stockpiles of old, decomissioned equipment which have been left on our territory."
  GER_help:0 "International Help"
- GER_help_desc:0 ""
+ GER_help_desc:0 "in the times of great trials, we can always count on our northern SSoKKKdem brothers, if not on their comradeship than on their debts to us. We have forged a New Order from which they benefited, now it is time to repay us back."
  GER_grandpas:0 "Extend the Conscription Age"
  GER_grandpas_desc:0 ""
  GER_hitlerjugend:0 "Deploy the Brandtjugend"
  GER_hitlerjugend_desc:0 ""
- GER_volk:0 "Deploy the Old Soccdems"
- GER_volk_desc:0 ""
+ GER_volk:0 "Deploy the Old Freikorps"
+ GER_volk_desc:0 "Whenever the central government was threatened by radicals, there were loyal SPD members willing to take up arms. They might have aged, but their spirit remains as true to the cause as ever."
  GER_for:0 "One True Kanzler"
- GER_for_desc:0 ""
+ GER_for_desc:0 "False pretenders and radical populaists may shake the foundations of the Fatherland, but they can never destroy it, nor the one man who worked tirelessly to build it.\n§RIch bin Deutschland.§!"
 
  FRA_boot:0 "Another Day Under the Boot"
  FRA_boot_desc:0 "Ever since the German troops marched trough Paris, it hasn't been easy for the French population. Constant inspections, curfews and overall terror have become the order of the day. In essence, shit's fucked."
@@ -373,7 +409,7 @@
 
  FRA_buisness:0 "The Inner Buisness"
  FRA_buisness_desc:0 ""
- FRA_iron_heart:0 "The Burgundian Iron Heart"
+ FRA_iron_heart:0 "Free Market's Iron Heart"
  FRA_iron_heart_desc:0 ""
  FRA_clock:0 "Work on the Clock"
  FRA_clock_desc:0 ""
@@ -389,7 +425,7 @@
  FRA_cavalry_desc:0 ""
 
  FRA_taste:0 "A Taste of Victory"
- FRA_taste_desc:0 ""
+ FRA_taste_desc:0 "Naturaly, the weak shall kneel under the strong, just as the logic of the free market states."
  FRA_west:0 "New Masters of the West"
  FRA_west_desc:0 ""
  FRA_disarm:0 "Disarming the French"
@@ -398,14 +434,14 @@
  FRA_resistance_desc:0 ""
  FRA_new_masters:0 "Meet the New Masters"
  FRA_new_masters_desc:0 ""
- FRA_collabs:0 "And with the Collaborators"
+ FRA_collabs:0 "And With the Collaborators"
  FRA_collabs_desc:0 ""
  FRA_perfect_job:0 "Perfect Job for Charlemagne"
  FRA_perfect_job_desc:0 ""
  FRA_burgundische:0 "Burgunidische SS"
  FRA_burgundische_desc:0 ""
  FRA_zones:0 "New Occupation Zones"
- FRA_zones_desc:0 ""
+ FRA_zones_desc:0 "Old French system of departments has been a good tool for centralization in the 18th century, but now, the new authority demands new zones. We shall redraw the map of France to help us in both governing and dividing the population."
  FRA_triumph:0 "Triumph of Liberalism"
  FRA_triumph_desc:0 ""
 
@@ -603,13 +639,14 @@
  YUG_macedonia_desc:0 ""
  YUG_redemption:0 "Redemption Through Servitude"
  YUG_redemption_desc:0 ""
-
+ YUG_pest:0 "The Six Pests"
+ YUG_pest_desc:0 ""
 
  YUG_albania:0 "The Lands of Savages"
  YUG_albania_desc:0 ""
  YUG_bunker:0 "Seize the Bunkers"
  YUG_bunker_desc:0 ""
- YUG_wealth:0 "Take Their Wealth"
+ YUG_wealth:0 "The Mercedess Production"
  YUG_wealth_desc:0 ""
  YUG_bill:0 "Find Bill Clinton"
  YUG_bill_desc:0 ""
@@ -646,7 +683,7 @@
  YUG_comms_desc:0 ""
  YUG_kill_cigan:0 "Cement Every Brick with Gypsy Blood"
  YUG_kill_cigan_desc:0 ""
- YUG_balkans:0 "Balkans in Our Grip"
+ YUG_balkans:0 "Heil the Nightmare"
  YUG_balkans_desc:0 ""
 
  YUG_expo:0 "Balkans in Our Grip"

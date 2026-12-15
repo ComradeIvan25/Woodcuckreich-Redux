@@ -23,6 +23,8 @@
  FRA_zombies_DEF:0 "the Undead Legions"
  YAM_sib_cosmetic:0 "West Siberian Soviet Republic"
  YAM_sib_cosmetic_DEF:0 "the West Siberian Soviet Republic"
+ CKK_siberia_cosmetic:0 "People's Commissariat of Central Siberia"
+ CKK_siberia_cosmetic_DEF:0 "the People's Commissariat of Central Siberia"
 
  WRS_wrrf_cosmetic:0 "West Russian Revolutionary Front"
  WRS_wrrf_cosmetic_DEF:0 "the West Russian Revolutionary Front"

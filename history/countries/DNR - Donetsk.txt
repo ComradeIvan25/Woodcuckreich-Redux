@@ -99,7 +99,7 @@ set_politics = {
 }
 set_popularities = {
 	communism = 35
-	neutrality = 15
+	serbianism = 15
 	ultra_maoism = 50
 }
 

@@ -75,6 +75,21 @@ country_event = {
 	}
 }
 
+#benevolent soviet sheik Z#
+country_event = {
+	id = sov.7
+	title = sov.7.t
+	desc = sov.7.d
+	picture = GFX_report_event_nkvd
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.7.a	
+	}
+}
+
 #dead#
 country_event = {
 	id = sov.4

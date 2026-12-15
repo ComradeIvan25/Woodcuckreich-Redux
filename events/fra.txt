@@ -450,7 +450,7 @@ country_event = {
 	
 	option = {
 		name = fra.43.a
-		add_stability = -0.08
+		add_stability = -0.1
 		add_political_power = -25
 	}
 }
@@ -466,7 +466,7 @@ country_event = {
 	
 	option = {
 		name = fra.44.a
-		add_stability = -0.1
+		add_stability = -0.15
 		add_political_power = -35
 	}
 }
@@ -863,6 +863,20 @@ country_event = {
 		name = fra.3.a
                 FRA = {set_country_flag = FRA_charlemagne_suspicion}
                 FRA = {set_country_flag = FRA_undecided}
+	}
+}
+
+#investigation#
+country_event = {
+	id = fra.57
+	title = fra.57.t
+	desc = fra.57.d
+	picture = GFX_report_event_investigation
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.57.a
 	}
 }
 

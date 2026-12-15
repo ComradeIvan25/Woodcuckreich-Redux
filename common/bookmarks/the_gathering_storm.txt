@@ -50,6 +50,18 @@ bookmarks = {
                                 FRA_ensrine
 			}		
 		}
+		"IRQ"={
+			minor = yes
+			history = "IRQ_GATHERING_STORM_DESC"
+			ideology = fascism
+			ideas = {
+                                IRQ_vtuber
+                                IRQ_dream
+                                IRQ_rg
+			}
+			focuses = {
+			}
+		}
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !
 			#123 = { rain_light = yes }
