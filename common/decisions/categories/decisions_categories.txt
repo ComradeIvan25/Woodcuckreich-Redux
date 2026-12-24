@@ -184,6 +184,18 @@ morokkko_category = {
 	}
 }
 
+sov_ideology_category = {
+	icon = GFX_category_russia_icon
+	picture = GFX_category_image_soviets_internal	
+	priority = 1		
+	
+	allowed = {
+	}
+	visible = {
+
+	}
+}
+
 expedition_category = {
 	icon = GFX_category_icon
 	picture = GFX_category_image_france_expedition

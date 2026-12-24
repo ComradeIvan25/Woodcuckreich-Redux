@@ -84,4 +84,8 @@ spriteTypes = {
 		name = "GFX_category_image_france_empire"
 		texturefile = "gfx/interface/decisions/category_image_france_empire.dds"
 	}
+	spriteType = {
+		name = "GFX_category_image_soviets_internal"
+		texturefile = "gfx/interface/decisions/category_image_soviets_internal.dds"
+	}
 }

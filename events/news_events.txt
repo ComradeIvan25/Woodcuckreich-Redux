@@ -143,6 +143,36 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.125
+	title = wnews.125.t
+	desc = wnews.125.d
+	picture = GFX_news_cairo_declaration
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.125.a
+	}
+}
+
+news_event = {
+	id = wnews.124
+	title = wnews.124.t
+	desc = wnews.124.d
+	picture = GFX_news_italy_leaves
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.124.a
+	}
+}
+
+news_event = {
 	id = wnews.65
 	title = wnews.65.t
 	desc = wnews.65.d
@@ -259,7 +289,7 @@ news_event = {
 	id = wnews.118
 	title = wnews.118.t
 	desc = wnews.118.d
-	picture = GFX_news_rape_of_jerusalum
+	picture = GFX_news_levant_cw
 
 	major = yes
 
@@ -969,6 +999,21 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.199
+	title = wnews.199.t
+	desc = wnews.199.d
+	picture = GFX_news_palestinian_maoists
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.199.a
+	}
+}
+
+news_event = {
 	id = wnews.59
 	title = wnews.59.t
 	desc = wnews.59.d
@@ -1460,6 +1505,21 @@ news_event = {
 }
 
 news_event = {
+	id = wnews.120
+	title = wnews.120.t
+	desc = wnews.120.d
+	picture = GFX_news_jews_vgh
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.120.a
+	}
+}
+
+news_event = {
 	id = wnews.53
 	title = wnews.53.t
 	desc = wnews.53.d
@@ -1471,6 +1531,21 @@ news_event = {
 
 	option ={
 		name = wnews.53.a
+	}
+}
+
+news_event = {
+	id = wnews.119
+	title = wnews.119.t
+	desc = wnews.119.d
+	picture = GFX_news_palestinian_maoists
+
+	major = yes
+
+	is_triggered_only = yes
+
+	option ={
+		name = wnews.119.a
 	}
 }
 

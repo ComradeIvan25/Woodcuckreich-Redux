@@ -12,5 +12,9 @@ opinion_modifiers = {
 	ITA_relations_break_opinion = {
 		value = -100
 	}
+
+	ITA_normalisation_opinion = {
+		value = 40
+	}
 	
 }

@@ -85,6 +85,7 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 30
 			add_stability = 0.1
+			country_event = { id = fra.62 }
 		}
 	}
 
@@ -417,7 +418,7 @@ focus_tree = {
 
 	focus = {
 		id = FRA_economy
-		icon = GFX_focus_FRA_ensrine
+		icon = GFX_focus_FRA_national_economic_buerou
 		x = 15
 		y = 0
 
@@ -570,7 +571,7 @@ focus_tree = {
 
 	focus = {
 		id = FRA_apocalypse
-		icon = GFX_focus_FRA_ensrine
+		icon = GFX_focus_FRA_apocalypse_economy
 		x = 15
 		y = 3
 
@@ -641,7 +642,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-                                add_political_power = 25
+                                add_political_power = 20
 
 		}
 	}
@@ -654,6 +655,7 @@ focus_tree = {
 
 		prerequisite = {focus = FRA_foreign}
 		mutually_exclusive = {focus = FRA_strategy}
+		availible = {has_country_flag = learned_of_expedition}
 
 		cost = 2
 		ai_will_do = {
@@ -665,22 +667,22 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-                                add_political_power = 25
-                                set_country_flag = start_expedition
-
+			country_event = { id = fra.41  }
 		}
 	}
 
 	focus = {
 		id = FRA_expand
-		icon = GFX_focus_FRA_division_4
+		icon = GFX_focus_FRA_expand
 		x = 23
 		y = 2
 
 		prerequisite = {focus = FRA_expeditions}
 		mutually_exclusive = { }
+		allow_branch = {has_country_flag = learned_of_expedition}
+		availible = {has_country_flag = forward_base_established}
 
-		cost = 3
+		cost = 4
 		ai_will_do = {
 		factor = 1
 		}
@@ -690,7 +692,9 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-                                add_political_power = 25
+                                add_political_power = 30
+                                add_manpower = 2000
+			        country_event = { id = fra.67 }
 
 		}
 	}
@@ -714,22 +718,24 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-                                add_political_power = 10
-				add_to_variable = { expedition_progress = 15 }
+                        add_political_power = 10
+			country_event = { id = fra.56  }
+			add_to_variable = { expedition_progress = 15 }
+			custom_effect_tooltip = expedition_gain_15
 
 		}
 	}
 
 	focus = {
 		id = FRA_supply
-		icon = GFX_focus_FRA_agartha
+		icon = GFX_focus_FRA_supplies
 		x = 25
 		y = 3
 
 		prerequisite = {focus = FRA_expand}
 		mutually_exclusive = { }
 
-		cost = 3
+		cost = 4
 		ai_will_do = {
 		factor = 1
 		}
@@ -740,7 +746,8 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
                                 add_political_power = 20
-				add_to_variable = { expedition_progress = 20 }
+				add_to_variable = { expedition_progress = 10 }
+				custom_effect_tooltip = expedition_gain_10
 
 		}
 	}
@@ -765,7 +772,9 @@ focus_tree = {
 			continue_if_invalid = no
 			completion_reward = {
       	                        add_political_power = 10
+			        country_event = { id = fra.65  }
 				add_to_variable = { expedition_progress = 15 }
+				custom_effect_tooltip = expedition_gain_15
 
 			}
 		}
@@ -810,6 +819,7 @@ focus_tree = {
 
 	        prerequisite = {focus = FRA_foreign}
 	        mutually_exclusive = {focus = FRA_expeditions}
+		availible = {has_country_flag = hasnt_learned_of_expedition}
 
 	        cost = 2
 	        ai_will_do = {

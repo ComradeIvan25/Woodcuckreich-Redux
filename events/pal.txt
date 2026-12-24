@@ -95,8 +95,15 @@ country_event = {
            		target = PAL
            		transfer_troops = yes
            	 	}
+		remove_ideas = ISR_baltic
+		country_lock_all_division_template = no
 		}
-		OGA = {
+		PAL = {
+			every_core_state = {
+				add_core_of = ISR
+			}
+		}
+		BLR = {
 		transfer_state = 11
 		transfer_state = 784
 		transfer_state = 815
@@ -169,6 +176,10 @@ country_event = {
 				}
 		PAL = {
 		set_cosmetic_tag = PAL_mao_cosmetic
+		remove_ideas = PAL_finest
+		remove_ideas = PAL_jews
+		remove_ideas = PAL_mao
+		remove_ideas = PAL_reinforcements
 	        }
 	}
 }
@@ -240,6 +251,9 @@ country_event = {
 	option = {
 		name = pal.10.a	
 		news_event = { id = wnews.53 days = 1 }
+		ITA = {
+			country_event = { id = ita.77 days = 1 }
+		}
 		set_politics = {
 				ruling_party = ultra_maoism
 		}
@@ -251,17 +265,51 @@ country_event = {
 		}
 		PAL = {
 		set_cosmetic_tag = PAL_mao_cosmetic
+		remove_ideas = PAL_finest
+		remove_ideas = PAL_jews
+		remove_ideas = PAL_mao
+		remove_ideas = PAL_reinforcements
 	        }
 		ISR = {
 		transfer_state = 454
+		add_state_core = 454
+		remove_ideas = ISR_baltic
+		country_lock_all_division_template = no
+		add_offsite_building = { type = arms_factory level = 2 }
+		add_offsite_building = { type = industrial_complex level = 1 }
 		}
 		PAL = {
 		    declare_war_on = {
 		    type = annex_everything
 		    target = ISR
 		    }	
+		add_offsite_building = { type = arms_factory level = 2 }
+		add_offsite_building = { type = industrial_complex level = 1 }
+		country_lock_all_division_template = no
 	        }
-		OGA = {
+		PAL = {
+		       delete_unit_template_and_units = {
+		       division_template = "Alfurqat Almasha"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "Alfurqat Aljabalia"
+		       disband = yes 
+		       }
+		}
+		ISR = {
+		       delete_unit_template_and_units = {
+		       division_template = "Pestininku Divizija"
+		       disband = yes 
+		       }
+		       delete_unit_template_and_units = {
+		       division_template = "Kavalerijos Brigados"
+		       disband = yes 
+		       }
+		}
+		ISR = {load_oob = "LIT_1939_war"}
+		PAL = {load_oob = "PAL_1939_war"}
+		BLR = {
 		transfer_state = 11
 		transfer_state = 784
 		transfer_state = 815

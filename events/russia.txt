@@ -74,7 +74,7 @@ country_event = {
 	}
 }
 
-#zhirk#
+#begin unification for those who dont have bombs#
 country_event = {
 	id = russia.4
 	title = russia.4.t
@@ -86,11 +86,21 @@ country_event = {
 	
 	option = {
 		name = russia.4.a
-		add_ideas = UZB_terror
 	}
 }
 
-
-
-
+#begin unification siberia#
+country_event = {
+	id = russia.5
+	title = russia.5.t
+	desc = russia.5.d
+	picture = GFX_report_event_speech
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = russia.5.a
+	}
+}
 

@@ -7,6 +7,66 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/focus_UKR_steel_heart_of_donbass.png"
 	}
 	SpriteType = {
+		name = "GFX_focus_ITA_war_in_levant"
+		texturefile = "gfx/interface/goals/focus_ITA_war_in_levant.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_expand"
+		texturefile = "gfx/interface/goals/focus_FRA_expand.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_apocalypse_economy"
+		texturefile = "gfx/interface/goals/focus_FRA_apocalypse_economy.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_supplies"
+		texturefile = "gfx/interface/goals/focus_FRA_supplies.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_FRA_national_economic_buerou"
+		texturefile = "gfx/interface/goals/focus_FRA_national_economic_buerou.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_advisors_jews"
+		texturefile = "gfx/interface/goals/focus_ITA_advisors_jews.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_blockade_levant"
+		texturefile = "gfx/interface/goals/focus_ITA_blockade_levant.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_our_man_in_baghdad"
+		texturefile = "gfx/interface/goals/focus_ITA_our_man_in_baghdad.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_jews"
+		texturefile = "gfx/interface/goals/focus_ITA_jews.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_guns_for_jews"
+		texturefile = "gfx/interface/goals/focus_ITA_guns_for_jews.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_guns_for_palestine"
+		texturefile = "gfx/interface/goals/focus_ITA_guns_for_palestine.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_normalization"
+		texturefile = "gfx/interface/goals/focus_ITA_normalization.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_instructors"
+		texturefile = "gfx/interface/goals/focus_ITA_instructors.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_indirect_help"
+		texturefile = "gfx/interface/goals/focus_ITA_indirect_help.png"
+	}
+	SpriteType = {
+		name = "GFX_focus_ITA_intifada"
+		texturefile = "gfx/interface/goals/focus_ITA_intifada.png"
+	}
+	SpriteType = {
 		name = "GFX_focus_FRA_arms"
 		texturefile = "gfx/interface/goals/focus_FRA_arms.png"
 	}

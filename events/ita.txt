@@ -17,6 +17,108 @@ country_event = {
 	}
 }
 
+#conference cairo#
+country_event = {
+	id = ita.84
+	title = ita.84.t
+	desc = ita.84.d
+	picture = GFX_report_event_conference
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.84.a	
+		news_event = { id = wnews.125 days = 1 }
+		add_opinion_modifier = {
+			target = PAL
+			modifier =  ITA_normalisation_opinion
+		}
+		ITA = {
+			give_guarantee = PAL
+		}
+		PAL = {
+		    diplomatic_relation = {
+		        country = ITA
+		        relation = military_access
+		        active = yes
+		    }
+		}
+	}
+}
+
+#levant#
+country_event = {
+	id = ita.78
+	title = ita.78.t
+	desc = ita.78.d
+	picture = GFX_report_event_levant_cw
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.78.a	
+	}
+}
+
+#baghdad#
+country_event = {
+	id = ita.82
+	title = ita.82.t
+	desc = ita.82.d
+	picture = GFX_report_event_saddam
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.82.a	
+			ITA = {
+			    diplomatic_relation = {
+			        country = IRQ
+			        relation = non_aggression_pact
+			        active = yes
+			    }
+			}
+			IRQ = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 30000
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 10000
+				}
+		    	}
+			ITA = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -30000
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -10000
+				}
+		    	}
+	}
+}
+
+#levant#
+country_event = {
+	id = ita.79
+	title = ita.79.t
+	desc = ita.79.d
+	picture = GFX_report_event_levant_cw
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.79.a	
+	}
+}
+
 #meloni chosen#
 country_event = {
 	id = ita.69
@@ -246,6 +348,10 @@ country_event = {
 	
 	option = {
 		name = ita.75.a
+		news_event = { id = wnews.124 days = 1 }
+		ITA = {
+			set_country_flag = jews_backed
+		}
 		if = {
 			limit = {
 				PAL = {
@@ -281,6 +387,10 @@ country_event = {
 	
 	option = {
 		name = ita.76s.a
+		news_event = { id = wnews.124 days = 1 }
+		ITA = {
+			set_country_flag = maoists_backed
+		}
 		if = {
 			limit = {
 				PAL = {
@@ -304,6 +414,27 @@ country_event = {
 	}
 }
 
+#war in levant 2#
+country_event = {
+	id = ita.77
+	title = ita.77.t
+	desc = ita.77.d
+	picture = GFX_report_event_levant_cw
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.77.a	
+		add_political_power = 10
+		custom_effect_tooltip = ITA_new_focus_tree
+		hidden_effect = {
+				complete_national_focus = ITA_holy_land
+				set_country_flag = war_in_palestine
+		}
+	}
+}
+
 #caligula#
 country_event = {
 	id = ita.60
@@ -317,7 +448,7 @@ country_event = {
 	option = {
 		name = ita.60.a	
 		add_political_power = 25
-		add_stability = 0.1
+		add_stability = -0.1
 		add_to_variable = { var = p2_influence_var value = -20 }
 		custom_effect_tooltip = p2_influence_loss_20
 		news_event = { id = wnews.68 days = 1 }
@@ -594,9 +725,12 @@ country_event = {
 	
 	option = {
 		name = ita.44.a	
+		custom_effect_tooltip = ITA_new_focus_tree
+		hidden_effect = {
 		complete_national_focus = ITA_nordikkk
 		set_country_flag = ITA_nordikkk
 		mark_focus_tree_layout_dirty = yes
+		}
 	}
 }
 
@@ -1217,6 +1351,21 @@ country_event = {
 
 #planes#
 country_event = {
+	id = ita.83
+	title = ita.83.t
+	desc = ita.83.d
+	picture = GFX_report_event_ita_planes
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = ita.83.a	
+	}
+}
+
+#planes#
+country_event = {
 	id = ita.15
 	title = ita.15.t
 	desc = ita.15.d
@@ -1259,11 +1408,14 @@ country_event = {
 	
 	
 	option = {
-		name = ita.17.a	
+		name = ita.17.a
+		custom_effect_tooltip = ITA_new_focus_tree
+		hidden_effect = {	
 		news_event = { id = wnews.31 days = 1 }
 			ITA = {
 		              load_focus_tree = ita_3_focus
 			}
+		}
 	}
 }
 
@@ -1309,9 +1461,12 @@ country_event = {
 	
 	option = {
 		name = ita.12.a
+		custom_effect_tooltip = ITA_new_focus_tree
+		hidden_effect = {	
 			ITA = {
 		              load_focus_tree = ita_2_focus
 			}
+		}
 			add_ideas = ITA_war
 	}
 }

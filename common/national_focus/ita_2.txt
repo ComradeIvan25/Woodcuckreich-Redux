@@ -237,6 +237,7 @@
 			add_political_power = -25
 			add_stability = -0.1
 			remove_ideas = ITA_war1
+			remove_ideas = ITA_war
 		   ITA = {add_ideas = ITA_recovery}
 		}
 	}
@@ -265,6 +266,7 @@
 		completion_reward = {
 			add_political_power = 25
 			add_stability = 0.1
+			remove_ideas = ITA_war
 			remove_ideas = ITA_war1
 		   ITA = {add_ideas = ITA_recovery}
 		}

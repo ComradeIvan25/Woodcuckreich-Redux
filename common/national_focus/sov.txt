@@ -6,7 +6,7 @@ focus_tree = {
 		
 		modifier = {
 			add = 10
-			tag = SOV
+			tag = 
 		}
 	}
 	
@@ -14,7 +14,7 @@ focus_tree = {
 	focus = {
 		id = SOV_remenant
 		icon = GFX_focus_SOV_bitter_remenant
-		x = 0
+		x = 9
 		y = 0
 
 		prerequisite = {}
@@ -30,10 +30,8 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 10
-			add_war_support = 0.05
 			SOV = {
-				country_event = { id = sov.3 }
+				country_event = { id = sov.12 }
 			}
 		}
 	}
@@ -41,7 +39,7 @@ focus_tree = {
 	focus = {
 		id = SOV_bukharin
 		icon = GFX_focus_WRS_mistakes_of_past
-		x = -2
+		x = 7
 		y = 1
 
 		prerequisite = {focus = SOV_remenant}
@@ -58,14 +56,16 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			add_political_power = 15
+			SOV = {
+				country_event = { id = sov.9 }
+			}
 		}
 	}
 
 	focus = {
 		id = SOV_yagoda
 		icon = GFX_focus_SOV_yagoda
-		x = 0
+		x = 9
 		y = 1
 
 		prerequisite = {focus = SOV_remenant}
@@ -82,12 +82,8 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-				swap_ideas = {
-					remove_idea = SOV_nkvd
-					add_idea = SOV_nkvd2
-				}
 			SOV = {
-				country_event = { id = sov.2 }
+				country_event = { id = sov.10 }
 			}
 		}
 	}
@@ -95,7 +91,7 @@ focus_tree = {
 	focus = {
 		id = SOV_goyim
 		icon = GFX_focus_SOV_shame_on_the_goyim
-		x = +2
+		x = 11
 		y = 1
 
 		prerequisite = {focus = SOV_remenant}
@@ -113,7 +109,7 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			SOV = {
-				country_event = { id = sov.5 }
+				country_event = { id = sov.11 }
 			}
 		}
 	}
@@ -121,7 +117,7 @@ focus_tree = {
 	focus = {
 		id = SOV_faith
 		icon = GFX_focus_SOV_the_true_dialectic
-		x = 0
+		x = 9
 		y = 2
 
 		prerequisite = {focus = SOV_bukharin}
@@ -149,7 +145,7 @@ focus_tree = {
 	focus = {
 		id = SOV_presidium
 		icon = GFX_focus_SOV_presidiums_decisions
-		x = -1
+		x = 8
 		y = 3
 
 		prerequisite = {focus = SOV_faith}
@@ -167,7 +163,7 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			SOV = {
-				country_event = { id = sov.7 }
+				country_event = { id = sov.14 }
 			}
 		}
 	}
@@ -175,7 +171,7 @@ focus_tree = {
 	focus = {
 		id = SOV_army
 		icon = GFX_focus_WRF_those_who_fight
-		x = 1
+		x = 10
 		y = 3
 
 		prerequisite = {focus = SOV_faith}
@@ -201,7 +197,7 @@ focus_tree = {
 	focus = {
 		id = SOV_campaign
 		icon = GFX_focus_SOV_siberian_campaign
-		x = 0
+		x = 9
 		y = 4
 
 		prerequisite = {focus = SOV_presidium}
@@ -220,7 +216,7 @@ focus_tree = {
 		continue_if_invalid = no
 		completion_reward = {
 			SOV = {
-				country_event = { id = sov.7 }
+				country_event = { id = sov.17 }
 			}
 		}
 	}

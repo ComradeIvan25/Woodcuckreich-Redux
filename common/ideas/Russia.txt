@@ -341,7 +341,7 @@ ideas = {
 			}
 
 			modifier = {
-				army_attack_factor = 0.05	  
+				army_attack_factor = 0.1	  
 			}
 		}
 
@@ -510,6 +510,42 @@ ideas = {
 				conscription_factor = -0.5
 				compliance_gain = 0.1
 				resistance_damage_to_garrison = -0.5
+			}
+		}
+
+		VOR_vorkuta = {
+			name = VOR_vorkuta_name
+
+			removal_cost = -1
+
+			picture = VOR_memories_of_gulag_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.1
+				conscription_factor = -0.25
+				army_defence_factor = 0.25
+			}
+		}
+
+		VOR_new_october = {
+			name = VOR_new_october_name
+
+			removal_cost = -1
+
+			picture = VOR_new_october_icon
+
+			allowed = {
+				always = no
+			}
+
+			modifier = {
+				army_morale_factor = 0.2
+				war_support_factor = 0.15
 			}
 		}
 	}

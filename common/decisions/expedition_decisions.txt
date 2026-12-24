@@ -28,6 +28,7 @@ expedition_category = {
 		remove_effect = {
 				add_manpower = -100
 				add_to_variable = { expedition_progress = 5 }
+				custom_effect_tooltip = expedition_gain_5
 				clamp_variable = { var = expedition_progress min = 0 max = 100 }
 				set_country_flag = scouting_mission_completed
 				activate_mission = conditions_worsen_mission
@@ -63,16 +64,19 @@ expedition_category = {
             	random_list = {
                 	34 = {
                 	    subtract_from_variable = { expedition_progress = 5 }
+			    custom_effect_tooltip = expedition_loss_5
                 	    clamp_variable = { var = expedition_progress min = 0 max = 100 }
                 	    country_event = { id = fra.42 } # 5% Event
                 	}
                 	33 = {
                 	    subtract_from_variable = { expedition_progress = 10 }
+			    custom_effect_tooltip = expedition_loss_10
                 	    clamp_variable = { var = expedition_progress min = 0 max = 100 }
                 	    country_event = { id = fra.43 } # 10% Event
                 	}
                 	33 = {
                   	    subtract_from_variable = { expedition_progress = 20 }
+			    custom_effect_tooltip = expedition_loss_20
         	            clamp_variable = { var = expedition_progress min = 0 max = 100 }
                    	    country_event = { id = fra.44 } # 15% Event
         	        }
@@ -103,8 +107,10 @@ expedition_category = {
             add_fuel = -500
             remove_equipment = { type = support_equipment_1 amount = 300 }
             add_to_variable = { expedition_progress = 15 }
+	    custom_effect_tooltip = expedition_gain_15
             clamp_variable = { var = expedition_progress min = 0 max = 100 }
             set_country_flag = forward_base_established
+            country_event = { id = fra.55 }
         }
     }
 
@@ -128,6 +134,7 @@ expedition_category = {
             add_fuel = -200
             remove_equipment = { type = motorized_equipment_1 amount = 15 }
             add_to_variable = { expedition_progress = 10 }
+	    custom_effect_tooltip = expedition_gain_10
             clamp_variable = { var = expedition_progress min = 0 max = 100 }
         }
     }
@@ -151,6 +158,7 @@ expedition_category = {
         complete_effect = {
             add_manpower = -100
             add_to_variable = { expedition_progress = 5 }
+	    custom_effect_tooltip = expedition_gain_5
             clamp_variable = { var = expedition_progress min = 0 max = 100 }
         }
     }
@@ -172,6 +180,7 @@ expedition_category = {
         complete_effect = {
             remove_equipment = { type = convoy_1 amount = 20 }
             add_to_variable = { expedition_progress = 5 }
+	    custom_effect_tooltip = expedition_gain_5
             clamp_variable = { var = expedition_progress min = 0 max = 100 }
         }
     }

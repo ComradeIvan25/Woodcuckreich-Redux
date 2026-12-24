@@ -6,6 +6,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/FRA_night_of_the_living_dead.png"
 	}
 	spriteType = {
+		name = "GFX_idea_VOR_memories_of_gulag_icon"
+		texturefile = "gfx/interface/ideas/VOR_memories_of_gulag.png"
+	}
+	spriteType = {
+		name = "GFX_idea_VOR_new_october_icon"
+		texturefile = "gfx/interface/ideas/VOR_new_october.png"
+	}
+	spriteType = {
 		name = "GFX_idea_CKK_between_icon"
 		texturefile = "gfx/interface/ideas/CKK_between.png"
 	}

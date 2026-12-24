@@ -15,6 +15,163 @@ country_event = {
 	}
 }
 
+#convoy#
+country_event = {
+	id = fra.56
+	title = fra.56.t
+	desc = fra.56.d
+	picture = GFX_report_event_arctic
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.56.a
+	}
+}
+
+#dig#
+country_event = {
+	id = fra.63
+	title = fra.63.t
+	desc = fra.63.d
+	picture = GFX_report_event_arctic
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.63.a
+            	random_list = {
+                	20 = {
+                	    country_event = { id = fra.64 } 
+                	}
+                	47 = {
+                	    subtract_from_variable = { expedition_progress = 5 }
+			    custom_effect_tooltip = expedition_loss_5
+                	    clamp_variable = { var = expedition_progress min = 0 max = 100 }
+                	    country_event = { id = fra.42 } # 5% Event
+                	}
+                	33 = {
+                	    subtract_from_variable = { expedition_progress = 10 }
+			    custom_effect_tooltip = expedition_loss_10
+                	    clamp_variable = { var = expedition_progress min = 0 max = 100 }
+                	    country_event = { id = fra.43 } # 10% Event
+                	}
+	    	}
+	}
+	option = {
+		name = fra.63.b
+		political_power = 20
+		add_manpower = 100
+                subtract_from_variable = { expedition_progress = 5 }
+		custom_effect_tooltip = expedition_loss_5
+                clamp_variable = { var = expedition_progress min = 0 max = 100 }
+	}
+}
+
+#door#
+country_event = {
+	id = fra.64
+	title = fra.64.t
+	desc = fra.64.d
+	picture = GFX_report_event_arctic
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.64.a
+                add_to_variable = { expedition_progress = 15 }
+                custom_effect_tooltip = expedition_gain_15
+                clamp_variable = { var = expedition_progress min = 0 max = 100 }
+	}
+}
+
+#door#
+country_event = {
+	id = fra.65
+	title = fra.65.t
+	desc = fra.65.d
+	picture = GFX_report_event_arctic
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.65.a
+		add_stability = -0.05
+		ROOT = {
+        		country_event = { id = fra.66 days = 10}
+		}
+	}
+}
+
+#base#
+country_event = {
+	id = fra.67
+	title = fra.67.t
+	desc = fra.67.d
+	picture = GFX_report_event_arctic
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.67.a
+                add_to_variable = { expedition_progress = 10 }
+                custom_effect_tooltip = expedition_gain_10
+                clamp_variable = { var = expedition_progress min = 0 max = 100 }
+	}
+}
+
+#base#
+country_event = {
+	id = fra.66
+	title = fra.66.t
+	desc = fra.66.d
+	picture = GFX_report_event_arctic
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.66.a
+	}
+}
+
+#base#
+country_event = {
+	id = fra.55
+	title = fra.55.t
+	desc = fra.55.d
+	picture = GFX_report_event_arctic
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.55.a
+		ROOT = {
+        		country_event = { id = fra.63 days = 15}
+		}
+	}
+}
+
+#learned about expeditions#
+country_event = {
+	id = fra.62
+	title = fra.62.t
+	desc = fra.62.d
+	picture = GFX_report_event_arctic
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = fra.62.a
+		custom_effect_tooltip = FRA_learned
+		set_country_flag = learned_of_expedition
+		mark_focus_tree_layout_dirty = yes
+	}
+	option = {
+		name = fra.62.b
+		set_country_flag = hasnt_learned_of_expedition
+	}
+}
+
 #collabs#
 country_event = {
 	id = fra.58
@@ -414,12 +571,14 @@ country_event = {
 	id = fra.41
 	title = fra.41.t
 	desc = fra.41.d
-	picture = GFX_report_event_paris
+	picture = GFX_report_event_arctic
 	
 	is_triggered_only = yes
 	
 	option = {
 		name = fra.41.a
+                add_political_power = 25
+                set_country_flag = start_expedition
 	}
 }
 
@@ -428,7 +587,7 @@ country_event = {
 	id = fra.42
 	title = fra.42.t
 	desc = fra.42.d
-	picture = GFX_report_event_paris
+	picture = GFX_report_event_arctic
 	
 	is_triggered_only = yes
 	
@@ -444,7 +603,7 @@ country_event = {
 	id = fra.43
 	title = fra.43.t
 	desc = fra.43.d
-	picture = GFX_report_event_paris
+	picture = GFX_report_event_arctic
 	
 	is_triggered_only = yes
 	
@@ -460,7 +619,7 @@ country_event = {
 	id = fra.44
 	title = fra.44.t
 	desc = fra.44.d
-	picture = GFX_report_event_paris
+	picture = GFX_report_event_arctic
 	
 	is_triggered_only = yes
 	
@@ -476,7 +635,7 @@ country_event = {
 	id = fra.46
 	title = fra.46.t
 	desc = fra.46.d
-	picture = GFX_report_event_paris
+	picture = GFX_report_event_arctic
 	
 	is_triggered_only = yes
 	
@@ -511,6 +670,8 @@ country_event = {
 	
 	option = {
 		name = fra.54.a
+		custom_effect_tooltip = FRA_the_end
+		hidden_effect = { 
 			news_event = { id = wnews.115 days = 1}
             		ROOT = {
             			declare_war_on = {
@@ -756,6 +917,7 @@ country_event = {
             			      }
             		      }
 			}
+		   }
 	}
 }
 
@@ -894,7 +1056,10 @@ country_event = {
 		add_manpower = -7
 		add_stability = 0.1
 		retire_character = FRA_zero
+		custom_effect_tooltip = ITA_new_focus_tree
+		hidden_effect = {
 		load_focus_tree = france_himmler_ascension_focus
+		}
 	}
 }
 
@@ -910,11 +1075,14 @@ country_event = {
 	option = {
 		name = fra.31.a
 		add_stability = 0.1
+		custom_effect_tooltip = ITA_new_focus_tree
+		hidden_effect = {
 		load_focus_tree = france_post_coup_focus
                                 add_popularity = {
                                     ideology = serbianism
                                     popularity = 0.3
                                 }
+	        }
                 add_ideas = FRA_ss_insurgency
 	}
 }
@@ -931,7 +1099,10 @@ country_event = {
 	option = {
 		name = fra.30.a
 		add_stability = 0.1
+		custom_effect_tooltip = ITA_new_focus_tree
+		hidden_effect = {
 		load_focus_tree = france_himmler_ascension_focus
+		}
 	}
 }
 
@@ -1278,7 +1449,10 @@ country_event = {
 	
 	option = {
 		name = fra.6.a
+		custom_effect_tooltip = ITA_new_focus_tree
+		hidden_effect = {
 		load_focus_tree = france_post_coup_focus
+                }
                                 add_popularity = {
                                     ideology = serbianism
                                     popularity = 0.3

@@ -24,6 +24,9 @@
  ITA_recovery_name:0 "War Recovery"
  ITA_recovery_name_desc:0 ""
 
+ ITA_advisors_name:0 "Italian Advisors"
+ ITA_advisors_name_desc:0 ""
+
  ITA_cult_name:0 "§RGrande Rivoluzione Culturale Proletaria§!"
  ITA_cult_name_desc:0 ""
 
@@ -122,9 +125,9 @@
  VLG_frontline_name_desc:0 "Vepsograd has been at war since the fall of the Soviet Union, and has no intention to cease its status as a front city, and key military organ in the eternal war against Germany. The city is a fortress, the Red Army highly trained with the support of the WRRF, and the economy entirely devoted to outputting as much war materiel as possible. Raids against Moskowien are a common occurrence - and the Control Commission has no intention of ending combat operations."
 
  PAL_finest_name:0 "Italia's Finest"
- PAL_finest_name_desc:0 ""
+ PAL_finest_name_desc:0 "The frontier of the Empire needs to have the best and most vigilant guards. The Protectorate of Levant can pride itself with the finest soldiers Italia has to offer, guarding its borders and cities from any possible outside or inside threat.\n\nDue to its composition of only Italian veterans, with very few soldiers from the indigenous population, the army remains a small but effective one."
  PAL_jews_name:0 "Zionist Influence"
- PAL_jews_name_desc:0 ""
+ PAL_jews_name_desc:0 "Following the conquest of Levant, new Italian administration was left with a massive problem - the Jews.\n\nDuring its brief rule, Britain sought to cement itself in the region through encouraging the Jews to establish their communities in Palestine, thus gaining collaborators willing to submit to their rule. Now, they have become an Italian problem.\n\nNew administration couldn't, despite its best efforts, expel them due to their hold on economic relation within the region and the lack of funds from the mainland for such a task. To add to this, governor Berlusconi could not, in his best efforts, find any interest in undergoing a complicated and bloody affair such as a massive pogrom. Despite some notable Jewish actions against their new overlords, most keep their heads low and bow to the Italian officers and government personel, thus securing a rather light treatment from the authorities. Due to this, Jewish flight to the region has continued and remains a problem for Rome which either has more urgent issues to deal with, or cannot find anyone willing within the Protectorate to adress it."
  PAL_mao_name:0 "Memories of the Great Proletarian Intifada"
  PAL_mao_name_desc:0 "When the economic crisis exploaded a decade ago and the Imperium's cracks showed up in the open, the Holy Land did not remain still. In combination with the Serbian revolt, Democratic Front of Palestine, a Maoist militant organization, rose up and began the Great Proletarian Intifada.\n\nTheir dream of a free Palestine did not come to pass, but Rome paid a heavy toll. The countryside has remained a free place for both the DFP and the Jews to fight over control as Italian garrisons are confined to the cities and the heavily militarized border with Syria.\n\nThe Intifada may not have succeeded, but it has given Italy a bloody nose and enough time to the Palestinians to organize and prepare for another major strike."
  PAL_reinforcements_name:0 "Increased Italian Presence"
@@ -187,6 +190,8 @@
  SOV_lenin_name_desc:0 "Genrikh Yagoda took power over the collapsing Union in the closing days of the Great Woodcuckkrieg in the east. With the fall of Moscow, collapse of the front and rebellions rising up left and right, general secretary Bukharin, seeing the writing on the wall, handed over the regins of power to the head of the NKVD. This move would prove to be too little, too late.\n\nYagoda's crackdowns did little to stop the desintegration of the world's first socialist state, as the Union's territory soon swelled down to West Siberia and ultimatley the city of Omsk and its surrounding areas.\n\nDespite all the troubles of the Russian anarchy, the Omsk government, and ultimatley Yagoda, hold the title of the only legitemate successor of the old Union, thus making it easier for them to find legitemacy among the population and maintain limited foreign relations to friendly superpowers such as Japan."
  SOV_nkvd_name:0 "NKVD Jewish State"
  SOV_nkvd_name_desc:0 "KILL MURDER CHECKA"
+ SOV_vorkuta_name:0 "Vorkutalag"
+ SOV_vorkuta_name_desc:0 ""
 
  GER_phoenix_name:0 "Endsieg?"
  GER_phoenix_name_desc:0 "Like Phoenix, Germany rises from the ashes of its past.\n\nGermany shaped its destiny with the iron clad will of the Volk and the social benefits of SSocial Demokkkracy. Its army marched victoriously to the west and to the east and now its empire spams from the Atlantic to the steppes of Russia.\n\nHowever... Many have begun to question if this victory has been hollow from its start. Germany conquered Russia, but the Asiatic hordes gave her a beating during the West Russian War, a beating for which it will take time to heal. Italy stands as a defiant power to the South, controlling both the Suez and the oil rich Arab lands. As its economy begins to stagnate, Germany wonders if this Endsieg was worth all the sacrifice?"
@@ -432,7 +437,12 @@
  YUN_red_white_name_desc:0 ""
 
  UZB_terror_name:0 "Pacification Campaign"
- UZB_terror_name_desc:0 ""
+ UZB_terror_name_desc:0 "Established as a shield for the Russian population in Central Asia, General Governorate of the Steppe has embarked on a brutal but necessary campaign of pacificaying the local population."
+
+ VOR_vorkuta_name:0 "Memories of Vorkutalag"
+ VOR_vorkuta_name_desc:0 "The arctic lands of Russia were a home to many prisons and work camps during both the times of Empire and of the Union. Vorkuta, however, has become synonimous with the Soviet penal system.\n\nSet in the harsh arctic climate, on the land ripe with natural resources, Vorkutalag was used as both a prison and an extraction facility. Many of the prisoners were ordinary criminals, bandits and rapists, but there also were many political prisoners, mostly Party members who opposed Bukharin's and Yagoda's visions of a new Jewish socialist state.\n\nHorrid conditions only grew worse with the collapse of the Union. Loss of territories demanded more resources to be extracted, and rebellions ensured a sharp increase in number of prisoners. To accomodate for the new conditions, Omsk sent NKVD chief Vasily Bolokin to oversee Vorkuta. His tenure, although short in the life of the camp, was the darkest chapter in its history - increased mortality, harsh quotas and guard brutality ensured that the waters of the Arctic turned red with blood.\n\nIt took the collapse of the West Siberian Soviet Republic and the naval mutiny lead by Valery Sablin to end Bolokin's short but horrible tyranny. Now, the camp still exists but on a much smaller scale with its prisoners only confined to regular criminals and former guards."
+ VOR_new_october_name:0 "New October"
+ VOR_new_october_name_desc:0 "Auora fired on the Winter Palace signaling the beginning of a new world, one free from exploitation. When Stozhevoy fired on the command building of the Vorkuta camp, it signaled the end of Bolokin's tyranny and the revisionist rule of Yagoda's clique.\n\nWhile the Soviet Republic was corrupted from within by the buerocrats, oportunists and the security apparatus, its pure communist soul remained in every loyal soldier and sailor - Valery Sablin was one of them. Under his command the sailors of the Arctic fleet and prisoners of Vorkutalag overthrew the revisonist tyrants and declared a new beginning for the revolution. No matter how hard the road ahead may be and how big the tyrant of Omsk is, the spirit of Oktober will triumph and the new age of humanity will begin.\n\n§RAnd Lenin shall be young again!§!"
 
  CKK_degradation_name:0 "Ideological Degradation"
  CKK_degradation_name_desc:0 "If one were to ask any NKVD officer in Novosibirsk the basis of scientific Judeo-Bolshevism, they would find themselves in a deafenning and stunning silence.\n\nSet up by Yagoda's orders following the collapse of the Siberian People's Republic, People's Commessariat for Internal Affairs of Novosibirsk was tasked with keeping the peace and Soviet rule in one of the most important Siberian cities, thus replacing the old party apparatus deemed too soft on rebellion. Since then, the order remained in effect, Novosibirsk and its surrounding regions were kept in line with Omsk and further rebellions were prevented - and yet, the ideological firmness of the party of Lenin dissappeared over time. Public order and 'normal life' became the main goal in the extraordinary times of the Russian anarchy, which put any and all hopes and ideals of the Red October to the side, dethroned by the very institution created to safeguard them.\n\nNow, with the region on fire again and the order under threat, ideals of a statless, classles society and a communist triumph remain ever distant, replaced by the iron hand of the local OGPU."
@@ -442,5 +452,9 @@
 
  JAP_new_jerusalem_name:0 "The New Jerusalem"
  JAP_new_jerusalem_name_desc:0 "Revolution in Japan followed in the footsteps of the Soviet Union, unfortunatly its was too late to save the Union.\n\nRevolutionary Japan could only watch in horror as the SoKKKdem behemot ran over Moscow and toppled the leader of the world proletariat. In the dying hours of Red Russia, its only option was to intervene in the Far East and prevent possible Chinese expansionism, saving what little could be saved from the former Red Zion.\n\nNow Japan and its Sphere stand as the last bastion of the World Revoltuion, left to pick up the pieces of the old Union and carry forth the crimson flag of the toiling masses to victory."
+ JAP_red_imperialism_name:0 "Red Imperialism"
+ JAP_red_imperialism_name_desc:0 ""
+ JAP_red_coalition_name:0 "The Red Coalition"
+ JAP_red_coalition_name_desc:0 ""
 
 "§R§!"

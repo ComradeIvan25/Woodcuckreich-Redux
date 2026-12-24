@@ -79,7 +79,7 @@ on_actions = {
 
 						ISR = {
 							white_peace = PAL
-							news_event = { id = wnews.19 days = 1 }
+							news_event = { id = wnews.120 days = 1 }
 						}
 	
 						ISR = {
@@ -109,7 +109,7 @@ on_actions = {
 
 						PAL = {
 							white_peace = ISR
-							news_event = { id = wnews.53 days = 1 }
+							news_event = { id = wnews.119 days = 1 }
 						}
 	
 						PAL = {
@@ -205,6 +205,66 @@ on_actions = {
 							}
 						}
 						ALB = {
+							every_core_state = {
+								add_core_of = FROM
+							}
+						}
+						
+					}
+
+					### FRA VS SLV - FRA W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = SLV
+							}
+						}
+
+						FROM = {
+							white_peace = SLV
+						}
+	
+						FROM = {
+							annex_country = {
+							target = SLV
+							transfer_troops = no
+							}
+						}
+						SLV = {
+							every_core_state = {
+								add_core_of = FROM
+							}
+						}
+						
+					}
+
+					### FRA VS MOL - FRA W ###
+					if = {   
+						limit = {
+							FROM = {
+								original_tag = FRA
+								original_tag = CHR
+							}
+							ROOT = {
+								original_tag = MOL
+							}
+						}
+
+						FROM = {
+							white_peace = MOL
+						}
+	
+						FROM = {
+							annex_country = {
+							target = MOL
+							transfer_troops = no
+							}
+						}
+						MOL = {
 							every_core_state = {
 								add_core_of = FROM
 							}
@@ -3530,16 +3590,6 @@ on_actions = {
 							set_country_flag = moscow_l
 						}
 
-						MOS = {	
-          					set_politics = {
-            						ruling_party = niggerism
-            						elections_allowed = no
-            						last_election = "1930.12.17"
-            						election_frequency = 48
-            						long_name = MOS_niggerism_party_long
-            						name = MOS_niggerism_party
-            			    		}
-						}
 					}
 
 					### GLU VS MOS ###

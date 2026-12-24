@@ -355,41 +355,8 @@ country_event = {
 		AUS = {
 			set_cosmetic_tag = AUS_gcw_cosmetic
 		}
-			WRS = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			RHR = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			UDM = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			BSK = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			CHU = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			KOM = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			TAT = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			KAZ = {
-				country_event = { id = russia.1 days = 1 }
-			}
 			BUK = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			MEL = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			ALT = {
-				country_event = { id = russia.1 days = 1 }
-			}
-			UZB = {
-				country_event = { id = russia.1 days = 1 }
+				country_event = { id = russia.1 days = 20 }
 			}
 
 

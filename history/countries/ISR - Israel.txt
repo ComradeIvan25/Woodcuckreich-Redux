@@ -1,7 +1,7 @@
 ﻿capital = 454
 
 set_convoys = 5
-
+country_lock_all_division_template = yes
 recruit_character = ISR_jew
 add_ideas = ISR_baltic
 set_politics = {

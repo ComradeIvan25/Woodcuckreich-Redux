@@ -1,0 +1,67 @@
+sov_ideology_category = {	
+	chose_sheik = {
+
+		icon = eng_propaganda_campaigns
+		allowed = {
+			OR = {
+				original_tag = SOV
+				has_country_flag = SOV_powerstruggle
+			}
+		}		
+		visible = {
+				original_tag = SOV
+				has_country_flag = SOV_powerstruggle
+		}
+		available = {
+				original_tag = SOV
+				has_country_flag = SOV_powerstruggle	
+		}
+		
+		cost = 0
+		days_remove = 0
+		fire_only_once = yes
+		ai_will_do = {
+			base = 100
+		}
+
+		modifier = {
+		}
+
+		complete_effect = {
+			set_country_flag = SOV_sheik_chosen
+		}
+	}
+	sov_ideology_yagoda_mission = {
+
+		icon = generic_ignite_civil_war
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 20
+
+		fire_only_once = no
+
+		activation = {
+			has_country_flag = SOV_sheik_chosen
+			original_tag = SOV
+		}
+
+		visible = {
+			always = yes
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+				clr_country_flag = SOV_powerstruggle
+				add_to_variable = { var = yagoda_influence_var value = 10 }
+				custom_effect_tooltip = yagoda_influence_var_gain_10
+				clamp_variable = { var = expedition_progress min = 0 max = 100 }
+		}
+	}	
+	
+}

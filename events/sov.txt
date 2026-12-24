@@ -80,13 +80,96 @@ country_event = {
 	id = sov.7
 	title = sov.7.t
 	desc = sov.7.d
-	picture = GFX_report_event_nkvd
+	picture = GFX_report_event_lenin_quran
 	
 	is_triggered_only = yes
 	
 	
 	option = {
 		name = sov.7.a	
+		set_country_flag = SOV_powerstruggle
+	}
+}
+
+#gulag#
+country_event = {
+	id = sov.8
+	title = sov.8.t
+	desc = sov.8.d
+	picture = GFX_report_event_gulag
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.8.a	
+	}
+}
+
+#speech#
+country_event = {
+	id = sov.10
+	title = sov.10.t
+	desc = sov.10.d
+	picture = GFX_report_event_yagoda
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.10.a	
+			swap_ideas = {
+				remove_idea = SOV_nkvd
+				add_idea = SOV_nkvd_1
+			}
+	}
+}
+
+#goy#
+country_event = {
+	id = sov.11
+	title = sov.11.t
+	desc = sov.11.d
+	picture = GFX_report_event_nkvd
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.11.a	
+		add_political_power = 10
+	}
+}
+
+#speech#
+country_event = {
+	id = sov.12
+	title = sov.12.t
+	desc = sov.12.d
+	picture = GFX_report_event_soviet_metal_coat_of_arms
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.12.a
+		add_political_power = 10
+		add_war_support = -0.05	
+	}
+}
+
+#bukharin#
+country_event = {
+	id = sov.9
+	title = sov.9.t
+	desc = sov.9.d
+	picture = GFX_report_event_bukharin
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.9.a
 	}
 }
 
@@ -118,6 +201,94 @@ country_event = {
 	}
 }
 
+#decree#
+country_event = {
+	id = sov.14
+	title = sov.14.t
+	desc = sov.14.d
+	picture = GFX_report_event_party_congress
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.14.a
+		SOV = {
+			country_event = { id = sov.15 days = 3 }
+		}
+	}
+	option = {
+		name = sov.14.b
+		SOV = {
+			country_event = { id = sov.15 days = 3 }
+		}
+	}
+}
 
+#decree#
+country_event = {
+	id = sov.15
+	title = sov.15.t
+	desc = sov.15.d
+	picture = GFX_report_event_party_congress
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.15.a
+		SOV = {
+			country_event = { id = sov.16 days = 3 }
+		}
+	}
+	option = {
+		name = sov.15.b
+		SOV = {
+			country_event = { id = sov.16 days = 3 }
+		}
+	}
+}
 
+#decree#
+country_event = {
+	id = sov.16
+	title = sov.16.t
+	desc = sov.16.d
+	picture = GFX_report_event_party_congress
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.16.a
+	}
+	option = {
+		name = sov.16.b
+	}
+}
 
+#decree#
+country_event = {
+	id = sov.17
+	title = sov.17.t
+	desc = sov.17.d
+	picture = GFX_report_event_stalingrad_victory
+	
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = sov.17.a
+		set_global_flag = russian_unification_wars_siberia
+		set_global_flag = russian_unification_wars_siberia_east
+		CKK = {
+			country_event = { id = russia.5}
+		}
+		YAK = {
+			country_event = { id = russia.5}
+		}
+		TAY = {
+			country_event = { id = russia.5}
+		}
+	}
+}

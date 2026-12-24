@@ -73,8 +73,8 @@ ideas = {
 			}
 
 			modifier = {
-				army_attack_factor = -0.05
-				army_org_factor = -0.1
+				army_attack_factor = -0.1
+				army_org_factor = -0.15
 			}
 		}
 
@@ -90,8 +90,9 @@ ideas = {
 			}
 
 			modifier = {
-				navy_attack_factor = -0.05
-				consumer_goods_factor = 0.2
+				navy_attack_factor = -0.2
+				consumer_goods_factor = 0.3
+			        industrial_capacity_factory = -0.1
 			}
 		}
 

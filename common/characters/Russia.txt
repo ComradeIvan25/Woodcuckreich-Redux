@@ -120,6 +120,21 @@ characters = {
 		}
 	}
 
+	TAY_dugin = {
+		name = "Alexander Dugin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/dugin.png"
+			}
+		}
+		country_leader = {
+			ideology = serbianism_sub
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 	BSK_italian_expedition = {
 		name = "Syndrome's Legion"
 		portraits = {

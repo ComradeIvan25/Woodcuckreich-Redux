@@ -463,6 +463,18 @@ country_event = {
 		KOM = {
 			country_event = { id = russia.2}
 		}
+		KAZ = {
+			country_event = { id = russia.2}
+		}
+		UZB = {
+			country_event = { id = russia.4}
+		}
+		MEL = {
+			country_event = { id = russia.4}
+		}
+		ALT = {
+			country_event = { id = russia.4}
+		}
 		MOS = { 
 			remove_ideas = MOS_ost 
 			remove_ideas = MOS_autonomy 

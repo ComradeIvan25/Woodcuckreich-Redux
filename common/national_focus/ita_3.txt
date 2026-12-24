@@ -1297,4 +1297,398 @@
 		}
 	}
 
+	focus = {
+		id = ITA_holy_land
+		icon = GFX_focus_ITA_war_in_levant
+		x = 35
+		y = 0
+
+		prerequisite = {}
+		mutually_exclusive = {}
+		available = {
+			has_country_flag = war_in_palestine
+		}
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 15
+		}
+	}
+
+###PALESTINE###
+	
+	focus = {
+		id = ITA_intifada
+		icon = GFX_focus_ITA_intifada
+		x = 32
+		y = 1
+
+		prerequisite = {focus = ITA_holy_land}
+		mutually_exclusive = {focus = ITA_support_jews}
+		available = {has_country_flag = maoists_backed}
+		
+		cost = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 10
+			ITA = {
+			has_country_flag = maoists_backed
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_stockpiles
+		icon = GFX_focus_ITA_guns_for_palestine
+		x = 34
+		y = 2
+
+		prerequisite = {focus = ITA_intifada}
+		mutually_exclusive = { }
+		availible = {
+			     PAL = { 
+			         exists = yes 
+			     }
+		}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			ISR = { 
+			    exists = no 
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+			PAL = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 5000
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 2500
+				}
+		    	}
+			ITA = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -5000
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -2500
+				}
+		    	}
+		}
+	}
+
+	focus = {
+		id = ITA_instructors
+		icon = GFX_focus_ITA_instructors
+		x = 32
+		y = 2
+
+		prerequisite = {focus = ITA_intifada}
+		mutually_exclusive = { }
+		availible = {
+			     PAL = { 
+			         exists = yes 
+			     }
+		}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			ISR = { 
+			    exists = no 
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.78 }
+			}
+			PAL = {
+				add_ideas = ITA_advisors
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_unofficial_help
+		icon = GFX_focus_ITA_indirect_help
+		x = 30
+		y = 2
+
+		prerequisite = {focus = ITA_intifada}
+		mutually_exclusive = { }
+		availible = {
+			     PAL = { 
+			         exists = yes 
+			     }
+		}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			ISR = { 
+			    exists = no 
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 15
+			ISR = {
+				add_ideas = TUR_bombing
+			}
+			ITA = {
+				country_event = { id = ita.83 }
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_normalisation
+		icon = GFX_focus_ITA_normalization
+		x = 32
+		y = 3
+
+		prerequisite = {focus = ITA_stockpiles}
+		prerequisite = {focus = ITA_unofficial_help}
+		prerequisite = {focus = ITA_instructors}
+		mutually_exclusive = { }
+		availible = {
+			     PAL = { 
+			         exists = yes 
+			     }
+		}
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+			ITA = {
+				country_event = { id = ita.84 }
+			}
+		}
+	}
+
+###JEWS###
+
+	focus = {
+		id = ITA_support_jews
+		icon = GFX_focus_ITA_jews
+		x = 38
+		y = 1
+
+		prerequisite = {focus = ITA_holy_land}
+		mutually_exclusive = {focus = ITA_intifada}
+		available = {has_country_flag = jews_backed}
+		
+		cost = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+			ITA = {
+				remove_country_flag = jews_backed
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_jews_stockpiles
+		icon = GFX_focus_ITA_guns_for_jews
+		x = 36
+		y = 2
+
+		prerequisite = {focus = ITA_support_jews}
+		mutually_exclusive = { }
+		availible = {
+			     ISR = { 
+			         exists = yes 
+			     }
+		}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			PAL = { 
+			    exists = no 
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -15
+			ISR = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 3000
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 1000
+				}
+		    	}
+			ITA = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -3000
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -1000
+				}
+		    	}
+		}
+	}
+
+	focus = {
+		id = ITA_jews_instructors
+		icon = GFX_focus_ITA_advisors_jews
+		x = 40
+		y = 2
+
+		prerequisite = {focus = ITA_support_jews}
+		mutually_exclusive = { }
+		availible = {
+			     ISR = { 
+			         exists = yes 
+			     }
+		}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			PAL = { 
+			    exists = no 
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.79 }
+			}
+			ISR = {
+				add_ideas = ITA_advisors
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_jews_unofficial_help
+		icon = GFX_focus_ITA_blockade_levant
+		x = 38
+		y = 2
+
+		prerequisite = {focus = ITA_support_jews}
+		mutually_exclusive = { }
+		availible = {
+			     ISR = { 
+			         exists = yes 
+			     }
+		}
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			PAL = { 
+			    exists = no 
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -25
+			ISR = {
+				add_ideas = TUR_blockade
+			}
+		}
+	}
+
+	focus = {
+		id = ITA_future_plans
+		icon = GFX_focus_ITA_our_man_in_baghdad
+		x = 38
+		y = 3
+
+		prerequisite = {focus = ITA_jews_stockpiles}
+		prerequisite = {focus = ITA_jews_unofficial_help}
+		prerequisite = {focus = ITA_jews_instructors}
+		availible = {
+			     ISR = { 
+			         exists = yes 
+			     }
+		}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			ITA = {
+				country_event = { id = ita.82 }
+			}
+		}
+	}
+
 }

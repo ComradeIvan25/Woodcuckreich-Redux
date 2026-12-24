@@ -83,6 +83,10 @@ if = {
 		basic_torpedo = 1
 	}
 }
+add_ideas = VOR_new_october
+add_ideas = VOR_vorkuta
+add_ideas = war_economy
+add_ideas = extensive_conscription
 recruit_character = YAM_sablin
 set_politics = {
 	ruling_party = fascism

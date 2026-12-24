@@ -30,4 +30,19 @@ characters = {
 		}
 	}
 
+	INS_larp = {
+		name = "NSDAP Indonesien"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Asia/Indonesian_larpers.png"
+			}
+		}
+		country_leader = {
+			ideology = serbianism_sub
+			traits = {}
+			expire = "2050.3.1.1"
+			id = -1
+		}
+	}
+
 }

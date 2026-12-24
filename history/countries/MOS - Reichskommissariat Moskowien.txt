@@ -89,6 +89,7 @@ recruit_character = MOS_navalny
 recruit_character = MOS_chernenko
 recruit_character = MOS_christian_freuding
 recruit_character = MOS_charlemagne
+recruit_character = MOS_christian_freuding_esolib
 add_ideas = MOS_ost
 add_ideas = MOS_autonomy
 add_ideas = MOS_border
