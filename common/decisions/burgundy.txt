@@ -1,182 +1,4 @@
 burgundy_category = {		
-	
-	burgundy_kult = {
-
-		icon = eng_propaganda_campaigns
-
-		allowed = {
-			tag = FRA
-		}
-
-		available = {
-			always = yes
-		}
-
-		cost = 10
-
-		fire_only_once = no
-
-		ai_will_do = {
-			base = 100
-		}
-
-		days_remove = 7
-
-		visible = {
-			tag = FRA
-		}
-		
-		modifier = {
-		}
-		
-		remove_effect = {
-			add_stability = -0.03
-			add_war_support = 0.05
-		}
-	}
-
-	burgundy_ger = {
-
-		icon = eng_propaganda_campaigns
-
-		allowed = {
-			tag = FRA
-		}
-
-		available = {
-			always = yes
-		}
-
-		cost = 15
-
-		fire_only_once = no
-
-		ai_will_do = {
-			base = 100
-		}
-
-		days_remove = 14
-
-		visible = {
-			tag = FRA
-		}
-		
-		modifier = {
-		}
-		
-		remove_effect = {
-			add_manpower = 250
-		}
-	}
-
-	burgundy_locke = {
-
-		icon = eng_propaganda_campaigns
-
-		allowed = {
-			tag = FRA
-		}
-
-		available = {
-			always = yes
-		}
-
-		cost = 30
-
-		fire_only_once = no
-
-		ai_will_do = {
-			base = 100
-		}
-
-		days_remove = 21
-
-		visible = {
-			tag = FRA
-		}
-		
-		modifier = {
-		}
-		
-		remove_effect = {
-			add_stability = 0.05
-			add_manpower = -300
-                        add_popularity = {
-                               ideology = essoteric_liberalism
-                               popularity = 0.05
-                        }
-		}
-	}
-
-	burgundy_ocult = {
-
-		icon = eng_propaganda_campaigns
-
-		allowed = {
-			tag = FRA
-		}
-
-		available = {
-			always = yes
-		}
-
-		cost = 15
-
-		fire_only_once = no
-
-		ai_will_do = {
-			base = 100
-		}
-
-		days_remove = 30
-
-		visible = {
-			tag = FRA
-		}
-		
-		modifier = {
-		}
-		
-		remove_effect = {
-				add_to_variable = { var = FRA_savior_of_west value = army_attack_factor = 0.025 }
-				custom_effect_tooltip = burgundy_attack
-		}
-	}
-
-	burgundy_work = {
-
-		icon = eng_propaganda_campaigns
-
-		allowed = {
-			tag = FRA
-		}
-
-		available = {
-			always = yes
-		}
-
-		cost = 15
-
-		fire_only_once = no
-
-		ai_will_do = {
-			base = 100
-		}
-
-		days_remove = 30
-
-		visible = {
-			tag = FRA
-		}
-		
-		modifier = {
-		}
-		
-		remove_effect = {
-		                research_speed_factor = 0.1
-		}
-	}
-}
 
 burgundy_charlemagne_category = {	
 
@@ -286,41 +108,41 @@ burgundy_charlemagne_category = {
 			clr_country_flag = FRA_investigation_begins
 			clr_country_flag = FRA_charlemagne_suspicion
 			set_country_flag = FRA_complete_the_final_focus
-			IF = {
+			if = {
 				limit = { has_country_flag = FRA_charlemagne_backed }
 				clr_country_flag = FRA_charlemagne_backed	
 			}
-			IF = {
+			if = {
 				limit = { has_country_flag = FRA_himmler_backed }
 				clr_country_flag = FRA_himmler_backed	
 			}
-			IF = {
-				limit = {
-				check_variable = {himmler_influence_var < zerohybrid_influence_var}
-				check_variable = {ordenstaat_stability_var > 50}
-				}
-				set_country_flag = FRA_himmler_w	
+			if = {
+			    limit = {
+			        check_variable = { himmler_influence_var > zerohybrid_influence_var }
+			        check_variable = { ordenstaat_stability_var > 50 }
+			    }
+			    set_country_flag = FRA_himmler_w
 			}
-			IF = {
-				limit = {
-				check_variable = {zerohybrid_influence_var > himmler_influence_var}
-				check_variable = {ordenstaat_stability_var > 50}
-				}
-				set_country_flag = FRA_zerohybrid_w	
+			if = {
+			    limit = {
+			        check_variable = { zerohybrid_influence_var > himmler_influence_var }
+			        check_variable = { ordenstaat_stability_var > 50 }
+			    }
+			    set_country_flag = FRA_zerohybrid_w
 			}
-			IF = {
-				limit = {
-				check_variable = {zerohybrid_influence_var > himmler_influence_var}
-				check_variable = {ordenstaat_stability_var < 50}
-				}
-				set_country_flag = FRA_zerohybrid_w_cw	
+			if = {
+			    limit = {
+			        check_variable = { zerohybrid_influence_var > himmler_influence_var }
+			        check_variable = { ordenstaat_stability_var < 50 }
+			    }
+			    set_country_flag = FRA_zerohybrid_w_cw
 			}
-			IF = {
-				limit = {
-				check_variable = {zerohybrid_influence_var < himmler_influence_var}
-				check_variable = {ordenstaat_stability_var < 50}
-				}
-				set_country_flag = FRA_himmler_w_cw	
+			if = {
+			    limit = {
+			        check_variable = { himmler_influence_var > zerohybrid_influence_var }
+			        check_variable = { ordenstaat_stability_var < 50 }
+			    }
+			    set_country_flag = FRA_himmler_w_cw
 			}
 		}
 	}

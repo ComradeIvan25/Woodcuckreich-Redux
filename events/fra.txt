@@ -1080,7 +1080,7 @@ country_event = {
 		load_focus_tree = france_post_coup_focus
                                 add_popularity = {
                                     ideology = serbianism
-                                    popularity = 0.3
+                                    popularity = 0.2
                                 }
 	        }
                 add_ideas = FRA_ss_insurgency

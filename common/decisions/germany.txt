@@ -49,6 +49,8 @@ germany_category = {
 			country_event = { id = ger.18 days = 70 }
 			clr_global_flag = german_cw
 			set_global_flag = german_cw_ended
+			remove_ideas = GER_war
+			remove_ideas = GER_war1
 			set_capital = {
 				state = 64
 				remember_old_capital = no

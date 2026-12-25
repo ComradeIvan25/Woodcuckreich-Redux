@@ -587,15 +587,15 @@
 		completion_reward = {
 		custom_effect_tooltip = ITA_caligula_script
 		hidden_effect = {
-			IF = {
+			if = {
 				limit = {
-				check_variable = {woodcuck_influence_var > p2_influence_var}
+				check_variable = { woodcuck_influence_var > p2_influence_var }
 				}
 				country_event = { id = ita.60 }
 			}
-			IF = {
+			if = {
 				limit = {
-				check_variable = {woodcuck_influence_var < p2_influence_var}
+				check_variable = { woodcuck_influence_var < p2_influence_var }
 				}
 				country_event = { id = ita.61 }
 			}
@@ -834,18 +834,18 @@
 			custom_effect_tooltip = bordiga_influence_gain_15
 			add_to_variable = { var = bordigaist_revisionism_var value = 20 }
 			custom_effect_tooltip = bordigaist_revisionism_gain_20
-			IF = {
+			if = {
 				limit = {
-				check_variable = {bordigaist_revisionism_var > 50}
+				check_variable = { bordigaist_revisionism_var > 50 }
 				}
 			set_country_flag = bordiga_won_ideology
 				ELSE = {
 					set_country_flag = woodcuck_won_ideology
 				}
 			}
-			IF = {
+			if = {
 				limit = {
-				check_variable = {ideology_var > 70}
+				check_variable = { ideology_var > 70 }
 				}
 			set_country_flag = woodchud_ideology
 			}
@@ -1004,15 +1004,15 @@
 			add_to_variable = { var = unrest_var value = -10 }
 			custom_effect_tooltip = unrest_loss_10
                 hidden_effect = {
-			IF = {
+			if = {
 				limit = {
-				check_variable = {unrest_var < revolution_var}
+				check_variable = { unrest_var < revolution_var }
 				}
 				country_event = { id = ita.57 }
 			}
-			IF = {
+			if = {
 				limit = {
-				check_variable = {unrest_var > revolution_var}
+				check_variable = { unrest_var > revolution_var }
 				}
 				country_event = { id = ita.58 }
 			}
@@ -1073,32 +1073,32 @@
 			custom_effect_tooltip = meloni_influence_gain_20
 			add_to_variable = { var = revolution_var value = 20 }
 			custom_effect_tooltip = goals_gain_20
-			IF = {
+			if = {
 				limit = {
 				check_variable = {unrest_var < revolution_var}
 				check_variable = {revolution_var > 80}
 				}
 				set_country_flag = ITA_cultrev_massive_w
 			}
-			IF = {
+			if = {
 				limit = {
-				check_variable = {unrest_var < revolution_var}
-				check_variable = {80 > revolution_var > 50}
+				check_variable = { unrest_var < revolution_var }
+				check_variable = { 80 > revolution_var > 50 }
 				}
 				set_country_flag = ITA_cultrev_w
 				country_event = { id = ita.57 }
 			}
-			IF = {
+			if = {
 				limit = {
-				check_variable = {unrest_var < revolution_var}
-				check_variable = {50 > revolution_var > 30}
+				check_variable = { unrest_var < revolution_var }
+				check_variable = { 50 > revolution_var > 30 }
 				}
 				set_country_flag = ITA_cultrev_l
 				country_event = { id = ita.58 }
 			}
-			IF = {
+			if = {
 				limit = {
-				check_variable = {unrest_var > revolution_var}
+				check_variable = { unrest_var > revolution_var }
 				}
 				set_country_flag = ITA_cultrev_massive_l
 				country_event = { id = ita.62 }
@@ -1128,15 +1128,15 @@
 		completion_reward = {
 		custom_effect_tooltip = ITA_chosing_w
 		hidden_effect = {
-			IF = {
+			if = {
 				limit = {
-				check_variable = {woodcuck_influence_var > p2_influence_var}
+				check_variable = { woodcuck_influence_var > p2_influence_var }
 				}
 				country_event = { id = ita.45 }
 			}
-			IF = {
+			if = {
 				limit = {
-				check_variable = {woodcuck_influence_var < p2_influence_var}
+				check_variable = { woodcuck_influence_var < p2_influence_var }
 				}
 				country_event = { id = ita.49 }
 			}

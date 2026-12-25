@@ -518,27 +518,27 @@ country_event = {
 	
 	option = {
 		name = ita.54.a	
-		IF = {
+		if = {
 			limit = {
-			check_variable = {unrest_var < revolution_var}
+			check_variable = { unrest_var < revolution_var }
 			}
 			swap_ideas = {
 				remove_idea = ITA_cult
 				add_idea = ITA_cult_1
 			}
 		}
-		IF = {
+		if = {
 			limit = {
-			check_variable = {unrest_var = revolution_var}
+			check_variable = { unrest_var = revolution_var }
 			}
 			swap_ideas = {
 				remove_idea = ITA_cult
 				add_idea = ITA_cult_2
 			}
 		}
-		IF = {
+		if = {
 			limit = {
-			check_variable = {unrest_var > revolution_var}
+			check_variable = { unrest_var > revolution_var }
 			}
 			swap_ideas = {
 				remove_idea = ITA_cult
@@ -576,26 +576,26 @@ country_event = {
 	option = {
 		name = ita.45.a	
 		###WOODCHUD W###
-		IF = {
+		if = {
 			limit = {
-			check_variable = {woodcuck_influence_var > meloni_influence_var}
-			check_variable = {woodcuck_influence_var > bordiga_influence_var}
+			check_variable = { woodcuck_influence_var > meloni_influence_var }
+			check_variable = { woodcuck_influence_var > bordiga_influence_var }
 			}
 		country_event = { id = ita.46 }
 		}
 		###MELONI W###
-		IF = {
+		if = {
 			limit = {
-			check_variable = {woodcuck_influence_var < meloni_influence_var}
-			check_variable = {meloni_influence_var > bordiga_influence_var}
+			check_variable = { woodcuck_influence_var < meloni_influence_var }
+			check_variable = { meloni_influence_var > bordiga_influence_var }
 			}
 		country_event = { id = ita.47 }
 		}
 		###BORDIGA W###
-		IF = {
+		if = {
 			limit = {
-			check_variable = {woodcuck_influence_var < bordiga_influence_var}
-			check_variable = {meloni_influence_var < bordiga_influence_var}
+			check_variable = { woodcuck_influence_var < bordiga_influence_var }
+			check_variable = { meloni_influence_var < bordiga_influence_var }
 			}
 		country_event = { id = ita.48 }
 		}
@@ -622,7 +622,7 @@ country_event = {
 				remove_idea = ITA_conspiracy_3
 				add_idea = ITA_conspiracy_4
 		   }
-		IF = {
+		if = {
 			limit = {
 			has_country_flag = woodcuck_won_ideology
 			has_country_flag = woodchud_ideology
@@ -630,7 +630,7 @@ country_event = {
 		retire_country_leader = yes
 		promote_character = ITA_wawa_kill_better
 		}
-		IF = {
+		if = {
 			limit = {
 			has_country_flag = ITA_cultrev_massive_w
 			}

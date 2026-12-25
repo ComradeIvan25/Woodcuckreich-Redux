@@ -83,15 +83,15 @@ focus_tree = {
 		completion_reward = {
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = 3000
+				amount = 15000
 			}
 			add_equipment_to_stockpile = {
 				type = support_equipment
-				amount = 1000
+				amount = 2000
 			}
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 350
+				amount = 500
 			}
 		}
 	}
@@ -119,7 +119,7 @@ focus_tree = {
 			CHR = {
 				country_event = { id = fra.28 }
 			}
-			add_manpower = 50000
+			add_manpower = 250000
 			add_ideas = FRA_belgians
 		}
 	}
@@ -176,8 +176,11 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		completion_reward = {
-			CHR = {
-				country_event = { id = fra.25 }
+			add_political_power = 25
+			add_war_support = 0.1
+			CHR = { 
+				army_experience = 25 
+				air_experience = 20 
 			}
 		}
 	}
